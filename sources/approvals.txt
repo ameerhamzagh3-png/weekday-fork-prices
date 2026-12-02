@@ -4,3 +4,6 @@
 # A file name with a line number approves one flagged row after you checked it, e.g.
 #   2026-12-02-superstore.csv:14
 # See reports/import.md for what is waiting.
+2026-12-02-superstore.csv
+2026-12-02-superstore.csv:38  # spaghetti, genuine (StatCan pasta average includes fresh pasta)
+2026-12-02-superstore.csv:40  # spaghetti club size, genuine
