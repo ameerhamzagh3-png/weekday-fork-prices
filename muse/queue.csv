@@ -1517,289 +1517,529 @@ save-on,chili_flakes,find,,,,,Red chili flakes,40 g jar
 save-on,salt,find,,,,,Salt,1000 g jar
 save-on,smoked_paprika,find,,,,,Smoked paprika,60 g jar
 save-on,star_anise,find,,,,,Star anise,20 pieces
-superstore,burger_bun,find,,,,,Burger buns,8 pieces
-superstore,corn_tortilla,find,,,,,Corn tortillas,30 pieces
+superstore,burger_bun,refresh,20371958_EA,Burger Buns Gigantico,https://www.realcanadiansuperstore.ca/en/burger-buns-gigantico/p/20371958_EA,2026-12-02,Burger buns,8 pieces
+superstore,burger_bun,refresh,21596485_EA,Gusto! Original Hamburger Buns,https://www.realcanadiansuperstore.ca/en/gusto-original-hamburger-buns/p/21596485_EA,2026-12-02,Burger buns,8 pieces
+superstore,burger_bun,refresh,21509645_EA,Hamburger Buns,https://www.realcanadiansuperstore.ca/en/hamburger-buns/p/21509645_EA,2026-12-02,Burger buns,8 pieces
+superstore,corn_tortilla,refresh,21364779_EA,Corn Tortillas,https://www.realcanadiansuperstore.ca/en/corn-tortillas/p/21364779_EA,2026-12-02,Corn tortillas,30 pieces
+superstore,corn_tortilla,refresh,20870557_EA,Corn Tortillas,https://www.realcanadiansuperstore.ca/en/corn-tortillas/p/20870557_EA,2026-12-02,Corn tortillas,30 pieces
+superstore,corn_tortilla,refresh,21497563_EA,Corn Tortillas Soft Taco Size,https://www.realcanadiansuperstore.ca/en/corn-tortillas-soft-taco-size/p/21497563_EA,2026-12-02,Corn tortillas,30 pieces
 superstore,sub_roll,find,,,,,Crusty sub rolls,4 pieces
-superstore,flour_tortilla,find,,,,,Flour tortillas,10 pieces
-superstore,naan,find,,,,,Naan,4 pieces
-superstore,pita,find,,,,,Pita bread,6 pieces
-superstore,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
+superstore,flour_tortilla,refresh,20119200_EA,Large Flour Tortillas,https://www.realcanadiansuperstore.ca/en/large-flour-tortillas/p/20119200_EA,2026-12-02,Flour tortillas,10 pieces
+superstore,flour_tortilla,refresh,20300456_EA,Medium Flour Tortillas,https://www.realcanadiansuperstore.ca/en/medium-flour-tortillas/p/20300456_EA,2026-12-02,Flour tortillas,10 pieces
+superstore,flour_tortilla,refresh,20314171001_EA,"Soft Flour Tortillas, Large 8 ct",https://www.realcanadiansuperstore.ca/en/soft-flour-tortillas-large-8-ct/p/20314171001_EA,2026-12-02,Flour tortillas,10 pieces
+superstore,naan,refresh,21051353_EA,Original Naan Flatbreads,https://www.realcanadiansuperstore.ca/en/original-naan-flatbreads/p/21051353_EA,2026-12-02,Naan,4 pieces
+superstore,naan,refresh,21671462_EA,"Santosh Naan Plain, 5-Pack",https://www.realcanadiansuperstore.ca/en/santosh-naan-plain-5-pack/p/21671462_EA,2026-12-02,Naan,4 pieces
+superstore,naan,refresh,20757871_EA,Traditional Naan Rounds,https://www.realcanadiansuperstore.ca/en/traditional-naan-rounds/p/20757871_EA,2026-12-02,Naan,4 pieces
+superstore,pita,refresh,20132183_EA,White Pita Breads,https://www.realcanadiansuperstore.ca/en/white-pita-breads/p/20132183_EA,2026-12-02,Pita bread,6 pieces
+superstore,wholegrain_bread,refresh,21666817_EA,12 Grain Bread,https://www.realcanadiansuperstore.ca/en/12-grain-bread/p/21666817_EA,2026-12-02,whole grain bread loaf,1 loaf (about 675 g)
+superstore,wholegrain_bread,refresh,20322326_EA,Thick Slice 100% Whole Wheat Bread,https://www.realcanadiansuperstore.ca/en/thick-slice-100-whole-wheat-bread/p/20322326_EA,2026-12-02,whole grain bread loaf,1 loaf (about 675 g)
+superstore,wholegrain_bread,refresh,20310409_EA,Whole Wheat Bread,https://www.realcanadiansuperstore.ca/en/whole-wheat-bread/p/20310409_EA,2026-12-02,whole grain bread loaf,1 loaf (about 675 g)
 superstore,butter,refresh,20325029_EA,Salted Butter,https://www.realcanadiansuperstore.ca/en/salted-butter/p/20325029_EA,2026-12-02,Butter,454 g
 superstore,butter,refresh,20559408_EA,Salted Butter,https://www.realcanadiansuperstore.ca/en/salted-butter/p/20559408_EA,2026-12-02,Butter,454 g
 superstore,butter,refresh,20316543002_EA,Unsalted Butter,https://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20316543002_EA,2026-12-02,Butter,454 g
 superstore,eggs,refresh,20813628001_EA,Free Run Brown Eggs Large,https://www.realcanadiansuperstore.ca/en/free-run-brown-eggs-large/p/20813628001_EA,2026-12-02,large eggs dozen,12 large eggs
 superstore,eggs,refresh,20813936001_EA,Large Size Brown Eggs 12 Pack,https://www.realcanadiansuperstore.ca/en/large-size-brown-eggs-12-pack/p/20813936001_EA,2026-12-02,large eggs dozen,12 large eggs
 superstore,eggs,refresh,20812144001_EA,Large Size Eggs 12 Pack,https://www.realcanadiansuperstore.ca/en/large-size-eggs-12-pack/p/20812144001_EA,2026-12-02,large eggs dozen,12 large eggs
-superstore,feta,find,,,,,Feta,200 g
-superstore,cheese_curds,find,,,,,Fresh cheese curds,300 g
+superstore,feta,refresh,20003436_EA,"Cheese, Feta",https://www.realcanadiansuperstore.ca/en/cheese-feta/p/20003436_EA,2026-12-02,Feta,200 g
+superstore,feta,refresh,20573975_EA,Feta Cheese,https://www.realcanadiansuperstore.ca/en/feta-cheese/p/20573975_EA,2026-12-02,Feta,200 g
+superstore,feta,refresh,20219690_EA,Feta Cheese In Brine,https://www.realcanadiansuperstore.ca/en/feta-cheese-in-brine/p/20219690_EA,2026-12-02,Feta,200 g
+superstore,cheese_curds,refresh,20788393_EA,Squeak'rs White Cheese Curds,https://www.realcanadiansuperstore.ca/en/squeak-rs-white-cheese-curds/p/20788393_EA,2026-12-02,Fresh cheese curds,300 g
 superstore,milk,refresh,20963512_EA,2% Regular Milk,https://www.realcanadiansuperstore.ca/en/2-regular-milk/p/20963512_EA,2026-12-02,2% milk 2 L,2000 ml
 superstore,milk,refresh,20835553001_EA,Grass Fed 2% Milk,https://www.realcanadiansuperstore.ca/en/grass-fed-2-milk/p/20835553001_EA,2026-12-02,2% milk 2 L,2000 ml
 superstore,milk,refresh,21424991_EA,PūrFiltre Milk 2% Partly Skimmed,https://www.realcanadiansuperstore.ca/en/p-rfiltre-milk-2-partly-skimmed/p/21424991_EA,2026-12-02,2% milk 2 L,2000 ml
 superstore,cheddar,refresh,21290257_EA,Old Cheddar Cheese,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/21290257_EA,2026-12-02,Old cheddar,400 g
 superstore,cheddar,refresh,20975873_EA,Old Cheddar Cheese,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/20975873_EA,2026-12-02,Old cheddar,400 g
 superstore,cheddar,refresh,21208649_EA,Old Cheddar Cheese Bar,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese-bar/p/21208649_EA,2026-12-02,Old cheddar,400 g
-superstore,paneer,find,,,,,Paneer,350 g
-superstore,parmesan,find,,,,,Parmesan,200 g
-superstore,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
+superstore,paneer,refresh,20283164_EA,Malai Paneer 20% M.F.,https://www.realcanadiansuperstore.ca/en/malai-paneer-20-m-f/p/20283164_EA,2026-12-02,Paneer,350 g
+superstore,paneer,refresh,21286158_EA,Paneer,https://www.realcanadiansuperstore.ca/en/paneer/p/21286158_EA,2026-12-02,Paneer,350 g
+superstore,paneer,refresh,21664545_EA,Paneer,https://www.realcanadiansuperstore.ca/en/paneer/p/21664545_EA,2026-12-02,Paneer,350 g
+superstore,parmesan,refresh,21528135_EA,Grated Parmesan Cheese,https://www.realcanadiansuperstore.ca/en/grated-parmesan-cheese/p/21528135_EA,2026-12-02,Parmesan,200 g
+superstore,parmesan,refresh,21203933_EA,Parmesan Shredded Cheese,https://www.realcanadiansuperstore.ca/en/parmesan-shredded-cheese/p/21203933_EA,2026-12-02,Parmesan,200 g
+superstore,parmesan,refresh,21081222_EA,"Shredded Parmesan Cheese, Very Fine Shred",https://www.realcanadiansuperstore.ca/en/shredded-parmesan-cheese-very-fine-shred/p/21081222_EA,2026-12-02,Parmesan,200 g
+superstore,greek_yogurt,refresh,21518484_EA,0% M.F. Plain Greek Yogurt,https://www.realcanadiansuperstore.ca/en/0-m-f-plain-greek-yogurt/p/21518484_EA,2026-12-02,Plain Greek yogurt,750 g
+superstore,greek_yogurt,refresh,20642273_EA,"Greek 0% Yogurt, Plain, High Protein",https://www.realcanadiansuperstore.ca/en/greek-0-yogurt-plain-high-protein/p/20642273_EA,2026-12-02,Plain Greek yogurt,750 g
+superstore,greek_yogurt,refresh,21518400_EA,Plain Greek Yogurt Club Size 0% M.F.,https://www.realcanadiansuperstore.ca/en/plain-greek-yogurt-club-size-0-m-f/p/21518400_EA,2026-12-02,Plain Greek yogurt,750 g
 superstore,queso_fresco,find,,,,,Queso fresco,300 g
-superstore,ricotta,find,,,,,Ricotta,475 g
+superstore,ricotta,refresh,20093652_EA,Ricotta,https://www.realcanadiansuperstore.ca/en/ricotta/p/20093652_EA,2026-12-02,Ricotta,475 g
+superstore,ricotta,refresh,20136427_EA,Ricotta,https://www.realcanadiansuperstore.ca/en/ricotta/p/20136427_EA,2026-12-02,Ricotta,475 g
+superstore,ricotta,refresh,20546983_EA,Ricotta Cheese,https://www.realcanadiansuperstore.ca/en/ricotta-cheese/p/20546983_EA,2026-12-02,Ricotta,475 g
 superstore,ricotta_salata,find,,,,,Ricotta salata,200 g
-superstore,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-superstore,mozzarella,find,,,,,Shredded mozzarella,320 g
-superstore,sour_cream,find,,,,,Sour cream,500 ml
-superstore,heavy_cream,find,,,,,Whipping cream,473 ml
-superstore,corn,find,,,,,frozen corn kernels,750 g
-superstore,peas,find,,,,,frozen green peas,750 g
-superstore,pie_pastry,find,,,,,frozen pie shells,400 g
-superstore,edamame,find,,,,,Frozen shelled edamame,400 g
-superstore,udon,find,,,,,frozen udon noodles,1000 g
+superstore,texmex_cheese,refresh,21681196_EA,Tex Mex Shredded Cheese,https://www.realcanadiansuperstore.ca/en/tex-mex-shredded-cheese/p/21681196_EA,2026-12-02,Shredded Tex-Mex cheese,320 g
+superstore,texmex_cheese,refresh,21290616_EA,Tex Mex Shredded Cheese,https://www.realcanadiansuperstore.ca/en/tex-mex-shredded-cheese/p/21290616_EA,2026-12-02,Shredded Tex-Mex cheese,320 g
+superstore,texmex_cheese,refresh,21060207_EA,Tex Mex Shredded Cheese Blend,https://www.realcanadiansuperstore.ca/en/tex-mex-shredded-cheese-blend/p/21060207_EA,2026-12-02,Shredded Tex-Mex cheese,320 g
+superstore,mozzarella,refresh,21290618_EA,Mozzarella Shredded Cheese,https://www.realcanadiansuperstore.ca/en/mozzarella-shredded-cheese/p/21290618_EA,2026-12-02,Shredded mozzarella,320 g
+superstore,mozzarella,refresh,21060201_EA,Pizza Mozzarella Shredded Cheese,https://www.realcanadiansuperstore.ca/en/pizza-mozzarella-shredded-cheese/p/21060201_EA,2026-12-02,Shredded mozzarella,320 g
+superstore,mozzarella,refresh,21082491_EA,Shredded Mozzarella,https://www.realcanadiansuperstore.ca/en/shredded-mozzarella/p/21082491_EA,2026-12-02,Shredded mozzarella,320 g
+superstore,sour_cream,refresh,20299657_EA,Sour Cream,https://www.realcanadiansuperstore.ca/en/sour-cream/p/20299657_EA,2026-12-02,Sour cream,500 ml
+superstore,sour_cream,refresh,20040329_EA,Sour Cream,https://www.realcanadiansuperstore.ca/en/sour-cream/p/20040329_EA,2026-12-02,Sour cream,500 ml
+superstore,sour_cream,refresh,20079526_EA,Sour Cream,https://www.realcanadiansuperstore.ca/en/sour-cream/p/20079526_EA,2026-12-02,Sour cream,500 ml
+superstore,heavy_cream,refresh,20962887_EA,33% Whipping Cream,https://www.realcanadiansuperstore.ca/en/33-whipping-cream/p/20962887_EA,2026-12-02,Whipping cream,473 ml
+superstore,heavy_cream,refresh,21443541_EA,33% Whipping Cream,https://www.realcanadiansuperstore.ca/en/33-whipping-cream/p/21443541_EA,2026-12-02,Whipping cream,473 ml
+superstore,heavy_cream,refresh,20963404_EA,33% Whipping Cream,https://www.realcanadiansuperstore.ca/en/33-whipping-cream/p/20963404_EA,2026-12-02,Whipping cream,473 ml
+superstore,corn,refresh,20302676_EA,Peaches & Cream Corn,https://www.realcanadiansuperstore.ca/en/peaches-cream-corn/p/20302676_EA,2026-12-02,frozen corn kernels,750 g
+superstore,corn,refresh,21022270_EA,Peaches N Cream Corn,https://www.realcanadiansuperstore.ca/en/peaches-n-cream-corn/p/21022270_EA,2026-12-02,frozen corn kernels,750 g
+superstore,corn,refresh,20306375_EA,Whole Kernel Corn,https://www.realcanadiansuperstore.ca/en/whole-kernel-corn/p/20306375_EA,2026-12-02,frozen corn kernels,750 g
+superstore,peas,refresh,20312260_EA,Assorted Sizes Green Peas,https://www.realcanadiansuperstore.ca/en/assorted-sizes-green-peas/p/20312260_EA,2026-12-02,frozen green peas,750 g
+superstore,peas,refresh,20319825_EA,Frozen Green Peas Club Size,https://www.realcanadiansuperstore.ca/en/frozen-green-peas-club-size/p/20319825_EA,2026-12-02,frozen green peas,750 g
+superstore,peas,refresh,21022302_EA,Summer Sweet Peas,https://www.realcanadiansuperstore.ca/en/summer-sweet-peas/p/21022302_EA,2026-12-02,frozen green peas,750 g
+superstore,pie_pastry,refresh,20303840001_EA,Deep Dish Pie Shells,https://www.realcanadiansuperstore.ca/en/deep-dish-pie-shells/p/20303840001_EA,2026-12-02,frozen pie shells,400 g
+superstore,pie_pastry,refresh,20671251_EA,Deep Dish Pie Shells,https://www.realcanadiansuperstore.ca/en/deep-dish-pie-shells/p/20671251_EA,2026-12-02,frozen pie shells,400 g
+superstore,pie_pastry,refresh,20303840003_EA,"Pie Shells, Original",https://www.realcanadiansuperstore.ca/en/pie-shells-original/p/20303840003_EA,2026-12-02,frozen pie shells,400 g
+superstore,edamame,refresh,20308556_EA,Edamame,https://www.realcanadiansuperstore.ca/en/edamame/p/20308556_EA,2026-12-02,Frozen shelled edamame,400 g
+superstore,edamame,refresh,21479539_EA,Frozen Edamame,https://www.realcanadiansuperstore.ca/en/frozen-edamame/p/21479539_EA,2026-12-02,Frozen shelled edamame,400 g
+superstore,udon,refresh,20570578_EA,Sanuki-Style Udon,https://www.realcanadiansuperstore.ca/en/sanuki-style-udon/p/20570578_EA,2026-12-02,frozen udon noodles,1000 g
+superstore,udon,refresh,20354811_EA,Udon Noodles,https://www.realcanadiansuperstore.ca/en/udon-noodles/p/20354811_EA,2026-12-02,frozen udon noodles,1000 g
+superstore,udon,refresh,20692709003_EA,Udon Noodles,https://www.realcanadiansuperstore.ca/en/udon-noodles/p/20692709003_EA,2026-12-02,frozen udon noodles,1000 g
 superstore,fish_cake,find,,,,,Korean fish cakes,300 g
 superstore,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
-superstore,shrimp,find,,,,,raw peeled shrimp,340 g
-superstore,white_fish,find,,,,,basa fillets,400 g
+superstore,shrimp,refresh,20789931_EA,Peeled Raw Pacific White Shrimp,https://www.realcanadiansuperstore.ca/en/peeled-raw-pacific-white-shrimp/p/20789931_EA,2026-12-02,raw peeled shrimp,340 g
+superstore,shrimp,refresh,21179250_EA,Raw Shrimp P&D Tail On 16/20,https://www.realcanadiansuperstore.ca/en/raw-shrimp-p-d-tail-on-16-20/p/21179250_EA,2026-12-02,raw peeled shrimp,340 g
+superstore,shrimp,refresh,21671832_EA,"Raw Wild Shrimp, Easy Peel",https://www.realcanadiansuperstore.ca/en/raw-wild-shrimp-easy-peel/p/21671832_EA,2026-12-02,raw peeled shrimp,340 g
+superstore,white_fish,refresh,20550877_EA,Basa Fillets,https://www.realcanadiansuperstore.ca/en/basa-fillets/p/20550877_EA,2026-12-02,basa fillets,400 g
+superstore,white_fish,refresh,21432307_EA,Basa Fillets,https://www.realcanadiansuperstore.ca/en/basa-fillets/p/21432307_EA,2026-12-02,basa fillets,400 g
+superstore,white_fish,refresh,20111565_EA,Tilapia Fillets,https://www.realcanadiansuperstore.ca/en/tilapia-fillets/p/20111565_EA,2026-12-02,basa fillets,400 g
 superstore,annatto_oil,find,,,,,Annatto oil,250 ml
 superstore,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
 superstore,chili_bean_paste,find,,,,,Chili bean paste,200 g
 superstore,chili_oil,find,,,,,Chili crisp oil,200 ml
-superstore,sesame_paste,find,,,,,Chinese sesame paste,200 g
-superstore,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
-superstore,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-superstore,coconut_water,find,,,,,Coconut water,1000 ml
-superstore,tostadas,find,,,,,Corn tostadas,12 pieces
-superstore,dark_soy,find,,,,,Dark soy sauce,500 ml
+superstore,sesame_paste,refresh,20732577_EA,Sesame Paste,https://www.realcanadiansuperstore.ca/en/sesame-paste/p/20732577_EA,2026-12-02,Chinese sesame paste,200 g
+superstore,chipotle_adobo,refresh,20318080_EA,Chipotle Peppers in Adobo Sauce,https://www.realcanadiansuperstore.ca/en/chipotle-peppers-in-adobo-sauce/p/20318080_EA,2026-12-02,Chipotle peppers in adobo,200 g
+superstore,coconut_milk,refresh,20063864_EA,Canned Coconut Milk,https://www.realcanadiansuperstore.ca/en/canned-coconut-milk/p/20063864_EA,2026-12-02,Coconut milk,"1 can, 400 ml"
+superstore,coconut_milk,refresh,21378707_EA,Coconut Milk,https://www.realcanadiansuperstore.ca/en/coconut-milk/p/21378707_EA,2026-12-02,Coconut milk,"1 can, 400 ml"
+superstore,coconut_milk,refresh,20047774_EA,Coconut Milk,https://www.realcanadiansuperstore.ca/en/coconut-milk/p/20047774_EA,2026-12-02,Coconut milk,"1 can, 400 ml"
+superstore,coconut_water,refresh,21176899_EA,1 Coconut Water,https://www.realcanadiansuperstore.ca/en/1-coconut-water/p/21176899_EA,2026-12-02,Coconut water,1000 ml
+superstore,coconut_water,refresh,20570506_EA,100% Coconut Water,https://www.realcanadiansuperstore.ca/en/100-coconut-water/p/20570506_EA,2026-12-02,Coconut water,1000 ml
+superstore,coconut_water,refresh,20332922_EA,100% Pure Coconut Water,https://www.realcanadiansuperstore.ca/en/100-pure-coconut-water/p/20332922_EA,2026-12-02,Coconut water,1000 ml
+superstore,tostadas,refresh,21117787_EA,Corn Tostadas Original Flavor With Sea Salt,https://www.realcanadiansuperstore.ca/en/corn-tostadas-original-flavor-with-sea-salt/p/21117787_EA,2026-12-02,Corn tostadas,12 pieces
+superstore,dark_soy,refresh,20698024_EA,Premium Dark Soy Sauce,https://www.realcanadiansuperstore.ca/en/premium-dark-soy-sauce/p/20698024_EA,2026-12-02,Dark soy sauce,500 ml
 superstore,dashi,find,,,,,Dashi powder,50 g
 superstore,guajillo,find,,,,,Dried guajillo chiles,8 pieces
-superstore,dried_seaweed,find,,,,,Dried seaweed,50 g
-superstore,soba,find,,,,,Dry soba noodles,300 g
+superstore,dried_seaweed,refresh,20431251_EA,Paldo Roasted Seaweed,https://www.realcanadiansuperstore.ca/en/roasted-seaweed/p/20431251_EA,2026-12-02,Dried seaweed,50 g
+superstore,dried_seaweed,refresh,20805038_EA,T&T Korean Roasted Seaweed Laver,https://www.realcanadiansuperstore.ca/en/korean-roasted-seaweed-laver/p/20805038_EA,2026-12-02,Dried seaweed,50 g
+superstore,dried_seaweed,refresh,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,https://www.realcanadiansuperstore.ca/en/sushi-nori-roasted-seaweed-sheets/p/20703060_EA,2026-12-02,Dried seaweed,50 g
+superstore,soba,refresh,20692707_EA,T&T Buckwheat Soba Noodles,https://www.realcanadiansuperstore.ca/en/buckwheat-soba-noodles/p/20692707_EA,2026-12-02,Dry soba noodles,300 g
 superstore,soya_chunks,find,,,,,Dry soy protein chunks,200 g
-superstore,wheat_noodle,find,,,,,Dry wheat noodles,400 g
+superstore,wheat_noodle,refresh,21681295_EA,Blue Dragon Wheat Noodles Ramen Noodles,https://www.realcanadiansuperstore.ca/en/wheat-noodles-ramen-noodles/p/21681295_EA,2026-12-02,Dry wheat noodles,400 g
 superstore,fermented_black_beans,find,,,,,Fermented black beans,200 g
 superstore,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
-superstore,fish_sauce,find,,,,,Fish sauce,700 ml
-superstore,rice_noodle,find,,,,,Flat rice noodles,400 g
+superstore,fish_sauce,refresh,20060885_EA,Cock Fish Sauce,https://www.realcanadiansuperstore.ca/en/fish-sauce/p/20060885_EA,2026-12-02,Fish sauce,700 ml
+superstore,fish_sauce,refresh,20111507_EA,Marca Pina Fish Sauce,https://www.realcanadiansuperstore.ca/en/fish-sauce/p/20111507_EA,2026-12-02,Fish sauce,700 ml
+superstore,fish_sauce,refresh,21603212_EA,Squid Brand Fish Sauce,https://www.realcanadiansuperstore.ca/en/fish-sauce/p/21603212_EA,2026-12-02,Fish sauce,700 ml
+superstore,rice_noodle,refresh,21562606_EA,Lotus Pad Thai Rice Noodles Traditional,https://www.realcanadiansuperstore.ca/en/pad-thai-rice-noodles-traditional/p/21562606_EA,2026-12-02,Flat rice noodles,400 g
+superstore,rice_noodle,refresh,20804829_EA,Royal Umbrella Thai Rice Stick Noodles,https://www.realcanadiansuperstore.ca/en/thai-rice-stick-noodles/p/20804829_EA,2026-12-02,Flat rice noodles,400 g
+superstore,rice_noodle,refresh,20804874_EA,Royal Umbrella Thai Rice Stick Noodles 3mm,https://www.realcanadiansuperstore.ca/en/thai-rice-stick-noodles-3mm/p/20804874_EA,2026-12-02,Flat rice noodles,400 g
 superstore,aburaage,find,,,,,Fried tofu pouches,200 g
-superstore,gochujang,find,,,,,Gochujang,500 g
+superstore,gochujang,refresh,21453162_EA,O Food Gochujang (Korea Chili Sauce),https://www.realcanadiansuperstore.ca/en/gochujang-korea-chili-sauce/p/21453162_EA,2026-12-02,Gochujang,500 g
 superstore,curry_roux,find,,,,,Japanese curry roux,220 g
 superstore,rice_cakes,find,,,,,Korean rice cakes,600 g
 superstore,doenjang,find,,,,,Korean soybean paste,500 g
-superstore,liver_spread,find,,,,,Liver spread,85 g
+superstore,liver_spread,refresh,20346473_EA,Corinthians Palm Liver Spread,https://www.realcanadiansuperstore.ca/en/palm-liver-spread/p/20346473_EA,2026-12-02,Liver spread,85 g
+superstore,liver_spread,refresh,21006850_EA,Paris Pâté Liver Spread,https://www.realcanadiansuperstore.ca/en/liver-spread/p/21006850_EA,2026-12-02,Liver spread,85 g
+superstore,liver_spread,refresh,21094739_EA,Reno Liver Spread,https://www.realcanadiansuperstore.ca/en/liver-spread/p/21094739_EA,2026-12-02,Liver spread,85 g
 superstore,massaman_paste,find,,,,,Massaman curry paste,114 g
-superstore,mirin,find,,,,,Mirin,300 ml
-superstore,nori,find,,,,,Nori sheets,10 pieces
-superstore,oyster_sauce,find,,,,,Oyster sauce,255 ml
+superstore,mirin,refresh,21503878_EA,Mizkan Sweet Cooking Seasoning (Mirin),https://www.realcanadiansuperstore.ca/en/sweet-cooking-seasoning-mirin/p/21503878_EA,2026-12-02,Mirin,300 ml
+superstore,nori,refresh,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,https://www.realcanadiansuperstore.ca/en/sushi-nori-roasted-seaweed-sheets/p/20703060_EA,2026-12-02,Nori sheets,10 pieces
+superstore,oyster_sauce,refresh,21700723_EA,Blue Dragon Oyster Sauce,https://www.realcanadiansuperstore.ca/en/oyster-sauce/p/21700723_EA,2026-12-02,Oyster sauce,255 ml
+superstore,oyster_sauce,refresh,20139600_EA,Lee Kum Kee Panda Brand Oyster Sauce,https://www.realcanadiansuperstore.ca/en/panda-brand-oyster-sauce/p/20139600_EA,2026-12-02,Oyster sauce,255 ml
+superstore,oyster_sauce,refresh,20167418_EA,Lee Kum Kee Panda Brand Oyster Sauce,https://www.realcanadiansuperstore.ca/en/panda-brand-oyster-sauce/p/20167418_EA,2026-12-02,Oyster sauce,255 ml
 superstore,panang_paste,find,,,,,Panang curry paste,114 g
 superstore,danmuji,find,,,,,Pickled yellow radish,350 g
 superstore,mole_paste,find,,,,,Prepared mole paste,235 g
-superstore,rice_flour,find,,,,,Rice flour,400 g
+superstore,rice_flour,refresh,21450723_EA,Erawan Rice Flour,https://www.realcanadiansuperstore.ca/en/rice-flour/p/21450723_EA,2026-12-02,Rice flour,400 g
+superstore,rice_flour,refresh,21412730_EA,Kosa White Rice Flour,https://www.realcanadiansuperstore.ca/en/white-rice-flour/p/21412730_EA,2026-12-02,Rice flour,400 g
+superstore,rice_flour,refresh,21071277_EA,Suraj Rice Flour,https://www.realcanadiansuperstore.ca/en/rice-flour/p/21071277_EA,2026-12-02,Rice flour,400 g
 superstore,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-superstore,vermicelli,find,,,,,Rice vermicelli,400 g
-superstore,rice_vinegar,find,,,,,Rice vinegar,355 ml
+superstore,vermicelli,refresh,20343466003_EA,Erwan Rice Vermicelli,https://www.realcanadiansuperstore.ca/en/rice-vermicelli/p/20343466003_EA,2026-12-02,Rice vermicelli,400 g
+superstore,rice_vinegar,refresh,20321753001_EA,Marukan Rice Vinegar,https://www.realcanadiansuperstore.ca/en/rice-vinegar/p/20321753001_EA,2026-12-02,Rice vinegar,355 ml
+superstore,rice_vinegar,refresh,21520713_EA,Mizkan Rice Vinegar,https://www.realcanadiansuperstore.ca/en/rice-vinegar/p/21520713_EA,2026-12-02,Rice vinegar,355 ml
+superstore,rice_vinegar,refresh,21632460_EA,Tamanoi Rice Vinegar,https://www.realcanadiansuperstore.ca/en/rice-vinegar/p/21632460_EA,2026-12-02,Rice vinegar,355 ml
 superstore,sesame_seeds,find,,,,,Sesame seeds,100 g
-superstore,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
+superstore,rice_wine,refresh,21636866_EA,T&T Shaoxing Cooking Wine,https://www.realcanadiansuperstore.ca/en/shaoxing-cooking-wine/p/21636866_EA,2026-12-02,Shaoxing cooking wine,500 ml
 superstore,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
 superstore,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
 superstore,soy_sauce,refresh,20324462002_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20324462002_EA,2026-12-02,Soy sauce,500 ml
 superstore,soy_sauce,refresh,20703399_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20703399_EA,2026-12-02,Soy sauce,500 ml
 superstore,soy_sauce,refresh,20139275_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20139275_EA,2026-12-02,Soy sauce,500 ml
 superstore,moong_dal,find,,,,,Split yellow mung beans,900 g
-superstore,sriracha,find,,,,,Sriracha,435 ml
-superstore,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
+superstore,sriracha,refresh,21499017_EA,Flying Goose Sriracha Hot Chili Sauce Original,https://www.realcanadiansuperstore.ca/en/sriracha-hot-chili-sauce-original/p/21499017_EA,2026-12-02,Sriracha,435 ml
+superstore,sriracha,refresh,20074956_EA,Huy Fong Sriracha Sauce,https://www.realcanadiansuperstore.ca/en/sriracha-sauce/p/20074956_EA,2026-12-02,Sriracha,435 ml
+superstore,sriracha,refresh,20159252_EA,Lee Kum Kee Sriracha Sauce,https://www.realcanadiansuperstore.ca/en/sriracha-sauce/p/20159252_EA,2026-12-02,Sriracha,435 ml
+superstore,glass_noodles,refresh,21631353_EA,Heiwa Sweet Potato Glass Noodles Japchae,https://www.realcanadiansuperstore.ca/en/sweet-potato-glass-noodles-japchae/p/21631353_EA,2026-12-02,Sweet potato glass noodles,340 g
 superstore,tamarind,find,,,,,Tamarind concentrate,200 ml
-superstore,green_curry_paste,find,,,,,Thai green curry paste,114 g
-superstore,red_curry_paste,find,,,,,Thai red curry paste,114 g
+superstore,green_curry_paste,refresh,20184166004_EA,Asian Home Gourmet Thai Green Curry Paste,https://www.realcanadiansuperstore.ca/en/thai-green-curry-paste/p/20184166004_EA,2026-12-02,Thai green curry paste,114 g
+superstore,green_curry_paste,refresh,20770689_EA,Blue Dragon Thai Green Curry Paste,https://www.realcanadiansuperstore.ca/en/thai-green-curry-paste/p/20770689_EA,2026-12-02,Thai green curry paste,114 g
+superstore,red_curry_paste,refresh,20184166001_EA,Asian Home Gourmet Thai Red Curry Paste,https://www.realcanadiansuperstore.ca/en/thai-red-curry-paste/p/20184166001_EA,2026-12-02,Thai red curry paste,114 g
+superstore,red_curry_paste,refresh,20712986_EA,Blue Dragon Thai Red Curry Paste,https://www.realcanadiansuperstore.ca/en/thai-red-curry-paste/p/20712986_EA,2026-12-02,Thai red curry paste,114 g
+superstore,red_curry_paste,refresh,20003373001_EA,Thai Kitchen Red Curry Paste,https://www.realcanadiansuperstore.ca/en/red-curry-paste/p/20003373001_EA,2026-12-02,Thai red curry paste,114 g
 superstore,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
 superstore,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
-superstore,sesame_oil,find,,,,,Toasted sesame oil,250 ml
-superstore,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
-superstore,mung_beans,find,,,,,Whole mung beans,900 g
+superstore,sesame_oil,refresh,20108456_EA,Kadoya Pure Sesame Oil,https://www.realcanadiansuperstore.ca/en/pure-sesame-oil/p/20108456_EA,2026-12-02,Toasted sesame oil,250 ml
+superstore,sesame_oil,refresh,20165080_EA,Lee Kum Kee Pure Sesame Oil,https://www.realcanadiansuperstore.ca/en/pure-sesame-oil/p/20165080_EA,2026-12-02,Toasted sesame oil,250 ml
+superstore,sesame_oil,refresh,20187332_EA,President's Choice Pure Sesame Oil,https://www.realcanadiansuperstore.ca/en/pure-sesame-oil/p/20187332_EA,2026-12-02,Toasted sesame oil,250 ml
+superstore,tonkatsu_sauce,refresh,21576312_EA,Bulldog Tonkatsu Sauce,https://www.realcanadiansuperstore.ca/en/tonkatsu-sauce/p/21576312_EA,2026-12-02,Tonkatsu sauce,300 ml
+superstore,mung_beans,refresh,20558867_EA,Whole Mung Beans,https://www.realcanadiansuperstore.ca/en/whole-mung-beans/p/20558867_EA,2026-12-02,Whole mung beans,900 g
+superstore,mung_beans,refresh,20902476_EA,Whole Mung Beans,https://www.realcanadiansuperstore.ca/en/whole-mung-beans/p/20902476_EA,2026-12-02,Whole mung beans,900 g
 superstore,bacon,refresh,21738792_EA,Bacon,https://www.realcanadiansuperstore.ca/en/bacon/p/21738792_EA,2026-12-02,Bacon,375 g
 superstore,bacon,refresh,21750394_EA,Mild Sugar Cured Bacon,https://www.realcanadiansuperstore.ca/en/mild-sugar-cured-bacon/p/21750394_EA,2026-12-02,Bacon,375 g
 superstore,bacon,refresh,20732366_EA,Original Natural Bacon,https://www.realcanadiansuperstore.ca/en/original-natural-bacon/p/20732366_EA,2026-12-02,Bacon,375 g
-superstore,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
-superstore,pork_chop,find,,,,,boneless pork loin chops,700 g
-superstore,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
+superstore,chicken_thigh_bone,refresh,21337133_KG,Chicken Thighs Club Pack,https://www.realcanadiansuperstore.ca/en/chicken-thighs-club-pack/p/21337133_KG,2026-12-02,bone-in chicken thighs,1500 g
+superstore,chicken_thigh_bone,refresh,21341048_EA,Club Pack Chicken Thighs Bone-In,https://www.realcanadiansuperstore.ca/en/club-pack-chicken-thighs-bone-in/p/21341048_EA,2026-12-02,bone-in chicken thighs,1500 g
+superstore,chicken_thigh_bone,refresh,21086035_EA,Sufra Halal Bone in Skin on Chicken Thighs,https://www.realcanadiansuperstore.ca/en/bone-in-skin-on-chicken-thighs/p/21086035_EA,2026-12-02,bone-in chicken thighs,1500 g
+superstore,pork_chop,refresh,21662231_KG,Boneless Centre Pork Chop Club Pack,https://www.realcanadiansuperstore.ca/en/boneless-centre-pork-chop-club-pack/p/21662231_KG,2026-12-02,boneless pork loin chops,700 g
+superstore,pork_chop,refresh,21662150_KG,Boneless Pork Centre Chops,https://www.realcanadiansuperstore.ca/en/boneless-pork-centre-chops/p/21662150_KG,2026-12-02,boneless pork loin chops,700 g
+superstore,pork_chop,refresh,20857360_KG,Fast Fry Pork Chop Center Club Pack,https://www.realcanadiansuperstore.ca/en/fast-fry-pork-chop-center-club-pack/p/20857360_KG,2026-12-02,boneless pork loin chops,700 g
+superstore,pork_shoulder,refresh,20997999_KG,Pork Picnic Shoulder,https://www.realcanadiansuperstore.ca/en/pork-picnic-shoulder/p/20997999_KG,2026-12-02,boneless pork shoulder,1000 g
+superstore,pork_shoulder,refresh,21662914_KG,Pork Shoulder Blade Roast,https://www.realcanadiansuperstore.ca/en/pork-shoulder-blade-roast/p/21662914_KG,2026-12-02,boneless pork shoulder,1000 g
 superstore,chicken_breast,refresh,21668770_KG,Free From Boneless Skinless Chicken Breasts,https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-breasts/p/21668770_KG,2026-12-02,boneless skinless chicken breast,1000 g
 superstore,chicken_breast,refresh,21668470_KG,"Free From Chicken Breast, Boneless, Skinless",https://www.realcanadiansuperstore.ca/en/free-from-chicken-breast-boneless-skinless/p/21668470_KG,2026-12-02,boneless skinless chicken breast,1000 g
 superstore,chicken_thigh,refresh,21668586_KG,"Free From Boneless, Skinless Chicken Thighs",https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-thighs/p/21668586_KG,2026-12-02,boneless skinless chicken thighs,1200 g
 superstore,chicken_thigh,refresh,21669541_EA,Halal Boneless Skinless Chicken Thighs,https://www.realcanadiansuperstore.ca/en/halal-boneless-skinless-chicken-thighs/p/21669541_EA,2026-12-02,boneless skinless chicken thighs,1200 g
-superstore,pancetta,find,,,,,Diced pancetta,150 g
+superstore,pancetta,refresh,20049345_EA,Diced Pancetta,https://www.realcanadiansuperstore.ca/en/diced-pancetta/p/20049345_EA,2026-12-02,Diced pancetta,150 g
 superstore,ground_beef,refresh,21218152_EA,Free From Lean Ground Beef,https://www.realcanadiansuperstore.ca/en/free-from-lean-ground-beef/p/21218152_EA,2026-12-02,lean ground beef,454 g
 superstore,ground_beef,refresh,21604443_EA,Lean Ground Beef,https://www.realcanadiansuperstore.ca/en/lean-ground-beef/p/21604443_EA,2026-12-02,lean ground beef,454 g
 superstore,ground_beef,refresh,20001988_KG,"Lean Ground Beef, Club Pack",https://www.realcanadiansuperstore.ca/en/lean-ground-beef-club-pack/p/20001988_KG,2026-12-02,lean ground beef,454 g
-superstore,ground_chicken,find,,,,,Lean ground chicken,454 g
-superstore,ground_pork,find,,,,,Lean ground pork,454 g
-superstore,ground_turkey,find,,,,,Lean ground turkey,454 g
+superstore,ground_chicken,refresh,21100091_EA,Blue Menu Ground Chicken,https://www.realcanadiansuperstore.ca/en/blue-menu-ground-chicken/p/21100091_EA,2026-12-02,Lean ground chicken,454 g
+superstore,ground_chicken,refresh,21629172_EA,Halal Ground Chicken,https://www.realcanadiansuperstore.ca/en/halal-ground-chicken/p/21629172_EA,2026-12-02,Lean ground chicken,454 g
+superstore,ground_chicken,refresh,21430675_EA,Sufra Extra Lean Ground Chicken,https://www.realcanadiansuperstore.ca/en/extra-lean-ground-chicken/p/21430675_EA,2026-12-02,Lean ground chicken,454 g
+superstore,ground_pork,refresh,20883220_EA,Free From Lean Ground Pork,https://www.realcanadiansuperstore.ca/en/free-from-lean-ground-pork/p/20883220_EA,2026-12-02,Lean ground pork,454 g
+superstore,ground_pork,refresh,21705787_EA,Lean Ground Pork,https://www.realcanadiansuperstore.ca/en/lean-ground-pork/p/21705787_EA,2026-12-02,Lean ground pork,454 g
+superstore,ground_pork,refresh,20731853_EA,Medium Ground Pork,https://www.realcanadiansuperstore.ca/en/medium-ground-pork/p/20731853_EA,2026-12-02,Lean ground pork,454 g
+superstore,ground_turkey,refresh,21740597_EA,Raw Lean Ground Turkey,https://www.realcanadiansuperstore.ca/en/raw-lean-ground-turkey/p/21740597_EA,2026-12-02,Lean ground turkey,454 g
 superstore,mackerel,find,,,,,Mackerel fillets,500 g
-superstore,italian_sausage,find,,,,,mild italian sausage,500 g
-superstore,prosciutto,find,,,,,Prosciutto,100 g
+superstore,italian_sausage,refresh,20119782_EA,Free From Mild Italian Pork Sausages,https://www.realcanadiansuperstore.ca/en/free-from-mild-italian-pork-sausages/p/20119782_EA,2026-12-02,mild italian sausage,500 g
+superstore,italian_sausage,refresh,21724040_EA,Mild Italian Pork Sausage,https://www.realcanadiansuperstore.ca/en/mild-italian-pork-sausage/p/21724040_EA,2026-12-02,mild italian sausage,500 g
+superstore,italian_sausage,refresh,21218891_EA,Mild Italian Pork Sausages,https://www.realcanadiansuperstore.ca/en/mild-italian-pork-sausages/p/21218891_EA,2026-12-02,mild italian sausage,500 g
+superstore,prosciutto,refresh,20581660_EA,Prosciutto,https://www.realcanadiansuperstore.ca/en/prosciutto/p/20581660_EA,2026-12-02,Prosciutto,100 g
+superstore,prosciutto,refresh,21706090_EA,Prosciutto,https://www.realcanadiansuperstore.ca/en/prosciutto/p/21706090_EA,2026-12-02,Prosciutto,100 g
+superstore,prosciutto,refresh,21049131_EA,Splendido Prosciutto,https://www.realcanadiansuperstore.ca/en/prosciutto/p/21049131_EA,2026-12-02,Prosciutto,100 g
 superstore,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
-superstore,salmon,find,,,,,salmon fillets,450 g
-superstore,sirloin,find,,,,,top sirloin steak,600 g
-superstore,ham_steak,find,,,,,Smoked ham steak,500 g
-superstore,smoked_turkey,find,,,,,Smoked turkey,350 g
-superstore,stewing_beef,find,,,,,stewing beef,700 g
-superstore,flour,find,,,,,All-purpose flour,2500 g
+superstore,salmon,refresh,21314740_EA,Pink Salmon Fillets,https://www.realcanadiansuperstore.ca/en/pink-salmon-fillets/p/21314740_EA,2026-12-02,salmon fillets,450 g
+superstore,salmon,refresh,21314738_EA,Pink Salmon Fillets,https://www.realcanadiansuperstore.ca/en/pink-salmon-fillets/p/21314738_EA,2026-12-02,salmon fillets,450 g
+superstore,salmon,refresh,21093881_EA,Signature Cuts Wild Caught Pacific Salmon Fillets - Pink Salmon,https://www.realcanadiansuperstore.ca/en/signature-cuts-wild-caught-pacific-salmon-fillets-pink-salmon/p/21093881_EA,2026-12-02,salmon fillets,450 g
+superstore,sirloin,refresh,20804770_KG,"Certified Angus Beef, Top Sirloin Grilling Steak",https://www.realcanadiansuperstore.ca/en/certified-angus-beef-top-sirloin-grilling-steak/p/20804770_KG,2026-12-02,top sirloin steak,600 g
+superstore,sirloin,refresh,20822505_KG,Top Sirloin Steak,https://www.realcanadiansuperstore.ca/en/top-sirloin-steak/p/20822505_KG,2026-12-02,top sirloin steak,600 g
+superstore,sirloin,refresh,20820466_KG,Top Sirloin Steak Club Pack,https://www.realcanadiansuperstore.ca/en/top-sirloin-steak-club-pack/p/20820466_KG,2026-12-02,top sirloin steak,600 g
+superstore,ham_steak,refresh,21769703_EA,Hickory Smoked Boneless Ham Steak,https://www.realcanadiansuperstore.ca/en/hickory-smoked-boneless-ham-steak/p/21769703_EA,2026-12-02,Smoked ham steak,500 g
+superstore,ham_steak,refresh,20565266_EA,Premium Lean Hickory Smoked Ham Steak,https://www.realcanadiansuperstore.ca/en/premium-lean-hickory-smoked-ham-steak/p/20565266_EA,2026-12-02,Smoked ham steak,500 g
+superstore,smoked_turkey,refresh,21626482_EA,"Extra Lean Smoked Turkey, Fixed Weight",https://www.realcanadiansuperstore.ca/en/extra-lean-smoked-turkey-fixed-weight/p/21626482_EA,2026-12-02,Smoked turkey,350 g
+superstore,smoked_turkey,refresh,21460801_EA,Smoked Turkey Breast,https://www.realcanadiansuperstore.ca/en/smoked-turkey-breast/p/21460801_EA,2026-12-02,Smoked turkey,350 g
+superstore,smoked_turkey,refresh,21590279_EA,Smoked Turkey Breast Slices,https://www.realcanadiansuperstore.ca/en/smoked-turkey-breast-slices/p/21590279_EA,2026-12-02,Smoked turkey,350 g
+superstore,stewing_beef,refresh,20832537_KG,Beef Stew Meat,https://www.realcanadiansuperstore.ca/en/beef-stew-meat/p/20832537_KG,2026-12-02,stewing beef,700 g
+superstore,stewing_beef,refresh,21219169_EA,Free From Boneless Stewing Beef,https://www.realcanadiansuperstore.ca/en/free-from-boneless-stewing-beef/p/21219169_EA,2026-12-02,stewing beef,700 g
+superstore,flour,refresh,20013256_EA,All-Purpose Flour,https://www.realcanadiansuperstore.ca/en/all-purpose-flour/p/20013256_EA,2026-12-02,All-purpose flour,2500 g
+superstore,flour,refresh,20039497001_EA,Original All Purpose Flour,https://www.realcanadiansuperstore.ca/en/original-all-purpose-flour/p/20039497001_EA,2026-12-02,All-purpose flour,2500 g
+superstore,flour,refresh,21030802_EA,Unbleached All-Purpose Flour,https://www.realcanadiansuperstore.ca/en/unbleached-all-purpose-flour/p/21030802_EA,2026-12-02,All-purpose flour,2500 g
 superstore,anchovy,find,,,,,Anchovy fillets in oil,50 g
-superstore,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
-superstore,basil_pesto,find,,,,,Basil pesto,190 g
-superstore,rice_basmati,find,,,,,Basmati rice,2000 g
+superstore,apple_cider_vinegar,refresh,20051787_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/20051787_EA,2026-12-02,Apple cider vinegar,500 ml
+superstore,apple_cider_vinegar,refresh,21466969_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/21466969_EA,2026-12-02,Apple cider vinegar,500 ml
+superstore,apple_cider_vinegar,refresh,21038244_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/21038244_EA,2026-12-02,Apple cider vinegar,500 ml
+superstore,basil_pesto,refresh,20307509001_EA,Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20307509001_EA,2026-12-02,Basil pesto,190 g
+superstore,basil_pesto,refresh,20734165_EA,Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20734165_EA,2026-12-02,Basil pesto,190 g
+superstore,basil_pesto,refresh,20629220_EA,Splendido Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20629220_EA,2026-12-02,Basil pesto,190 g
+superstore,rice_basmati,refresh,21035718_EA,Basmati Rice,https://www.realcanadiansuperstore.ca/en/basmati-rice/p/21035718_EA,2026-12-02,Basmati rice,2000 g
+superstore,rice_basmati,refresh,20065191_EA,Pure Basmati Rice,https://www.realcanadiansuperstore.ca/en/pure-basmati-rice/p/20065191_EA,2026-12-02,Basmati rice,2000 g
+superstore,rice_basmati,refresh,20153678_EA,Pure Basmati Rice,https://www.realcanadiansuperstore.ca/en/pure-basmati-rice/p/20153678_EA,2026-12-02,Basmati rice,2000 g
 superstore,beef_stock,find,,,,,Beef stock,900 ml
-superstore,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-superstore,brown_sugar,find,,,,,Brown sugar,1000 g
-superstore,bulgur,find,,,,,Bulgur,500 g
-superstore,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
-superstore,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
-superstore,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
-superstore,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
+superstore,black_beans,refresh,20313447006_EA,Black Beans,https://www.realcanadiansuperstore.ca/en/black-beans/p/20313447006_EA,2026-12-02,Black beans,"1 can, 540 ml"
+superstore,black_beans,refresh,20325921005_EA,Black Beans,https://www.realcanadiansuperstore.ca/en/black-beans/p/20325921005_EA,2026-12-02,Black beans,"1 can, 540 ml"
+superstore,black_beans,refresh,21040069_EA,"Black Beans, No Salt Added",https://www.realcanadiansuperstore.ca/en/black-beans-no-salt-added/p/21040069_EA,2026-12-02,Black beans,"1 can, 540 ml"
+superstore,brown_sugar,refresh,20718452_EA,Brown Sugar,https://www.realcanadiansuperstore.ca/en/brown-sugar/p/20718452_EA,2026-12-02,Brown sugar,1000 g
+superstore,brown_sugar,refresh,21121514_EA,Brown Sugar Bhoori Shakkar,https://www.realcanadiansuperstore.ca/en/brown-sugar-bhoori-shakkar/p/21121514_EA,2026-12-02,Brown sugar,1000 g
+superstore,brown_sugar,refresh,20767273_EA,Demerara Style Brown Sugar,https://www.realcanadiansuperstore.ca/en/demerara-style-brown-sugar/p/20767273_EA,2026-12-02,Brown sugar,1000 g
+superstore,bulgur,refresh,21528275_EA,Brown Fine Bulgur #1,https://www.realcanadiansuperstore.ca/en/brown-fine-bulgur-1/p/21528275_EA,2026-12-02,Bulgur,500 g
+superstore,bulgur,refresh,21528522_EA,Yellow Fine Bulgur,https://www.realcanadiansuperstore.ca/en/yellow-fine-bulgur/p/21528522_EA,2026-12-02,Bulgur,500 g
+superstore,bulgur,refresh,21528526_EA,Yellow Medium Bulgur #2,https://www.realcanadiansuperstore.ca/en/yellow-medium-bulgur-2/p/21528526_EA,2026-12-02,Bulgur,500 g
+superstore,fava_beans,refresh,21237987_EA,Fava Beans,https://www.realcanadiansuperstore.ca/en/fava-beans/p/21237987_EA,2026-12-02,Canned fava beans,"1 can, 540 ml"
+superstore,fava_beans,refresh,20554592_EA,Fava Beans,https://www.realcanadiansuperstore.ca/en/fava-beans/p/20554592_EA,2026-12-02,Canned fava beans,"1 can, 540 ml"
+superstore,canned_tuna,refresh,21004270_EA,"Flaked Light Tuna, In Water",https://www.realcanadiansuperstore.ca/en/flaked-light-tuna-in-water/p/21004270_EA,2026-12-02,Canned light tuna,"1 can, 170 g"
+superstore,canned_tuna,refresh,20573583_EA,"Flaked Light Tuna, Skip Jack In Water",https://www.realcanadiansuperstore.ca/en/flaked-light-tuna-skip-jack-in-water/p/20573583_EA,2026-12-02,Canned light tuna,"1 can, 170 g"
+superstore,canned_tuna,refresh,21005134_EA,Light Tuna Chunk in Water,https://www.realcanadiansuperstore.ca/en/light-tuna-chunk-in-water/p/21005134_EA,2026-12-02,Canned light tuna,"1 can, 170 g"
+superstore,canned_salmon,refresh,20080771_EA,Pink Salmon,https://www.realcanadiansuperstore.ca/en/pink-salmon/p/20080771_EA,2026-12-02,Canned pink salmon,"1 can, 213 g"
+superstore,canned_salmon,refresh,21618585_EA,Pink Salmon Wild Pacific,https://www.realcanadiansuperstore.ca/en/pink-salmon-wild-pacific/p/21618585_EA,2026-12-02,Canned pink salmon,"1 can, 213 g"
+superstore,canned_salmon,refresh,20164488_EA,Sustainably Sourced Wild Pacific Pink Salmon,https://www.realcanadiansuperstore.ca/en/sustainably-sourced-wild-pacific-pink-salmon/p/20164488_EA,2026-12-02,Canned pink salmon,"1 can, 213 g"
+superstore,pinto_beans,refresh,20907711_EA,Pinto Beans,https://www.realcanadiansuperstore.ca/en/pinto-beans/p/20907711_EA,2026-12-02,Canned pinto beans,"1 can, 540 ml"
 superstore,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
 superstore,canola_oil,refresh,20028656_EA,100% Pure Canola Oil,https://www.realcanadiansuperstore.ca/en/100-pure-canola-oil/p/20028656_EA,2026-12-02,Canola oil,1890 ml
 superstore,canola_oil,refresh,21596308_EA,Canola Oil,https://www.realcanadiansuperstore.ca/en/canola-oil/p/21596308_EA,2026-12-02,Canola oil,1890 ml
 superstore,canola_oil,refresh,20092556_EA,Canola Oil,https://www.realcanadiansuperstore.ca/en/canola-oil/p/20092556_EA,2026-12-02,Canola oil,1890 ml
-superstore,capers,find,,,,,Capers,100 g
+superstore,capers,refresh,20144248_EA,Capers,https://www.realcanadiansuperstore.ca/en/capers/p/20144248_EA,2026-12-02,Capers,100 g
+superstore,capers,refresh,21667996_EA,Capers,https://www.realcanadiansuperstore.ca/en/capers/p/21667996_EA,2026-12-02,Capers,100 g
 superstore,chicken_stock,find,,,,,Chicken stock,900 ml
-superstore,chickpea_flour,find,,,,,Chickpea flour,900 g
+superstore,chickpea_flour,refresh,20845331_EA,Chick Peas Flour,https://www.realcanadiansuperstore.ca/en/chick-peas-flour/p/20845331_EA,2026-12-02,Chickpea flour,900 g
+superstore,chickpea_flour,refresh,21071316_EA,Desi Chickpea Flour,https://www.realcanadiansuperstore.ca/en/desi-chickpea-flour/p/21071316_EA,2026-12-02,Chickpea flour,900 g
 superstore,chickpeas,refresh,21214487_EA,Chickpeas,https://www.realcanadiansuperstore.ca/en/chickpeas/p/21214487_EA,2026-12-02,Chickpeas,"1 can, 540 ml"
 superstore,chickpeas,refresh,20558757_EA,Chickpeas,https://www.realcanadiansuperstore.ca/en/chickpeas/p/20558757_EA,2026-12-02,Chickpeas,"1 can, 540 ml"
-superstore,polenta,find,,,,,Cornmeal,500 g
-superstore,cornstarch,find,,,,,Cornstarch,454 g
-superstore,couscous,find,,,,,Couscous,500 g
-superstore,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-superstore,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
-superstore,dijon,find,,,,,Dijon mustard,250 ml
+superstore,polenta,refresh,20105105_EA,Cornmeal,https://www.realcanadiansuperstore.ca/en/cornmeal/p/20105105_EA,2026-12-02,Cornmeal,500 g
+superstore,polenta,refresh,20320374001_EA,Yellow Cornmeal,https://www.realcanadiansuperstore.ca/en/yellow-cornmeal/p/20320374001_EA,2026-12-02,Cornmeal,500 g
+superstore,polenta,refresh,21642234_EA,Yellow Cornmeal #120,https://www.realcanadiansuperstore.ca/en/yellow-cornmeal-120/p/21642234_EA,2026-12-02,Cornmeal,500 g
+superstore,cornstarch,refresh,21020366_EA,100% Pure Corn Starch,https://www.realcanadiansuperstore.ca/en/100-pure-corn-starch/p/21020366_EA,2026-12-02,Cornstarch,454 g
+superstore,cornstarch,refresh,20527833_EA,Corn Starch,https://www.realcanadiansuperstore.ca/en/corn-starch/p/20527833_EA,2026-12-02,Cornstarch,454 g
+superstore,cornstarch,refresh,20006692_EA,Gluten-Free Corn Starch,https://www.realcanadiansuperstore.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-02,Cornstarch,454 g
+superstore,couscous,refresh,20147076001_EA,Couscous,https://www.realcanadiansuperstore.ca/en/couscous/p/20147076001_EA,2026-12-02,Couscous,500 g
+superstore,couscous,refresh,21077072_EA,Couscous,https://www.realcanadiansuperstore.ca/en/couscous/p/21077072_EA,2026-12-02,Couscous,500 g
+superstore,couscous,refresh,20013708_EA,Couscous Medium,https://www.realcanadiansuperstore.ca/en/couscous-medium/p/20013708_EA,2026-12-02,Couscous,500 g
+superstore,crushed_tomatoes,refresh,20314629005_EA,Crushed Tomatoes,https://www.realcanadiansuperstore.ca/en/crushed-tomatoes/p/20314629005_EA,2026-12-02,Crushed tomatoes,"1 can, 796 ml"
+superstore,crushed_tomatoes,refresh,20601345_EA,Crushed Tomatoes,https://www.realcanadiansuperstore.ca/en/crushed-tomatoes/p/20601345_EA,2026-12-02,Crushed tomatoes,"1 can, 796 ml"
+superstore,crushed_tomatoes,refresh,21024447_EA,"Crushed Tomatoes, No Salt Added",https://www.realcanadiansuperstore.ca/en/crushed-tomatoes-no-salt-added/p/21024447_EA,2026-12-02,Crushed tomatoes,"1 can, 796 ml"
+superstore,diced_tomatoes,refresh,20314629001_EA,Diced Tomatoes,https://www.realcanadiansuperstore.ca/en/diced-tomatoes/p/20314629001_EA,2026-12-02,Diced tomatoes,"1 can, 796 ml"
+superstore,diced_tomatoes,refresh,20600787_EA,Diced Tomatoes,https://www.realcanadiansuperstore.ca/en/diced-tomatoes/p/20600787_EA,2026-12-02,Diced tomatoes,"1 can, 796 ml"
+superstore,diced_tomatoes,refresh,20034188_EA,Diced Tomatoes,https://www.realcanadiansuperstore.ca/en/diced-tomatoes/p/20034188_EA,2026-12-02,Diced tomatoes,"1 can, 796 ml"
+superstore,dijon,refresh,20554765_EA,Dijon Mustard,https://www.realcanadiansuperstore.ca/en/dijon-mustard/p/20554765_EA,2026-12-02,Dijon mustard,250 ml
+superstore,dijon,refresh,20032602001_EA,Dijon Originale Mustard,https://www.realcanadiansuperstore.ca/en/dijon-originale-mustard/p/20032602001_EA,2026-12-02,Dijon mustard,250 ml
+superstore,dijon,refresh,20318504001_EA,Original Dijon Prepared Mustard,https://www.realcanadiansuperstore.ca/en/original-dijon-prepared-mustard/p/20318504001_EA,2026-12-02,Dijon mustard,250 ml
 superstore,ditalini,find,,,,,Ditalini,900 g
-superstore,dried_apricots,find,,,,,Dried apricots,200 g
-superstore,brown_lentils,find,,,,,Dry brown lentils,900 g
-superstore,egg_noodle,find,,,,,Dry egg noodles,400 g
-superstore,macaroni,find,,,,,Elbow macaroni,900 g
-superstore,evaporated_milk,find,,,,,Evaporated milk,354 ml
-superstore,split_peas,find,,,,,Green split peas,900 g
+superstore,dried_apricots,refresh,21518901_EA,Dried Apricots,https://www.realcanadiansuperstore.ca/en/dried-apricots/p/21518901_EA,2026-12-02,Dried apricots,200 g
+superstore,dried_apricots,refresh,20647402_EA,Dried Apricots,https://www.realcanadiansuperstore.ca/en/dried-apricots/p/20647402_EA,2026-12-02,Dried apricots,200 g
+superstore,dried_apricots,refresh,20742433_EA,Dried Apricots,https://www.realcanadiansuperstore.ca/en/dried-apricots/p/20742433_EA,2026-12-02,Dried apricots,200 g
+superstore,brown_lentils,refresh,20618026_EA,Brown Lentils,https://www.realcanadiansuperstore.ca/en/brown-lentils/p/20618026_EA,2026-12-02,Dry brown lentils,900 g
+superstore,brown_lentils,refresh,20901238_EA,Whole Brown Lentils,https://www.realcanadiansuperstore.ca/en/whole-brown-lentils/p/20901238_EA,2026-12-02,Dry brown lentils,900 g
+superstore,brown_lentils,refresh,20902185_EA,Whole Brown Lentils,https://www.realcanadiansuperstore.ca/en/whole-brown-lentils/p/20902185_EA,2026-12-02,Dry brown lentils,900 g
+superstore,egg_noodle,refresh,20322635_EA,Extra Broad Egg Noodles,https://www.realcanadiansuperstore.ca/en/extra-broad-egg-noodles/p/20322635_EA,2026-12-02,Dry egg noodles,400 g
+superstore,egg_noodle,refresh,20313361003_EA,Extra Fine Egg Noodles,https://www.realcanadiansuperstore.ca/en/extra-fine-egg-noodles/p/20313361003_EA,2026-12-02,Dry egg noodles,400 g
+superstore,egg_noodle,refresh,20313361002_EA,Medium Egg Noodles,https://www.realcanadiansuperstore.ca/en/medium-egg-noodles/p/20313361002_EA,2026-12-02,Dry egg noodles,400 g
+superstore,macaroni,refresh,20315613003_EA,Elbow Macaroni,https://www.realcanadiansuperstore.ca/en/elbow-macaroni/p/20315613003_EA,2026-12-02,Elbow macaroni,900 g
+superstore,macaroni,refresh,20054575_EA,Elbow Macaroni Club Size,https://www.realcanadiansuperstore.ca/en/elbow-macaroni-club-size/p/20054575_EA,2026-12-02,Elbow macaroni,900 g
+superstore,evaporated_milk,refresh,21040510_EA,Evaporated Milk,https://www.realcanadiansuperstore.ca/en/evaporated-milk/p/21040510_EA,2026-12-02,Evaporated milk,354 ml
+superstore,evaporated_milk,refresh,20896887_EA,Evaporated Milk,https://www.realcanadiansuperstore.ca/en/evaporated-milk/p/20896887_EA,2026-12-02,Evaporated milk,354 ml
+superstore,split_peas,refresh,20812504_EA,Green Spilt Peas,https://www.realcanadiansuperstore.ca/en/green-spilt-peas/p/20812504_EA,2026-12-02,Green split peas,900 g
+superstore,split_peas,refresh,20629219_EA,Green Split Peas,https://www.realcanadiansuperstore.ca/en/green-split-peas/p/20629219_EA,2026-12-02,Green split peas,900 g
+superstore,split_peas,refresh,20902479_EA,Green Split Peas,https://www.realcanadiansuperstore.ca/en/green-split-peas/p/20902479_EA,2026-12-02,Green split peas,900 g
 superstore,rice_jasmine,refresh,20961292_EA,Jasmine Rice,https://www.realcanadiansuperstore.ca/en/jasmine-rice/p/20961292_EA,2026-12-02,Jasmine rice,2000 g
 superstore,rice_jasmine,refresh,21576625_EA,Jasmine Rice,https://www.realcanadiansuperstore.ca/en/jasmine-rice/p/21576625_EA,2026-12-02,Jasmine rice,2000 g
 superstore,rice_jasmine,refresh,20144395_EA,Thai Hom Mali Scented Jasmine Rice,https://www.realcanadiansuperstore.ca/en/thai-hom-mali-scented-jasmine-rice/p/20144395_EA,2026-12-02,Jasmine rice,2000 g
-superstore,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-superstore,ketchup,find,,,,,Ketchup,750 ml
-superstore,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
-superstore,linguine,find,,,,,Linguine,900 g
-superstore,honey,find,,,,,Liquid honey,357 ml
-superstore,maple_syrup,find,,,,,Maple syrup,375 ml
-superstore,mayo,find,,,,,Mayonnaise,890 ml
-superstore,peanut_butter,find,,,,,Natural peanut butter,500 g
-superstore,olive_oil,find,,,,,Olive oil,1000 ml
-superstore,orzo,find,,,,,Orzo,900 g
-superstore,panko,find,,,,,Panko breadcrumbs,230 g
-superstore,barley,find,,,,,Pearl barley,900 g
-superstore,penne,find,,,,,Penne,900 g
-superstore,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
-superstore,black_olives,find,,,,,Pitted black olives,200 g
-superstore,raisins,find,,,,,Raisins,350 g
-superstore,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
-superstore,red_lentils,find,,,,,Red lentils,900 g
-superstore,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
-superstore,peanuts,find,,,,,Roasted unsalted peanuts,400 g
-superstore,salsa,find,,,,,Salsa,650 ml
-superstore,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
+superstore,jumbo_shells,refresh,21703758_EA,Jumbo Shells Pasta,https://www.realcanadiansuperstore.ca/en/jumbo-shells-pasta/p/21703758_EA,2026-12-02,Jumbo pasta shells,340 g
+superstore,ketchup,refresh,20069080_EA,Tomato Ketchup,https://www.realcanadiansuperstore.ca/en/tomato-ketchup/p/20069080_EA,2026-12-02,Ketchup,750 ml
+superstore,ketchup,refresh,20102426_EA,Tomato Ketchup,https://www.realcanadiansuperstore.ca/en/tomato-ketchup/p/20102426_EA,2026-12-02,Ketchup,750 ml
+superstore,ketchup,refresh,20115102001_EA,Tomato Ketchup,https://www.realcanadiansuperstore.ca/en/tomato-ketchup/p/20115102001_EA,2026-12-02,Ketchup,750 ml
+superstore,kidney_beans,refresh,20554593_EA,Dark Red Kidney Beans,https://www.realcanadiansuperstore.ca/en/dark-red-kidney-beans/p/20554593_EA,2026-12-02,Kidney beans,"1 can, 540 ml"
+superstore,kidney_beans,refresh,20007312_EA,Dark Red Kidney Beans,https://www.realcanadiansuperstore.ca/en/dark-red-kidney-beans/p/20007312_EA,2026-12-02,Kidney beans,"1 can, 540 ml"
+superstore,kidney_beans,refresh,20313447001_EA,Red Kidney Beans,https://www.realcanadiansuperstore.ca/en/red-kidney-beans/p/20313447001_EA,2026-12-02,Kidney beans,"1 can, 540 ml"
+superstore,linguine,refresh,20081342004_EA,Linguine,https://www.realcanadiansuperstore.ca/en/linguine/p/20081342004_EA,2026-12-02,Linguine,900 g
+superstore,linguine,refresh,21405030_EA,Linguine Pasta,https://www.realcanadiansuperstore.ca/en/linguine-pasta/p/21405030_EA,2026-12-02,Linguine,900 g
+superstore,linguine,refresh,21001587_EA,Linguine Pasta,https://www.realcanadiansuperstore.ca/en/linguine-pasta/p/21001587_EA,2026-12-02,Linguine,900 g
+superstore,honey,refresh,20129324_EA,100% Canadian Pure Liquid Honey,https://www.realcanadiansuperstore.ca/en/100-canadian-pure-liquid-honey/p/20129324_EA,2026-12-02,Liquid honey,357 ml
+superstore,honey,refresh,20001100_EA,100% Canadian Pure Liquid Honey,https://www.realcanadiansuperstore.ca/en/100-canadian-pure-liquid-honey/p/20001100_EA,2026-12-02,Liquid honey,357 ml
+superstore,honey,refresh,20033683_EA,100% Canadian Pure Liquid Honey,https://www.realcanadiansuperstore.ca/en/100-canadian-pure-liquid-honey/p/20033683_EA,2026-12-02,Liquid honey,357 ml
+superstore,maple_syrup,refresh,20819456_EA,100% Pure Maple Syrup,https://www.realcanadiansuperstore.ca/en/100-pure-maple-syrup/p/20819456_EA,2026-12-02,Maple syrup,375 ml
+superstore,maple_syrup,refresh,20049221_EA,100% Pure Maple Syrup (Amber),https://www.realcanadiansuperstore.ca/en/100-pure-maple-syrup-amber/p/20049221_EA,2026-12-02,Maple syrup,375 ml
+superstore,maple_syrup,refresh,20107636_EA,100% Pure Maple Syrup (Dark),https://www.realcanadiansuperstore.ca/en/100-pure-maple-syrup-dark/p/20107636_EA,2026-12-02,Maple syrup,375 ml
+superstore,mayo,refresh,20627614002_EA,Mayonnaise,https://www.realcanadiansuperstore.ca/en/mayonnaise/p/20627614002_EA,2026-12-02,Mayonnaise,890 ml
+superstore,mayo,refresh,20769626_EA,Mayonnaise,https://www.realcanadiansuperstore.ca/en/mayonnaise/p/20769626_EA,2026-12-02,Mayonnaise,890 ml
+superstore,mayo,refresh,20618579001_EA,Mayonnaise Real,https://www.realcanadiansuperstore.ca/en/mayonnaise-real/p/20618579001_EA,2026-12-02,Mayonnaise,890 ml
+superstore,peanut_butter,refresh,20057669001_EA,Just Peanuts Smooth Peanut Butter,https://www.realcanadiansuperstore.ca/en/just-peanuts-smooth-peanut-butter/p/20057669001_EA,2026-12-02,Natural peanut butter,500 g
+superstore,peanut_butter,refresh,21024115_EA,Only Peanuts All Natural Peanut Butter with Sea Salt,https://www.realcanadiansuperstore.ca/en/only-peanuts-all-natural-peanut-butter-with-sea-salt/p/21024115_EA,2026-12-02,Natural peanut butter,500 g
+superstore,peanut_butter,refresh,20311582001_EA,Only Peanuts All Natural Smooth Peanut Butter,https://www.realcanadiansuperstore.ca/en/only-peanuts-all-natural-smooth-peanut-butter/p/20311582001_EA,2026-12-02,Natural peanut butter,500 g
+superstore,olive_oil,refresh,20047715_EA,100% Extra Virgin Olive Oil,https://www.realcanadiansuperstore.ca/en/100-extra-virgin-olive-oil/p/20047715_EA,2026-12-02,Olive oil,1000 ml
+superstore,olive_oil,refresh,20105368_EA,Extra Virgin Olive Oil,https://www.realcanadiansuperstore.ca/en/extra-virgin-olive-oil/p/20105368_EA,2026-12-02,Olive oil,1000 ml
+superstore,olive_oil,refresh,20156182001_EA,Rich Taste Extra Virgin Olive Oil,https://www.realcanadiansuperstore.ca/en/rich-taste-extra-virgin-olive-oil/p/20156182001_EA,2026-12-02,Olive oil,1000 ml
+superstore,orzo,refresh,20081342020_EA,Orzo,https://www.realcanadiansuperstore.ca/en/orzo/p/20081342020_EA,2026-12-02,Orzo,900 g
+superstore,orzo,refresh,21339635_EA,Orzo Pasta,https://www.realcanadiansuperstore.ca/en/orzo-pasta/p/21339635_EA,2026-12-02,Orzo,900 g
+superstore,orzo,refresh,20792919001_EA,"Pasta, Orzo",https://www.realcanadiansuperstore.ca/en/pasta-orzo/p/20792919001_EA,2026-12-02,Orzo,900 g
+superstore,panko,refresh,21620702_EA,Breadcrumbs Panko,https://www.realcanadiansuperstore.ca/en/breadcrumbs-panko/p/21620702_EA,2026-12-02,Panko breadcrumbs,230 g
+superstore,panko,refresh,20069696_EA,Panko Bread Crumbs,https://www.realcanadiansuperstore.ca/en/panko-bread-crumbs/p/20069696_EA,2026-12-02,Panko breadcrumbs,230 g
+superstore,panko,refresh,20742025_EA,Whole Wheat Panko Bread Crumbs,https://www.realcanadiansuperstore.ca/en/whole-wheat-panko-bread-crumbs/p/20742025_EA,2026-12-02,Panko breadcrumbs,230 g
+superstore,barley,refresh,20630492_EA,Pearl Barley,https://www.realcanadiansuperstore.ca/en/pearl-barley/p/20630492_EA,2026-12-02,Pearl barley,900 g
+superstore,penne,refresh,20081342013_EA,Penne Rigate,https://www.realcanadiansuperstore.ca/en/penne-rigate/p/20081342013_EA,2026-12-02,Penne,900 g
+superstore,penne,refresh,20315613006_EA,Penne Rigate Pasta,https://www.realcanadiansuperstore.ca/en/penne-rigate-pasta/p/20315613006_EA,2026-12-02,Penne,900 g
+superstore,penne,refresh,21550231_EA,Penne Rigate Pasta,https://www.realcanadiansuperstore.ca/en/penne-rigate-pasta/p/21550231_EA,2026-12-02,Penne,900 g
+superstore,pineapple,refresh,20977547_EA,Pineapple Chunks,https://www.realcanadiansuperstore.ca/en/pineapple-chunks/p/20977547_EA,2026-12-02,Pineapple chunks,"1 can, 398 ml"
+superstore,pineapple,refresh,21377314_EA,Pineapple Chunks In Extra Light Syrup,https://www.realcanadiansuperstore.ca/en/pineapple-chunks-in-extra-light-syrup/p/21377314_EA,2026-12-02,Pineapple chunks,"1 can, 398 ml"
+superstore,pineapple,refresh,20136767003_EA,Pineapple Chunks in Pineapple Juice,https://www.realcanadiansuperstore.ca/en/pineapple-chunks-in-pineapple-juice/p/20136767003_EA,2026-12-02,Pineapple chunks,"1 can, 398 ml"
+superstore,black_olives,refresh,21238082_EA,Black Olives,https://www.realcanadiansuperstore.ca/en/black-olives/p/21238082_EA,2026-12-02,Pitted black olives,200 g
+superstore,raisins,refresh,20416641_EA,Raisins,https://www.realcanadiansuperstore.ca/en/raisins/p/20416641_EA,2026-12-02,Raisins,350 g
+superstore,raisins,refresh,20648048_EA,Thompson Seedless Raisins,https://www.realcanadiansuperstore.ca/en/thompson-seedless-raisins/p/20648048_EA,2026-12-02,Raisins,350 g
+superstore,raisins,refresh,20647401_EA,Thompson Seedless Raisins,https://www.realcanadiansuperstore.ca/en/thompson-seedless-raisins/p/20647401_EA,2026-12-02,Raisins,350 g
+superstore,enchilada_sauce,refresh,21563776_EA,Enchiladas Red Sauce,https://www.realcanadiansuperstore.ca/en/enchiladas-red-sauce/p/21563776_EA,2026-12-02,Red enchilada sauce,540 ml
+superstore,enchilada_sauce,refresh,21675038_EA,Red Enchilada Sauce,https://www.realcanadiansuperstore.ca/en/red-enchilada-sauce/p/21675038_EA,2026-12-02,Red enchilada sauce,540 ml
+superstore,red_lentils,refresh,20629496_EA,Red Split Lentils,https://www.realcanadiansuperstore.ca/en/red-split-lentils/p/20629496_EA,2026-12-02,Red lentils,900 g
+superstore,red_lentils,refresh,20558862_EA,Red Split Lentils,https://www.realcanadiansuperstore.ca/en/red-split-lentils/p/20558862_EA,2026-12-02,Red lentils,900 g
+superstore,red_lentils,refresh,21307026_EA,Red Split Lentils Club Size,https://www.realcanadiansuperstore.ca/en/red-split-lentils-club-size/p/21307026_EA,2026-12-02,Red lentils,900 g
+superstore,red_wine_vinegar,refresh,20114879001_EA,Red Wine Vinegar,https://www.realcanadiansuperstore.ca/en/red-wine-vinegar/p/20114879001_EA,2026-12-02,Red wine vinegar,500 ml
+superstore,red_wine_vinegar,refresh,20010471_EA,Red Wine Vinegar,https://www.realcanadiansuperstore.ca/en/red-wine-vinegar/p/20010471_EA,2026-12-02,Red wine vinegar,500 ml
+superstore,red_wine_vinegar,refresh,20319499001_EA,Red Wine Vinegar,https://www.realcanadiansuperstore.ca/en/red-wine-vinegar/p/20319499001_EA,2026-12-02,Red wine vinegar,500 ml
+superstore,peanuts,refresh,20996039_EA,"Naturally Imperfect Roasted Peanuts, No Salt",https://www.realcanadiansuperstore.ca/en/naturally-imperfect-roasted-peanuts-no-salt/p/20996039_EA,2026-12-02,Roasted unsalted peanuts,400 g
+superstore,peanuts,refresh,20057990002_EA,Unsalted Peanuts,https://www.realcanadiansuperstore.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-02,Roasted unsalted peanuts,400 g
+superstore,peanuts,refresh,21519588_EA,Unsalted Roasted Peanuts,https://www.realcanadiansuperstore.ca/en/unsalted-roasted-peanuts/p/21519588_EA,2026-12-02,Roasted unsalted peanuts,400 g
+superstore,salsa,refresh,20309646003_EA,Mild Salsa,https://www.realcanadiansuperstore.ca/en/mild-salsa/p/20309646003_EA,2026-12-02,Salsa,650 ml
+superstore,salsa,refresh,20673728_EA,Salsa - Mild,https://www.realcanadiansuperstore.ca/en/salsa-mild/p/20673728_EA,2026-12-02,Salsa,650 ml
+superstore,salsa,refresh,20027100002_EA,Salsa - Mild,https://www.realcanadiansuperstore.ca/en/salsa-mild/p/20027100002_EA,2026-12-02,Salsa,650 ml
+superstore,gnocchi,refresh,20066563_EA,Potato Gnocchi,https://www.realcanadiansuperstore.ca/en/potato-gnocchi/p/20066563_EA,2026-12-02,Shelf-stable potato gnocchi,500 g
+superstore,gnocchi,refresh,20173173001_EA,Potato Gnocchi,https://www.realcanadiansuperstore.ca/en/potato-gnocchi/p/20173173001_EA,2026-12-02,Shelf-stable potato gnocchi,500 g
+superstore,gnocchi,refresh,21546609_EA,Potato Gnocchi,https://www.realcanadiansuperstore.ca/en/potato-gnocchi/p/21546609_EA,2026-12-02,Shelf-stable potato gnocchi,500 g
 superstore,rice_short,find,,,,,Short-grain rice,2000 g
 superstore,spaghetti,refresh,20315613002_EA,Spaghetti,https://www.realcanadiansuperstore.ca/en/spaghetti/p/20315613002_EA,2026-12-02,Spaghetti,900 g
 superstore,spaghetti,refresh,20081342001_EA,Spaghetti,https://www.realcanadiansuperstore.ca/en/spaghetti/p/20081342001_EA,2026-12-02,Spaghetti,900 g
 superstore,spaghetti,refresh,20306358001_EA,Spaghetti Club Size,https://www.realcanadiansuperstore.ca/en/spaghetti-club-size/p/20306358001_EA,2026-12-02,Spaghetti,900 g
-superstore,tomato_paste,find,,,,,Tomato paste,156 ml
-superstore,cashews,find,,,,,Unsalted cashews,200 g
+superstore,tomato_paste,refresh,20118094_EA,Pure Tomato Paste,https://www.realcanadiansuperstore.ca/en/pure-tomato-paste/p/20118094_EA,2026-12-02,Tomato paste,156 ml
+superstore,tomato_paste,refresh,20000527_EA,Tomato Paste,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20000527_EA,2026-12-02,Tomato paste,156 ml
+superstore,tomato_paste,refresh,20934088_EA,Tomato Paste,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20934088_EA,2026-12-02,Tomato paste,156 ml
+superstore,cashews,refresh,20314862001_EA,"Cashews, Unsalted",https://www.realcanadiansuperstore.ca/en/cashews-unsalted/p/20314862001_EA,2026-12-02,Unsalted cashews,200 g
+superstore,cashews,refresh,21404696_EA,Unsalted Dry-Roasted Cashews,https://www.realcanadiansuperstore.ca/en/unsalted-dry-roasted-cashews/p/21404696_EA,2026-12-02,Unsalted cashews,200 g
+superstore,cashews,refresh,21056259_EA,Unsalted Roasted Cashews,https://www.realcanadiansuperstore.ca/en/unsalted-roasted-cashews/p/21056259_EA,2026-12-02,Unsalted cashews,200 g
 superstore,veg_stock,find,,,,,Vegetable stock,900 ml
-superstore,sugar,find,,,,,White sugar,2000 g
-superstore,white_vinegar,find,,,,,White vinegar,1000 ml
-superstore,wild_rice_blend,find,,,,,Wild rice blend,450 g
-superstore,worcestershire,find,,,,,Worcestershire sauce,296 ml
-superstore,apple,find,,,,,Apples,1 piece
-superstore,avocado,find,,,,,Avocado,1 piece
-superstore,bok_choy,find,,,,,Baby bok choy,454 g
-superstore,potato_baby,find,,,,,Baby potatoes,1360 g
-superstore,spinach,find,,,,,Baby spinach,312 g
+superstore,sugar,refresh,20032352_EA,Granulated White Sugar,https://www.realcanadiansuperstore.ca/en/granulated-white-sugar/p/20032352_EA,2026-12-02,White sugar,2000 g
+superstore,sugar,refresh,20171831_EA,Granulated White Sugar,https://www.realcanadiansuperstore.ca/en/granulated-white-sugar/p/20171831_EA,2026-12-02,White sugar,2000 g
+superstore,sugar,refresh,20170195_EA,Granulated White Sugar,https://www.realcanadiansuperstore.ca/en/granulated-white-sugar/p/20170195_EA,2026-12-02,White sugar,2000 g
+superstore,white_vinegar,refresh,20060473_EA,Pure White Vinegar,https://www.realcanadiansuperstore.ca/en/pure-white-vinegar/p/20060473_EA,2026-12-02,White vinegar,1000 ml
+superstore,white_vinegar,refresh,20102756_EA,Pure White Vinegar Club Size,https://www.realcanadiansuperstore.ca/en/pure-white-vinegar-club-size/p/20102756_EA,2026-12-02,White vinegar,1000 ml
+superstore,white_vinegar,refresh,20023622_EA,White Vinegar,https://www.realcanadiansuperstore.ca/en/white-vinegar/p/20023622_EA,2026-12-02,White vinegar,1000 ml
+superstore,wild_rice_blend,refresh,21507908_EA,Wild Rice Blend Riceberry Rice,https://www.realcanadiansuperstore.ca/en/wild-rice-blend-riceberry-rice/p/21507908_EA,2026-12-02,Wild rice blend,450 g
+superstore,worcestershire,refresh,20827317_EA,Classic Worcestershire Sauce,https://www.realcanadiansuperstore.ca/en/classic-worcestershire-sauce/p/20827317_EA,2026-12-02,Worcestershire sauce,296 ml
+superstore,worcestershire,refresh,20166922_EA,Worcestershire Sauce,https://www.realcanadiansuperstore.ca/en/worcestershire-sauce/p/20166922_EA,2026-12-02,Worcestershire sauce,296 ml
+superstore,worcestershire,refresh,20046603_EA,Worchestershire Sauce,https://www.realcanadiansuperstore.ca/en/worchestershire-sauce/p/20046603_EA,2026-12-02,Worcestershire sauce,296 ml
+superstore,apple,refresh,20253488001_KG,Granny Smith Apples,https://www.realcanadiansuperstore.ca/en/granny-smith-apples/p/20253488001_KG,2026-12-02,Apples,1 piece
+superstore,apple,refresh,20132621001_KG,Honeycrisp Apples,https://www.realcanadiansuperstore.ca/en/honeycrisp-apples/p/20132621001_KG,2026-12-02,Apples,1 piece
+superstore,apple,refresh,20093376001_KG,Pink Lady Apples,https://www.realcanadiansuperstore.ca/en/pink-lady-apples/p/20093376001_KG,2026-12-02,Apples,1 piece
+superstore,avocado,refresh,21097012001_EA,Avocado,https://www.realcanadiansuperstore.ca/en/avocado/p/21097012001_EA,2026-12-02,Avocado,1 piece
+superstore,avocado,refresh,20119760001_EA,Caribbean Avocado,https://www.realcanadiansuperstore.ca/en/caribbean-avocado/p/20119760001_EA,2026-12-02,Avocado,1 piece
+superstore,avocado,refresh,21699907001_EA,Naturally Imperfect Avocados,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-avocados/p/21699907001_EA,2026-12-02,Avocado,1 piece
+superstore,bok_choy,refresh,20082279001_KG,Baby Bok Choy,https://www.realcanadiansuperstore.ca/en/baby-bok-choy/p/20082279001_KG,2026-12-02,Baby bok choy,454 g
+superstore,potato_baby,refresh,21037948001_EA,Ruby & Golden Little Gems Potatoes,https://www.realcanadiansuperstore.ca/en/ruby-golden-little-gems-potatoes/p/21037948001_EA,2026-12-02,Baby potatoes,1360 g
+superstore,potato_baby,refresh,21247299001_EA,Ruby Little Gems Potatoes,https://www.realcanadiansuperstore.ca/en/ruby-little-gems-potatoes/p/21247299001_EA,2026-12-02,Baby potatoes,1360 g
+superstore,potato_baby,refresh,21247300001_EA,Yellow Mini Potatoes,https://www.realcanadiansuperstore.ca/en/yellow-mini-potatoes/p/21247300001_EA,2026-12-02,Baby potatoes,1360 g
+superstore,spinach,refresh,21203746_EA,Baby Spinach,https://www.realcanadiansuperstore.ca/en/baby-spinach/p/21203746_EA,2026-12-02,Baby spinach,312 g
+superstore,spinach,refresh,21204386_EA,Baby Spinach,https://www.realcanadiansuperstore.ca/en/baby-spinach/p/21204386_EA,2026-12-02,Baby spinach,312 g
 superstore,bell_pepper,find,,,,,Bell peppers,3 pieces
-superstore,broccoli,find,,,,,Broccoli,1 head
-superstore,carrot,refresh,20626628001_EA,Carrots,https://www.realcanadiansuperstore.ca/en/carrots/p/20626628001_EA,2026-12-02,Carrots,907 g
-superstore,carrot,refresh,20600928001_EA,Carrots,https://www.realcanadiansuperstore.ca/en/carrots/p/20600928001_EA,2026-12-02,Carrots,907 g
-superstore,cauliflower,find,,,,,Cauliflower,1 head
-superstore,celery,find,,,,,Celery,1 bunch
-superstore,chayote,find,,,,,Chayote,1 piece
-superstore,cherry_tomato,find,,,,,Cherry tomatoes,340 g
+superstore,broccoli,refresh,20145621001_EA,Broccoli,https://www.realcanadiansuperstore.ca/en/broccoli/p/20145621001_EA,2026-12-02,Broccoli,1 head
+superstore,broccoli,refresh,20026161001_KG,Broccoli Crowns,https://www.realcanadiansuperstore.ca/en/broccoli-crowns/p/20026161001_KG,2026-12-02,Broccoli,1 head
+superstore,broccoli,refresh,20039812_EA,Broccoli Florets,https://www.realcanadiansuperstore.ca/en/broccoli-florets/p/20039812_EA,2026-12-02,Broccoli,1 head
+superstore,carrot,refresh,20626628001_EA,"Carrots, 2 lb bag",https://www.realcanadiansuperstore.ca/en/carrots/p/20626628001_EA,2026-12-02,Carrots,907 g
+superstore,carrot,refresh,20600928001_EA,"Carrots, 5LB",https://www.realcanadiansuperstore.ca/en/carrots/p/20600928001_EA,2026-12-02,Carrots,907 g
+superstore,cauliflower,refresh,20135377001_EA,Cauliflower,https://www.realcanadiansuperstore.ca/en/cauliflower/p/20135377001_EA,2026-12-02,Cauliflower,1 head
+superstore,cauliflower,refresh,20143564_KG,Cauliflower Florets,https://www.realcanadiansuperstore.ca/en/cauliflower-florets/p/20143564_KG,2026-12-02,Cauliflower,1 head
+superstore,cauliflower,refresh,21125710_EA,Cauliflower Florets,https://www.realcanadiansuperstore.ca/en/cauliflower-florets/p/21125710_EA,2026-12-02,Cauliflower,1 head
+superstore,celery,refresh,20163119001_EA,Celery Stalks,https://www.realcanadiansuperstore.ca/en/celery-stalks/p/20163119001_EA,2026-12-02,Celery,1 bunch
+superstore,chayote,refresh,20167837001_EA,Chayote Squash,https://www.realcanadiansuperstore.ca/en/chayote-squash/p/20167837001_EA,2026-12-02,Chayote,1 piece
+superstore,cherry_tomato,refresh,21634164001_EA,Cherry Tomatoes,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21634164001_EA,2026-12-02,Cherry tomatoes,340 g
+superstore,cherry_tomato,refresh,21720721001_EA,Cherry Tomatoes,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21720721001_EA,2026-12-02,Cherry tomatoes,340 g
 superstore,cilantro,refresh,20091825001_EA,Cilantro,https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA,2026-12-02,Cilantro,1 bunch
 superstore,nopales,find,,,,,Cleaned cactus paddles,400 g
 superstore,daikon,find,,,,,Daikon radish,1000 g
-superstore,eggplant,find,,,,,Eggplant,500 g
-superstore,cucumber,find,,,,,English cucumber,1 piece
-superstore,parsley,find,,,,,Flat-leaf parsley,1 bunch
-superstore,basil,find,,,,,Fresh basil,1 bunch
-superstore,dill,find,,,,,Fresh dill,1 bunch
+superstore,eggplant,refresh,20055882001_KG,Indian Eggplant,https://www.realcanadiansuperstore.ca/en/indian-eggplant/p/20055882001_KG,2026-12-02,Eggplant,500 g
+superstore,eggplant,refresh,20159013001_KG,Long Eggplants,https://www.realcanadiansuperstore.ca/en/long-eggplants/p/20159013001_KG,2026-12-02,Eggplant,500 g
+superstore,eggplant,refresh,20155709001_KG,Purple Eggplants,https://www.realcanadiansuperstore.ca/en/purple-eggplants/p/20155709001_KG,2026-12-02,Eggplant,500 g
+superstore,cucumber,refresh,20070132001_EA,English Cucumber,https://www.realcanadiansuperstore.ca/en/english-cucumber/p/20070132001_EA,2026-12-02,English cucumber,1 piece
+superstore,cucumber,refresh,21046471001_EA,Naturally Imperfect English Cucumber 3lb Bag,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-english-cucumber-3lb-bag/p/21046471001_EA,2026-12-02,English cucumber,1 piece
+superstore,parsley,refresh,20139141001_EA,Italian Parsley,https://www.realcanadiansuperstore.ca/en/italian-parsley/p/20139141001_EA,2026-12-02,Flat-leaf parsley,1 bunch
+superstore,basil,refresh,21184798_EA,Basil,https://www.realcanadiansuperstore.ca/en/basil/p/21184798_EA,2026-12-02,Fresh basil,1 bunch
+superstore,basil,refresh,21184893_EA,Fresh Basil,https://www.realcanadiansuperstore.ca/en/fresh-basil/p/21184893_EA,2026-12-02,Fresh basil,1 bunch
+superstore,dill,refresh,20185183001_EA,"Fresh Dill, Baby",https://www.realcanadiansuperstore.ca/en/fresh-dill-baby/p/20185183001_EA,2026-12-02,Fresh dill,1 bunch
 superstore,galangal,find,,,,,Fresh galangal,100 g
 superstore,ginger,find,,,,,Fresh ginger,100 g
-superstore,mint,find,,,,,Fresh mint,1 bunch
-superstore,sage,find,,,,,Fresh sage,20 pieces
-superstore,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
+superstore,mint,refresh,21184835_EA,Mint,https://www.realcanadiansuperstore.ca/en/mint/p/21184835_EA,2026-12-02,Fresh mint,1 bunch
+superstore,mint,refresh,20139326001_EA,"Mint, Fresh",https://www.realcanadiansuperstore.ca/en/mint-fresh/p/20139326001_EA,2026-12-02,Fresh mint,1 bunch
+superstore,sage,refresh,21184860_EA,Sage,https://www.realcanadiansuperstore.ca/en/sage/p/21184860_EA,2026-12-02,Fresh sage,20 pieces
+superstore,shiitake,refresh,21426418_EA,Shiitake Mushrooms,https://www.realcanadiansuperstore.ca/en/shiitake-mushrooms/p/21426418_EA,2026-12-02,Fresh shiitake mushrooms,200 g
 superstore,garlic,refresh,20135581001_KG,Colossal Fresh Garlic,https://www.realcanadiansuperstore.ca/en/colossal-fresh-garlic/p/20135581001_KG,2026-12-02,garlic bulbs,3 bulbs
 superstore,garlic,refresh,21238843001_EA,Garlic Bulbs,https://www.realcanadiansuperstore.ca/en/garlic-bulbs/p/21238843001_EA,2026-12-02,garlic bulbs,3 bulbs
 superstore,garlic,refresh,21735719001_EA,"Garlic, 5 Count",https://www.realcanadiansuperstore.ca/en/garlic-5-count/p/21735719001_EA,2026-12-02,garlic bulbs,3 bulbs
-superstore,green_beans,find,,,,,Green beans,454 g
-superstore,green_cabbage,find,,,,,Green cabbage,1000 g
+superstore,green_beans,refresh,20431124_EA,Extra Fine Whole Green Beans,https://www.realcanadiansuperstore.ca/en/extra-fine-whole-green-beans/p/20431124_EA,2026-12-02,Green beans,454 g
+superstore,green_beans,refresh,20528803_EA,Green Beans,https://www.realcanadiansuperstore.ca/en/green-beans/p/20528803_EA,2026-12-02,Green beans,454 g
+superstore,green_beans,refresh,20142683001_KG,Green Beans,https://www.realcanadiansuperstore.ca/en/green-beans/p/20142683001_KG,2026-12-02,Green beans,454 g
+superstore,green_cabbage,refresh,20793034001_KG,"Cabbage, Green",https://www.realcanadiansuperstore.ca/en/cabbage-green/p/20793034001_KG,2026-12-02,Green cabbage,1000 g
 superstore,green_onion,find,,,,,Green onions,1 bunch
-superstore,jalapeno,find,,,,,Jalapeño,1 piece
-superstore,kabocha,find,,,,,Kabocha squash,1000 g
-superstore,lemongrass,find,,,,,Lemongrass,3 stalks
-superstore,lemon,find,,,,,Lemons,1 piece
-superstore,lime,find,,,,,Limes,1 piece
+superstore,jalapeno,refresh,21454762001_EA,Jalapeno Hot Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-hot-peppers/p/21454762001_EA,2026-12-02,Jalapeño,1 piece
+superstore,jalapeno,refresh,20088387001_KG,Jalapeno Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-peppers/p/20088387001_KG,2026-12-02,Jalapeño,1 piece
+superstore,kabocha,refresh,20326319001_KG,Kabocha Squash,https://www.realcanadiansuperstore.ca/en/kabocha-squash/p/20326319001_KG,2026-12-02,Kabocha squash,1000 g
+superstore,lemongrass,refresh,20562078_EA,Lemongrass,https://www.realcanadiansuperstore.ca/en/lemongrass/p/20562078_EA,2026-12-02,Lemongrass,3 stalks
+superstore,lemon,refresh,20798811001_EA,"Lemons, 3 lb bag",https://www.realcanadiansuperstore.ca/en/lemons-3-lb-bag/p/20798811001_EA,2026-12-02,Lemons,1 piece
+superstore,lime,refresh,20040489001_EA,Limes,https://www.realcanadiansuperstore.ca/en/limes/p/20040489001_EA,2026-12-02,Limes,1 piece
+superstore,lime,refresh,21673921001_EA,Naturally Imperfect Limes,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-limes/p/21673921001_EA,2026-12-02,Limes,1 piece
 superstore,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
-superstore,mango,find,,,,,Mangoes,1 piece
+superstore,mango,refresh,21624837001_EA,Naturally Imperfect Mangoes,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-mangoes/p/21624837001_EA,2026-12-02,Mangoes,1 piece
 superstore,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-superstore,napa_cabbage,find,,,,,Napa cabbage,1000 g
-superstore,okra,find,,,,,Okra,400 g
-superstore,orange,find,,,,,navel oranges,1 piece
-superstore,plantain,find,,,,,Plantains,1 piece
-superstore,poblano,find,,,,,Poblano peppers,1 piece
-superstore,radish,find,,,,,Radishes,250 g
-superstore,onion_red,find,,,,,Red onion,1 piece
+superstore,napa_cabbage,refresh,20015025001_KG,Chinese Napa Cabbage,https://www.realcanadiansuperstore.ca/en/chinese-napa-cabbage/p/20015025001_KG,2026-12-02,Napa cabbage,1000 g
+superstore,okra,refresh,20113382001_KG,Chinese Okra,https://www.realcanadiansuperstore.ca/en/chinese-okra/p/20113382001_KG,2026-12-02,Okra,400 g
+superstore,okra,refresh,20091263001_KG,Okra,https://www.realcanadiansuperstore.ca/en/okra/p/20091263001_KG,2026-12-02,Okra,400 g
+superstore,orange,refresh,20853463001_EA,Navel Oranges,https://www.realcanadiansuperstore.ca/en/navel-oranges/p/20853463001_EA,2026-12-02,navel oranges,1 piece
+superstore,plantain,refresh,20111926001_KG,"Plantains, Single",https://www.realcanadiansuperstore.ca/en/plantains-single/p/20111926001_KG,2026-12-02,Plantains,1 piece
+superstore,poblano,refresh,21454747001_EA,Poblano Hot Peppers,https://www.realcanadiansuperstore.ca/en/poblano-hot-peppers/p/21454747001_EA,2026-12-02,Poblano peppers,1 piece
+superstore,radish,refresh,20032320001_EA,Radishes,https://www.realcanadiansuperstore.ca/en/radishes/p/20032320001_EA,2026-12-02,Radishes,250 g
+superstore,onion_red,refresh,20134101001_KG,Red Onion,https://www.realcanadiansuperstore.ca/en/red-onion/p/20134101001_KG,2026-12-02,Red onion,1 piece
+superstore,onion_red,refresh,20811362001_EA,"Red Onions, 3 lb Bag",https://www.realcanadiansuperstore.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-02,Red onion,1 piece
 superstore,tomato,refresh,20143381001_KG,Roma Tomatoes,https://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-02,roma tomatoes,6 roma tomatoes
 superstore,tomato,refresh,21720762001_EA,Solerama San Marzano-Type Roma Tomatoes,https://www.realcanadiansuperstore.ca/en/solerama-san-marzano-type-roma-tomatoes/p/21720762001_EA,2026-12-02,roma tomatoes,6 roma tomatoes
-superstore,lettuce,find,,,,,Romaine lettuce,1 head
+superstore,lettuce,refresh,20065036001_EA,Romaine Lettuce,https://www.realcanadiansuperstore.ca/en/romaine-lettuce/p/20065036001_EA,2026-12-02,Romaine lettuce,1 head
 superstore,potato_russet,refresh,20025548001_KG,Baking Russet Potato,https://www.realcanadiansuperstore.ca/en/baking-russet-potato/p/20025548001_KG,2026-12-02,russet potatoes,2270 g
 superstore,potato_russet,refresh,20601020001_EA,"Russet Potatoes, 10 lb Bag",https://www.realcanadiansuperstore.ca/en/russet-potatoes-10-lb-bag/p/20601020001_EA,2026-12-02,russet potatoes,2270 g
 superstore,potato_russet,refresh,20616206001_EA,"Russet Potatoes, 5 lb Bag",https://www.realcanadiansuperstore.ca/en/russet-potatoes-5-lb-bag/p/20616206001_EA,2026-12-02,russet potatoes,2270 g
-superstore,snow_peas,find,,,,,Snow peas,200 g
-superstore,sweet_potato,find,,,,,Sweet potatoes,1000 g
-superstore,thai_basil,find,,,,,Thai basil,1 bunch
-superstore,mushroom,find,,,,,White mushrooms,227 g
+superstore,snow_peas,refresh,21023553001_EA,Snow Peas,https://www.realcanadiansuperstore.ca/en/snow-peas/p/21023553001_EA,2026-12-02,Snow peas,200 g
+superstore,sweet_potato,refresh,20169868001_KG,Caribbean Sweet Potatoes,https://www.realcanadiansuperstore.ca/en/caribbean-sweet-potatoes/p/20169868001_KG,2026-12-02,Sweet potatoes,1000 g
+superstore,thai_basil,refresh,21185313_EA,Thai Basil,https://www.realcanadiansuperstore.ca/en/thai-basil/p/21185313_EA,2026-12-02,Thai basil,1 bunch
+superstore,mushroom,refresh,20321225001_KG,White Mushrooms,https://www.realcanadiansuperstore.ca/en/white-mushrooms/p/20321225001_KG,2026-12-02,White mushrooms,227 g
+superstore,mushroom,refresh,20743502_EA,Whole White Mushrooms,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20743502_EA,2026-12-02,White mushrooms,227 g
+superstore,mushroom,refresh,20738571_EA,Whole White Mushrooms,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-02,White mushrooms,227 g
 superstore,onion,refresh,20600991001_EA,"Yellow Onions, 10 lb bag",https://www.realcanadiansuperstore.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-02,yellow onions,1360 g
 superstore,onion,refresh,20811994001_EA,"Yellow Onions, 3 lb Bag",https://www.realcanadiansuperstore.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-02,yellow onions,1360 g
-superstore,zucchini,find,,,,,Zucchini,1 piece
-superstore,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
-superstore,tofu_firm,find,,,,,Firm tofu,454 g
+superstore,zucchini,refresh,21294808001_EA,Naturally Imperfect Zucchini,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-zucchini/p/21294808001_EA,2026-12-02,Zucchini,1 piece
+superstore,zucchini,refresh,20426596001_KG,Zucchini,https://www.realcanadiansuperstore.ca/en/zucchini/p/20426596001_KG,2026-12-02,Zucchini,1 piece
+superstore,dumpling_wrapper,refresh,21362079_EA,Dumpling Wrappers,https://www.realcanadiansuperstore.ca/en/dumpling-wrappers/p/21362079_EA,2026-12-02,Dumpling wrappers,40 pieces
+superstore,tofu_firm,refresh,21474719_EA,Firm Tofu,https://www.realcanadiansuperstore.ca/en/firm-tofu/p/21474719_EA,2026-12-02,Firm tofu,454 g
+superstore,tofu_firm,refresh,21589828_EA,"Tofu, Firm",https://www.realcanadiansuperstore.ca/en/tofu-firm/p/21589828_EA,2026-12-02,Firm tofu,454 g
+superstore,tofu_firm,refresh,21734756_EA,"Tofu, Firm",https://www.realcanadiansuperstore.ca/en/tofu-firm/p/21734756_EA,2026-12-02,Firm tofu,454 g
 superstore,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
-superstore,tofu_medium,find,,,,,Medium tofu,454 g
+superstore,tofu_medium,refresh,21474492_EA,Medium Firm Tofu,https://www.realcanadiansuperstore.ca/en/medium-firm-tofu/p/21474492_EA,2026-12-02,Medium tofu,454 g
+superstore,tofu_medium,refresh,20022239_EA,"Tofu, Medium Firm",https://www.realcanadiansuperstore.ca/en/tofu-medium-firm/p/20022239_EA,2026-12-02,Medium tofu,454 g
 superstore,kimchi,find,,,,,Napa cabbage kimchi,500 g
-superstore,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
+superstore,chow_mein_noodle,refresh,20167867_EA,Chow Mein Noodles,https://www.realcanadiansuperstore.ca/en/chow-mein-noodles/p/20167867_EA,2026-12-02,Steamed chow mein noodles,400 g
+superstore,chow_mein_noodle,refresh,20147835001_EA,"Noodles, Chow Mein",https://www.realcanadiansuperstore.ca/en/noodles-chow-mein/p/20147835001_EA,2026-12-02,Steamed chow mein noodles,400 g
 superstore,miso,find,,,,,White miso,400 g
-superstore,bay_leaf,find,,,,,Bay leaves,20 pieces
-superstore,black_pepper,find,,,,,Black pepper,100 g jar
-superstore,chili_powder,find,,,,,Chili powder,60 g jar
-superstore,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
-superstore,cumin_seed,find,,,,,Cumin seeds,60 g jar
-superstore,curry_powder,find,,,,,Curry powder,100 g
-superstore,oregano,find,,,,,Dried oregano,20 g jar
-superstore,rosemary,find,,,,,Dried rosemary,20 g jar
-superstore,thyme,find,,,,,Dried thyme,20 g jar
-superstore,garam_masala,find,,,,,Garam masala,60 g jar
-superstore,cinnamon,find,,,,,Ground cinnamon,60 g jar
-superstore,coriander,find,,,,,Ground coriander,60 g jar
-superstore,cumin,find,,,,,Ground cumin,60 g jar
-superstore,sumac,find,,,,,Ground sumac,40 g jar
-superstore,turmeric,find,,,,,Ground turmeric,60 g jar
-superstore,white_pepper,find,,,,,Ground white pepper,40 g jar
-superstore,italian_seasoning,find,,,,,Italian seasoning,20 g jar
-superstore,steak_spice,find,,,,,Montreal steak spice,100 g
-superstore,mustard_seed,find,,,,,Mustard seeds,100 g jar
-superstore,paprika,find,,,,,Paprika,60 g jar
+superstore,bay_leaf,refresh,20751053_EA,Bay Leaves,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20751053_EA,2026-12-02,Bay leaves,20 pieces
+superstore,bay_leaf,refresh,20617953_EA,Bay Leaves,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20617953_EA,2026-12-02,Bay leaves,20 pieces
+superstore,bay_leaf,refresh,20003932_EA,Bay Leaves,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20003932_EA,2026-12-02,Bay leaves,20 pieces
+superstore,black_pepper,refresh,20618777_EA,"Black Peppercorns, Kali Mirch",https://www.realcanadiansuperstore.ca/en/black-peppercorns-kali-mirch/p/20618777_EA,2026-12-02,Black pepper,100 g jar
+superstore,black_pepper,refresh,20145609_EA,Ground Black Pepper,https://www.realcanadiansuperstore.ca/en/ground-black-pepper/p/20145609_EA,2026-12-02,Black pepper,100 g jar
+superstore,chili_powder,refresh,20618363_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/20618363_EA,2026-12-02,Chili powder,60 g jar
+superstore,chili_powder,refresh,20156265_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/20156265_EA,2026-12-02,Chili powder,60 g jar
+superstore,chili_powder,refresh,21116906_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/21116906_EA,2026-12-02,Chili powder,60 g jar
+superstore,cinnamon_stick,refresh,20617830_EA,Cinnamon Sticks,https://www.realcanadiansuperstore.ca/en/cinnamon-sticks/p/20617830_EA,2026-12-02,Cinnamon sticks,10 pieces
+superstore,cinnamon_stick,refresh,20617739_EA,Cinnamon Sticks,https://www.realcanadiansuperstore.ca/en/cinnamon-sticks/p/20617739_EA,2026-12-02,Cinnamon sticks,10 pieces
+superstore,cumin_seed,refresh,21117323_EA,Cumin Seeds,https://www.realcanadiansuperstore.ca/en/cumin-seeds/p/21117323_EA,2026-12-02,Cumin seeds,60 g jar
+superstore,cumin_seed,refresh,20618061_EA,"Cumin Seeds, Jeera",https://www.realcanadiansuperstore.ca/en/cumin-seeds-jeera/p/20618061_EA,2026-12-02,Cumin seeds,60 g jar
+superstore,curry_powder,refresh,20618772_EA,Curry Powder,https://www.realcanadiansuperstore.ca/en/curry-powder/p/20618772_EA,2026-12-02,Curry powder,100 g
+superstore,curry_powder,refresh,20028309_EA,Curry Powder,https://www.realcanadiansuperstore.ca/en/curry-powder/p/20028309_EA,2026-12-02,Curry powder,100 g
+superstore,curry_powder,refresh,20617944_EA,Madras Curry Powder (Mild),https://www.realcanadiansuperstore.ca/en/madras-curry-powder-mild/p/20617944_EA,2026-12-02,Curry powder,100 g
+superstore,oregano,refresh,20154461_EA,Leaves Oregano,https://www.realcanadiansuperstore.ca/en/leaves-oregano/p/20154461_EA,2026-12-02,Dried oregano,20 g jar
+superstore,oregano,refresh,21219726_EA,Oregano,https://www.realcanadiansuperstore.ca/en/oregano/p/21219726_EA,2026-12-02,Dried oregano,20 g jar
+superstore,oregano,refresh,20619627_EA,Oregano Leaves,https://www.realcanadiansuperstore.ca/en/oregano-leaves/p/20619627_EA,2026-12-02,Dried oregano,20 g jar
+superstore,rosemary,refresh,20617972_EA,Rosemary Leaves,https://www.realcanadiansuperstore.ca/en/rosemary-leaves/p/20617972_EA,2026-12-02,Dried rosemary,20 g jar
+superstore,rosemary,refresh,21379336_EA,Rosemary Leaves,https://www.realcanadiansuperstore.ca/en/rosemary-leaves/p/21379336_EA,2026-12-02,Dried rosemary,20 g jar
+superstore,rosemary,refresh,21117352_EA,Rosemary Leaves,https://www.realcanadiansuperstore.ca/en/rosemary-leaves/p/21117352_EA,2026-12-02,Dried rosemary,20 g jar
+superstore,thyme,refresh,20618039_EA,Ground Thyme,https://www.realcanadiansuperstore.ca/en/ground-thyme/p/20618039_EA,2026-12-02,Dried thyme,20 g jar
+superstore,thyme,refresh,20132840_EA,Thyme Leaves,https://www.realcanadiansuperstore.ca/en/thyme-leaves/p/20132840_EA,2026-12-02,Dried thyme,20 g jar
+superstore,thyme,refresh,21117359_EA,Thyme Leaves,https://www.realcanadiansuperstore.ca/en/thyme-leaves/p/21117359_EA,2026-12-02,Dried thyme,20 g jar
+superstore,garam_masala,refresh,20617719_EA,Garam Masala,https://www.realcanadiansuperstore.ca/en/garam-masala/p/20617719_EA,2026-12-02,Garam masala,60 g jar
+superstore,garam_masala,refresh,21117315_EA,Garam Masala Blend,https://www.realcanadiansuperstore.ca/en/garam-masala-blend/p/21117315_EA,2026-12-02,Garam masala,60 g jar
+superstore,garam_masala,refresh,20380562_EA,Garam Masala Spice Blend,https://www.realcanadiansuperstore.ca/en/garam-masala-spice-blend/p/20380562_EA,2026-12-02,Garam masala,60 g jar
+superstore,cinnamon,refresh,20618677_EA,Ground Cinnamon,https://www.realcanadiansuperstore.ca/en/ground-cinnamon/p/20618677_EA,2026-12-02,Ground cinnamon,60 g jar
+superstore,cinnamon,refresh,20033636_EA,Ground Cinnamon,https://www.realcanadiansuperstore.ca/en/ground-cinnamon/p/20033636_EA,2026-12-02,Ground cinnamon,60 g jar
+superstore,cinnamon,refresh,21117298_EA,Ground Cinnamon,https://www.realcanadiansuperstore.ca/en/ground-cinnamon/p/21117298_EA,2026-12-02,Ground cinnamon,60 g jar
+superstore,coriander,refresh,20618679_EA,Ground Coriander,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/20618679_EA,2026-12-02,Ground coriander,60 g jar
+superstore,coriander,refresh,21117321_EA,Ground Coriander,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/21117321_EA,2026-12-02,Ground coriander,60 g jar
+superstore,coriander,refresh,20617715_EA,Ground Coriander,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/20617715_EA,2026-12-02,Ground coriander,60 g jar
+superstore,cumin,refresh,20618033_EA,Ground Cumin,https://www.realcanadiansuperstore.ca/en/ground-cumin/p/20618033_EA,2026-12-02,Ground cumin,60 g jar
+superstore,cumin,refresh,20057991_EA,Ground Cumin,https://www.realcanadiansuperstore.ca/en/ground-cumin/p/20057991_EA,2026-12-02,Ground cumin,60 g jar
+superstore,cumin,refresh,20618031_EA,"Ground Cumin, Pisa Jeera",https://www.realcanadiansuperstore.ca/en/ground-cumin-pisa-jeera/p/20618031_EA,2026-12-02,Ground cumin,60 g jar
+superstore,sumac,refresh,21219658_EA,Ground Sumac,https://www.realcanadiansuperstore.ca/en/ground-sumac/p/21219658_EA,2026-12-02,Ground sumac,40 g jar
+superstore,turmeric,refresh,20617737_EA,Ground Turmeric,https://www.realcanadiansuperstore.ca/en/ground-turmeric/p/20617737_EA,2026-12-02,Ground turmeric,60 g jar
+superstore,turmeric,refresh,21379309_EA,Ground Turmeric,https://www.realcanadiansuperstore.ca/en/ground-turmeric/p/21379309_EA,2026-12-02,Ground turmeric,60 g jar
+superstore,white_pepper,refresh,21379339_EA,Ground White Pepper,https://www.realcanadiansuperstore.ca/en/ground-white-pepper/p/21379339_EA,2026-12-02,Ground white pepper,40 g jar
+superstore,italian_seasoning,refresh,21117373_EA,Italian Style Seasoning,https://www.realcanadiansuperstore.ca/en/italian-style-seasoning/p/21117373_EA,2026-12-02,Italian seasoning,20 g jar
+superstore,italian_seasoning,refresh,20078306_EA,Italian-Style Seasoning,https://www.realcanadiansuperstore.ca/en/italian-style-seasoning/p/20078306_EA,2026-12-02,Italian seasoning,20 g jar
+superstore,steak_spice,refresh,20130301_EA,La Grille Montreal Steak Spice Seasoning,https://www.realcanadiansuperstore.ca/en/la-grille-montreal-steak-spice-seasoning/p/20130301_EA,2026-12-02,Montreal steak spice,100 g
+superstore,steak_spice,refresh,20957513_EA,La Grille Spicy Montreal Steak Spice,https://www.realcanadiansuperstore.ca/en/la-grille-spicy-montreal-steak-spice/p/20957513_EA,2026-12-02,Montreal steak spice,100 g
+superstore,mustard_seed,refresh,20618035_EA,"Mustard Seeds, Yellow",https://www.realcanadiansuperstore.ca/en/mustard-seeds-yellow/p/20618035_EA,2026-12-02,Mustard seeds,100 g jar
+superstore,paprika,refresh,20618072_EA,Paprika,https://www.realcanadiansuperstore.ca/en/paprika/p/20618072_EA,2026-12-02,Paprika,60 g jar
+superstore,paprika,refresh,20617712_EA,Paprika,https://www.realcanadiansuperstore.ca/en/paprika/p/20617712_EA,2026-12-02,Paprika,60 g jar
+superstore,paprika,refresh,20123211_EA,Paprika,https://www.realcanadiansuperstore.ca/en/paprika/p/20123211_EA,2026-12-02,Paprika,60 g jar
 superstore,chili_flakes,find,,,,,Red chili flakes,40 g jar
-superstore,salt,find,,,,,Salt,1000 g jar
-superstore,smoked_paprika,find,,,,,Smoked paprika,60 g jar
-superstore,star_anise,find,,,,,Star anise,20 pieces
+superstore,salt,refresh,20126203_EA,Iodized Table Salt,https://www.realcanadiansuperstore.ca/en/iodized-table-salt/p/20126203_EA,2026-12-02,Salt,1000 g jar
+superstore,salt,refresh,20165112_EA,"Kosher Salt, Coarse",https://www.realcanadiansuperstore.ca/en/kosher-salt-coarse/p/20165112_EA,2026-12-02,Salt,1000 g jar
+superstore,salt,refresh,20026128001_EA,"Sea Salt, Fine",https://www.realcanadiansuperstore.ca/en/sea-salt-fine/p/20026128001_EA,2026-12-02,Salt,1000 g jar
+superstore,smoked_paprika,refresh,21117319_EA,Smoked Paprika,https://www.realcanadiansuperstore.ca/en/smoked-paprika/p/21117319_EA,2026-12-02,Smoked paprika,60 g jar
+superstore,smoked_paprika,refresh,21038714_EA,Smoked Paprika,https://www.realcanadiansuperstore.ca/en/smoked-paprika/p/21038714_EA,2026-12-02,Smoked paprika,60 g jar
+superstore,smoked_paprika,refresh,21379335_EA,Smoked Paprika,https://www.realcanadiansuperstore.ca/en/smoked-paprika/p/21379335_EA,2026-12-02,Smoked paprika,60 g jar
+superstore,star_anise,refresh,20380921_EA,Star Anise Spice,https://www.realcanadiansuperstore.ca/en/star-anise-spice/p/20380921_EA,2026-12-02,Star anise,20 pieces
 thrifty,burger_bun,find,,,,,Burger buns,8 pieces
 thrifty,corn_tortilla,find,,,,,Corn tortillas,30 pieces
 thrifty,sub_roll,find,,,,,Crusty sub rolls,4 pieces
