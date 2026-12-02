@@ -152,3 +152,17 @@ test('v1 price = what one app pack really costs: the cheapest mix of real packag
   assert.equal(v1.onion, 375); // the 3 lb bag, not 3 lb at the 10 lb bag's per-kg price
   assert.equal(v1.chicken_thigh, 2400); // two 640 g packs for 1.2 kg beat 1.2 kg by weight at $28.64/kg
 });
+
+test('Muse habits: "no" multipack, sizes like 8x71 g, herbs and buns by weight, bags of lemons', () => {
+  const res = run([
+    row({ ingredientId: 'burger_bun', productName: 'Hamburger Buns', listedSize: '540', listedUnit: 'g', multipack: 'no', shelfPrice: '2.49', unitPriceShown: '$0.46/100g' }),
+    row({ ingredientId: 'burger_bun', productName: 'Burger Buns Gigantico', listedSize: '8x71.0', listedUnit: 'g', multipack: 'yes', shelfPrice: '4.29', unitPriceShown: '$0.76/100g' }),
+    row({ ingredientId: 'basil', productName: 'Fresh Basil', listedSize: '28', listedUnit: 'g', shelfPrice: '2.49' }),
+    row({ ingredientId: 'lemon', productName: 'Lemons, 3 lb bag', listedSize: '1.36', listedUnit: 'kg', shelfPrice: '4.99' }),
+    row({ ingredientId: 'sriracha', productName: 'Huy Fong Sriracha Sauce', listedSize: '714', listedUnit: 'ml', shelfPrice: '7.49', unitPriceShown: '$1.05 / 100ml' }),
+    row({ ingredientId: 'corn', productName: 'Peaches N Cream Corn', listedSize: '750', listedUnit: 'g', multipack: 'no', shelfPrice: '3.00' }),
+    row({ ingredientId: 'cucumber', productName: 'English Cucumber 3Ct', listedSize: '3', listedUnit: 'each', multipack: '3', shelfPrice: '3.77', unitPriceShown: '$1.26/1ea' }),
+  ]);
+  assert.deepEqual(states(res), ['accepted', 'accepted', 'accepted', 'accepted', 'accepted', 'accepted', 'rejected']);
+  assert.deepEqual(res[1].obs.pack, { amount: 8, cents: 429, listed: '8 x 71.0 g' });
+});

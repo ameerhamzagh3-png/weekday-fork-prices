@@ -25,7 +25,23 @@
   "celery": { "must": ["celery"], "not": ["salt", "seed", "hearts", "sticks"], "buy": { "measure": "count", "qty": 1, "text": "1 bunch" } },
   "tomato": { "search": "roma tomatoes", "must": ["roma|plum"], "gramsEach": 100, "buy": { "measure": "count", "qty": 6, "text": "6 roma tomatoes" } },
   "onion": { "search": "yellow onions", "must": ["onion"], "not": ["green", "red", "sweet", "rings", "powder", "soup", "diced", "chopped", "frozen", "fried", "pickled"] },
-  "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed", "diced", "frozen", "hash"] }
+  "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed", "diced", "frozen", "hash"] },
+  "corn": { "search": "frozen corn kernels", "must": ["corn"], "not": ["cob", "creamed", "cream style", "canned", "chips", "starch", "meal", "flour", "tortilla", "dog", "pops"] },
+  "peas": { "search": "frozen green peas", "must": ["peas"], "not": ["snow", "snap", "chick", "split", "canned", "dried", "pigeon", "black-eyed", "wasabi"] },
+  "orange": { "search": "navel oranges", "must": ["orange"], "not": ["mandarin", "clementine", "blood", "juice", "marmalade", "dried", "candy"] },
+  "pie_pastry": { "search": "frozen pie shells", "must": ["pie", "shell|pastry|crust|dough"], "not": ["filled", "graham", "cookie", "cream", "apple", "cherry", "pumpkin", "chicken", "tart"] },
+  "udon": { "search": "frozen udon noodles", "must": ["udon"], "not": ["soup", "bowl", "instant", "cup", "kit"] },
+  "worcestershire": { "must": ["worcestershire|worchestershire|worcester"] },
+  "chipotle_adobo": { "allow": ["sauce"] },
+  "gochujang": { "allow": ["sauce"] },
+  "sriracha": { "allow": ["sauce"] },
+  "mole_paste": { "allow": ["sauce"] },
+  "curry_roux": { "allow": ["sauce"] }
  },
- "gramsEach": { "apple": 180, "avocado": 200, "bell_pepper": 170, "broccoli": 450, "cauliflower": 900, "chayote": 300, "cucumber": 400, "jalapeno": 25, "lemon": 120, "lime": 70, "mango": 350, "orange": 200, "plantain": 250, "poblano": 100, "onion_red": 200, "lettuce": 600, "zucchini": 250 }
+ "gramsEach": {
+  "apple": 180, "avocado": 200, "bell_pepper": 170, "broccoli": 450, "cauliflower": 900, "chayote": 300, "cucumber": 400, "jalapeno": 25, "lemon": 120, "lime": 70, "mango": 350, "orange": 200, "plantain": 250, "poblano": 100, "onion_red": 200, "lettuce": 600, "zucchini": 250,
+  "basil": 30, "mint": 30, "dill": 30, "thai_basil": 30, "cilantro": 60, "parsley": 60, "green_onion": 100,
+  "sage": 1, "bay_leaf": 0.3, "makrut_lime_leaf": 0.5, "star_anise": 1, "cinnamon_stick": 4,
+  "nori": 2.7, "dumpling_wrapper": 10, "lumpia_wrapper": 20, "rice_paper": 12, "tostadas": 15, "guajillo": 6, "corn_tortilla": 26, "flour_tortilla": 45, "burger_bun": 65, "sub_roll": 100, "naan": 90, "pita": 75, "wholegrain_bread": 675, "radish": 250
+ }
 }

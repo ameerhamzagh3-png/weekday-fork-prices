@@ -22,6 +22,9 @@ const COUNT = { each: 1, ea: 1, count: 1, ct: 1, pc: 1, pcs: 1, piece: 1, pieces
 /** Big moves that need a person to look: x3 from the BC average, x1.5 from the last published price. */
 export const FLAG_VS_BC_AVG = 3;
 export const FLAG_VS_LAST = 1.5;
+export const FLAG_VS_BC_AVG_APPROX = 4;
+/** Largest package accepted, as a multiple of the app's pack. */
+export const MAX_PACK_RATIO = 12;
 
 /** Amount of the listed product in the spec's measure, or null when they can't be compared. */
 export function amountIn(buy, size, unit, gramsEach) {
@@ -43,10 +46,13 @@ export function amountIn(buy, size, unit, gramsEach) {
 export function nameProblem(spec, productName) {
   const name = productName.toLowerCase();
   const words = new Set(tokens(productName).map(stem));
-  const has = (w) => words.has(stem(w.toLowerCase())) || name.includes(w.toLowerCase());
+  // "Chick Peas Flour" has "chickpea"; "Corn Starch" has "cornstarch": also compare with the spaces taken out.
+  const squeezed = name.replace(/[\s-]+/g, '');
+  const has = (w) => words.has(stem(w.toLowerCase())) || name.includes(w.toLowerCase()) || squeezed.includes(w.toLowerCase().replace(/[\s-]+/g, ''));
   const missing = spec.must.map((g) => g.split('|')).find((alts) => !alts.some(has));
   if (missing) return `name lacks "${missing.join(' or ')}"`;
-  const bad = spec.not.find((w) => name.includes(w.toLowerCase()));
+  // Whole words only: "Thai Kitchen" is not a "kit".
+  const bad = spec.not.find((w) => new RegExp(`(^|[^a-z])${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(name) && new RegExp(`${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z]|s\\b|es\\b|ed\\b)`).test(name));
   return bad ? `name contains "${bad}"` : null;
 }
 
@@ -111,11 +117,18 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     const onSale = yes(r.onSale) || (money(r.promoPrice) ?? 0) > 0;
     let regular = money(r.regularPrice) ?? (onSale ? null : money(r.shelfPrice));
     if (!(regular > 0)) return reject(onSale ? 'on sale and no regular price given' : 'no price');
-    const multipack = r.multipack ? Number(r.multipack) : 1;
-    if (!(multipack >= 1) || !Number.isFinite(multipack)) return reject('multipack must be a whole number of packages');
+    // Sizes like "8x71.0 g" or "8 × 71 g": a multipack written into the size.
+    let rawSize = String(r.listedSize ?? '').trim();
+    let mpFromSize = 1;
+    const mx = rawSize.match(/^(\d+)\s*[x×]\s*([\d.]+)$/i);
+    if (mx) { mpFromSize = Number(mx[1]); rawSize = mx[2]; }
+    const mpText = String(r.multipack ?? '').trim();
+    // "no" / empty = one package. "yes" without a count: the listed size is the whole package (e.g. "8 ct, 334 g").
+    const multipack = /^(|no|n|false|0|1|yes|y|true)$/i.test(mpText) ? mpFromSize : Number(mpText) * (mx ? mpFromSize : 1);
+    if (!(multipack >= 1) || !Number.isFinite(multipack)) return reject('multipack must be the number of packages (or empty)');
     const variable = /^var/i.test(r.pricingBasis ?? '');
     const shown = parseUnitPrices(r.unitPriceShown);
-    let listedSize = r.listedSize, listedUnit = r.listedUnit;
+    let listedSize = rawSize, listedUnit = r.listedUnit;
     if (variable) {
       // Sold by weight: sites often show an estimated item price next to the real per-kg price. Use the per-kg one.
       if (onSale) return reject('sold by weight and on sale: the regular per-kg price is not shown');
@@ -124,21 +137,25 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
       listedSize = '1';
       listedUnit = 'kg';
     } else {
-      const ok = agreesWithUnitPrice([money(r.shelfPrice), regular], Number(r.listedSize) * multipack, r.listedUnit, shown);
+      const ok = agreesWithUnitPrice([money(r.shelfPrice), regular], Number(rawSize) * multipack, r.listedUnit, shown);
       if (ok === false) return reject(`price and size don't match the unit price shown (${r.unitPriceShown})`);
     }
-    const one = amountIn(s.buy, listedSize, listedUnit, s.gramsEach);
+    // "8 x 71 g" buns for an 8-bun pack: the count is what matters, not the weight.
+    const one = s.buy.measure === 'count' && mx && !variable ? 1 : amountIn(s.buy, listedSize, listedUnit, s.gramsEach);
     if (!one) return reject(`can't compare "${r.listedSize} ${r.listedUnit}" with ${s.buy.text}`);
     const amount = one * multipack;
     const ratio = amount / s.buy.qty;
     // Variable-weight items are priced per kg/lb: the size is a price basis, not a package, so no size limits.
-    if (!variable && (ratio < 0.2 || ratio > 5)) return reject(`size ${multipack > 1 ? `${multipack} x ` : ''}${r.listedSize} ${r.listedUnit} is too far from ${s.buy.text}`);
+    // Up to 12x the app's pack: bags of lemons and big spice jars are real choices; the cheapest fit still wins.
+    if (!variable && (ratio < 0.2 || ratio > MAX_PACK_RATIO)) return reject(`size ${multipack > 1 ? `${multipack} x ` : ''}${rawSize} ${r.listedUnit} is too far from ${s.buy.text}`);
     const cents = Math.round((regular / amount) * s.buy.qty * 100);
     if (!validCents(cents)) return reject('price out of range');
 
     const reasons = [];
     const ref = bcAvg[r.ingredientId]?.cents;
-    if (ref && (cents > ref * FLAG_VS_BC_AVG || cents < ref / FLAG_VS_BC_AVG)) reasons.push(`$${(cents / 100).toFixed(2)} is more than ${FLAG_VS_BC_AVG}x away from the BC average $${(ref / 100).toFixed(2)}`);
+    // Approximate StatCan matches (e.g. "dry or fresh pasta" for spaghetti) get more room before a flag.
+    const limit = bcAvg[r.ingredientId]?.match === 'approx' ? FLAG_VS_BC_AVG_APPROX : FLAG_VS_BC_AVG;
+    if (ref && (cents > ref * limit || cents < ref / limit)) reasons.push(`$${(cents / 100).toFixed(2)} is more than ${limit}x away from the BC average $${(ref / 100).toFixed(2)}`);
     const prev = last.get(`${storeId ?? `banner:${bannerId}`}|${r.ingredientId}`);
     if (prev && prev.key !== key && (cents > prev.cents * FLAG_VS_LAST || cents < prev.cents / FLAG_VS_LAST)) reasons.push(`$${(cents / 100).toFixed(2)} vs $${(prev.cents / 100).toFixed(2)} last time`);
 
@@ -146,7 +163,7 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
       key, storeId, bannerId, ingredientId: r.ingredientId, cents, date: r.date, source: 'muse',
       ref: r.productName, sku: r.sku || null, brand: r.brand || null, url: r.url || null,
       // The package as sold, for v2: its amount in the spec's measure and its whole regular price.
-      pack: variable ? { perUnit: true, amount: s.buy.qty, cents } : { amount, cents: Math.round(regular * 100), listed: `${multipack > 1 ? `${multipack} x ` : ''}${r.listedSize} ${r.listedUnit}` },
+      pack: variable ? { perUnit: true, amount: s.buy.qty, cents } : { amount, cents: Math.round(regular * 100), listed: `${multipack > 1 ? `${multipack} x ` : ''}${rawSize} ${r.listedUnit}` },
       raw: { listedSize: r.listedSize, listedUnit: r.listedUnit, multipack: r.multipack || null, pricingBasis: r.pricingBasis || null, shelfPrice: r.shelfPrice || null, regularPrice: r.regularPrice || null, promoPrice: r.promoPrice || null, unitPriceShown: r.unitPriceShown || null, observedAt: r.observedAt || null },
     };
     return { ...base, state: reasons.length ? 'flagged' : 'accepted', reasons, obs };

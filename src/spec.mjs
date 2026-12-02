@@ -3,7 +3,9 @@
 // rows automatically (npm run sync, then npm run spec). Muse follows it; the import (src/muse.mjs) re-checks it.
 import { readJson } from './util.mjs';
 
-const GENERIC = new Set(['fresh', 'dry', 'dried', 'canned', 'raw', 'lean', 'plain', 'natural', 'prepared', 'shelf', 'stable', 'whole', 'mild', 'old', 'small', 'large', 'baby', 'thin', 'sliced', 'shredded', 'diced', 'pitted', 'roasted', 'unsalted', 'toasted', 'liquid', 'medium', 'cleaned', 'steamed', 'split', 'fully', 'cooked', 'may', 'contain', 'lard', 'can', 'and', 'with', 'in', 'of', 'the', 'a', 'flat', 'leaf', 'crusty', 'all', 'purpose', 'ground']);
+const GENERIC = new Set(['fresh', 'dry', 'dried', 'canned', 'raw', 'lean', 'plain', 'natural', 'prepared', 'shelf', 'stable', 'whole', 'mild', 'old', 'small', 'large', 'baby', 'thin', 'sliced', 'shredded', 'diced', 'pitted', 'roasted', 'unsalted', 'toasted', 'liquid', 'medium', 'cleaned', 'steamed', 'split', 'fully', 'cooked', 'may', 'contain', 'lard', 'can', 'and', 'with', 'in', 'of', 'the', 'a', 'flat', 'leaf', 'crusty', 'all', 'purpose', 'ground',
+  // Online grocery names usually leave these out (the aisle says frozen; the brand says Chinese).
+  'frozen', 'shelled', 'chinese', 'korean', 'japanese', 'thai', 'mexican', 'filipino', 'vietnamese', 'indian']);
 const NOT = ['breaded', 'marinated', 'seasoned', 'flavoured', 'flavored', 'kit', 'snack', 'chips', 'baby food', 'meal', 'pet', 'candy', 'drink'];
 // Ruled out unless the ingredient itself is one of these (e.g. "Diced tomatoes" may be diced; onions may not).
 const CONDITIONAL_NOT = ['frozen', 'sauce', 'powder', 'organic', 'diced', 'chopped', 'minced', 'sliced', 'fried', 'pickled', 'dried', 'crispy'];
@@ -35,7 +37,8 @@ export function buildSpec(ingredients = readJson('catalog/ingredients.json'), ov
     const name = i.name.toLowerCase();
     const key = tokens(i.name).filter((w) => !GENERIC.has(w));
     const must = o.must ?? (key.length ? key : tokens(i.name).slice(-1));
-    const not = o.not ?? [...NOT, ...CONDITIONAL_NOT.filter((w) => !name.includes(w))].filter((w) => !must.some((g) => g.includes(w)));
+    // `allow` drops words from the default exclusions (e.g. sriracha is sold as "Sriracha Sauce").
+    const not = o.not ?? [...NOT, ...CONDITIONAL_NOT.filter((w) => !name.includes(w))].filter((w) => !must.some((g) => g.includes(w)) && !(o.allow ?? []).includes(w));
     return {
       ingredientId: i.id,
       name: i.name,

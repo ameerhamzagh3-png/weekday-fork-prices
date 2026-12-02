@@ -81,6 +81,8 @@ Package size rules (copy, don't convert):
 - Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`
   exactly as shown. Always fill `unitPriceShown` when the site shows one: the program uses it to catch reading
   mistakes in the size or price.
+- Produce the app buys by the piece (lemons, limes, oranges, mangoes, peppers, avocados...): if the store sells
+  single pieces, always record the single piece too, not only bags.
 - Skip products that are a different form of the ingredient (diced, chopped, frozen, dried, pickled) unless the
   shopping list's ingredient is that form.
 
