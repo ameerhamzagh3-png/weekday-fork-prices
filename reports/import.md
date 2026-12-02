@@ -1,8 +1,8 @@
 # Price import report
 
-Built 2026-12-02 09:50 UTC.
+Built 2026-12-02 10:10 UTC.
 
-- Rows in Muse files: **0**: 0 passed, 0 flagged, 0 rejected
+- Rows in Muse files: **54**: 46 passed, 3 flagged, 5 rejected
 - Published prices in history: **0**
 - Ingredients with no price from Muse or Statistics Canada: **176** of 253
 
@@ -11,19 +11,29 @@ Built 2026-12-02 09:50 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-Nothing waiting.
+- `2026-12-02-superstore.csv`: 46 rows ready
 
 ## Flagged for review
 
 Unusual but possibly genuine prices. Check the product page, then approve the row or leave it out.
 
-None.
+| Row | Ingredient | Product | Why |
+|---|---|---|---|
+| 2026-12-02-superstore.csv:38 | spaghetti | Spaghetti | $1.97 is more than 3x away from the BC average $6.53 |
+| 2026-12-02-superstore.csv:40 | spaghetti | Spaghetti Club Size | $2.02 is more than 3x away from the BC average $6.53 |
+| 2026-12-02-superstore.csv:48 | tomato | Roma Tomatoes | $0.64 is more than 3x away from the BC average $2.85 |
 
 ## Rejected rows
 
 Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 
-None.
+| Row | Ingredient | Product | Reason |
+|---|---|---|---|
+| 2026-12-02-superstore.csv:20 | chicken_breast | Boneless Skinless Chicken Breasts | can't compare "1 each" with 1000 g |
+| 2026-12-02-superstore.csv:23 | chicken_thigh | Extra Lean Boneless Skinless Chicken Thighs | can't compare "1 each" with 1200 g |
+| 2026-12-02-superstore.csv:32 | chickpeas | Chickpeas | not available |
+| 2026-12-02-superstore.csv:43 | carrot | Carrots, Bunched | can't compare "1 each" with 907 g |
+| 2026-12-02-superstore.csv:45 | garlic | Garlic Bulbs | size 1 kg is too far from 3 bulbs |
 
 ## Still unpriced
 
