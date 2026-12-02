@@ -11,7 +11,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { KNOWN_COLUMNS, QUEUE_COLUMNS, appendHistory, collectionQueue, fromHistory, knownProducts, lastPrices, readHistory, toCsv } from './history.mjs';
 import { readManual } from './manual.mjs';
-import { cheapestPerKey, isPublished, readApprovals, readMuse } from './muse.mjs';
+import { isPublished, packPricePerKey, readApprovals, readMuse } from './muse.mjs';
 import { fetchOpenPrices, matchOpenPrices } from './openprices.mjs';
 import { buildSpec } from './spec.mjs';
 import { fetchStatcan, statcanQuotes } from './statcan.mjs';
@@ -136,7 +136,8 @@ async function main() {
   const published = rows.filter((r) => isPublished(r, approvals)).map((r) => r.obs);
   const { all, added } = appendHistory(history, published);
   const museObs = fromHistory(all);
-  observations.push(...cheapestPerKey(museObs));
+  const targetOf = new Map(spec.map((s) => [s.ingredientId, s.buy.qty]));
+  observations.push(...packPricePerKey(museObs, (id) => targetOf.get(id)));
   log.push(`Muse: ${rows.length} rows; ${added} newly published; ${all.length} in history`);
 
   const book = buildBook({ cat, bcAvg, observations });
@@ -166,7 +167,7 @@ function writeReport({ cat, rows, approvals, bcAvg, all }) {
     '# Price import report', '', `Built ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC.`, '',
     `- Rows in Muse files: **${rows.length}**: ${by('accepted').length} passed, ${by('flagged').length} flagged, ${by('rejected').length} rejected`,
     `- Published prices in history: **${all.length}**`,
-    `- Ingredients with no price from Muse or Statistics Canada: **${missing.length}** of ${cat.ingredients.length}`, '',
+    `- Ingredients with no published price yet (Muse or Statistics Canada): **${missing.length}** of ${cat.ingredients.length}`, '',
     '## Waiting for your approval', '',
     'New Muse files are not published until you approve them. Add each file name on its own line in',
     '`sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).', '',
@@ -175,7 +176,7 @@ function writeReport({ cat, rows, approvals, bcAvg, all }) {
     ...(flagged.length ? table(flagged, 'Why') : ['None.']), '',
     '## Rejected rows', '', 'Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.', '',
     ...(by('rejected').length ? table(by('rejected'), 'Reason') : ['None.']), '',
-    '## Still unpriced', '', missing.map((i) => `\`${i.id}\``).join(', ') || 'None.', '',
+    '## No published price yet', '', 'Approved Muse rows and Statistics Canada averages count; staged files do not.', '', missing.map((i) => `\`${i.id}\``).join(', ') || 'None.', '',
   ];
   mkdirSync(new URL('../reports/', import.meta.url), { recursive: true });
   writeFileSync(new URL('../reports/import.md', import.meta.url), lines.join('\n'));

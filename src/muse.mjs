@@ -50,6 +50,33 @@ export function nameProblem(spec, productName) {
   return bad ? `name contains "${bad}"` : null;
 }
 
+/**
+ * The unit prices a site shows, e.g. "$21.58/1kg $9.79/1lb", "$1.32/100g", "$0.36/1ea".
+ * Returns dollars per gram, per ml and per piece (whichever appear).
+ */
+export function parseUnitPrices(text) {
+  const out = {};
+  for (const m of String(text ?? '').matchAll(/\$\s*([\d.,]+)\s*\/\s*([\d.]*)\s*([a-zA-Z]+)/g)) {
+    const price = Number(m[1].replace(/,/g, ''));
+    const n = Number(m[2] || 1);
+    const u = m[3].toLowerCase();
+    if (!(price > 0) || !(n > 0)) continue;
+    if (WEIGHT[u]) out.perGram ??= price / (n * WEIGHT[u]);
+    else if (VOLUME[u]) out.perMl ??= price / (n * VOLUME[u]);
+    else if (COUNT[u]) out.perPiece ??= price / (n * COUNT[u]);
+  }
+  return out;
+}
+
+/** Does the listed price and size agree with a unit price the site shows (within 15%)? null when nothing to compare. */
+export function agreesWithUnitPrice(prices, size, unit, shown) {
+  const u = String(unit ?? '').toLowerCase().trim();
+  const n = Number(size);
+  const per = WEIGHT[u] ? [shown.perGram, n * WEIGHT[u]] : VOLUME[u] ? [shown.perMl, n * VOLUME[u]] : COUNT[u] ? [shown.perPiece, n * COUNT[u]] : [undefined, 0];
+  if (!per[0] || !(per[1] > 0)) return null;
+  return prices.filter((p) => p > 0).some((p) => Math.abs(p / per[1] / per[0] - 1) <= 0.15);
+}
+
 const yes = (v) => /^(y|yes|true|1)$/i.test(String(v ?? '').trim());
 const no = (v) => /^(n|no|false|0|out of stock|unavailable)$/i.test(String(v ?? '').trim());
 const money = (v) => (v === undefined || String(v).trim() === '' ? null : Number(String(v).replace(/[$,\s]/g, '')));
@@ -82,12 +109,25 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     if (why) return reject(why);
 
     const onSale = yes(r.onSale) || (money(r.promoPrice) ?? 0) > 0;
-    const regular = money(r.regularPrice) ?? (onSale ? null : money(r.shelfPrice));
+    let regular = money(r.regularPrice) ?? (onSale ? null : money(r.shelfPrice));
     if (!(regular > 0)) return reject(onSale ? 'on sale and no regular price given' : 'no price');
     const multipack = r.multipack ? Number(r.multipack) : 1;
     if (!(multipack >= 1) || !Number.isFinite(multipack)) return reject('multipack must be a whole number of packages');
     const variable = /^var/i.test(r.pricingBasis ?? '');
-    const one = amountIn(s.buy, r.listedSize, r.listedUnit, s.gramsEach);
+    const shown = parseUnitPrices(r.unitPriceShown);
+    let listedSize = r.listedSize, listedUnit = r.listedUnit;
+    if (variable) {
+      // Sold by weight: sites often show an estimated item price next to the real per-kg price. Use the per-kg one.
+      if (onSale) return reject('sold by weight and on sale: the regular per-kg price is not shown');
+      if (!shown.perGram) return reject('sold by weight but no per-kg or per-lb price in unitPriceShown');
+      regular = shown.perGram * 1000;
+      listedSize = '1';
+      listedUnit = 'kg';
+    } else {
+      const ok = agreesWithUnitPrice([money(r.shelfPrice), regular], Number(r.listedSize) * multipack, r.listedUnit, shown);
+      if (ok === false) return reject(`price and size don't match the unit price shown (${r.unitPriceShown})`);
+    }
+    const one = amountIn(s.buy, listedSize, listedUnit, s.gramsEach);
     if (!one) return reject(`can't compare "${r.listedSize} ${r.listedUnit}" with ${s.buy.text}`);
     const amount = one * multipack;
     const ratio = amount / s.buy.qty;
@@ -113,7 +153,47 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
   });
 }
 
-/** Cheapest observation per store (or chain) and ingredient and day, from published rows: the v1 price. */
+/**
+ * What it really costs to buy `need` from the packages on offer: the cheapest mix of whole packages, or the exact
+ * amount of something sold by weight. Same rule as the app's planner (supabase/functions/_shared/solver.ts).
+ */
+export function cheapestPurchase(need, packs) {
+  let best = null;
+  const better = (c, b) => !best || c < best.cents - 0.5 || (Math.abs(c - best.cents) <= 0.5 && b < best.bought);
+  for (const p of packs) if (p.perUnit && p.amount > 0) { const c = (need / p.amount) * p.cents; if (better(c, need)) best = { cents: c, bought: need }; }
+  const fixed = packs.filter((p) => !p.perUnit && p.amount > 0 && p.cents > 0).sort((a, b) => b.amount - a.amount).slice(0, 4);
+  const walk = (k, left, cents, bought) => {
+    if (k === fixed.length) { if (bought > 0 && left <= 1e-9 && better(cents, bought)) best = { cents, bought }; return; }
+    const max = Math.ceil(left / fixed[k].amount - 1e-9);
+    for (let c = 0; c <= max; c++) walk(k + 1, Math.max(0, left - c * fixed[k].amount), cents + c * fixed[k].cents, bought + c * fixed[k].amount);
+  };
+  if (fixed.length) walk(0, need, 0, 0);
+  return best && { cents: Math.round(best.cents), bought: best.bought };
+}
+
+/**
+ * The v1 price per store (or chain), ingredient and day: what one app pack really costs at the till, bought as the
+ * cheapest mix of that day's packages. A 10 lb bag's per-kg price is not what a 3 lb bag costs.
+ * `targetOf(ingredientId)`: the app pack in the spec's measure.
+ */
+export function packPricePerKey(observations, targetOf) {
+  const groups = new Map();
+  for (const o of observations) {
+    const k = `${o.storeId ?? `banner:${o.bannerId}`}|${o.ingredientId}|${o.date}`;
+    (groups.get(k) ?? groups.set(k, []).get(k)).push(o);
+  }
+  const out = [];
+  for (const obs of groups.values()) {
+    const target = targetOf(obs[0].ingredientId);
+    // 2% grace: a 2.268 kg (5 lb) bag is the app's 2.27 kg pack, not a reason to buy two.
+    const buy = target && cheapestPurchase(target * 0.98, obs.map((o) => o.pack).filter(Boolean));
+    if (buy && validCents(buy.cents)) out.push({ ...obs[0], cents: buy.cents, ref: obs.map((o) => o.ref).join(' / ') });
+    else out.push(obs.reduce((a, b) => (b.cents < a.cents ? b : a)));
+  }
+  return out;
+}
+
+/** Cheapest per-pack observation per store (or chain), ingredient and day (used where no target is known). */
 export function cheapestPerKey(observations) {
   const best = new Map();
   for (const o of observations) {

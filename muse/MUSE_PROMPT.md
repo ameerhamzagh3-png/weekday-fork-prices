@@ -68,12 +68,21 @@ and checks your work, and the owner approves every file before anything is publi
 Package size rules (copy, don't convert):
 
 - Weight or volume on the package: "1.4 kg" → `1.4`, `kg`. "500 g" → `500`, `g`. "2 L" → `2`, `L`. "16 oz" → `16`, `oz`.
-- Priced per kg or per lb (meat counter, loose produce): `listedSize` `1`, `listedUnit` the unit the price is for,
-  `pricingBasis` `variable`. "$4.39/kg" → `1`, `kg`, `4.39`.
+- Priced per kg or per lb and weighed at the till (meat packs marked "$x/kg", loose produce): `listedSize` `1`,
+  `listedUnit` `kg`, `pricingBasis` `variable`, and **always copy the per-kg / per-lb text into `unitPriceShown`**
+  (for example `$21.58/1kg $9.79/1lb`). Many sites also show an estimated item price ("$10.10 ea, approx."); that
+  is not the per-kg price. The program uses `unitPriceShown` for these items.
+- A pack sold at a fixed price but with **no weight shown** (for example "Chicken breasts, $15.00 ea"): open the
+  product page and look for the weight ("approx. 0.7 kg", "avg. 700 g"). If found, use it as `listedSize` /
+  `listedUnit`; if not, skip that product.
 - Sold by the piece: how many pieces the price buys and `each`. "Avocado $1.79 ea" → `1`, `each`. "8 buns $3.49" →
   `8`, `each`. "Eggs, 1 dozen" → `1`, `dozen`. "Bunch of cilantro" → `1`, `bunch`.
 - Multipacks: one package's size, plus `multipack`. "4 × 400 ml cans for $6.00" → `400`, `ml`, multipack `4`, `6.00`.
-- Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`.
+- Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`
+  exactly as shown. Always fill `unitPriceShown` when the site shows one: the program uses it to catch reading
+  mistakes in the size or price.
+- Skip products that are a different form of the ingredient (diced, chopped, frozen, dried, pickled) unless the
+  shopping list's ingredient is that form.
 
 ## The file
 

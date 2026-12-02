@@ -24,8 +24,8 @@
   "garlic": { "search": "garlic bulbs", "must": ["garlic"], "not": ["minced", "powder", "salt", "peeled", "sauce", "bread"], "gramsEach": 50, "buy": { "measure": "count", "qty": 3, "text": "3 bulbs" } },
   "celery": { "must": ["celery"], "not": ["salt", "seed", "hearts", "sticks"], "buy": { "measure": "count", "qty": 1, "text": "1 bunch" } },
   "tomato": { "search": "roma tomatoes", "must": ["roma|plum"], "gramsEach": 100, "buy": { "measure": "count", "qty": 6, "text": "6 roma tomatoes" } },
-  "onion": { "search": "yellow onions", "must": ["onion"], "not": ["green", "red", "sweet", "rings", "powder", "soup"] },
-  "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed"] }
+  "onion": { "search": "yellow onions", "must": ["onion"], "not": ["green", "red", "sweet", "rings", "powder", "soup", "diced", "chopped", "frozen", "fried", "pickled"] },
+  "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed", "diced", "frozen", "hash"] }
  },
  "gramsEach": { "apple": 180, "avocado": 200, "bell_pepper": 170, "broccoli": 450, "cauliflower": 900, "chayote": 300, "cucumber": 400, "jalapeno": 25, "lemon": 120, "lime": 70, "mango": 350, "orange": 200, "plantain": 250, "poblano": 100, "onion_red": 200, "lettuce": 600, "zucchini": 250 }
 }

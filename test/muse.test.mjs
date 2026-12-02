@@ -40,7 +40,7 @@ test('units: lb, L, per-kg produce, dozens, multipacks, cans and variable weight
   assert.equal(amountIn({ measure: 'count', qty: 1 }, 1, 'kg', 200), 5);
   const [multi, variable, avocado] = run([
     row({ ingredientId: 'coconut_milk', productName: 'Coconut Milk', listedSize: '400', listedUnit: 'ml', multipack: '4', shelfPrice: '6.00' }),
-    row({ ingredientId: 'chicken_thigh', productName: 'Boneless Skinless Chicken Thighs', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '13.20' }),
+    row({ ingredientId: 'chicken_thigh', productName: 'Boneless Skinless Chicken Thighs', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '9.00', unitPriceShown: '$13.20/1kg $5.99/1lb' }),
     row({ ingredientId: 'avocado', productName: 'Avocados', listedSize: '1', listedUnit: 'kg', shelfPrice: '6.00' }),
   ]);
   assert.equal(multi.obs.cents, 150);
@@ -105,4 +105,50 @@ test('history: cheapest per store for v1, known products, queue and real package
   const queue = collectionQueue(spec, ['superstore', 'tnt'], known);
   assert.deepEqual(queue.filter((q) => q.bannerId === 'superstore' && q.ingredientId === 'butter').map((q) => [q.action, q.sku]), [['refresh', 'A1'], ['refresh', 'B2']]);
   assert.equal(queue.filter((q) => q.bannerId === 'tnt' && q.action === 'find').length, spec.length);
+});
+
+test('real Superstore rows: sold-by-weight uses the per-kg price, not the estimated item price', () => {
+  const [breast, tomato, onSaleWeighed, noUnit] = run([
+    row({ ingredientId: 'chicken_breast', productName: 'Free From Boneless Skinless Chicken Breasts', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '10.10', regularPrice: '10.10', unitPriceShown: '$21.58/1kg $9.79/1lb' }),
+    row({ ingredientId: 'tomato', productName: 'Roma Tomatoes', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '1.06', unitPriceShown: '$8.80/1kg $3.99/1lb' }),
+    row({ ingredientId: 'tomato', productName: 'Roma Tomatoes', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '1.06', onSale: 'yes', regularPrice: '1.20', unitPriceShown: '$8.80/1kg' }),
+    row({ ingredientId: 'tomato', productName: 'Roma Tomatoes', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '1.06' }),
+  ]);
+  assert.equal(breast.obs.cents, 2158); // 1 kg app pack at $21.58/kg
+  assert.equal(tomato.obs.cents, 528); // 6 x 100 g at $8.80/kg
+  assert.equal(onSaleWeighed.state, 'rejected');
+  assert.match(noUnit.reasons[0], /no per-kg/);
+});
+
+test('real Superstore rows: the unit price shown catches wrong sizes; sale rows match on the regular price', () => {
+  const [butterSale, eggs, wrongSize, cilantro] = run([
+    row({ ingredientId: 'butter', productName: 'Gay Lea Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '4.97', regularPrice: '8.29', promoPrice: '4.97', onSale: 'yes', unitPriceShown: '$1.83/100g' }),
+    row({ ingredientId: 'eggs', productName: 'Large Size Eggs 12 Pack', listedSize: '1', listedUnit: 'dozen', shelfPrice: '4.26', unitPriceShown: '$0.36/1ea' }),
+    row({ ingredientId: 'spaghetti', productName: 'Spaghetti', listedSize: '500', listedUnit: 'g', shelfPrice: '1.97', unitPriceShown: '$0.22/100g' }),
+    row({ ingredientId: 'cilantro', productName: 'Cilantro', listedSize: '1', listedUnit: 'bunch', shelfPrice: '0.49', regularPrice: '0.99', onSale: 'yes', unitPriceShown: '$0.99/1ea' }),
+  ]);
+  assert.equal(butterSale.state, 'accepted');
+  assert.equal(butterSale.obs.cents, 829);
+  assert.equal(eggs.state, 'accepted');
+  assert.match(wrongSize.reasons[0], /don't match the unit price/);
+  assert.equal(cilantro.obs.cents, 99);
+});
+
+test('diced onions are not onions', () => {
+  const [r] = run([row({ ingredientId: 'onion', productName: 'No Name Diced Onions', listedSize: '750', listedUnit: 'g', shelfPrice: '3.79' })]);
+  assert.match(r.reasons[0], /diced/);
+});
+
+test('v1 price = what one app pack really costs: the cheapest mix of real packages', async () => {
+  const { packPricePerKey } = await import('../src/muse.mjs');
+  const res = run([
+    row({ ingredientId: 'onion', productName: 'Yellow Onions, 3 lb Bag', listedSize: '1.36', listedUnit: 'kg', shelfPrice: '3.75', unitPriceShown: '$0.28/100g' }),
+    row({ ingredientId: 'onion', productName: 'Yellow Onions, 10 lb bag', listedSize: '4.54', listedUnit: 'kg', shelfPrice: '4.24', regularPrice: '6.50', onSale: 'yes', unitPriceShown: '$0.14/100g' }),
+    row({ ingredientId: 'chicken_thigh', productName: 'Halal Boneless Skinless Chicken Thighs', listedSize: '640', listedUnit: 'g', shelfPrice: '12.00', unitPriceShown: '$1.88/100g' }),
+    row({ ingredientId: 'chicken_thigh', productName: 'Free From Boneless, Skinless Chicken Thighs', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '20.88', unitPriceShown: '$28.64/1kg $12.99/1lb' }),
+  ]);
+  const target = (id) => S[id].buy.qty;
+  const v1 = Object.fromEntries(packPricePerKey(res.map((r) => r.obs), target).map((o) => [o.ingredientId, o.cents]));
+  assert.equal(v1.onion, 375); // the 3 lb bag, not 3 lb at the 10 lb bag's per-kg price
+  assert.equal(v1.chicken_thigh, 2400); // two 640 g packs for 1.2 kg beat 1.2 kg by weight at $28.64/kg
 });

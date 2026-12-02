@@ -5,7 +5,8 @@ import { readJson } from './util.mjs';
 
 const GENERIC = new Set(['fresh', 'dry', 'dried', 'canned', 'raw', 'lean', 'plain', 'natural', 'prepared', 'shelf', 'stable', 'whole', 'mild', 'old', 'small', 'large', 'baby', 'thin', 'sliced', 'shredded', 'diced', 'pitted', 'roasted', 'unsalted', 'toasted', 'liquid', 'medium', 'cleaned', 'steamed', 'split', 'fully', 'cooked', 'may', 'contain', 'lard', 'can', 'and', 'with', 'in', 'of', 'the', 'a', 'flat', 'leaf', 'crusty', 'all', 'purpose', 'ground']);
 const NOT = ['breaded', 'marinated', 'seasoned', 'flavoured', 'flavored', 'kit', 'snack', 'chips', 'baby food', 'meal', 'pet', 'candy', 'drink'];
-const CONDITIONAL_NOT = ['frozen', 'sauce', 'powder', 'organic'];
+// Ruled out unless the ingredient itself is one of these (e.g. "Diced tomatoes" may be diced; onions may not).
+const CONDITIONAL_NOT = ['frozen', 'sauce', 'powder', 'organic', 'diced', 'chopped', 'minced', 'sliced', 'fried', 'pickled', 'dried', 'crispy'];
 
 export const tokens = (s) => s.toLowerCase().replace(/\(.*?\)/g, ' ').replace(/[^a-z0-9%]+/g, ' ').split(' ').filter(Boolean);
 export const stem = (w) => w.replace(/ies$/, 'y').replace(/(oes)$/, 'o').replace(/([^s])s$/, '$1');

@@ -1,0 +1,21 @@
+bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buyAbout
+superstore,butter,find,,,,,Butter,454 g
+superstore,eggs,find,,,,,large eggs dozen,12 large eggs
+superstore,milk,find,,,,,2% milk 2 L,2000 ml
+superstore,cheddar,find,,,,,Old cheddar,400 g
+superstore,soy_sauce,find,,,,,Soy sauce,500 ml
+superstore,bacon,find,,,,,Bacon,375 g
+superstore,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
+superstore,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
+superstore,ground_beef,find,,,,,lean ground beef,454 g
+superstore,canola_oil,find,,,,,Canola oil,1890 ml
+superstore,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
+superstore,rice_jasmine,find,,,,,Jasmine rice,2000 g
+superstore,spaghetti,find,,,,,Spaghetti,900 g
+superstore,bell_pepper,find,,,,,Bell peppers,3 pieces
+superstore,carrot,find,,,,,Carrots,907 g
+superstore,cilantro,find,,,,,Cilantro,1 bunch
+superstore,garlic,find,,,,,garlic bulbs,3 bulbs
+superstore,tomato,find,,,,,roma tomatoes,6 roma tomatoes
+superstore,potato_russet,find,,,,,russet potatoes,2270 g
+superstore,onion,find,,,,,yellow onions,1360 g
