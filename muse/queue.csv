@@ -1524,12 +1524,20 @@ superstore,flour_tortilla,find,,,,,Flour tortillas,10 pieces
 superstore,naan,find,,,,,Naan,4 pieces
 superstore,pita,find,,,,,Pita bread,6 pieces
 superstore,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
-superstore,butter,find,,,,,Butter,454 g
-superstore,eggs,find,,,,,large eggs dozen,12 large eggs
+superstore,butter,refresh,20325029_EA,Salted Butter,https://www.realcanadiansuperstore.ca/en/salted-butter/p/20325029_EA,2026-12-02,Butter,454 g
+superstore,butter,refresh,20559408_EA,Salted Butter,https://www.realcanadiansuperstore.ca/en/salted-butter/p/20559408_EA,2026-12-02,Butter,454 g
+superstore,butter,refresh,20316543002_EA,Unsalted Butter,https://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20316543002_EA,2026-12-02,Butter,454 g
+superstore,eggs,refresh,20813628001_EA,Free Run Brown Eggs Large,https://www.realcanadiansuperstore.ca/en/free-run-brown-eggs-large/p/20813628001_EA,2026-12-02,large eggs dozen,12 large eggs
+superstore,eggs,refresh,20813936001_EA,Large Size Brown Eggs 12 Pack,https://www.realcanadiansuperstore.ca/en/large-size-brown-eggs-12-pack/p/20813936001_EA,2026-12-02,large eggs dozen,12 large eggs
+superstore,eggs,refresh,20812144001_EA,Large Size Eggs 12 Pack,https://www.realcanadiansuperstore.ca/en/large-size-eggs-12-pack/p/20812144001_EA,2026-12-02,large eggs dozen,12 large eggs
 superstore,feta,find,,,,,Feta,200 g
 superstore,cheese_curds,find,,,,,Fresh cheese curds,300 g
-superstore,milk,find,,,,,2% milk 2 L,2000 ml
-superstore,cheddar,find,,,,,Old cheddar,400 g
+superstore,milk,refresh,20963512_EA,2% Regular Milk,https://www.realcanadiansuperstore.ca/en/2-regular-milk/p/20963512_EA,2026-12-02,2% milk 2 L,2000 ml
+superstore,milk,refresh,20835553001_EA,Grass Fed 2% Milk,https://www.realcanadiansuperstore.ca/en/grass-fed-2-milk/p/20835553001_EA,2026-12-02,2% milk 2 L,2000 ml
+superstore,milk,refresh,21424991_EA,PūrFiltre Milk 2% Partly Skimmed,https://www.realcanadiansuperstore.ca/en/p-rfiltre-milk-2-partly-skimmed/p/21424991_EA,2026-12-02,2% milk 2 L,2000 ml
+superstore,cheddar,refresh,21290257_EA,Old Cheddar Cheese,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/21290257_EA,2026-12-02,Old cheddar,400 g
+superstore,cheddar,refresh,20975873_EA,Old Cheddar Cheese,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/20975873_EA,2026-12-02,Old cheddar,400 g
+superstore,cheddar,refresh,21208649_EA,Old Cheddar Cheese Bar,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese-bar/p/21208649_EA,2026-12-02,Old cheddar,400 g
 superstore,paneer,find,,,,,Paneer,350 g
 superstore,parmesan,find,,,,,Parmesan,200 g
 superstore,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
@@ -1590,7 +1598,9 @@ superstore,sesame_seeds,find,,,,,Sesame seeds,100 g
 superstore,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
 superstore,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
 superstore,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-superstore,soy_sauce,find,,,,,Soy sauce,500 ml
+superstore,soy_sauce,refresh,20324462002_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20324462002_EA,2026-12-02,Soy sauce,500 ml
+superstore,soy_sauce,refresh,20703399_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20703399_EA,2026-12-02,Soy sauce,500 ml
+superstore,soy_sauce,refresh,20139275_EA,Soy Sauce,https://www.realcanadiansuperstore.ca/en/soy-sauce/p/20139275_EA,2026-12-02,Soy sauce,500 ml
 superstore,moong_dal,find,,,,,Split yellow mung beans,900 g
 superstore,sriracha,find,,,,,Sriracha,435 ml
 superstore,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
@@ -1602,14 +1612,20 @@ superstore,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
 superstore,sesame_oil,find,,,,,Toasted sesame oil,250 ml
 superstore,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 superstore,mung_beans,find,,,,,Whole mung beans,900 g
-superstore,bacon,find,,,,,Bacon,375 g
+superstore,bacon,refresh,21738792_EA,Bacon,https://www.realcanadiansuperstore.ca/en/bacon/p/21738792_EA,2026-12-02,Bacon,375 g
+superstore,bacon,refresh,21750394_EA,Mild Sugar Cured Bacon,https://www.realcanadiansuperstore.ca/en/mild-sugar-cured-bacon/p/21750394_EA,2026-12-02,Bacon,375 g
+superstore,bacon,refresh,20732366_EA,Original Natural Bacon,https://www.realcanadiansuperstore.ca/en/original-natural-bacon/p/20732366_EA,2026-12-02,Bacon,375 g
 superstore,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
 superstore,pork_chop,find,,,,,boneless pork loin chops,700 g
 superstore,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
-superstore,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
-superstore,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
+superstore,chicken_breast,refresh,21668770_KG,Free From Boneless Skinless Chicken Breasts,https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-breasts/p/21668770_KG,2026-12-02,boneless skinless chicken breast,1000 g
+superstore,chicken_breast,refresh,21668470_KG,"Free From Chicken Breast, Boneless, Skinless",https://www.realcanadiansuperstore.ca/en/free-from-chicken-breast-boneless-skinless/p/21668470_KG,2026-12-02,boneless skinless chicken breast,1000 g
+superstore,chicken_thigh,refresh,21668586_KG,"Free From Boneless, Skinless Chicken Thighs",https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-thighs/p/21668586_KG,2026-12-02,boneless skinless chicken thighs,1200 g
+superstore,chicken_thigh,refresh,21669541_EA,Halal Boneless Skinless Chicken Thighs,https://www.realcanadiansuperstore.ca/en/halal-boneless-skinless-chicken-thighs/p/21669541_EA,2026-12-02,boneless skinless chicken thighs,1200 g
 superstore,pancetta,find,,,,,Diced pancetta,150 g
-superstore,ground_beef,find,,,,,lean ground beef,454 g
+superstore,ground_beef,refresh,21218152_EA,Free From Lean Ground Beef,https://www.realcanadiansuperstore.ca/en/free-from-lean-ground-beef/p/21218152_EA,2026-12-02,lean ground beef,454 g
+superstore,ground_beef,refresh,21604443_EA,Lean Ground Beef,https://www.realcanadiansuperstore.ca/en/lean-ground-beef/p/21604443_EA,2026-12-02,lean ground beef,454 g
+superstore,ground_beef,refresh,20001988_KG,"Lean Ground Beef, Club Pack",https://www.realcanadiansuperstore.ca/en/lean-ground-beef-club-pack/p/20001988_KG,2026-12-02,lean ground beef,454 g
 superstore,ground_chicken,find,,,,,Lean ground chicken,454 g
 superstore,ground_pork,find,,,,,Lean ground pork,454 g
 superstore,ground_turkey,find,,,,,Lean ground turkey,454 g
@@ -1636,11 +1652,14 @@ superstore,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
 superstore,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
 superstore,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
 superstore,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
-superstore,canola_oil,find,,,,,Canola oil,1890 ml
+superstore,canola_oil,refresh,20028656_EA,100% Pure Canola Oil,https://www.realcanadiansuperstore.ca/en/100-pure-canola-oil/p/20028656_EA,2026-12-02,Canola oil,1890 ml
+superstore,canola_oil,refresh,21596308_EA,Canola Oil,https://www.realcanadiansuperstore.ca/en/canola-oil/p/21596308_EA,2026-12-02,Canola oil,1890 ml
+superstore,canola_oil,refresh,20092556_EA,Canola Oil,https://www.realcanadiansuperstore.ca/en/canola-oil/p/20092556_EA,2026-12-02,Canola oil,1890 ml
 superstore,capers,find,,,,,Capers,100 g
 superstore,chicken_stock,find,,,,,Chicken stock,900 ml
 superstore,chickpea_flour,find,,,,,Chickpea flour,900 g
-superstore,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
+superstore,chickpeas,refresh,21214487_EA,Chickpeas,https://www.realcanadiansuperstore.ca/en/chickpeas/p/21214487_EA,2026-12-02,Chickpeas,"1 can, 540 ml"
+superstore,chickpeas,refresh,20558757_EA,Chickpeas,https://www.realcanadiansuperstore.ca/en/chickpeas/p/20558757_EA,2026-12-02,Chickpeas,"1 can, 540 ml"
 superstore,polenta,find,,,,,Cornmeal,500 g
 superstore,cornstarch,find,,,,,Cornstarch,454 g
 superstore,couscous,find,,,,,Couscous,500 g
@@ -1654,7 +1673,9 @@ superstore,egg_noodle,find,,,,,Dry egg noodles,400 g
 superstore,macaroni,find,,,,,Elbow macaroni,900 g
 superstore,evaporated_milk,find,,,,,Evaporated milk,354 ml
 superstore,split_peas,find,,,,,Green split peas,900 g
-superstore,rice_jasmine,find,,,,,Jasmine rice,2000 g
+superstore,rice_jasmine,refresh,20961292_EA,Jasmine Rice,https://www.realcanadiansuperstore.ca/en/jasmine-rice/p/20961292_EA,2026-12-02,Jasmine rice,2000 g
+superstore,rice_jasmine,refresh,21576625_EA,Jasmine Rice,https://www.realcanadiansuperstore.ca/en/jasmine-rice/p/21576625_EA,2026-12-02,Jasmine rice,2000 g
+superstore,rice_jasmine,refresh,20144395_EA,Thai Hom Mali Scented Jasmine Rice,https://www.realcanadiansuperstore.ca/en/thai-hom-mali-scented-jasmine-rice/p/20144395_EA,2026-12-02,Jasmine rice,2000 g
 superstore,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
 superstore,ketchup,find,,,,,Ketchup,750 ml
 superstore,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
@@ -1678,7 +1699,9 @@ superstore,peanuts,find,,,,,Roasted unsalted peanuts,400 g
 superstore,salsa,find,,,,,Salsa,650 ml
 superstore,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
 superstore,rice_short,find,,,,,Short-grain rice,2000 g
-superstore,spaghetti,find,,,,,Spaghetti,900 g
+superstore,spaghetti,refresh,20315613002_EA,Spaghetti,https://www.realcanadiansuperstore.ca/en/spaghetti/p/20315613002_EA,2026-12-02,Spaghetti,900 g
+superstore,spaghetti,refresh,20081342001_EA,Spaghetti,https://www.realcanadiansuperstore.ca/en/spaghetti/p/20081342001_EA,2026-12-02,Spaghetti,900 g
+superstore,spaghetti,refresh,20306358001_EA,Spaghetti Club Size,https://www.realcanadiansuperstore.ca/en/spaghetti-club-size/p/20306358001_EA,2026-12-02,Spaghetti,900 g
 superstore,tomato_paste,find,,,,,Tomato paste,156 ml
 superstore,cashews,find,,,,,Unsalted cashews,200 g
 superstore,veg_stock,find,,,,,Vegetable stock,900 ml
@@ -1693,12 +1716,13 @@ superstore,potato_baby,find,,,,,Baby potatoes,1360 g
 superstore,spinach,find,,,,,Baby spinach,312 g
 superstore,bell_pepper,find,,,,,Bell peppers,3 pieces
 superstore,broccoli,find,,,,,Broccoli,1 head
-superstore,carrot,find,,,,,Carrots,907 g
+superstore,carrot,refresh,20626628001_EA,Carrots,https://www.realcanadiansuperstore.ca/en/carrots/p/20626628001_EA,2026-12-02,Carrots,907 g
+superstore,carrot,refresh,20600928001_EA,Carrots,https://www.realcanadiansuperstore.ca/en/carrots/p/20600928001_EA,2026-12-02,Carrots,907 g
 superstore,cauliflower,find,,,,,Cauliflower,1 head
 superstore,celery,find,,,,,Celery,1 bunch
 superstore,chayote,find,,,,,Chayote,1 piece
 superstore,cherry_tomato,find,,,,,Cherry tomatoes,340 g
-superstore,cilantro,find,,,,,Cilantro,1 bunch
+superstore,cilantro,refresh,20091825001_EA,Cilantro,https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA,2026-12-02,Cilantro,1 bunch
 superstore,nopales,find,,,,,Cleaned cactus paddles,400 g
 superstore,daikon,find,,,,,Daikon radish,1000 g
 superstore,eggplant,find,,,,,Eggplant,500 g
@@ -1711,7 +1735,8 @@ superstore,ginger,find,,,,,Fresh ginger,100 g
 superstore,mint,find,,,,,Fresh mint,1 bunch
 superstore,sage,find,,,,,Fresh sage,20 pieces
 superstore,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
-superstore,garlic,find,,,,,garlic bulbs,3 bulbs
+superstore,garlic,refresh,20135581001_KG,Colossal Fresh Garlic,https://www.realcanadiansuperstore.ca/en/colossal-fresh-garlic/p/20135581001_KG,2026-12-02,garlic bulbs,3 bulbs
+superstore,garlic,refresh,21735719001_EA,"Garlic, 5 Count",https://www.realcanadiansuperstore.ca/en/garlic-5-count/p/21735719001_EA,2026-12-02,garlic bulbs,3 bulbs
 superstore,green_beans,find,,,,,Green beans,454 g
 superstore,green_cabbage,find,,,,,Green cabbage,1000 g
 superstore,green_onion,find,,,,,Green onions,1 bunch
@@ -1730,14 +1755,18 @@ superstore,plantain,find,,,,,Plantains,1 piece
 superstore,poblano,find,,,,,Poblano peppers,1 piece
 superstore,radish,find,,,,,Radishes,250 g
 superstore,onion_red,find,,,,,Red onion,1 piece
-superstore,tomato,find,,,,,roma tomatoes,6 roma tomatoes
+superstore,tomato,refresh,20143381001_KG,Roma Tomatoes,https://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-02,roma tomatoes,6 roma tomatoes
+superstore,tomato,refresh,21720762001_EA,Solerama San Marzano-Type Roma Tomatoes,https://www.realcanadiansuperstore.ca/en/solerama-san-marzano-type-roma-tomatoes/p/21720762001_EA,2026-12-02,roma tomatoes,6 roma tomatoes
 superstore,lettuce,find,,,,,Romaine lettuce,1 head
-superstore,potato_russet,find,,,,,russet potatoes,2270 g
+superstore,potato_russet,refresh,20025548001_KG,Baking Russet Potato,https://www.realcanadiansuperstore.ca/en/baking-russet-potato/p/20025548001_KG,2026-12-02,russet potatoes,2270 g
+superstore,potato_russet,refresh,20601020001_EA,"Russet Potatoes, 10 lb Bag",https://www.realcanadiansuperstore.ca/en/russet-potatoes-10-lb-bag/p/20601020001_EA,2026-12-02,russet potatoes,2270 g
+superstore,potato_russet,refresh,20616206001_EA,"Russet Potatoes, 5 lb Bag",https://www.realcanadiansuperstore.ca/en/russet-potatoes-5-lb-bag/p/20616206001_EA,2026-12-02,russet potatoes,2270 g
 superstore,snow_peas,find,,,,,Snow peas,200 g
 superstore,sweet_potato,find,,,,,Sweet potatoes,1000 g
 superstore,thai_basil,find,,,,,Thai basil,1 bunch
 superstore,mushroom,find,,,,,White mushrooms,227 g
-superstore,onion,find,,,,,yellow onions,1360 g
+superstore,onion,refresh,20600991001_EA,"Yellow Onions, 10 lb bag",https://www.realcanadiansuperstore.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-02,yellow onions,1360 g
+superstore,onion,refresh,20811994001_EA,"Yellow Onions, 3 lb Bag",https://www.realcanadiansuperstore.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-02,yellow onions,1360 g
 superstore,zucchini,find,,,,,Zucchini,1 piece
 superstore,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
 superstore,tofu_firm,find,,,,,Firm tofu,454 g
