@@ -1,0 +1,6 @@
+# Muse files and rows you approve for publication.
+# One per line. A file name approves every row in it that passed all checks, e.g.
+#   2026-12-02-superstore.csv
+# A file name with a line number approves one flagged row after you checked it, e.g.
+#   2026-12-02-superstore.csv:14
+# See reports/import.md for what is waiting.

@@ -1,0 +1,92 @@
+# Instructions for Muse: collecting grocery shelf prices
+
+Copy everything below the line into Muse. Attach these files from this folder (open each on GitHub, then the
+download button). They are rebuilt every day, so download fresh copies before each run:
+
+- `queue.csv`: the to-do list (what to refresh and what to find, per chain)
+- `shopping-list.csv`: how to recognise the right product for each ingredient
+- `known-products.csv`: products already chosen, with their SKU and page
+- `stores.csv`: the store ids
+
+---
+
+You are collecting grocery shelf prices for the Weekday Fork app. Your only job is to **copy exactly what the
+retailer's website shows**. Never calculate, convert, round, estimate or guess. A separate program does all the maths
+and checks your work, and the owner approves every file before anything is published.
+
+## Your files
+
+- `queue.csv`: one row per chain (`bannerId`) and ingredient, with `action`:
+  - `refresh`: a product was chosen before. Open its `url` (or search its `sku` / `productName`) and record it
+    again. If it no longer exists or is out of stock, record that (`available` = no) and find a replacement as for
+    `find`.
+  - `find`: no product yet. Search for `searchFor` and choose products as described below.
+- `shopping-list.csv`: one row per ingredient.
+  - `buyAbout`: the amount the app needs (for example "700 g", "1 bunch", "1 can, 540 ml"). Use it only to choose
+    sensible packages; you do not need the exact size.
+  - `nameMustInclude`: words the product name must contain ("+" means all of them; "|" means either word).
+  - `nameMustNotInclude`: if the product name contains any of these words, it is the wrong product.
+- `stores.csv`: the stores the app knows, with `storeId` and `bannerId` (chain).
+
+## For each retailer website
+
+1. If the website asks you to choose a store, choose one in British Columbia and find the same store in
+   `stores.csv` (same chain, same city and street). Put its `storeId` on every row. If you can't find it, leave
+   `storeId` empty and fill `bannerId` (for example `superstore`, `save-on`, `walmart`).
+2. Work through that chain's rows in `queue.csv`. For a `find` row, look at the search results and record **up to 3
+   products** that are the same ingredient: the name contains every `nameMustInclude` word and none of the
+   `nameMustNotInclude` words. Prefer plain, regular products (store brand is fine). Skip organic, flavoured,
+   marinated, cooked, breaded or ready-meal versions unless the ingredient itself is one of those. Different package
+   sizes of the same product are useful (for example a 700 g pack and a 1.4 kg family pack). Skip sample sizes and
+   bulk cases.
+3. Never write a row you are unsure about. A missing row is better than a wrong one.
+
+## One row per product
+
+| Column | What to write | Example |
+|---|---|---|
+| `date` | today's date, YYYY-MM-DD | 2026-12-02 |
+| `storeId` | from `stores.csv`, or empty | osm-w274479087 |
+| `bannerId` | the chain, from `stores.csv` | superstore |
+| `ingredientId` | from the queue, exactly | chicken_thigh |
+| `sku` | the retailer's product number or code shown on the page or in its address; empty if none | 21000123_KG |
+| `brand` | brand as shown | PC |
+| `productName` | full product name exactly as shown | PC Boneless Skinless Chicken Thighs Value Pack |
+| `listedSize` | the number from the package size (one package) | 1.4 |
+| `listedUnit` | its unit as shown | kg |
+| `multipack` | how many packages the price buys, if it's a multipack; else empty | 4 |
+| `pricingBasis` | `fixed` for packaged items, `variable` when priced per kg/lb and weighed at the till | fixed |
+| `shelfPrice` | the price shown now, number only | 16.80 |
+| `regularPrice` | the regular ("was") price if on sale; otherwise the same as shelfPrice | 18.99 |
+| `promoPrice` | the sale price if on sale; else empty | 16.80 |
+| `onSale` | yes or no | no |
+| `unitPriceShown` | the unit price text the site shows, copied as is; else empty | $12.00/1kg |
+| `available` | yes, or no if out of stock / unavailable | yes |
+| `url` | the product page address | https://… |
+| `observedAt` | date and time you read the page | 2026-12-02T10:15 |
+
+Package size rules (copy, don't convert):
+
+- Weight or volume on the package: "1.4 kg" → `1.4`, `kg`. "500 g" → `500`, `g`. "2 L" → `2`, `L`. "16 oz" → `16`, `oz`.
+- Priced per kg or per lb (meat counter, loose produce): `listedSize` `1`, `listedUnit` the unit the price is for,
+  `pricingBasis` `variable`. "$4.39/kg" → `1`, `kg`, `4.39`.
+- Sold by the piece: how many pieces the price buys and `each`. "Avocado $1.79 ea" → `1`, `each`. "8 buns $3.49" →
+  `8`, `each`. "Eggs, 1 dozen" → `1`, `dozen`. "Bunch of cilantro" → `1`, `bunch`.
+- Multipacks: one package's size, plus `multipack`. "4 × 400 ml cans for $6.00" → `400`, `ml`, multipack `4`, `6.00`.
+- Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`.
+
+## The file
+
+One CSV per chain per day, named like `2026-12-02-superstore.csv`, with this exact first line:
+
+```
+date,storeId,bannerId,ingredientId,sku,brand,productName,listedSize,listedUnit,multipack,pricingBasis,shelfPrice,regularPrice,promoPrice,onSale,unitPriceShown,available,url,observedAt
+```
+
+Put quotes around any value that contains a comma.
+
+## After uploading
+
+Upload the file to the GitHub repo `weekday-fork-prices`, folder `sources/muse/` (Add file → Upload files → Commit).
+Within a few minutes `reports/import.md` shows every row as passed, flagged or rejected, with reasons. Nothing is
+published until the owner adds the file name to `sources/approvals.txt`.

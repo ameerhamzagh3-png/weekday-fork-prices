@@ -1,0 +1,345 @@
+storeId,bannerId,name,city
+osm-w274479087,costco,Costco,Abbotsford
+osm-w102844315,costco,Costco,Burnaby
+osm-w88798527,costco,Costco,Burnaby
+osm-w216896119,costco,Costco,Courtenay
+osm-w125581958,costco,Costco,Kamloops
+osm-w1136603092,costco,Costco,Kelowna
+osm-w436167942,costco,Costco,Langford
+osm-w96024490,costco,Costco,Langley
+osm-w169520476,costco,Costco,Nanaimo
+osm-w136961700,costco,Costco,New Westminster
+osm-w101821702,costco,Costco,Port Coquitlam
+osm-w251879851,costco,Costco,Prince George
+osm-w39340238,costco,Costco,Richmond
+osm-w181931202,costco,Costco,Surrey
+osm-n4380301890,costco,Costco,Vancouver
+osm-w287655837,freshco,FreshCo,Abbotsford
+osm-n10131625717,freshco,FreshCo,Chilliwack
+osm-w163178310,freshco,FreshCo,Delta
+osm-w61697461,freshco,FreshCo,Delta
+osm-n4354548795,freshco,FreshCo,Kamloops
+osm-n1392817584,freshco,FreshCo,Kamloops
+osm-n4503669293,freshco,FreshCo,Kelowna
+osm-n10099982353,freshco,FreshCo,Langley
+osm-w257068234,freshco,FreshCo,Maple Ridge
+osm-n3954442625,freshco,FreshCo,Mission
+osm-n1641319352,freshco,FreshCo,Powell River
+osm-n12554850267,freshco,FreshCo,Richmond
+osm-n338164215,freshco,FreshCo,Richmond
+osm-w550363116,freshco,FreshCo,Surrey
+osm-w135490785,freshco,FreshCo,Vancouver
+osm-w705323293,freshco,FreshCo,Vernon
+osm-n9157957469,freshco,FreshCo,Williams Lake
+osm-w768307437,freshco,FreshCo,Williams Lake
+osm-w638603630,no-frills,No Frills,Abbotsford
+osm-n1183954282,no-frills,No Frills,Bulkley-Nechako
+osm-n13427587831,no-frills,No Frills,Burnaby
+osm-n1294055768,no-frills,No Frills,Castlegar
+osm-n2297684640,no-frills,No Frills,Coquitlam
+osm-w178539982,no-frills,No Frills,Dawson Creek
+osm-n5850665252,no-frills,No Frills,Fort St. John
+osm-n6732278385,no-frills,No Frills,Golden
+osm-w225755975,no-frills,No Frills,Grand Forks
+osm-n1581694166,no-frills,No Frills,Kelowna
+osm-w195170588,no-frills,No Frills,Kitimat
+osm-n2618137125,no-frills,No Frills,Langley
+osm-n2645334306,no-frills,No Frills,Langley
+osm-n5004317243,no-frills,No Frills,Maple Ridge
+osm-w179894628,no-frills,No Frills,Merritt
+osm-w367322060,no-frills,No Frills,Port Alberni
+osm-n8681954779,no-frills,No Frills,Port Coquitlam
+osm-n443195869,no-frills,No Frills,Salmon Arm
+osm-n9831897684,no-frills,No Frills,Summerland
+osm-n6894314372,no-frills,No Frills,Surrey
+osm-n4631208789,no-frills,No Frills,Surrey
+osm-n5479012223,no-frills,No Frills,Surrey
+osm-n4232382697,no-frills,No Frills,Vancouver
+osm-n4833189537,no-frills,No Frills,Vancouver
+osm-w302208356,no-frills,No Frills,Vancouver
+osm-n1737960052,no-frills,No Frills,Vancouver
+osm-w160290278,no-frills,No Frills,Vancouver
+osm-n4238210091,no-frills,No Frills,Vancouver
+osm-n9038164016,no-frills,No Frills,Victoria
+osm-n13046957923,no-frills,No Frills,West Kelowna
+osm-n5570346978,pricesmart,PriceSmart Foods,Burnaby
+osm-n7863899172,pricesmart,PriceSmart Foods,Burnaby
+osm-n11184552603,pricesmart,PriceSmart Foods,Coquitlam
+osm-n384254535,pricesmart,PriceSmart Foods,Richmond
+osm-n6376570578,pricesmart,PriceSmart Foods,Vancouver
+osm-w492210909,safeway,Safeway,Burnaby
+osm-n482696840,safeway,Safeway,Burnaby
+osm-w240219619,safeway,Safeway,Castlegar
+osm-w472122034,safeway,Safeway,Chilliwack
+osm-w1417450891,safeway,Safeway,Chilliwack
+osm-w124311332,safeway,Safeway,Coquitlam
+osm-w476099421,safeway,Safeway,Coquitlam
+osm-w249630565,safeway,Safeway,Cranbrook
+osm-w184829668,safeway,Safeway,Dawson Creek
+osm-n1353035881,safeway,Safeway,Delta
+osm-w116553717,safeway,Safeway,Fort St. John
+osm-n1847456137,safeway,Safeway,Kamloops
+osm-w110340952,safeway,Safeway,Kelowna
+osm-w255157456,safeway,Safeway,Langley
+osm-n7004969721,safeway,Safeway,Langley
+osm-w545015055,safeway,Safeway,Nelson
+osm-w83590732,safeway,Safeway,New Westminster
+osm-n1741088149,safeway,Safeway,New Westminster
+osm-n815717481,safeway,Safeway,North Vancouver
+osm-n2791800325,safeway,Safeway,North Vancouver
+osm-w398585230,safeway,Safeway,North Vancouver
+osm-w363330515,safeway,Safeway,Penticton
+osm-n891489411,safeway,Safeway,Port Coquitlam
+osm-w169846912,safeway,Safeway,Prince Rupert
+osm-w198857949,safeway,Safeway,Quesnel
+osm-n2319960261,safeway,Safeway,Richmond
+osm-w192808692,safeway,Safeway,Smithers
+osm-n6199801940,safeway,Safeway,Surrey
+osm-n4635801174,safeway,Safeway,Surrey
+osm-n1102694560,safeway,Safeway,Surrey
+osm-n2027828608,safeway,Safeway,Terrace
+osm-n7590801237,safeway,Safeway,Vancouver
+osm-n9708365867,safeway,Safeway,Vancouver
+osm-w290619192,safeway,Safeway,Vancouver
+osm-n8473229177,safeway,Safeway,Vancouver
+osm-w58308303,safeway,Safeway,Vancouver
+osm-n700544521,safeway,Safeway,Vancouver
+osm-w1528267432,safeway,Safeway,Vancouver
+osm-n3742365829,safeway,Safeway,Vancouver
+osm-w62644822,safeway,Safeway,Vancouver
+osm-w229032123,safeway,Safeway,Vernon
+osm-n1413898119,safeway,Safeway,West Vancouver
+osm-n3555084715,save-on,Save-On-Foods,100 Mile House
+osm-n3362830893,save-on,Save-On-Foods,Abbotsford
+osm-w1369515881,save-on,Save-On-Foods,Abbotsford
+osm-w320329947,save-on,Save-On-Foods,Abbotsford
+osm-n9164482345,save-on,Save-On-Foods,Bulkley-Nechako
+osm-w534325076,save-on,Save-On-Foods,Bulkley-Nechako
+osm-n10108044425,save-on,Save-On-Foods,Burnaby
+osm-n931456224,save-on,Save-On-Foods,Burnaby
+osm-n10802453606,save-on,Save-On-Foods,Burnaby
+osm-n767351942,save-on,Save-On-Foods,Burnaby
+osm-n763981086,save-on,Save-On-Foods,Burnaby
+osm-w231116005,save-on,Save-On-Foods,Campbell River
+osm-w66723519,save-on,Save-On-Foods,Central Kootenay
+osm-w67968560,save-on,Save-On-Foods,Chilliwack
+osm-w124135882,save-on,Save-On-Foods,Chilliwack
+osm-w178895986,save-on,Save-On-Foods,Chilliwack
+osm-n8654490832,save-on,Save-On-Foods,Chilliwack
+osm-w224168064,save-on,Save-On-Foods,Cranbrook
+osm-n3044665772,save-on,Save-On-Foods,Cranbrook
+osm-n9169346023,save-on,Save-On-Foods,Dawson Creek
+osm-w544942799,save-on,Save-On-Foods,Delta
+osm-n6450848541,save-on,Save-On-Foods,Delta
+osm-n313854844,save-on,Save-On-Foods,Delta
+osm-n1353035872,save-on,Save-On-Foods,Delta
+osm-n338868999,save-on,Save-On-Foods,Duncan
+osm-w693974306,save-on,Save-On-Foods,Esquimalt
+osm-w116538856,save-on,Save-On-Foods,Fort St. John
+osm-w222375160,save-on,Save-On-Foods,Golden
+osm-n519182823,save-on,Save-On-Foods,Grand Forks
+osm-w135497641,save-on,Save-On-Foods,Hope
+osm-n1077041162,save-on,Save-On-Foods,Kamloops
+osm-n1415107411,save-on,Save-On-Foods,Kamloops
+osm-n3777251734,save-on,Save-On-Foods,Kamloops
+osm-n1918050872,save-on,Save-On-Foods,Kamloops
+osm-n7790206402,save-on,Save-On-Foods,Kamloops
+osm-n1076304716,save-on,Save-On-Foods,Kamloops
+osm-n461386610,save-on,Save-On-Foods,Kelowna
+osm-w305656924,save-on,Save-On-Foods,Kelowna
+osm-w1418770196,save-on,Save-On-Foods,Kelowna
+osm-n2117334574,save-on,Save-On-Foods,Kelowna
+osm-w1225570229,save-on,Save-On-Foods,Kimberley
+osm-w195170583,save-on,Save-On-Foods,Kitimat
+osm-n4340513999,save-on,Save-On-Foods,Ladysmith
+osm-w304690254,save-on,Save-On-Foods,Lake Country
+osm-n13764509513,save-on,Save-On-Foods,Langford
+osm-w436172955,save-on,Save-On-Foods,Langford
+osm-n867151229,save-on,Save-On-Foods,Langley
+osm-n2618191081,save-on,Save-On-Foods,Langley
+osm-n2795773435,save-on,Save-On-Foods,Langley
+osm-n12187405659,save-on,Save-On-Foods,Langley
+osm-n4749338249,save-on,Save-On-Foods,Maple Ridge
+osm-w1423403810,save-on,Save-On-Foods,Maple Ridge
+osm-n4998734866,save-on,Save-On-Foods,Merritt
+osm-n3897282468,save-on,Save-On-Foods,Mission
+osm-n4384435081,save-on,Save-On-Foods,Nanaimo
+osm-n9980678483,save-on,Save-On-Foods,Nanaimo
+osm-w130730298,save-on,Save-On-Foods,Nanaimo
+osm-n501591227,save-on,Save-On-Foods,Nelson
+osm-n2089345775,save-on,Save-On-Foods,New Westminster
+osm-w131621500,save-on,Save-On-Foods,New Westminster
+osm-n1502259770,save-on,Save-On-Foods,New Westminster
+osm-n4586544564,save-on,Save-On-Foods,North Vancouver
+osm-w429556182,save-on,Save-On-Foods,North Vancouver
+osm-n2585997100,save-on,Save-On-Foods,North Vancouver
+osm-n256540536,save-on,Save-On-Foods,North Vancouver
+osm-w161731543,save-on,Save-On-Foods,Northern Rockies
+osm-n4842879625,save-on,Save-On-Foods,Osoyoos
+osm-w510787370,save-on,Save-On-Foods,Parksville
+osm-n5333639075,save-on,Save-On-Foods,Penticton
+osm-n892699982,save-on,Save-On-Foods,Pitt Meadows
+osm-n4564172049,save-on,Save-On-Foods,Pitt Meadows
+osm-w416602743,save-on,Save-On-Foods,Port Alberni
+osm-n1519105980,save-on,Save-On-Foods,Port Coquitlam
+osm-n892688057,save-on,Save-On-Foods,Port Coquitlam
+osm-w136810272,save-on,Save-On-Foods,Port Coquitlam
+osm-n1700563627,save-on,Save-On-Foods,Port Coquitlam
+osm-n4337892453,save-on,Save-On-Foods,Port Hardy
+osm-n1641319511,save-on,Save-On-Foods,Powell River
+osm-n13121880379,save-on,Save-On-Foods,Prince George
+osm-w545783896,save-on,Save-On-Foods,Prince George
+osm-n5943357685,save-on,Save-On-Foods,Prince George
+osm-n5175856830,save-on,Save-On-Foods,Prince Rupert
+osm-n1565800729,save-on,Save-On-Foods,Princeton
+osm-w310317417,save-on,Save-On-Foods,Quesnel
+osm-n8711349842,save-on,Save-On-Foods,Revelstoke
+osm-n313855438,save-on,Save-On-Foods,Richmond
+osm-n8791483241,save-on,Save-On-Foods,Richmond
+osm-n384254462,save-on,Save-On-Foods,Richmond
+osm-n12041048338,save-on,Save-On-Foods,Richmond
+osm-w184251949,save-on,Save-On-Foods,Saanich
+osm-n443195871,save-on,Save-On-Foods,Salmon Arm
+osm-n393136461,save-on,Save-On-Foods,Sidney
+osm-n3154491051,save-on,Save-On-Foods,Sparwood
+osm-w92358032,save-on,Save-On-Foods,Squamish
+osm-n9472860896,save-on,Save-On-Foods,Surrey
+osm-n9139646443,save-on,Save-On-Foods,Surrey
+osm-n1224647760,save-on,Save-On-Foods,Surrey
+osm-w397717598,save-on,Save-On-Foods,Surrey
+osm-n2812078866,save-on,Save-On-Foods,Surrey
+osm-n6199915970,save-on,Save-On-Foods,Surrey
+osm-n1923345671,save-on,Save-On-Foods,Surrey
+osm-n384253870,save-on,Save-On-Foods,Surrey
+osm-n2027828607,save-on,Save-On-Foods,Terrace
+osm-n1935696533,save-on,Save-On-Foods,Vancouver
+osm-n1828159048,save-on,Save-On-Foods,Vancouver
+osm-n811017679,save-on,Save-On-Foods,Vancouver
+osm-w359406041,save-on,Save-On-Foods,Vancouver
+osm-n4170640377,save-on,Save-On-Foods,Vancouver
+osm-w156138510,save-on,Save-On-Foods,Vancouver
+osm-n7377426636,save-on,Save-On-Foods,Vancouver
+osm-w107142733,save-on,Save-On-Foods,Vancouver
+osm-n6741265866,save-on,Save-On-Foods,Vancouver
+osm-n6741233053,save-on,Save-On-Foods,Vancouver
+osm-n2291868206,save-on,Save-On-Foods,Vernon
+osm-n4340220746,save-on,Save-On-Foods,Vernon
+osm-n9294687566,save-on,Save-On-Foods,Victoria
+osm-n1521664825,save-on,Save-On-Foods,Victoria
+osm-w34306216,save-on,Save-On-Foods,Victoria
+osm-n2895816019,save-on,Save-On-Foods,West Kelowna
+osm-n9158277304,save-on,Save-On-Foods,Williams Lake
+osm-w269230858,superstore,Real Canadian Superstore,Abbotsford
+osm-n747517211,superstore,Real Canadian Superstore,Burnaby
+osm-w122889598,superstore,Real Canadian Superstore,Campbell River
+osm-w124135886,superstore,Real Canadian Superstore,Chilliwack
+osm-n9277110640,superstore,Real Canadian Superstore,Coquitlam
+osm-w119945223,superstore,Real Canadian Superstore,Courtenay
+osm-w88604865,superstore,Real Canadian Superstore,Cranbrook
+osm-w103244693,superstore,Real Canadian Superstore,Delta
+osm-w125553942,superstore,Real Canadian Superstore,Kamloops
+osm-w157487896,superstore,Real Canadian Superstore,Kelowna
+osm-w36981971,superstore,Real Canadian Superstore,Langford
+osm-w297257749,superstore,Real Canadian Superstore,Langley
+osm-w337696741,superstore,Real Canadian Superstore,Mission
+osm-w130730296,superstore,Real Canadian Superstore,Nanaimo
+osm-w219974242,superstore,Real Canadian Superstore,North Cowichan
+osm-w23775852,superstore,Real Canadian Superstore,North Vancouver
+osm-w131379626,superstore,Real Canadian Superstore,Penticton
+osm-n892699463,superstore,Real Canadian Superstore,Pitt Meadows
+osm-w69546117,superstore,Real Canadian Superstore,Port Coquitlam
+osm-w251879848,superstore,Real Canadian Superstore,Prince George
+osm-n12815517984,superstore,Real Canadian Superstore,Richmond
+osm-n9339540815,superstore,Real Canadian Superstore,Surrey
+osm-w161716629,superstore,Real Canadian Superstore,Surrey
+osm-w417715908,superstore,Real Canadian Superstore,Surrey
+osm-w295323769,superstore,Real Canadian Superstore,Surrey
+osm-w65535803,superstore,Real Canadian Superstore,Vancouver
+osm-w61031427,superstore,Real Canadian Superstore,Vancouver
+osm-w234951115,superstore,Real Canadian Superstore,Vernon
+osm-w375416886,superstore,Real Canadian Superstore,West Kelowna
+osm-n4545195428,thrifty,Thrifty Foods,Campbell River
+osm-w608497783,thrifty,Thrifty Foods,Central Saanich
+osm-n2577786097,thrifty,Thrifty Foods,Courtenay
+osm-w121158701,thrifty,Thrifty Foods,Courtenay
+osm-n6450839643,thrifty,Thrifty Foods,Delta
+osm-w220054624,thrifty,Thrifty Foods,Duncan
+osm-w461298978,thrifty,Thrifty Foods,Esquimalt
+osm-n992071732,thrifty,Thrifty Foods,Ganges
+osm-w34342767,thrifty,Thrifty Foods,Langford
+osm-w687485082,thrifty,Thrifty Foods,Langford
+osm-w170661112,thrifty,Thrifty Foods,Nanaimo
+osm-n848904402,thrifty,Thrifty Foods,Nanaimo
+osm-n7016422910,thrifty,Thrifty Foods,North Vancouver
+osm-w223421616,thrifty,Thrifty Foods,Parksville
+osm-n1706261509,thrifty,Thrifty Foods,Port Moody
+osm-n59594292,thrifty,Thrifty Foods,Saanich
+osm-n2189311473,thrifty,Thrifty Foods,Saanich
+osm-n282812737,thrifty,Thrifty Foods,Saanich
+osm-n512001906,thrifty,Thrifty Foods,Saanich
+osm-w150726169,thrifty,Thrifty Foods,Sidney
+osm-n393136607,thrifty,Thrifty Foods,Sidney
+osm-n1348655177,thrifty,Thrifty Foods,Surrey
+osm-w1316654823,thrifty,Thrifty Foods,Victoria
+osm-n2749648704,thrifty,Thrifty Foods,Victoria
+osm-w393502230,thrifty,Thrifty Foods,Victoria
+osm-n11938467967,thrifty,Thrifty Foods,White Rock
+osm-n13621743671,tnt,T&T Supermarket,Burnaby
+osm-n747517219,tnt,T&T Supermarket,Burnaby
+osm-w192575052,tnt,T&T Supermarket,Coquitlam
+osm-n601588836,tnt,T&T Supermarket,Coquitlam
+osm-w985363441,tnt,T&T Supermarket,Langley
+osm-w942399000,tnt,T&T Supermarket,Richmond
+osm-n384253202,tnt,T&T Supermarket,Surrey
+osm-n384253823,tnt,T&T Supermarket,Surrey
+osm-n1430594618,tnt,T&T Supermarket,Vancouver
+osm-n6326045153,tnt,T&T Supermarket,Vancouver
+osm-n745987498,tnt,T&T Supermarket,Vancouver
+osm-n3965204985,tnt,T&T Supermarket,Vancouver
+osm-n2924265096,walmart,Walmart,Abbotsford
+osm-w280408144,walmart,Walmart,Abbotsford
+osm-w1383933571,walmart,Walmart,Burnaby
+osm-w458530885,walmart,Walmart,Campbell River
+osm-w112508813,walmart,Walmart,Chilliwack
+osm-n7057361085,walmart,Walmart,Coquitlam
+osm-n824070005,walmart,Walmart,Coquitlam
+osm-w119944854,walmart,Walmart,Courtenay
+osm-w88597327,walmart,Walmart,Cranbrook
+osm-n1026450719,walmart,Walmart,Dawson Creek
+osm-w574425723,walmart,Walmart,Delta
+osm-n5002370822,walmart,Walmart,Delta
+osm-w159801231,walmart,Walmart,Fort St. John
+osm-w124455589,walmart,Walmart,Kamloops
+osm-w110340420,walmart,Walmart,Kelowna
+osm-w36981970,walmart,Walmart,Langford
+osm-w232665309,walmart,Walmart,Langley
+osm-n3132107726,walmart,Walmart,Maple Ridge
+osm-w179894217,walmart,Walmart,Merit
+osm-n3964790359,walmart,Walmart,Mission
+osm-n3711210139,walmart,Walmart,Nanaimo
+osm-w1312016179,walmart,Walmart,Nelson
+osm-r7391902,walmart,Walmart,New Westminster
+osm-w82258315,walmart,Walmart,New Westminster
+osm-w220082734,walmart,Walmart,North Cowichan
+osm-w429407734,walmart,Walmart,North Vancouver
+osm-n4108507117,walmart,Walmart,Penticton
+osm-w367322072,walmart,Walmart,Port Alberni
+osm-w126162126,walmart,Walmart,Port Coquitlam
+osm-n5847902593,walmart,Walmart,Powell River
+osm-w251999310,walmart,Walmart,Prince George
+osm-w310327186,walmart,Walmart,Quesnel
+osm-w449995427,walmart,Walmart,Richmond
+osm-w185227347,walmart,Walmart,Saanich
+osm-w863415379,walmart,Walmart,Salmon Arm
+osm-w127014616,walmart,Walmart,Squamish
+osm-n4416997352,walmart,Walmart,Surrey
+osm-w428686187,walmart,Walmart,Surrey
+osm-w95918736,walmart,Walmart,Surrey
+osm-w191352954,walmart,Walmart,Surrey
+osm-w192227136,walmart,Walmart,Terrace
+osm-w646746079,walmart,Walmart,Trail
+osm-w125715571,walmart,Walmart,Vancouver
+osm-w235060170,walmart,Walmart,Vernon
+osm-n10595374876,walmart,Walmart,Victoria
+osm-w375429608,walmart,Walmart,Westbank
+osm-w365579185,walmart,Walmart,Williams Lake
