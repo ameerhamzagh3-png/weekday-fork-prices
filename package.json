@@ -1,0 +1,8 @@
+{
+  "name": "weekday-fork-prices",
+  "private": true,
+  "type": "module",
+  "description": "Free BC grocery price book for the Weekday Fork app, rebuilt daily by GitHub Actions.",
+  "engines": { "node": ">=20" },
+  "scripts": { "build": "node src/build.mjs", "test": "node --test test/*.test.mjs", "sync": "node scripts/sync-catalog.mjs" }
+}

@@ -1,0 +1,1773 @@
+[
+ {
+  "id": "burger_bun",
+  "name": "Burger buns",
+  "unit": "ea",
+  "packQty": 8,
+  "packLabel": "8-pack"
+ },
+ {
+  "id": "corn_tortilla",
+  "name": "Corn tortillas (6 in.)",
+  "unit": "ea",
+  "packQty": 30,
+  "packLabel": "30-pack"
+ },
+ {
+  "id": "sub_roll",
+  "name": "Crusty sub rolls",
+  "unit": "ea",
+  "packQty": 4,
+  "packLabel": "4-pack"
+ },
+ {
+  "id": "flour_tortilla",
+  "name": "Flour tortillas (8 in.)",
+  "unit": "ea",
+  "packQty": 10,
+  "packLabel": "10-pack"
+ },
+ {
+  "id": "naan",
+  "name": "Naan",
+  "unit": "ea",
+  "packQty": 4,
+  "packLabel": "4-pack"
+ },
+ {
+  "id": "pita",
+  "name": "Pita bread",
+  "unit": "ea",
+  "packQty": 6,
+  "packLabel": "6-pack"
+ },
+ {
+  "id": "wholegrain_bread",
+  "name": "Wholegrain bread",
+  "unit": "ea",
+  "packQty": 20,
+  "packLabel": "loaf (about 20 slices)"
+ },
+ {
+  "id": "butter",
+  "name": "Butter",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "eggs",
+  "name": "Eggs",
+  "unit": "ea",
+  "packQty": 12,
+  "packLabel": "1 dozen"
+ },
+ {
+  "id": "feta",
+  "name": "Feta",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "cheese_curds",
+  "name": "Fresh cheese curds",
+  "unit": "g",
+  "packQty": 300,
+  "packLabel": "300 g"
+ },
+ {
+  "id": "milk",
+  "name": "Milk (2%)",
+  "unit": "ml",
+  "packQty": 2000,
+  "packLabel": "2 L"
+ },
+ {
+  "id": "cheddar",
+  "name": "Old cheddar",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "paneer",
+  "name": "Paneer",
+  "unit": "g",
+  "packQty": 350,
+  "packLabel": "350 g"
+ },
+ {
+  "id": "parmesan",
+  "name": "Parmesan",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "greek_yogurt",
+  "name": "Plain Greek yogurt",
+  "unit": "g",
+  "packQty": 750,
+  "packLabel": "750 g"
+ },
+ {
+  "id": "queso_fresco",
+  "name": "Queso fresco",
+  "unit": "g",
+  "packQty": 300,
+  "packLabel": "300 g"
+ },
+ {
+  "id": "ricotta",
+  "name": "Ricotta",
+  "unit": "g",
+  "packQty": 475,
+  "packLabel": "475 g"
+ },
+ {
+  "id": "ricotta_salata",
+  "name": "Ricotta salata",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "texmex_cheese",
+  "name": "Shredded Tex-Mex cheese",
+  "unit": "g",
+  "packQty": 320,
+  "packLabel": "320 g"
+ },
+ {
+  "id": "mozzarella",
+  "name": "Shredded mozzarella",
+  "unit": "g",
+  "packQty": 320,
+  "packLabel": "320 g"
+ },
+ {
+  "id": "sour_cream",
+  "name": "Sour cream",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "heavy_cream",
+  "name": "Whipping cream (35%)",
+  "unit": "ml",
+  "packQty": 473,
+  "packLabel": "473 ml"
+ },
+ {
+  "id": "corn",
+  "name": "Frozen corn",
+  "unit": "g",
+  "packQty": 750,
+  "packLabel": "750 g"
+ },
+ {
+  "id": "peas",
+  "name": "Frozen peas",
+  "unit": "g",
+  "packQty": 750,
+  "packLabel": "750 g"
+ },
+ {
+  "id": "pie_pastry",
+  "name": "Frozen pie pastry (may contain lard)",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "edamame",
+  "name": "Frozen shelled edamame",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "udon",
+  "name": "Frozen udon noodles",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "5 × 200 g"
+ },
+ {
+  "id": "fish_cake",
+  "name": "Korean fish cakes (eomuk)",
+  "unit": "g",
+  "packQty": 300,
+  "packLabel": "300 g"
+ },
+ {
+  "id": "lumpia_wrapper",
+  "name": "Lumpia wrappers",
+  "unit": "ea",
+  "packQty": 25,
+  "packLabel": "25-pack"
+ },
+ {
+  "id": "shrimp",
+  "name": "Raw shrimp, peeled",
+  "unit": "g",
+  "packQty": 340,
+  "packLabel": "340 g frozen"
+ },
+ {
+  "id": "white_fish",
+  "name": "White fish fillets (basa)",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g frozen"
+ },
+ {
+  "id": "annatto_oil",
+  "name": "Annatto (achuete) oil",
+  "unit": "ml",
+  "packQty": 250,
+  "packLabel": "250 ml"
+ },
+ {
+  "id": "hominy",
+  "name": "Canned hominy",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "chili_bean_paste",
+  "name": "Chili bean paste (doubanjiang)",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "chili_oil",
+  "name": "Chili crisp oil",
+  "unit": "ml",
+  "packQty": 200,
+  "packLabel": "200 ml jar"
+ },
+ {
+  "id": "sesame_paste",
+  "name": "Chinese sesame paste",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g jar"
+ },
+ {
+  "id": "chipotle_adobo",
+  "name": "Chipotle peppers in adobo",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "199 ml can"
+ },
+ {
+  "id": "coconut_milk",
+  "name": "Coconut milk (400 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "400 ml can"
+ },
+ {
+  "id": "coconut_water",
+  "name": "Coconut water",
+  "unit": "ml",
+  "packQty": 1000,
+  "packLabel": "1 L"
+ },
+ {
+  "id": "tostadas",
+  "name": "Corn tostadas",
+  "unit": "ea",
+  "packQty": 12,
+  "packLabel": "12-pack"
+ },
+ {
+  "id": "dark_soy",
+  "name": "Dark soy sauce",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "dashi",
+  "name": "Dashi powder",
+  "unit": "g",
+  "packQty": 50,
+  "packLabel": "50 g"
+ },
+ {
+  "id": "guajillo",
+  "name": "Dried guajillo chiles",
+  "unit": "ea",
+  "packQty": 8,
+  "packLabel": "8 chiles"
+ },
+ {
+  "id": "dried_seaweed",
+  "name": "Dried seaweed (miyeok)",
+  "unit": "g",
+  "packQty": 50,
+  "packLabel": "50 g"
+ },
+ {
+  "id": "soba",
+  "name": "Dry soba noodles",
+  "unit": "g",
+  "packQty": 300,
+  "packLabel": "300 g"
+ },
+ {
+  "id": "soya_chunks",
+  "name": "Dry soy protein chunks",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "wheat_noodle",
+  "name": "Dry wheat noodles",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "fermented_black_beans",
+  "name": "Fermented black beans (douchi)",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "shrimp_paste",
+  "name": "Fermented shrimp paste (bagoong)",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g jar"
+ },
+ {
+  "id": "fish_sauce",
+  "name": "Fish sauce",
+  "unit": "ml",
+  "packQty": 700,
+  "packLabel": "700 ml"
+ },
+ {
+  "id": "rice_noodle",
+  "name": "Flat rice noodles",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "aburaage",
+  "name": "Fried tofu pouches (aburaage)",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "gochujang",
+  "name": "Gochujang",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "curry_roux",
+  "name": "Japanese curry roux (medium)",
+  "unit": "g",
+  "packQty": 220,
+  "packLabel": "220 g box"
+ },
+ {
+  "id": "rice_cakes",
+  "name": "Korean rice cakes (tteok)",
+  "unit": "g",
+  "packQty": 600,
+  "packLabel": "600 g"
+ },
+ {
+  "id": "doenjang",
+  "name": "Korean soybean paste (doenjang)",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "liver_spread",
+  "name": "Liver spread",
+  "unit": "g",
+  "packQty": 85,
+  "packLabel": "85 g tin"
+ },
+ {
+  "id": "massaman_paste",
+  "name": "Massaman curry paste",
+  "unit": "g",
+  "packQty": 114,
+  "packLabel": "114 g jar"
+ },
+ {
+  "id": "mirin",
+  "name": "Mirin",
+  "unit": "ml",
+  "packQty": 300,
+  "packLabel": "300 ml"
+ },
+ {
+  "id": "nori",
+  "name": "Nori sheets",
+  "unit": "ea",
+  "packQty": 10,
+  "packLabel": "10 sheets"
+ },
+ {
+  "id": "oyster_sauce",
+  "name": "Oyster sauce",
+  "unit": "ml",
+  "packQty": 255,
+  "packLabel": "255 ml"
+ },
+ {
+  "id": "panang_paste",
+  "name": "Panang curry paste",
+  "unit": "g",
+  "packQty": 114,
+  "packLabel": "114 g jar"
+ },
+ {
+  "id": "danmuji",
+  "name": "Pickled yellow radish (danmuji)",
+  "unit": "g",
+  "packQty": 350,
+  "packLabel": "350 g"
+ },
+ {
+  "id": "mole_paste",
+  "name": "Prepared mole paste",
+  "unit": "g",
+  "packQty": 235,
+  "packLabel": "235 g jar"
+ },
+ {
+  "id": "rice_flour",
+  "name": "Rice flour",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "rice_paper",
+  "name": "Rice paper wrappers",
+  "unit": "ea",
+  "packQty": 30,
+  "packLabel": "30 sheets"
+ },
+ {
+  "id": "vermicelli",
+  "name": "Rice vermicelli",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "rice_vinegar",
+  "name": "Rice vinegar",
+  "unit": "ml",
+  "packQty": 355,
+  "packLabel": "355 ml"
+ },
+ {
+  "id": "sesame_seeds",
+  "name": "Sesame seeds",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "100 g"
+ },
+ {
+  "id": "rice_wine",
+  "name": "Shaoxing cooking wine",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "sinigang_mix",
+  "name": "Sinigang tamarind soup mix",
+  "unit": "g",
+  "packQty": 40,
+  "packLabel": "40 g packet"
+ },
+ {
+  "id": "bamboo_shoot",
+  "name": "Sliced bamboo shoots (canned)",
+  "unit": "g",
+  "packQty": 227,
+  "packLabel": "227 g can"
+ },
+ {
+  "id": "soy_sauce",
+  "name": "Soy sauce",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "moong_dal",
+  "name": "Split yellow mung beans (moong dal)",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "sriracha",
+  "name": "Sriracha",
+  "unit": "ml",
+  "packQty": 435,
+  "packLabel": "435 ml"
+ },
+ {
+  "id": "glass_noodles",
+  "name": "Sweet potato glass noodles",
+  "unit": "g",
+  "packQty": 340,
+  "packLabel": "340 g"
+ },
+ {
+  "id": "tamarind",
+  "name": "Tamarind concentrate",
+  "unit": "ml",
+  "packQty": 200,
+  "packLabel": "200 ml"
+ },
+ {
+  "id": "green_curry_paste",
+  "name": "Thai green curry paste",
+  "unit": "g",
+  "packQty": 114,
+  "packLabel": "114 g jar"
+ },
+ {
+  "id": "red_curry_paste",
+  "name": "Thai red curry paste",
+  "unit": "g",
+  "packQty": 114,
+  "packLabel": "114 g jar"
+ },
+ {
+  "id": "yellow_curry_paste",
+  "name": "Thai yellow curry paste",
+  "unit": "g",
+  "packQty": 114,
+  "packLabel": "114 g jar"
+ },
+ {
+  "id": "vermicelli_wheat",
+  "name": "Thin wheat vermicelli",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "sesame_oil",
+  "name": "Toasted sesame oil",
+  "unit": "ml",
+  "packQty": 250,
+  "packLabel": "250 ml"
+ },
+ {
+  "id": "tonkatsu_sauce",
+  "name": "Tonkatsu sauce",
+  "unit": "ml",
+  "packQty": 300,
+  "packLabel": "300 ml"
+ },
+ {
+  "id": "mung_beans",
+  "name": "Whole mung beans",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "bacon",
+  "name": "Bacon",
+  "unit": "g",
+  "packQty": 375,
+  "packLabel": "375 g"
+ },
+ {
+  "id": "chicken_thigh_bone",
+  "name": "Bone-in chicken thighs",
+  "unit": "g",
+  "packQty": 1500,
+  "packLabel": "1.5 kg pack"
+ },
+ {
+  "id": "pork_chop",
+  "name": "Boneless pork chops",
+  "unit": "g",
+  "packQty": 700,
+  "packLabel": "about 700 g"
+ },
+ {
+  "id": "pork_shoulder",
+  "name": "Boneless pork shoulder",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg"
+ },
+ {
+  "id": "chicken_breast",
+  "name": "Boneless skinless chicken breasts",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg pack"
+ },
+ {
+  "id": "chicken_thigh",
+  "name": "Boneless skinless chicken thighs",
+  "unit": "g",
+  "packQty": 1200,
+  "packLabel": "1.2 kg pack"
+ },
+ {
+  "id": "pancetta",
+  "name": "Diced pancetta",
+  "unit": "g",
+  "packQty": 150,
+  "packLabel": "150 g"
+ },
+ {
+  "id": "ground_beef",
+  "name": "Lean ground beef",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "ground_chicken",
+  "name": "Lean ground chicken",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "ground_pork",
+  "name": "Lean ground pork",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "ground_turkey",
+  "name": "Lean ground turkey",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "mackerel",
+  "name": "Mackerel fillets",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "italian_sausage",
+  "name": "Mild Italian sausage",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "5 links"
+ },
+ {
+  "id": "prosciutto",
+  "name": "Prosciutto",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "100 g"
+ },
+ {
+  "id": "mexican_chorizo",
+  "name": "Raw Mexican chorizo",
+  "unit": "g",
+  "packQty": 450,
+  "packLabel": "450 g"
+ },
+ {
+  "id": "salmon",
+  "name": "Salmon fillets",
+  "unit": "g",
+  "packQty": 450,
+  "packLabel": "450 g"
+ },
+ {
+  "id": "sirloin",
+  "name": "Sirloin steak",
+  "unit": "g",
+  "packQty": 600,
+  "packLabel": "about 600 g"
+ },
+ {
+  "id": "ham_steak",
+  "name": "Smoked ham steak",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "smoked_turkey",
+  "name": "Smoked turkey (fully cooked)",
+  "unit": "g",
+  "packQty": 350,
+  "packLabel": "350 g"
+ },
+ {
+  "id": "stewing_beef",
+  "name": "Stewing beef",
+  "unit": "g",
+  "packQty": 700,
+  "packLabel": "700 g"
+ },
+ {
+  "id": "flour",
+  "name": "All-purpose flour",
+  "unit": "g",
+  "packQty": 2500,
+  "packLabel": "2.5 kg"
+ },
+ {
+  "id": "anchovy",
+  "name": "Anchovy fillets in oil",
+  "unit": "g",
+  "packQty": 50,
+  "packLabel": "50 g tin"
+ },
+ {
+  "id": "apple_cider_vinegar",
+  "name": "Apple cider vinegar",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "basil_pesto",
+  "name": "Basil pesto",
+  "unit": "g",
+  "packQty": 190,
+  "packLabel": "190 g jar"
+ },
+ {
+  "id": "rice_basmati",
+  "name": "Basmati rice",
+  "unit": "g",
+  "packQty": 2000,
+  "packLabel": "2 kg"
+ },
+ {
+  "id": "beef_stock",
+  "name": "Beef stock",
+  "unit": "ml",
+  "packQty": 900,
+  "packLabel": "900 ml"
+ },
+ {
+  "id": "black_beans",
+  "name": "Black beans (540 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "brown_sugar",
+  "name": "Brown sugar",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "1 kg"
+ },
+ {
+  "id": "bulgur",
+  "name": "Bulgur",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "fava_beans",
+  "name": "Canned fava beans",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "canned_tuna",
+  "name": "Canned light tuna (170 g)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "170 g can"
+ },
+ {
+  "id": "canned_salmon",
+  "name": "Canned pink salmon (213 g)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "213 g can"
+ },
+ {
+  "id": "pinto_beans",
+  "name": "Canned pinto beans",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "white_beans",
+  "name": "Cannellini beans (540 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "canola_oil",
+  "name": "Canola oil",
+  "unit": "ml",
+  "packQty": 1890,
+  "packLabel": "1.89 L"
+ },
+ {
+  "id": "capers",
+  "name": "Capers",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "100 g jar"
+ },
+ {
+  "id": "chicken_stock",
+  "name": "Chicken stock",
+  "unit": "ml",
+  "packQty": 900,
+  "packLabel": "900 ml"
+ },
+ {
+  "id": "chickpea_flour",
+  "name": "Chickpea flour (besan)",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "chickpeas",
+  "name": "Chickpeas (540 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "polenta",
+  "name": "Cornmeal (polenta)",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "cornstarch",
+  "name": "Cornstarch",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "couscous",
+  "name": "Couscous",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "crushed_tomatoes",
+  "name": "Crushed tomatoes (796 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "796 ml can"
+ },
+ {
+  "id": "diced_tomatoes",
+  "name": "Diced tomatoes (796 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "796 ml can"
+ },
+ {
+  "id": "dijon",
+  "name": "Dijon mustard",
+  "unit": "ml",
+  "packQty": 250,
+  "packLabel": "250 ml"
+ },
+ {
+  "id": "ditalini",
+  "name": "Ditalini (small pasta)",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "dried_apricots",
+  "name": "Dried apricots",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "brown_lentils",
+  "name": "Dry brown lentils",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "egg_noodle",
+  "name": "Dry egg noodles",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "macaroni",
+  "name": "Elbow macaroni",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "evaporated_milk",
+  "name": "Evaporated milk",
+  "unit": "ml",
+  "packQty": 354,
+  "packLabel": "354 ml can"
+ },
+ {
+  "id": "split_peas",
+  "name": "Green split peas",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "rice_jasmine",
+  "name": "Jasmine rice",
+  "unit": "g",
+  "packQty": 2000,
+  "packLabel": "2 kg"
+ },
+ {
+  "id": "jumbo_shells",
+  "name": "Jumbo pasta shells",
+  "unit": "g",
+  "packQty": 340,
+  "packLabel": "340 g"
+ },
+ {
+  "id": "ketchup",
+  "name": "Ketchup",
+  "unit": "ml",
+  "packQty": 750,
+  "packLabel": "750 ml"
+ },
+ {
+  "id": "kidney_beans",
+  "name": "Kidney beans (540 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "linguine",
+  "name": "Linguine",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "honey",
+  "name": "Liquid honey",
+  "unit": "ml",
+  "packQty": 357,
+  "packLabel": "500 g jar (about 357 ml)"
+ },
+ {
+  "id": "maple_syrup",
+  "name": "Maple syrup",
+  "unit": "ml",
+  "packQty": 375,
+  "packLabel": "375 ml"
+ },
+ {
+  "id": "mayo",
+  "name": "Mayonnaise",
+  "unit": "ml",
+  "packQty": 890,
+  "packLabel": "890 ml"
+ },
+ {
+  "id": "peanut_butter",
+  "name": "Natural peanut butter",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "olive_oil",
+  "name": "Olive oil",
+  "unit": "ml",
+  "packQty": 1000,
+  "packLabel": "1 L"
+ },
+ {
+  "id": "orzo",
+  "name": "Orzo",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "panko",
+  "name": "Panko breadcrumbs",
+  "unit": "g",
+  "packQty": 230,
+  "packLabel": "230 g"
+ },
+ {
+  "id": "barley",
+  "name": "Pearl barley",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "penne",
+  "name": "Penne",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple chunks (398 ml can)",
+  "unit": "can",
+  "packQty": 1,
+  "packLabel": "398 ml can"
+ },
+ {
+  "id": "black_olives",
+  "name": "Pitted black olives",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g drained (375 ml can)"
+ },
+ {
+  "id": "raisins",
+  "name": "Raisins",
+  "unit": "g",
+  "packQty": 350,
+  "packLabel": "350 g"
+ },
+ {
+  "id": "enchilada_sauce",
+  "name": "Red enchilada sauce",
+  "unit": "ml",
+  "packQty": 540,
+  "packLabel": "540 ml can"
+ },
+ {
+  "id": "red_lentils",
+  "name": "Red lentils",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "red_wine_vinegar",
+  "name": "Red wine vinegar",
+  "unit": "ml",
+  "packQty": 500,
+  "packLabel": "500 ml"
+ },
+ {
+  "id": "peanuts",
+  "name": "Roasted unsalted peanuts",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "salsa",
+  "name": "Salsa",
+  "unit": "ml",
+  "packQty": 650,
+  "packLabel": "650 ml jar"
+ },
+ {
+  "id": "gnocchi",
+  "name": "Shelf-stable potato gnocchi",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "rice_short",
+  "name": "Short-grain rice",
+  "unit": "g",
+  "packQty": 2000,
+  "packLabel": "2 kg"
+ },
+ {
+  "id": "spaghetti",
+  "name": "Spaghetti",
+  "unit": "g",
+  "packQty": 900,
+  "packLabel": "900 g"
+ },
+ {
+  "id": "tomato_paste",
+  "name": "Tomato paste",
+  "unit": "ml",
+  "packQty": 156,
+  "packLabel": "156 ml can"
+ },
+ {
+  "id": "cashews",
+  "name": "Unsalted cashews",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "veg_stock",
+  "name": "Vegetable stock",
+  "unit": "ml",
+  "packQty": 900,
+  "packLabel": "900 ml"
+ },
+ {
+  "id": "sugar",
+  "name": "White sugar",
+  "unit": "g",
+  "packQty": 2000,
+  "packLabel": "2 kg"
+ },
+ {
+  "id": "white_vinegar",
+  "name": "White vinegar",
+  "unit": "ml",
+  "packQty": 1000,
+  "packLabel": "1 L"
+ },
+ {
+  "id": "wild_rice_blend",
+  "name": "Wild rice blend",
+  "unit": "g",
+  "packQty": 450,
+  "packLabel": "450 g"
+ },
+ {
+  "id": "worcestershire",
+  "name": "Worcestershire sauce",
+  "unit": "ml",
+  "packQty": 296,
+  "packLabel": "296 ml"
+ },
+ {
+  "id": "apple",
+  "name": "Apples",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "avocado",
+  "name": "Avocado",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "bok_choy",
+  "name": "Baby bok choy",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g bag"
+ },
+ {
+  "id": "potato_baby",
+  "name": "Baby potatoes",
+  "unit": "g",
+  "packQty": 1360,
+  "packLabel": "1.36 kg bag"
+ },
+ {
+  "id": "spinach",
+  "name": "Baby spinach",
+  "unit": "g",
+  "packQty": 312,
+  "packLabel": "312 g tub"
+ },
+ {
+  "id": "bell_pepper",
+  "name": "Bell peppers",
+  "unit": "ea",
+  "packQty": 3,
+  "packLabel": "3-pack"
+ },
+ {
+  "id": "broccoli",
+  "name": "Broccoli",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "1 head"
+ },
+ {
+  "id": "carrot",
+  "name": "Carrots",
+  "unit": "g",
+  "packQty": 907,
+  "packLabel": "907 g bag"
+ },
+ {
+  "id": "cauliflower",
+  "name": "Cauliflower",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "1 head"
+ },
+ {
+  "id": "celery",
+  "name": "Celery",
+  "unit": "stalk",
+  "packQty": 10,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "chayote",
+  "name": "Chayote",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "cherry_tomato",
+  "name": "Cherry tomatoes",
+  "unit": "g",
+  "packQty": 340,
+  "packLabel": "1 pint"
+ },
+ {
+  "id": "cilantro",
+  "name": "Cilantro",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "nopales",
+  "name": "Cleaned cactus paddles (nopales)",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "daikon",
+  "name": "Daikon radish",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg"
+ },
+ {
+  "id": "eggplant",
+  "name": "Eggplant",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "1 large (about 500 g)"
+ },
+ {
+  "id": "cucumber",
+  "name": "English cucumber",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "parsley",
+  "name": "Flat-leaf parsley",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "basil",
+  "name": "Fresh basil",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "dill",
+  "name": "Fresh dill",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "galangal",
+  "name": "Fresh galangal",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "about 100 g piece"
+ },
+ {
+  "id": "ginger",
+  "name": "Fresh ginger",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "about 100 g piece"
+ },
+ {
+  "id": "mint",
+  "name": "Fresh mint",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "sage",
+  "name": "Fresh sage",
+  "unit": "ea",
+  "packQty": 20,
+  "packLabel": "1 bunch (about 20 leaves)"
+ },
+ {
+  "id": "shiitake",
+  "name": "Fresh shiitake mushrooms",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "garlic",
+  "name": "Garlic",
+  "unit": "clove",
+  "packQty": 30,
+  "packLabel": "3 bulbs"
+ },
+ {
+  "id": "green_beans",
+  "name": "Green beans",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g bag"
+ },
+ {
+  "id": "green_cabbage",
+  "name": "Green cabbage",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg"
+ },
+ {
+  "id": "green_onion",
+  "name": "Green onions",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "jalapeno",
+  "name": "Jalapeño",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "kabocha",
+  "name": "Kabocha squash",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg"
+ },
+ {
+  "id": "lemongrass",
+  "name": "Lemongrass",
+  "unit": "stalk",
+  "packQty": 3,
+  "packLabel": "3 stalks"
+ },
+ {
+  "id": "lemon",
+  "name": "Lemons",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "lime",
+  "name": "Limes",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "makrut_lime_leaf",
+  "name": "Makrut lime leaves",
+  "unit": "ea",
+  "packQty": 10,
+  "packLabel": "10 leaves"
+ },
+ {
+  "id": "mango",
+  "name": "Mangoes",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "bean_sprouts",
+  "name": "Mung bean sprouts",
+  "unit": "g",
+  "packQty": 340,
+  "packLabel": "340 g bag"
+ },
+ {
+  "id": "napa_cabbage",
+  "name": "Napa cabbage",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg head"
+ },
+ {
+  "id": "okra",
+  "name": "Okra",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "orange",
+  "name": "Oranges",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "plantain",
+  "name": "Plantains",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "poblano",
+  "name": "Poblano peppers",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "radish",
+  "name": "Radishes",
+  "unit": "g",
+  "packQty": 250,
+  "packLabel": "250 g bunch"
+ },
+ {
+  "id": "onion_red",
+  "name": "Red onion",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "tomato",
+  "name": "Roma tomatoes",
+  "unit": "ea",
+  "packQty": 6,
+  "packLabel": "6 tomatoes"
+ },
+ {
+  "id": "lettuce",
+  "name": "Romaine lettuce",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "1 head"
+ },
+ {
+  "id": "potato_russet",
+  "name": "Russet potatoes",
+  "unit": "g",
+  "packQty": 2270,
+  "packLabel": "2.27 kg bag"
+ },
+ {
+  "id": "snow_peas",
+  "name": "Snow peas",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g"
+ },
+ {
+  "id": "sweet_potato",
+  "name": "Sweet potatoes",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "about 1 kg"
+ },
+ {
+  "id": "thai_basil",
+  "name": "Thai basil",
+  "unit": "bunch",
+  "packQty": 1,
+  "packLabel": "1 bunch"
+ },
+ {
+  "id": "mushroom",
+  "name": "White mushrooms",
+  "unit": "g",
+  "packQty": 227,
+  "packLabel": "227 g pack"
+ },
+ {
+  "id": "onion",
+  "name": "Yellow onions",
+  "unit": "g",
+  "packQty": 1360,
+  "packLabel": "1.36 kg bag"
+ },
+ {
+  "id": "zucchini",
+  "name": "Zucchini",
+  "unit": "ea",
+  "packQty": 1,
+  "packLabel": "each"
+ },
+ {
+  "id": "dumpling_wrapper",
+  "name": "Dumpling wrappers",
+  "unit": "ea",
+  "packQty": 40,
+  "packLabel": "40-pack"
+ },
+ {
+  "id": "tofu_firm",
+  "name": "Firm tofu",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "wide_rice_noodle",
+  "name": "Fresh wide rice noodles",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g"
+ },
+ {
+  "id": "tofu_medium",
+  "name": "Medium tofu",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g"
+ },
+ {
+  "id": "kimchi",
+  "name": "Napa cabbage kimchi",
+  "unit": "g",
+  "packQty": 500,
+  "packLabel": "500 g jar"
+ },
+ {
+  "id": "chow_mein_noodle",
+  "name": "Steamed chow mein noodles",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "miso",
+  "name": "White miso",
+  "unit": "g",
+  "packQty": 400,
+  "packLabel": "400 g"
+ },
+ {
+  "id": "bay_leaf",
+  "name": "Bay leaves",
+  "unit": "ea",
+  "packQty": 20,
+  "packLabel": "jar"
+ },
+ {
+  "id": "black_pepper",
+  "name": "Black pepper",
+  "unit": "tsp",
+  "packQty": 50,
+  "packLabel": "100 g"
+ },
+ {
+  "id": "chili_powder",
+  "name": "Chili powder",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "cinnamon_stick",
+  "name": "Cinnamon sticks",
+  "unit": "ea",
+  "packQty": 10,
+  "packLabel": "bag"
+ },
+ {
+  "id": "cumin_seed",
+  "name": "Cumin seeds",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "curry_powder",
+  "name": "Curry powder",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "100 g"
+ },
+ {
+  "id": "oregano",
+  "name": "Dried oregano",
+  "unit": "tsp",
+  "packQty": 40,
+  "packLabel": "20 g jar"
+ },
+ {
+  "id": "rosemary",
+  "name": "Dried rosemary",
+  "unit": "tsp",
+  "packQty": 17,
+  "packLabel": "20 g jar"
+ },
+ {
+  "id": "thyme",
+  "name": "Dried thyme",
+  "unit": "tsp",
+  "packQty": 40,
+  "packLabel": "20 g jar"
+ },
+ {
+  "id": "garam_masala",
+  "name": "Garam masala",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "cinnamon",
+  "name": "Ground cinnamon",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "coriander",
+  "name": "Ground coriander",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "cumin",
+  "name": "Ground cumin",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "sumac",
+  "name": "Ground sumac",
+  "unit": "tsp",
+  "packQty": 18,
+  "packLabel": "40 g jar"
+ },
+ {
+  "id": "turmeric",
+  "name": "Ground turmeric",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "white_pepper",
+  "name": "Ground white pepper",
+  "unit": "tsp",
+  "packQty": 17,
+  "packLabel": "40 g jar"
+ },
+ {
+  "id": "italian_seasoning",
+  "name": "Italian seasoning",
+  "unit": "tsp",
+  "packQty": 40,
+  "packLabel": "20 g jar"
+ },
+ {
+  "id": "steak_spice",
+  "name": "Montreal steak spice",
+  "unit": "g",
+  "packQty": 100,
+  "packLabel": "100 g"
+ },
+ {
+  "id": "mustard_seed",
+  "name": "Mustard seeds",
+  "unit": "tsp",
+  "packQty": 50,
+  "packLabel": "100 g jar"
+ },
+ {
+  "id": "paprika",
+  "name": "Paprika",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "chili_flakes",
+  "name": "Red chili flakes",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "40 g jar"
+ },
+ {
+  "id": "salt",
+  "name": "Salt",
+  "unit": "tsp",
+  "packQty": 200,
+  "packLabel": "1 kg"
+ },
+ {
+  "id": "smoked_paprika",
+  "name": "Smoked paprika",
+  "unit": "tsp",
+  "packQty": 30,
+  "packLabel": "60 g jar"
+ },
+ {
+  "id": "star_anise",
+  "name": "Star anise",
+  "unit": "ea",
+  "packQty": 20,
+  "packLabel": "bag"
+ }
+]

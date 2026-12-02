@@ -1,0 +1,514 @@
+{
+ "version": 2,
+ "source": "Statistics Canada, Table 18-10-0245-01, Monthly average retail prices for selected products, British Columbia. Statistics Canada Open Licence.",
+ "note": "factor = the app's pack size divided by the StatCan reference size. match: exact = same product and pack; approx = closest StatCan product.",
+ "map": [
+  {
+   "ingredientId": "stewing_beef",
+   "product": "Beef stewing cuts, per kilogram",
+   "factor": 0.7,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "sirloin",
+   "product": "Beef top sirloin cuts, per kilogram",
+   "factor": 0.6,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "ground_beef",
+   "product": "Ground beef, per kilogram",
+   "factor": 0.454,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "pork_shoulder",
+   "product": "Pork shoulder cuts, per kilogram",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "chicken_breast",
+   "product": "Chicken breasts, per kilogram",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "StatCan does not say boneless and skinless"
+  },
+  {
+   "ingredientId": "salmon",
+   "product": "Salmon, per kilogram",
+   "factor": 0.45,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "chicken_thigh",
+   "product": "Chicken thigh, per kilogram",
+   "factor": 1.2,
+   "match": "approx",
+   "why": "StatCan price level matches boneless thighs; 1.2 kg pack"
+  },
+  {
+   "ingredientId": "shrimp",
+   "product": "Shrimp, 300 grams",
+   "factor": 1.1333,
+   "match": "approx",
+   "why": "340 g pack scaled from 300 g"
+  },
+  {
+   "ingredientId": "milk",
+   "product": "Milk, 2 litres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "butter",
+   "product": "Butter, 454 grams",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "eggs",
+   "product": "Eggs, 1 dozen",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "lemon",
+   "product": "Lemons, unit",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "lime",
+   "product": "Limes, unit",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "avocado",
+   "product": "Avocado, unit",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "potato_russet",
+   "product": "Potatoes, 4.54 kilograms",
+   "factor": 0.5,
+   "match": "approx",
+   "why": "2.27 kg bag scaled from 4.54 kg"
+  },
+  {
+   "ingredientId": "sweet_potato",
+   "product": "Sweet potatoes, per kilogram",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "tomato",
+   "product": "Tomatoes, per kilogram",
+   "factor": 0.6,
+   "match": "approx",
+   "why": "6 Roma tomatoes taken as about 600 g"
+  },
+  {
+   "ingredientId": "green_cabbage",
+   "product": "Cabbage, per kilogram",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "carrot",
+   "product": "Carrots, 1.36 kilograms",
+   "factor": 0.6669,
+   "match": "approx",
+   "why": "907 g bag scaled from 1.36 kg"
+  },
+  {
+   "ingredientId": "onion",
+   "product": "Onions, 1.36 kilograms",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "celery",
+   "product": "Celery, unit",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "cucumber",
+   "product": "Cucumber, unit",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "variety not stated"
+  },
+  {
+   "ingredientId": "mushroom",
+   "product": "Mushrooms, 227 grams",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "broccoli",
+   "product": "Broccoli, unit",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "bell_pepper",
+   "product": "Peppers, per kilogram",
+   "factor": 0.6,
+   "match": "approx",
+   "why": "3 peppers taken as about 600 g"
+  },
+  {
+   "ingredientId": "kabocha",
+   "product": "Squash, per kilogram",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "squash variety not stated"
+  },
+  {
+   "ingredientId": "corn",
+   "product": "Frozen corn, 750 grams",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "peas",
+   "product": "Frozen peas, 750 grams",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "pita",
+   "product": "Flatbread and pita, 500 grams",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "6-pack taken as about 500 g"
+  },
+  {
+   "ingredientId": "rice_jasmine",
+   "product": "White rice, 2 kilograms",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "rice variety not stated"
+  },
+  {
+   "ingredientId": "rice_basmati",
+   "product": "White rice, 2 kilograms",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "rice variety not stated"
+  },
+  {
+   "ingredientId": "rice_short",
+   "product": "White rice, 2 kilograms",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "rice variety not stated"
+  },
+  {
+   "ingredientId": "flour",
+   "product": "Wheat flour, 2.5 kilograms",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "sugar",
+   "product": "White sugar, 2 kilograms",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "ketchup",
+   "product": "Ketchup, 1 litre",
+   "factor": 0.75,
+   "match": "approx",
+   "why": "750 ml scaled from 1 L"
+  },
+  {
+   "ingredientId": "canola_oil",
+   "product": "Canola oil, 3 litres",
+   "factor": 0.63,
+   "match": "approx",
+   "why": "1.89 L scaled from 3 L"
+  },
+  {
+   "ingredientId": "olive_oil",
+   "product": "Olive oil, 1 litre",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "mayo",
+   "product": "Mayonnaise, 890 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "crushed_tomatoes",
+   "product": "Canned tomatoes, 796 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "diced_tomatoes",
+   "product": "Canned tomatoes, 796 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "black_beans",
+   "product": "Canned beans and lentils, 540 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "kidney_beans",
+   "product": "Canned beans and lentils, 540 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "white_beans",
+   "product": "Canned beans and lentils, 540 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "chickpeas",
+   "product": "Canned beans and lentils, 540 millilitres",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "red_lentils",
+   "product": "Dried lentils, 900 grams",
+   "factor": 1.0,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "split_peas",
+   "product": "Dry beans and legumes, 900 grams",
+   "factor": 1.0,
+   "match": "approx",
+   "why": "dry legumes in general"
+  },
+  {
+   "ingredientId": "tofu_firm",
+   "product": "Tofu, 350 grams",
+   "factor": 1.2971,
+   "match": "approx",
+   "why": "454 g scaled from 350 g"
+  },
+  {
+   "ingredientId": "tofu_medium",
+   "product": "Tofu, 350 grams",
+   "factor": 1.2971,
+   "match": "approx",
+   "why": "454 g scaled from 350 g"
+  },
+  {
+   "ingredientId": "peanuts",
+   "product": "Peanuts, 450 grams",
+   "factor": 0.8889,
+   "match": "approx",
+   "why": "400 g scaled from 450 g"
+  },
+  {
+   "ingredientId": "bacon",
+   "product": "Bacon, 500 grams",
+   "factor": 0.75,
+   "match": "approx",
+   "why": "375 g pack"
+  },
+  {
+   "ingredientId": "cheddar",
+   "product": "Block cheese, 500 grams",
+   "factor": 0.8,
+   "match": "approx",
+   "why": "block cheese, any variety"
+  },
+  {
+   "ingredientId": "mozzarella",
+   "product": "Block cheese, 500 grams",
+   "factor": 0.64,
+   "match": "approx",
+   "why": "block cheese, any variety"
+  },
+  {
+   "ingredientId": "texmex_cheese",
+   "product": "Block cheese, 500 grams",
+   "factor": 0.64,
+   "match": "approx",
+   "why": "block cheese, not shredded blend"
+  },
+  {
+   "ingredientId": "canned_tuna",
+   "product": "Canned tuna, 170 grams",
+   "factor": 1,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "canned_salmon",
+   "product": "Canned salmon, 213 grams",
+   "factor": 1,
+   "match": "exact"
+  },
+  {
+   "ingredientId": "peanut_butter",
+   "product": "Peanut butter, 1 kilogram",
+   "factor": 0.5,
+   "match": "approx",
+   "why": "500 g jar from the 1 kg price"
+  },
+  {
+   "ingredientId": "salsa",
+   "product": "Salsa, 418 millilitres",
+   "factor": 1.555,
+   "match": "approx",
+   "why": "650 ml jar from the 418 ml price"
+  },
+  {
+   "ingredientId": "heavy_cream",
+   "product": "Cream, 1 litre",
+   "factor": 0.473,
+   "match": "approx",
+   "why": "cream, fat content not stated"
+  },
+  {
+   "ingredientId": "greek_yogurt",
+   "product": "Yogurt, 500 grams",
+   "factor": 1.5,
+   "match": "approx",
+   "why": "yogurt, not specifically Greek"
+  },
+  {
+   "ingredientId": "penne",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "spaghetti",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "linguine",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "macaroni",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "orzo",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "ditalini",
+   "product": "Dry or fresh pasta, 500 grams",
+   "factor": 1.8,
+   "match": "approx",
+   "why": "900 g from the 500 g price"
+  },
+  {
+   "ingredientId": "brown_lentils",
+   "product": "Dry beans and legumes, 900 grams ",
+   "factor": 1,
+   "match": "approx",
+   "why": "dry beans and legumes"
+  },
+  {
+   "ingredientId": "mung_beans",
+   "product": "Dry beans and legumes, 900 grams ",
+   "factor": 1,
+   "match": "approx",
+   "why": "dry beans and legumes"
+  },
+  {
+   "ingredientId": "moong_dal",
+   "product": "Dry beans and legumes, 900 grams ",
+   "factor": 1,
+   "match": "approx",
+   "why": "dry beans and legumes"
+  },
+  {
+   "ingredientId": "naan",
+   "product": "Flatbread and pita, 500 grams ",
+   "factor": 0.72,
+   "match": "approx",
+   "why": "4 naan, about 360 g"
+  },
+  {
+   "ingredientId": "wholegrain_bread",
+   "product": "White bread, 675 grams",
+   "factor": 1,
+   "match": "approx",
+   "why": "white loaf price"
+  },
+  {
+   "ingredientId": "apple",
+   "product": "Apples, per kilogram",
+   "factor": 0.18,
+   "match": "approx",
+   "why": "one apple, about 180 g"
+  },
+  {
+   "ingredientId": "orange",
+   "product": "Oranges, per kilogram",
+   "factor": 0.2,
+   "match": "approx",
+   "why": "one orange, about 200 g"
+  },
+  {
+   "ingredientId": "onion_red",
+   "product": "Onions, per kilogram",
+   "factor": 0.2,
+   "match": "approx",
+   "why": "one onion, about 200 g"
+  },
+  {
+   "ingredientId": "potato_baby",
+   "product": "Potatoes, per kilogram",
+   "factor": 1.36,
+   "match": "approx",
+   "why": "1.36 kg from the per-kg price"
+  },
+  {
+   "ingredientId": "lettuce",
+   "product": "Romaine lettuce, unit",
+   "factor": 1,
+   "match": "approx",
+   "why": "romaine head"
+  },
+  {
+   "ingredientId": "pork_chop",
+   "product": "Pork loin cuts, per kilogram",
+   "factor": 0.7,
+   "match": "approx",
+   "why": "loin cuts, about 700 g"
+  },
+  {
+   "ingredientId": "chicken_thigh_bone",
+   "product": "Chicken drumsticks, per kilogram",
+   "factor": 1.5,
+   "match": "approx",
+   "why": "drumsticks as the closest bone-in cut"
+  }
+ ]
+}

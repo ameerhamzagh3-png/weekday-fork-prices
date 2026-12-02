@@ -1,0 +1,179 @@
+{
+ "note": "Open Food Facts category tag -> app ingredient. gramsEach converts per-kg prices for ingredients sold by the piece. Add rules as BC data grows.",
+ "rules": [
+  {
+   "tag": "en:eggs",
+   "ingredientId": "eggs"
+  },
+  {
+   "tag": "en:apples",
+   "ingredientId": "apple",
+   "gramsEach": 180
+  },
+  {
+   "tag": "en:oranges",
+   "ingredientId": "orange",
+   "gramsEach": 200
+  },
+  {
+   "tag": "en:avocados",
+   "ingredientId": "avocado"
+  },
+  {
+   "tag": "en:lemons",
+   "ingredientId": "lemon",
+   "gramsEach": 120
+  },
+  {
+   "tag": "en:limes",
+   "ingredientId": "lime",
+   "gramsEach": 70
+  },
+  {
+   "tag": "en:carrots",
+   "ingredientId": "carrot"
+  },
+  {
+   "tag": "en:broccoli",
+   "ingredientId": "broccoli"
+  },
+  {
+   "tag": "en:cucumbers",
+   "ingredientId": "cucumber"
+  },
+  {
+   "tag": "en:tomatoes",
+   "ingredientId": "tomato"
+  },
+  {
+   "tag": "en:red-onions",
+   "ingredientId": "onion_red",
+   "gramsEach": 200
+  },
+  {
+   "tag": "en:potatoes",
+   "ingredientId": "potato_russet"
+  },
+  {
+   "tag": "en:sweet-potatoes",
+   "ingredientId": "sweet_potato"
+  },
+  {
+   "tag": "en:mushrooms",
+   "ingredientId": "mushroom"
+  },
+  {
+   "tag": "en:spinachs",
+   "ingredientId": "spinach"
+  },
+  {
+   "tag": "en:zucchini",
+   "ingredientId": "zucchini",
+   "gramsEach": 250
+  },
+  {
+   "tag": "en:cauliflowers",
+   "ingredientId": "cauliflower"
+  },
+  {
+   "tag": "en:milks",
+   "ingredientId": "milk"
+  },
+  {
+   "tag": "en:butters",
+   "ingredientId": "butter"
+  },
+  {
+   "tag": "en:cheddar-cheese",
+   "ingredientId": "cheddar"
+  },
+  {
+   "tag": "en:mozzarella",
+   "ingredientId": "mozzarella"
+  },
+  {
+   "tag": "en:feta",
+   "ingredientId": "feta"
+  },
+  {
+   "tag": "en:parmigiano-reggiano",
+   "ingredientId": "parmesan"
+  },
+  {
+   "tag": "en:greek-yogurts",
+   "ingredientId": "greek_yogurt"
+  },
+  {
+   "tag": "en:sour-creams",
+   "ingredientId": "sour_cream"
+  },
+  {
+   "tag": "en:spaghetti",
+   "ingredientId": "spaghetti"
+  },
+  {
+   "tag": "en:penne",
+   "ingredientId": "penne"
+  },
+  {
+   "tag": "en:linguine",
+   "ingredientId": "linguine"
+  },
+  {
+   "tag": "en:basmati-rices",
+   "ingredientId": "rice_basmati"
+  },
+  {
+   "tag": "en:jasmine-rices",
+   "ingredientId": "rice_jasmine"
+  },
+  {
+   "tag": "en:canned-tunas",
+   "ingredientId": "canned_tuna"
+  },
+  {
+   "tag": "en:coconut-milks",
+   "ingredientId": "coconut_milk"
+  },
+  {
+   "tag": "en:soy-sauces",
+   "ingredientId": "soy_sauce"
+  },
+  {
+   "tag": "en:fish-sauces",
+   "ingredientId": "fish_sauce"
+  },
+  {
+   "tag": "en:peanut-butters",
+   "ingredientId": "peanut_butter"
+  },
+  {
+   "tag": "en:honeys",
+   "ingredientId": "honey"
+  },
+  {
+   "tag": "en:maple-syrups",
+   "ingredientId": "maple_syrup"
+  },
+  {
+   "tag": "en:olive-oils",
+   "ingredientId": "olive_oil"
+  },
+  {
+   "tag": "en:tofu",
+   "ingredientId": "tofu_firm"
+  },
+  {
+   "tag": "en:bacon",
+   "ingredientId": "bacon"
+  },
+  {
+   "tag": "en:chicken-breasts",
+   "ingredientId": "chicken_breast"
+  },
+  {
+   "tag": "en:ground-beef",
+   "ingredientId": "ground_beef"
+  }
+ ]
+}

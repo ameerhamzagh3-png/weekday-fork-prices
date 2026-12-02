@@ -1,0 +1,2066 @@
+[
+ {
+  "id": "osm-w274479087",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-w102844315",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w88798527",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w216896119",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Courtenay"
+ },
+ {
+  "id": "osm-w125581958",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-w1136603092",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w436167942",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w96024490",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-w169520476",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-w136961700",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-w101821702",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-w251879851",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-w39340238",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-w181931202",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n4380301890",
+  "bannerId": "costco",
+  "name": "Costco",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w287655837",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-n10131625717",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w163178310",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-w61697461",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n4354548795",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n1392817584",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n4503669293",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-n10099982353",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-w257068234",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Maple Ridge"
+ },
+ {
+  "id": "osm-n3954442625",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Mission"
+ },
+ {
+  "id": "osm-n1641319352",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Powell River"
+ },
+ {
+  "id": "osm-n12554850267",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n338164215",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-w550363116",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w135490785",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w705323293",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-n9157957469",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Williams Lake"
+ },
+ {
+  "id": "osm-w768307437",
+  "bannerId": "freshco",
+  "name": "FreshCo",
+  "city": "Williams Lake"
+ },
+ {
+  "id": "osm-w638603630",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-n1183954282",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Bulkley-Nechako"
+ },
+ {
+  "id": "osm-n13427587831",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n1294055768",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Castlegar"
+ },
+ {
+  "id": "osm-n2297684640",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w178539982",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Dawson Creek"
+ },
+ {
+  "id": "osm-n5850665252",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Fort St. John"
+ },
+ {
+  "id": "osm-n6732278385",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Golden"
+ },
+ {
+  "id": "osm-w225755975",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Grand Forks"
+ },
+ {
+  "id": "osm-n1581694166",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w195170588",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Kitimat"
+ },
+ {
+  "id": "osm-n2618137125",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n2645334306",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n5004317243",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Maple Ridge"
+ },
+ {
+  "id": "osm-w179894628",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Merritt"
+ },
+ {
+  "id": "osm-w367322060",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Port Alberni"
+ },
+ {
+  "id": "osm-n8681954779",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-n443195869",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Salmon Arm"
+ },
+ {
+  "id": "osm-n9831897684",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Summerland"
+ },
+ {
+  "id": "osm-n6894314372",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n4631208789",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n5479012223",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n4232382697",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n4833189537",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w302208356",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n1737960052",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w160290278",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n4238210091",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n9038164016",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-n13046957923",
+  "bannerId": "no-frills",
+  "name": "No Frills",
+  "city": "West Kelowna"
+ },
+ {
+  "id": "osm-n5570346978",
+  "bannerId": "pricesmart",
+  "name": "PriceSmart Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n7863899172",
+  "bannerId": "pricesmart",
+  "name": "PriceSmart Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n11184552603",
+  "bannerId": "pricesmart",
+  "name": "PriceSmart Foods",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-n384254535",
+  "bannerId": "pricesmart",
+  "name": "PriceSmart Foods",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n6376570578",
+  "bannerId": "pricesmart",
+  "name": "PriceSmart Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w492210909",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n482696840",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w240219619",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Castlegar"
+ },
+ {
+  "id": "osm-w472122034",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w1417450891",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w124311332",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w476099421",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w249630565",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Cranbrook"
+ },
+ {
+  "id": "osm-w184829668",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Dawson Creek"
+ },
+ {
+  "id": "osm-n1353035881",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-w116553717",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Fort St. John"
+ },
+ {
+  "id": "osm-n1847456137",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-w110340952",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w255157456",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n7004969721",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-w545015055",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Nelson"
+ },
+ {
+  "id": "osm-w83590732",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-n1741088149",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-n815717481",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-n2791800325",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w398585230",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w363330515",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Penticton"
+ },
+ {
+  "id": "osm-n891489411",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-w169846912",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Prince Rupert"
+ },
+ {
+  "id": "osm-w198857949",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Quesnel"
+ },
+ {
+  "id": "osm-n2319960261",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-w192808692",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Smithers"
+ },
+ {
+  "id": "osm-n6199801940",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n4635801174",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n1102694560",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n2027828608",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Terrace"
+ },
+ {
+  "id": "osm-n7590801237",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n9708365867",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w290619192",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n8473229177",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w58308303",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n700544521",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w1528267432",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n3742365829",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w62644822",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w229032123",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-n1413898119",
+  "bannerId": "safeway",
+  "name": "Safeway",
+  "city": "West Vancouver"
+ },
+ {
+  "id": "osm-n3555084715",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "100 Mile House"
+ },
+ {
+  "id": "osm-n3362830893",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-w1369515881",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-w320329947",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-n9164482345",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Bulkley-Nechako"
+ },
+ {
+  "id": "osm-w534325076",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Bulkley-Nechako"
+ },
+ {
+  "id": "osm-n10108044425",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n931456224",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n10802453606",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n767351942",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n763981086",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w231116005",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Campbell River"
+ },
+ {
+  "id": "osm-w66723519",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Central Kootenay"
+ },
+ {
+  "id": "osm-w67968560",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w124135882",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w178895986",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-n8654490832",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-w224168064",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Cranbrook"
+ },
+ {
+  "id": "osm-n3044665772",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Cranbrook"
+ },
+ {
+  "id": "osm-n9169346023",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Dawson Creek"
+ },
+ {
+  "id": "osm-w544942799",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n6450848541",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n313854844",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n1353035872",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n338868999",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Duncan"
+ },
+ {
+  "id": "osm-w693974306",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Esquimalt"
+ },
+ {
+  "id": "osm-w116538856",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Fort St. John"
+ },
+ {
+  "id": "osm-w222375160",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Golden"
+ },
+ {
+  "id": "osm-n519182823",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Grand Forks"
+ },
+ {
+  "id": "osm-w135497641",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Hope"
+ },
+ {
+  "id": "osm-n1077041162",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n1415107411",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n3777251734",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n1918050872",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n7790206402",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n1076304716",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-n461386610",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w305656924",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w1418770196",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-n2117334574",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w1225570229",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kimberley"
+ },
+ {
+  "id": "osm-w195170583",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Kitimat"
+ },
+ {
+  "id": "osm-n4340513999",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Ladysmith"
+ },
+ {
+  "id": "osm-w304690254",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Lake Country"
+ },
+ {
+  "id": "osm-n13764509513",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w436172955",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-n867151229",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n2618191081",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n2795773435",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n12187405659",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n4749338249",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Maple Ridge"
+ },
+ {
+  "id": "osm-w1423403810",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Maple Ridge"
+ },
+ {
+  "id": "osm-n4998734866",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Merritt"
+ },
+ {
+  "id": "osm-n3897282468",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Mission"
+ },
+ {
+  "id": "osm-n4384435081",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-n9980678483",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-w130730298",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-n501591227",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Nelson"
+ },
+ {
+  "id": "osm-n2089345775",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-w131621500",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-n1502259770",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-n4586544564",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w429556182",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-n2585997100",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-n256540536",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w161731543",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Northern Rockies"
+ },
+ {
+  "id": "osm-n4842879625",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Osoyoos"
+ },
+ {
+  "id": "osm-w510787370",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Parksville"
+ },
+ {
+  "id": "osm-n5333639075",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Penticton"
+ },
+ {
+  "id": "osm-n892699982",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Pitt Meadows"
+ },
+ {
+  "id": "osm-n4564172049",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Pitt Meadows"
+ },
+ {
+  "id": "osm-w416602743",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Alberni"
+ },
+ {
+  "id": "osm-n1519105980",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-n892688057",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-w136810272",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-n1700563627",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-n4337892453",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Port Hardy"
+ },
+ {
+  "id": "osm-n1641319511",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Powell River"
+ },
+ {
+  "id": "osm-n13121880379",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-w545783896",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-n5943357685",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-n5175856830",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Prince Rupert"
+ },
+ {
+  "id": "osm-n1565800729",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Princeton"
+ },
+ {
+  "id": "osm-w310317417",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Quesnel"
+ },
+ {
+  "id": "osm-n8711349842",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Revelstoke"
+ },
+ {
+  "id": "osm-n313855438",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n8791483241",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n384254462",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n12041048338",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-w184251949",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-n443195871",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Salmon Arm"
+ },
+ {
+  "id": "osm-n393136461",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Sidney"
+ },
+ {
+  "id": "osm-n3154491051",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Sparwood"
+ },
+ {
+  "id": "osm-w92358032",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Squamish"
+ },
+ {
+  "id": "osm-n9472860896",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n9139646443",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n1224647760",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w397717598",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n2812078866",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n6199915970",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n1923345671",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n384253870",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n2027828607",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Terrace"
+ },
+ {
+  "id": "osm-n1935696533",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n1828159048",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n811017679",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w359406041",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n4170640377",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w156138510",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n7377426636",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w107142733",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n6741265866",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n6741233053",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n2291868206",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-n4340220746",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-n9294687566",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-n1521664825",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-w34306216",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-n2895816019",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "West Kelowna"
+ },
+ {
+  "id": "osm-n9158277304",
+  "bannerId": "save-on",
+  "name": "Save-On-Foods",
+  "city": "Williams Lake"
+ },
+ {
+  "id": "osm-w269230858",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-n747517211",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w122889598",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Campbell River"
+ },
+ {
+  "id": "osm-w124135886",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-n9277110640",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w119945223",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Courtenay"
+ },
+ {
+  "id": "osm-w88604865",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Cranbrook"
+ },
+ {
+  "id": "osm-w103244693",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-w125553942",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-w157487896",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w36981971",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w297257749",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-w337696741",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Mission"
+ },
+ {
+  "id": "osm-w130730296",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-w219974242",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "North Cowichan"
+ },
+ {
+  "id": "osm-w23775852",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w131379626",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Penticton"
+ },
+ {
+  "id": "osm-n892699463",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Pitt Meadows"
+ },
+ {
+  "id": "osm-w69546117",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-w251879848",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-n12815517984",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n9339540815",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w161716629",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w417715908",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w295323769",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w65535803",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w61031427",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w234951115",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-w375416886",
+  "bannerId": "superstore",
+  "name": "Real Canadian Superstore",
+  "city": "West Kelowna"
+ },
+ {
+  "id": "osm-n4545195428",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Campbell River"
+ },
+ {
+  "id": "osm-w608497783",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Central Saanich"
+ },
+ {
+  "id": "osm-n2577786097",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Courtenay"
+ },
+ {
+  "id": "osm-w121158701",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Courtenay"
+ },
+ {
+  "id": "osm-n6450839643",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-w220054624",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Duncan"
+ },
+ {
+  "id": "osm-w461298978",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Esquimalt"
+ },
+ {
+  "id": "osm-n992071732",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Ganges"
+ },
+ {
+  "id": "osm-w34342767",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w687485082",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w170661112",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-n848904402",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-n7016422910",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-w223421616",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Parksville"
+ },
+ {
+  "id": "osm-n1706261509",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Port Moody"
+ },
+ {
+  "id": "osm-n59594292",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-n2189311473",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-n282812737",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-n512001906",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-w150726169",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Sidney"
+ },
+ {
+  "id": "osm-n393136607",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Sidney"
+ },
+ {
+  "id": "osm-n1348655177",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w1316654823",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-n2749648704",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-w393502230",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-n11938467967",
+  "bannerId": "thrifty",
+  "name": "Thrifty Foods",
+  "city": "White Rock"
+ },
+ {
+  "id": "osm-n13621743671",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-n747517219",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w192575052",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-n601588836",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w985363441",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-w942399000",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-n384253202",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n384253823",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-n1430594618",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n6326045153",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n745987498",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n3965204985",
+  "bannerId": "tnt",
+  "name": "T&T Supermarket",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-n2924265096",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-w280408144",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Abbotsford"
+ },
+ {
+  "id": "osm-w1383933571",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Burnaby"
+ },
+ {
+  "id": "osm-w458530885",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Campbell River"
+ },
+ {
+  "id": "osm-w112508813",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Chilliwack"
+ },
+ {
+  "id": "osm-n7057361085",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-n824070005",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Coquitlam"
+ },
+ {
+  "id": "osm-w119944854",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Courtenay"
+ },
+ {
+  "id": "osm-w88597327",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Cranbrook"
+ },
+ {
+  "id": "osm-n1026450719",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Dawson Creek"
+ },
+ {
+  "id": "osm-w574425723",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-n5002370822",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Delta"
+ },
+ {
+  "id": "osm-w159801231",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Fort St. John"
+ },
+ {
+  "id": "osm-w124455589",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Kamloops"
+ },
+ {
+  "id": "osm-w110340420",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Kelowna"
+ },
+ {
+  "id": "osm-w36981970",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Langford"
+ },
+ {
+  "id": "osm-w232665309",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Langley"
+ },
+ {
+  "id": "osm-n3132107726",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Maple Ridge"
+ },
+ {
+  "id": "osm-w179894217",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Merit"
+ },
+ {
+  "id": "osm-n3964790359",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Mission"
+ },
+ {
+  "id": "osm-n3711210139",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Nanaimo"
+ },
+ {
+  "id": "osm-w1312016179",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Nelson"
+ },
+ {
+  "id": "osm-r7391902",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-w82258315",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "New Westminster"
+ },
+ {
+  "id": "osm-w220082734",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "North Cowichan"
+ },
+ {
+  "id": "osm-w429407734",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "North Vancouver"
+ },
+ {
+  "id": "osm-n4108507117",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Penticton"
+ },
+ {
+  "id": "osm-w367322072",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Port Alberni"
+ },
+ {
+  "id": "osm-w126162126",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Port Coquitlam"
+ },
+ {
+  "id": "osm-n5847902593",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Powell River"
+ },
+ {
+  "id": "osm-w251999310",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Prince George"
+ },
+ {
+  "id": "osm-w310327186",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Quesnel"
+ },
+ {
+  "id": "osm-w449995427",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Richmond"
+ },
+ {
+  "id": "osm-w185227347",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Saanich"
+ },
+ {
+  "id": "osm-w863415379",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Salmon Arm"
+ },
+ {
+  "id": "osm-w127014616",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Squamish"
+ },
+ {
+  "id": "osm-n4416997352",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w428686187",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w95918736",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w191352954",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Surrey"
+ },
+ {
+  "id": "osm-w192227136",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Terrace"
+ },
+ {
+  "id": "osm-w646746079",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Trail"
+ },
+ {
+  "id": "osm-w125715571",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Vancouver"
+ },
+ {
+  "id": "osm-w235060170",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Vernon"
+ },
+ {
+  "id": "osm-n10595374876",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Victoria"
+ },
+ {
+  "id": "osm-w375429608",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Westbank"
+ },
+ {
+  "id": "osm-w365579185",
+  "bannerId": "walmart",
+  "name": "Walmart",
+  "city": "Williams Lake"
+ }
+]

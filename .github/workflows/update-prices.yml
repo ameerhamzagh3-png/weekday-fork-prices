@@ -1,0 +1,33 @@
+name: Update prices
+on:
+  schedule:
+    - cron: '17 11 * * *' # daily, 3:17 am Pacific
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sources/**', 'catalog/**', 'src/**']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: { group: prices, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm test
+      - run: npm run build
+      - name: Save the new book in the repo (keeps history; also the fallback if a source fails)
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/v1/book.json
+          git diff --cached --quiet || git commit -m "Prices $(date -u +%F)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: public }
+      - uses: actions/deploy-pages@v4
