@@ -1,9 +1,9 @@
 # Price import report
 
-Built 2026-12-02 11:10 UTC.
+Built 2026-12-02 11:11 UTC.
 
-- Rows in Muse files: **555**: 493 passed, 27 flagged, 35 rejected
-- Published prices in history: **48**
+- Rows in Muse files: **555**: 520 passed, 0 flagged, 35 rejected
+- Published prices in history: **49**
 - Ingredients with no published price yet (Muse or Statistics Canada): **173** of 253
 
 ## Waiting for your approval
@@ -11,41 +11,13 @@ Built 2026-12-02 11:10 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-- `2026-12-02-superstore-2.csv`: 458 rows ready
+- `2026-12-02-superstore-2.csv`: 471 rows ready
 
 ## Flagged for review
 
 Unusual but possibly genuine prices. Check the product page, then approve the row or leave it out.
 
-| Row | Ingredient | Product | Why |
-|---|---|---|---|
-| 2026-12-02-superstore-2.csv:7 | eggs | Large Size Eggs 12 Pack | $4.26 vs $6.50 last time |
-| 2026-12-02-superstore-2.csv:8 | milk | 2% Regular Milk | $4.97 vs $7.99 last time |
-| 2026-12-02-superstore-2.csv:11 | cheddar | Old Cheddar Cheese | $7.79 vs $5.02 last time |
-| 2026-12-02-superstore-2.csv:14 | soy_sauce | Soy Sauce | $2.54 vs $5.91 last time |
-| 2026-12-02-superstore-2.csv:15 | soy_sauce | Soy Sauce | $2.79 vs $5.91 last time |
-| 2026-12-02-superstore-2.csv:19 | bacon | Original Natural Bacon | $7.69 vs $4.97 last time |
-| 2026-12-02-superstore-2.csv:23 | chicken_thigh | Halal Boneless Skinless Chicken Thighs | $22.50 vs $34.37 last time |
-| 2026-12-02-superstore-2.csv:27 | canola_oil | 100% Pure Canola Oil | $6.92 vs $10.64 last time |
-| 2026-12-02-superstore-2.csv:34 | rice_jasmine | Thai Hom Mali Scented Jasmine Rice | $5.50 vs $12.77 last time |
-| 2026-12-02-superstore-2.csv:38 | carrot | Carrots, 2 lb bag | $3.99 vs $2.40 last time |
-| 2026-12-02-superstore-2.csv:42 | garlic | Garlic, 5 Count | $0.96 vs $1.65 last time |
-| 2026-12-02-superstore-2.csv:46 | potato_russet | Russet Potatoes, 10 lb Bag | $3.00 vs $7.97 last time |
-| 2026-12-02-superstore-2.csv:49 | onion | Yellow Onions, 3 lb Bag | $3.75 vs $1.95 last time |
-| 2026-12-02-superstore.csv:5 | eggs | Large Size Eggs 12 Pack | $4.26 vs $6.50 last time |
-| 2026-12-02-superstore.csv:8 | milk | 2% Regular Milk | $4.97 vs $7.99 last time |
-| 2026-12-02-superstore.csv:12 | cheddar | Old Cheddar Cheese | $7.79 vs $5.02 last time |
-| 2026-12-02-superstore.csv:14 | soy_sauce | Soy Sauce | $2.54 vs $5.91 last time |
-| 2026-12-02-superstore.csv:15 | soy_sauce | Soy Sauce | $2.79 vs $5.91 last time |
-| 2026-12-02-superstore.csv:18 | bacon | Original Natural Bacon | $7.69 vs $4.97 last time |
-| 2026-12-02-superstore.csv:24 | chicken_thigh | Halal Boneless Skinless Chicken Thighs | $22.50 vs $34.37 last time |
-| 2026-12-02-superstore.csv:29 | canola_oil | 100% Pure Canola Oil | $6.92 vs $10.64 last time |
-| 2026-12-02-superstore.csv:35 | rice_jasmine | Thai Hom Mali Scented Jasmine Rice | $5.50 vs $12.77 last time |
-| 2026-12-02-superstore.csv:41 | carrot | Carrots | $3.99 vs $2.40 last time |
-| 2026-12-02-superstore.csv:45 | garlic | Garlic Bulbs | $0.90 vs $1.65 last time |
-| 2026-12-02-superstore.csv:46 | garlic | Garlic, 5 Count | $0.96 vs $1.65 last time |
-| 2026-12-02-superstore.csv:50 | potato_russet | Russet Potatoes, 10 lb Bag | $3.00 vs $7.97 last time |
-| 2026-12-02-superstore.csv:53 | onion | Yellow Onions, 3 lb Bag | $3.75 vs $1.95 last time |
+None.
 
 ## Rejected rows
 
