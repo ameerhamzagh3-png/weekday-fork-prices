@@ -60,7 +60,7 @@ test('certain problems are rejected; unusual prices are flagged, not rejected', 
     row({ ingredientId: 'butter', productName: 'Salted Butter', listedSize: '', listedUnit: 'g', shelfPrice: '4.99' }),
     row({ ingredientId: 'eggs', productName: 'Large Eggs', listedSize: '12', listedUnit: 'each', shelfPrice: '40' }),
     row({ ingredientId: 'butter', productName: 'Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '9.99' }),
-  ], { bcAvg: { eggs: { cents: 450 } }, last: new Map([[`${store.id}|butter`, { cents: 549, key: 'old.csv:2' }]]) });
+  ], { bcAvg: { eggs: { cents: 450 } }, last: new Map([[`${store.id}|butter|name:salted butter`, { cents: 549, key: "old.csv:2" }]]) });
   assert.deepEqual(states(res), ['rejected', 'rejected', 'rejected', 'rejected', 'rejected', 'rejected', 'flagged', 'flagged']);
   assert.deepEqual(res.map((r) => r.reasons[0].split(' ').slice(0, 3).join(' ')), [
     'name lacks "boneless"', 'name contains "marinated"', 'size 1 kg', 'on sale and', 'not available', 'missing listedSize', '$40.00 is more', '$9.99 vs $5.49',
@@ -99,7 +99,7 @@ test('history: cheapest per store for v1, known products, queue and real package
   assert.equal(v1.version, 1);
   assert.deepEqual(v2.ingredients.chicken_thigh.stores[store.id].packs.map((p) => [p.q, p.c]), [[1400, 1680], [700, 910]]);
   assert.equal(v2.ingredients.butter.banners.walmart.packs[0].sku, 'W9');
-  assert.equal(lastPrices(hist).get(`${store.id}|butter`).cents, 549);
+  assert.equal(lastPrices(hist).get(`${store.id}|butter|sku:B2`).cents, 549);
   const known = knownProducts(hist);
   assert.equal(known.length, 5);
   const queue = collectionQueue(spec, ['superstore', 'tnt'], known);

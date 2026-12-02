@@ -8,6 +8,7 @@
 //   accepted : passes every check. Published once the owner approves the file (sources/approvals.txt).
 // Nothing is guessed: a missing size, unit or price rejects the row instead of being filled in.
 import { readdirSync, readFileSync } from 'node:fs';
+import { productKey } from './history.mjs';
 import { stem, tokens } from './spec.mjs';
 import { parseCsv, validCents } from './util.mjs';
 
@@ -156,7 +157,7 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     // Approximate StatCan matches (e.g. "dry or fresh pasta" for spaghetti) get more room before a flag.
     const limit = bcAvg[r.ingredientId]?.match === 'approx' ? FLAG_VS_BC_AVG_APPROX : FLAG_VS_BC_AVG;
     if (ref && (cents > ref * limit || cents < ref / limit)) reasons.push(`$${(cents / 100).toFixed(2)} is more than ${limit}x away from the BC average $${(ref / 100).toFixed(2)}`);
-    const prev = last.get(`${storeId ?? `banner:${bannerId}`}|${r.ingredientId}`);
+    const prev = last.get(`${storeId ?? `banner:${bannerId}`}|${r.ingredientId}|${productKey(r.sku || null, r.productName)}`);
     if (prev && prev.key !== key && (cents > prev.cents * FLAG_VS_LAST || cents < prev.cents / FLAG_VS_LAST)) reasons.push(`$${(cents / 100).toFixed(2)} vs $${(prev.cents / 100).toFixed(2)} last time`);
 
     const obs = {

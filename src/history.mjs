@@ -43,12 +43,15 @@ export function appendHistory(history, published, now = new Date().toISOString()
 export function lastPrices(history) {
   const last = new Map();
   for (const h of history) {
-    const k = `${h.storeId || `banner:${h.bannerId}`}|${h.ingredientId}`;
+    // Per product (SKU, else name): No Name eggs are compared with No Name eggs, not with free-run eggs.
+    const k = `${h.storeId || `banner:${h.bannerId}`}|${h.ingredientId}|${productKey(h.sku, h.productName)}`;
     const cur = last.get(k);
     if (!cur || h.date >= cur.date) last.set(k, { cents: Number(h.cents), key: h.key, date: h.date });
   }
   return last;
 }
+
+export const productKey = (sku, name) => (sku ? `sku:${sku}` : `name:${String(name ?? '').toLowerCase().trim()}`);
 
 /** Latest sighting of each product (by SKU, else name) per chain and ingredient. */
 export function knownProducts(history) {
