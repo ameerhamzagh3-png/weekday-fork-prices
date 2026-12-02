@@ -22,11 +22,11 @@ costco,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 costco,mozzarella,find,,,,,Shredded mozzarella,320 g
 costco,sour_cream,find,,,,,Sour cream,500 ml
 costco,heavy_cream,find,,,,,Whipping cream,473 ml
-costco,corn,find,,,,,Frozen corn,750 g
-costco,peas,find,,,,,Frozen peas,750 g
-costco,pie_pastry,find,,,,,Frozen pie pastry,400 g
+costco,corn,find,,,,,frozen corn kernels,750 g
+costco,peas,find,,,,,frozen green peas,750 g
+costco,pie_pastry,find,,,,,frozen pie shells,400 g
 costco,edamame,find,,,,,Frozen shelled edamame,400 g
-costco,udon,find,,,,,Frozen udon noodles,1000 g
+costco,udon,find,,,,,frozen udon noodles,1000 g
 costco,fish_cake,find,,,,,Korean fish cakes,300 g
 costco,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 costco,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -207,7 +207,7 @@ costco,mango,find,,,,,Mangoes,1 piece
 costco,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 costco,napa_cabbage,find,,,,,Napa cabbage,1000 g
 costco,okra,find,,,,,Okra,400 g
-costco,orange,find,,,,,Oranges,1 piece
+costco,orange,find,,,,,navel oranges,1 piece
 costco,plantain,find,,,,,Plantains,1 piece
 costco,poblano,find,,,,,Poblano peppers,1 piece
 costco,radish,find,,,,,Radishes,250 g
@@ -275,11 +275,11 @@ freshco,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 freshco,mozzarella,find,,,,,Shredded mozzarella,320 g
 freshco,sour_cream,find,,,,,Sour cream,500 ml
 freshco,heavy_cream,find,,,,,Whipping cream,473 ml
-freshco,corn,find,,,,,Frozen corn,750 g
-freshco,peas,find,,,,,Frozen peas,750 g
-freshco,pie_pastry,find,,,,,Frozen pie pastry,400 g
+freshco,corn,find,,,,,frozen corn kernels,750 g
+freshco,peas,find,,,,,frozen green peas,750 g
+freshco,pie_pastry,find,,,,,frozen pie shells,400 g
 freshco,edamame,find,,,,,Frozen shelled edamame,400 g
-freshco,udon,find,,,,,Frozen udon noodles,1000 g
+freshco,udon,find,,,,,frozen udon noodles,1000 g
 freshco,fish_cake,find,,,,,Korean fish cakes,300 g
 freshco,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 freshco,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -460,7 +460,7 @@ freshco,mango,find,,,,,Mangoes,1 piece
 freshco,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 freshco,napa_cabbage,find,,,,,Napa cabbage,1000 g
 freshco,okra,find,,,,,Okra,400 g
-freshco,orange,find,,,,,Oranges,1 piece
+freshco,orange,find,,,,,navel oranges,1 piece
 freshco,plantain,find,,,,,Plantains,1 piece
 freshco,poblano,find,,,,,Poblano peppers,1 piece
 freshco,radish,find,,,,,Radishes,250 g
@@ -528,11 +528,11 @@ no-frills,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 no-frills,mozzarella,find,,,,,Shredded mozzarella,320 g
 no-frills,sour_cream,find,,,,,Sour cream,500 ml
 no-frills,heavy_cream,find,,,,,Whipping cream,473 ml
-no-frills,corn,find,,,,,Frozen corn,750 g
-no-frills,peas,find,,,,,Frozen peas,750 g
-no-frills,pie_pastry,find,,,,,Frozen pie pastry,400 g
+no-frills,corn,find,,,,,frozen corn kernels,750 g
+no-frills,peas,find,,,,,frozen green peas,750 g
+no-frills,pie_pastry,find,,,,,frozen pie shells,400 g
 no-frills,edamame,find,,,,,Frozen shelled edamame,400 g
-no-frills,udon,find,,,,,Frozen udon noodles,1000 g
+no-frills,udon,find,,,,,frozen udon noodles,1000 g
 no-frills,fish_cake,find,,,,,Korean fish cakes,300 g
 no-frills,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 no-frills,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -713,7 +713,7 @@ no-frills,mango,find,,,,,Mangoes,1 piece
 no-frills,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 no-frills,napa_cabbage,find,,,,,Napa cabbage,1000 g
 no-frills,okra,find,,,,,Okra,400 g
-no-frills,orange,find,,,,,Oranges,1 piece
+no-frills,orange,find,,,,,navel oranges,1 piece
 no-frills,plantain,find,,,,,Plantains,1 piece
 no-frills,poblano,find,,,,,Poblano peppers,1 piece
 no-frills,radish,find,,,,,Radishes,250 g
@@ -781,11 +781,11 @@ pricesmart,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 pricesmart,mozzarella,find,,,,,Shredded mozzarella,320 g
 pricesmart,sour_cream,find,,,,,Sour cream,500 ml
 pricesmart,heavy_cream,find,,,,,Whipping cream,473 ml
-pricesmart,corn,find,,,,,Frozen corn,750 g
-pricesmart,peas,find,,,,,Frozen peas,750 g
-pricesmart,pie_pastry,find,,,,,Frozen pie pastry,400 g
+pricesmart,corn,find,,,,,frozen corn kernels,750 g
+pricesmart,peas,find,,,,,frozen green peas,750 g
+pricesmart,pie_pastry,find,,,,,frozen pie shells,400 g
 pricesmart,edamame,find,,,,,Frozen shelled edamame,400 g
-pricesmart,udon,find,,,,,Frozen udon noodles,1000 g
+pricesmart,udon,find,,,,,frozen udon noodles,1000 g
 pricesmart,fish_cake,find,,,,,Korean fish cakes,300 g
 pricesmart,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 pricesmart,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -966,7 +966,7 @@ pricesmart,mango,find,,,,,Mangoes,1 piece
 pricesmart,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 pricesmart,napa_cabbage,find,,,,,Napa cabbage,1000 g
 pricesmart,okra,find,,,,,Okra,400 g
-pricesmart,orange,find,,,,,Oranges,1 piece
+pricesmart,orange,find,,,,,navel oranges,1 piece
 pricesmart,plantain,find,,,,,Plantains,1 piece
 pricesmart,poblano,find,,,,,Poblano peppers,1 piece
 pricesmart,radish,find,,,,,Radishes,250 g
@@ -1034,11 +1034,11 @@ safeway,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 safeway,mozzarella,find,,,,,Shredded mozzarella,320 g
 safeway,sour_cream,find,,,,,Sour cream,500 ml
 safeway,heavy_cream,find,,,,,Whipping cream,473 ml
-safeway,corn,find,,,,,Frozen corn,750 g
-safeway,peas,find,,,,,Frozen peas,750 g
-safeway,pie_pastry,find,,,,,Frozen pie pastry,400 g
+safeway,corn,find,,,,,frozen corn kernels,750 g
+safeway,peas,find,,,,,frozen green peas,750 g
+safeway,pie_pastry,find,,,,,frozen pie shells,400 g
 safeway,edamame,find,,,,,Frozen shelled edamame,400 g
-safeway,udon,find,,,,,Frozen udon noodles,1000 g
+safeway,udon,find,,,,,frozen udon noodles,1000 g
 safeway,fish_cake,find,,,,,Korean fish cakes,300 g
 safeway,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 safeway,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -1219,7 +1219,7 @@ safeway,mango,find,,,,,Mangoes,1 piece
 safeway,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 safeway,napa_cabbage,find,,,,,Napa cabbage,1000 g
 safeway,okra,find,,,,,Okra,400 g
-safeway,orange,find,,,,,Oranges,1 piece
+safeway,orange,find,,,,,navel oranges,1 piece
 safeway,plantain,find,,,,,Plantains,1 piece
 safeway,poblano,find,,,,,Poblano peppers,1 piece
 safeway,radish,find,,,,,Radishes,250 g
@@ -1287,11 +1287,11 @@ save-on,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 save-on,mozzarella,find,,,,,Shredded mozzarella,320 g
 save-on,sour_cream,find,,,,,Sour cream,500 ml
 save-on,heavy_cream,find,,,,,Whipping cream,473 ml
-save-on,corn,find,,,,,Frozen corn,750 g
-save-on,peas,find,,,,,Frozen peas,750 g
-save-on,pie_pastry,find,,,,,Frozen pie pastry,400 g
+save-on,corn,find,,,,,frozen corn kernels,750 g
+save-on,peas,find,,,,,frozen green peas,750 g
+save-on,pie_pastry,find,,,,,frozen pie shells,400 g
 save-on,edamame,find,,,,,Frozen shelled edamame,400 g
-save-on,udon,find,,,,,Frozen udon noodles,1000 g
+save-on,udon,find,,,,,frozen udon noodles,1000 g
 save-on,fish_cake,find,,,,,Korean fish cakes,300 g
 save-on,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 save-on,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -1472,7 +1472,7 @@ save-on,mango,find,,,,,Mangoes,1 piece
 save-on,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 save-on,napa_cabbage,find,,,,,Napa cabbage,1000 g
 save-on,okra,find,,,,,Okra,400 g
-save-on,orange,find,,,,,Oranges,1 piece
+save-on,orange,find,,,,,navel oranges,1 piece
 save-on,plantain,find,,,,,Plantains,1 piece
 save-on,poblano,find,,,,,Poblano peppers,1 piece
 save-on,radish,find,,,,,Radishes,250 g
@@ -1548,11 +1548,11 @@ superstore,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 superstore,mozzarella,find,,,,,Shredded mozzarella,320 g
 superstore,sour_cream,find,,,,,Sour cream,500 ml
 superstore,heavy_cream,find,,,,,Whipping cream,473 ml
-superstore,corn,find,,,,,Frozen corn,750 g
-superstore,peas,find,,,,,Frozen peas,750 g
-superstore,pie_pastry,find,,,,,Frozen pie pastry,400 g
+superstore,corn,find,,,,,frozen corn kernels,750 g
+superstore,peas,find,,,,,frozen green peas,750 g
+superstore,pie_pastry,find,,,,,frozen pie shells,400 g
 superstore,edamame,find,,,,,Frozen shelled edamame,400 g
-superstore,udon,find,,,,,Frozen udon noodles,1000 g
+superstore,udon,find,,,,,frozen udon noodles,1000 g
 superstore,fish_cake,find,,,,,Korean fish cakes,300 g
 superstore,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 superstore,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -1750,7 +1750,7 @@ superstore,mango,find,,,,,Mangoes,1 piece
 superstore,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 superstore,napa_cabbage,find,,,,,Napa cabbage,1000 g
 superstore,okra,find,,,,,Okra,400 g
-superstore,orange,find,,,,,Oranges,1 piece
+superstore,orange,find,,,,,navel oranges,1 piece
 superstore,plantain,find,,,,,Plantains,1 piece
 superstore,poblano,find,,,,,Poblano peppers,1 piece
 superstore,radish,find,,,,,Radishes,250 g
@@ -1822,11 +1822,11 @@ thrifty,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 thrifty,mozzarella,find,,,,,Shredded mozzarella,320 g
 thrifty,sour_cream,find,,,,,Sour cream,500 ml
 thrifty,heavy_cream,find,,,,,Whipping cream,473 ml
-thrifty,corn,find,,,,,Frozen corn,750 g
-thrifty,peas,find,,,,,Frozen peas,750 g
-thrifty,pie_pastry,find,,,,,Frozen pie pastry,400 g
+thrifty,corn,find,,,,,frozen corn kernels,750 g
+thrifty,peas,find,,,,,frozen green peas,750 g
+thrifty,pie_pastry,find,,,,,frozen pie shells,400 g
 thrifty,edamame,find,,,,,Frozen shelled edamame,400 g
-thrifty,udon,find,,,,,Frozen udon noodles,1000 g
+thrifty,udon,find,,,,,frozen udon noodles,1000 g
 thrifty,fish_cake,find,,,,,Korean fish cakes,300 g
 thrifty,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 thrifty,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -2007,7 +2007,7 @@ thrifty,mango,find,,,,,Mangoes,1 piece
 thrifty,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 thrifty,napa_cabbage,find,,,,,Napa cabbage,1000 g
 thrifty,okra,find,,,,,Okra,400 g
-thrifty,orange,find,,,,,Oranges,1 piece
+thrifty,orange,find,,,,,navel oranges,1 piece
 thrifty,plantain,find,,,,,Plantains,1 piece
 thrifty,poblano,find,,,,,Poblano peppers,1 piece
 thrifty,radish,find,,,,,Radishes,250 g
@@ -2075,11 +2075,11 @@ tnt,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 tnt,mozzarella,find,,,,,Shredded mozzarella,320 g
 tnt,sour_cream,find,,,,,Sour cream,500 ml
 tnt,heavy_cream,find,,,,,Whipping cream,473 ml
-tnt,corn,find,,,,,Frozen corn,750 g
-tnt,peas,find,,,,,Frozen peas,750 g
-tnt,pie_pastry,find,,,,,Frozen pie pastry,400 g
+tnt,corn,find,,,,,frozen corn kernels,750 g
+tnt,peas,find,,,,,frozen green peas,750 g
+tnt,pie_pastry,find,,,,,frozen pie shells,400 g
 tnt,edamame,find,,,,,Frozen shelled edamame,400 g
-tnt,udon,find,,,,,Frozen udon noodles,1000 g
+tnt,udon,find,,,,,frozen udon noodles,1000 g
 tnt,fish_cake,find,,,,,Korean fish cakes,300 g
 tnt,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 tnt,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -2260,7 +2260,7 @@ tnt,mango,find,,,,,Mangoes,1 piece
 tnt,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 tnt,napa_cabbage,find,,,,,Napa cabbage,1000 g
 tnt,okra,find,,,,,Okra,400 g
-tnt,orange,find,,,,,Oranges,1 piece
+tnt,orange,find,,,,,navel oranges,1 piece
 tnt,plantain,find,,,,,Plantains,1 piece
 tnt,poblano,find,,,,,Poblano peppers,1 piece
 tnt,radish,find,,,,,Radishes,250 g
@@ -2328,11 +2328,11 @@ walmart,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
 walmart,mozzarella,find,,,,,Shredded mozzarella,320 g
 walmart,sour_cream,find,,,,,Sour cream,500 ml
 walmart,heavy_cream,find,,,,,Whipping cream,473 ml
-walmart,corn,find,,,,,Frozen corn,750 g
-walmart,peas,find,,,,,Frozen peas,750 g
-walmart,pie_pastry,find,,,,,Frozen pie pastry,400 g
+walmart,corn,find,,,,,frozen corn kernels,750 g
+walmart,peas,find,,,,,frozen green peas,750 g
+walmart,pie_pastry,find,,,,,frozen pie shells,400 g
 walmart,edamame,find,,,,,Frozen shelled edamame,400 g
-walmart,udon,find,,,,,Frozen udon noodles,1000 g
+walmart,udon,find,,,,,frozen udon noodles,1000 g
 walmart,fish_cake,find,,,,,Korean fish cakes,300 g
 walmart,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 walmart,shrimp,find,,,,,raw peeled shrimp,340 g
@@ -2513,7 +2513,7 @@ walmart,mango,find,,,,,Mangoes,1 piece
 walmart,bean_sprouts,find,,,,,Mung bean sprouts,340 g
 walmart,napa_cabbage,find,,,,,Napa cabbage,1000 g
 walmart,okra,find,,,,,Okra,400 g
-walmart,orange,find,,,,,Oranges,1 piece
+walmart,orange,find,,,,,navel oranges,1 piece
 walmart,plantain,find,,,,,Plantains,1 piece
 walmart,poblano,find,,,,,Poblano peppers,1 piece
 walmart,radish,find,,,,,Radishes,250 g
