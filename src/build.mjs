@@ -80,7 +80,7 @@ export function buildBookV2({ v1, cat, spec, museObservations, now = Date.now() 
     if (daysAgo(o.date, now) > STORE_MAX_DAYS || daysAgo(o.date, now) < -1) continue;
     const i = ing.get(o.ingredientId), s = specOf.get(o.ingredientId);
     if (!i || !s || !(o.pack?.amount > 0)) continue;
-    const pack = { q: +((o.pack.amount / s.buy.qty) * i.packQty).toFixed(3), c: o.pack.cents, ...(o.pack.perUnit ? { per: true } : {}), name: o.ref, sku: o.sku ?? undefined, at: o.date };
+    const pack = { q: +((o.pack.amount / s.buy.qty) * i.packQty).toFixed(3), c: o.pack.cents, ...(o.pack.perUnit ? { per: true } : {}), ...(o.pack.listed && !o.pack.perUnit ? { l: o.pack.listed } : {}), name: o.ref, sku: o.sku ?? undefined, at: o.date };
     const product = o.sku || o.ref.toLowerCase();
     const keys = [`banner|${o.bannerId ?? bannerOf.get(o.storeId)}|${o.ingredientId}`, ...(o.storeId ? [`store|${o.storeId}|${o.ingredientId}`] : [])];
     for (const k of keys) {
