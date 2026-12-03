@@ -1,8 +1,8 @@
 # Price import report
 
-Built 2026-12-02 11:13 UTC.
+Built 2026-12-03 04:19 UTC.
 
-- Rows in Muse files: **555**: 520 passed, 0 flagged, 35 rejected
+- Rows in Muse files: **564**: 524 passed, 0 flagged, 40 rejected
 - Published prices in history: **520**
 - Ingredients with no published price yet (Muse or Statistics Canada): **46** of 253
 
@@ -11,7 +11,7 @@ Built 2026-12-02 11:13 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-Nothing waiting.
+- `2026-12-02-superstore-missing.csv`: 4 rows ready
 
 ## Flagged for review
 
@@ -55,6 +55,11 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-02-superstore-2.csv:486 | italian_seasoning | Italian Gluten-Free One Step Seasoning | size 2 x 123 g is too far from 20 g jar |
 | 2026-12-02-superstore-2.csv:500 | star_anise | Star Anise | not available |
 | 2026-12-02-superstore-2.csv:502 | star_anise | Star Anise | not available |
+| 2026-12-02-superstore-missing.csv:2 | chili_oil | Chiu Chow Style Chili Crisp Oil | not available |
+| 2026-12-02-superstore-missing.csv:5 | doenjang | White Soybean Paste | not available |
+| 2026-12-02-superstore-missing.csv:7 | sesame_seeds | Sesame Seeds | not available |
+| 2026-12-02-superstore-missing.csv:9 | daikon | LoBok (Daikon Radish) | sold by weight and on sale: the regular per-kg price is not shown |
+| 2026-12-02-superstore-missing.csv:10 | ginger | Ginger | not available |
 | 2026-12-02-superstore.csv:20 | chicken_breast | Boneless Skinless Chicken Breasts | can't compare "1 each" with 1000 g |
 | 2026-12-02-superstore.csv:23 | chicken_thigh | Extra Lean Boneless Skinless Chicken Thighs | can't compare "1 each" with 1200 g |
 | 2026-12-02-superstore.csv:32 | chickpeas | Chickpeas | not available |
