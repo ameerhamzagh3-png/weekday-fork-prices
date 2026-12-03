@@ -116,7 +116,7 @@ test('real Superstore rows: sold-by-weight uses the per-kg price, not the estima
   ]);
   assert.equal(breast.obs.cents, 2158); // 1 kg app pack at $21.58/kg
   assert.equal(tomato.obs.cents, 528); // 6 x 100 g at $8.80/kg
-  assert.equal(onSaleWeighed.state, 'rejected');
+  assert.equal(onSaleWeighed.obs.cents, 598); // $8.80/kg on sale x 1.20 / 1.06 = $9.96/kg regular, 600 g
   assert.match(noUnit.reasons[0], /no per-kg/);
 });
 
@@ -165,4 +165,19 @@ test('Muse habits: "no" multipack, sizes like 8x71 g, herbs and buns by weight, 
   ]);
   assert.deepEqual(states(res), ['accepted', 'accepted', 'accepted', 'accepted', 'accepted', 'accepted', 'rejected']);
   assert.deepEqual(res[1].obs.pack, { amount: 8, cents: 429, listed: '8 x 71.0 g' });
+});
+
+test('weighed items on sale: the regular per-kg price follows from the regular and sale item prices', () => {
+  const [ginger, noRegular] = run([
+    row({ ingredientId: 'ginger', productName: 'Ginger', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '0.46', regularPrice: '0.91', promoPrice: '0.46', onSale: 'yes', unitPriceShown: '$2.18/1kg $0.99/1lb' }),
+    row({ ingredientId: 'ginger', productName: 'Ginger', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '0.46', onSale: 'yes', unitPriceShown: '$2.18/1kg' }),
+  ]);
+  assert.equal(ginger.state, 'accepted');
+  assert.equal(ginger.obs.cents, 43); // 100 g at $4.31/kg
+  assert.equal(noRegular.state, 'rejected');
+});
+
+test('Japanese miso is not Korean doenjang', () => {
+  const [r] = run([row({ ingredientId: 'doenjang', productName: 'Hanamaruki Red Soybean Paste', listedSize: '500', listedUnit: 'g', shelfPrice: '5.89' })]);
+  assert.equal(r.state, 'rejected');
 });

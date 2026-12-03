@@ -132,9 +132,16 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     let listedSize = rawSize, listedUnit = r.listedUnit;
     if (variable) {
       // Sold by weight: sites often show an estimated item price next to the real per-kg price. Use the per-kg one.
-      if (onSale) return reject('sold by weight and on sale: the regular per-kg price is not shown');
       if (!shown.perGram) return reject('sold by weight but no per-kg or per-lb price in unitPriceShown');
       regular = shown.perGram * 1000;
+      if (onSale) {
+        // The per-kg price shown is the sale one. With both item prices given, the regular per-kg price follows
+        // exactly: shown per-kg x regular / sale (ginger: $2.18/kg x $0.91 / $0.46 = $4.31/kg).
+        const sale = money(r.promoPrice) || money(r.shelfPrice);
+        const reg = money(r.regularPrice);
+        if (!(sale > 0) || !(reg > 0) || reg < sale) return reject('sold by weight and on sale: needs both the sale and the regular item price');
+        regular = regular * (reg / sale);
+      }
       listedSize = '1';
       listedUnit = 'kg';
     } else {

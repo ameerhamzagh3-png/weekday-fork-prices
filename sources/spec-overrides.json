@@ -28,6 +28,7 @@
   "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed", "diced", "frozen", "hash"] },
   "corn": { "search": "frozen corn kernels", "must": ["corn"], "not": ["cob", "creamed", "cream style", "canned", "chips", "starch", "meal", "flour", "tortilla", "dog", "pops"] },
   "peas": { "search": "frozen green peas", "must": ["peas"], "not": ["snow", "snap", "chick", "split", "canned", "dried", "pigeon", "black-eyed", "wasabi"] },
+  "doenjang": { "search": "doenjang korean soybean paste", "must": ["doenjang|soybean paste|bean paste"], "not": ["miso", "hanamaruki", "marukome", "white", "red", "chili", "gochujang", "black bean", "sweet"] },
   "orange": { "search": "navel oranges", "must": ["orange"], "not": ["mandarin", "clementine", "blood", "juice", "marmalade", "dried", "candy"] },
   "pie_pastry": { "search": "frozen pie shells", "must": ["pie", "shell|pastry|crust|dough"], "not": ["filled", "graham", "cookie", "cream", "apple", "cherry", "pumpkin", "chicken", "tart"] },
   "udon": { "search": "frozen udon noodles", "must": ["udon"], "not": ["soup", "bowl", "instant", "cup", "kit"] },

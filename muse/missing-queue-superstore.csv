@@ -1,0 +1,52 @@
+bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buyAbout
+superstore,sub_roll,find,,,,,Crusty sub rolls,4 pieces
+superstore,queso_fresco,find,,,,,Queso fresco,300 g
+superstore,ricotta_salata,find,,,,,Ricotta salata,200 g
+superstore,fish_cake,find,,,,,Korean fish cakes,300 g
+superstore,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+superstore,annatto_oil,find,,,,,Annatto oil,250 ml
+superstore,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
+superstore,chili_bean_paste,find,,,,,Chili bean paste,200 g
+superstore,chili_oil,find,,,,,Chili crisp oil,200 ml
+superstore,dashi,find,,,,,Dashi powder,50 g
+superstore,guajillo,find,,,,,Dried guajillo chiles,8 pieces
+superstore,soya_chunks,find,,,,,Dry soy protein chunks,200 g
+superstore,fermented_black_beans,find,,,,,Fermented black beans,200 g
+superstore,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
+superstore,aburaage,find,,,,,Fried tofu pouches,200 g
+superstore,curry_roux,find,,,,,Japanese curry roux,220 g
+superstore,rice_cakes,find,,,,,Korean rice cakes,600 g
+superstore,doenjang,find,,,,,Korean soybean paste,500 g
+superstore,massaman_paste,find,,,,,Massaman curry paste,114 g
+superstore,panang_paste,find,,,,,Panang curry paste,114 g
+superstore,danmuji,find,,,,,Pickled yellow radish,350 g
+superstore,mole_paste,find,,,,,Prepared mole paste,235 g
+superstore,rice_paper,find,,,,,Rice paper wrappers,30 pieces
+superstore,sesame_seeds,find,,,,,Sesame seeds,100 g
+superstore,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
+superstore,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
+superstore,moong_dal,find,,,,,Split yellow mung beans,900 g
+superstore,tamarind,find,,,,,Tamarind concentrate,200 ml
+superstore,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
+superstore,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
+superstore,mackerel,find,,,,,Mackerel fillets,500 g
+superstore,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
+superstore,anchovy,find,,,,,Anchovy fillets in oil,50 g
+superstore,beef_stock,find,,,,,Beef stock,900 ml
+superstore,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
+superstore,chicken_stock,find,,,,,Chicken stock,900 ml
+superstore,ditalini,find,,,,,Ditalini,900 g
+superstore,rice_short,find,,,,,Short-grain rice,2000 g
+superstore,veg_stock,find,,,,,Vegetable stock,900 ml
+superstore,bell_pepper,find,,,,,Bell peppers,3 pieces
+superstore,nopales,find,,,,,Cleaned cactus paddles,400 g
+superstore,daikon,find,,,,,Daikon radish,1000 g
+superstore,galangal,find,,,,,Fresh galangal,100 g
+superstore,ginger,find,,,,,Fresh ginger,100 g
+superstore,green_onion,find,,,,,Green onions,1 bunch
+superstore,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
+superstore,bean_sprouts,find,,,,,Mung bean sprouts,340 g
+superstore,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
+superstore,kimchi,find,,,,,Napa cabbage kimchi,500 g
+superstore,miso,find,,,,,White miso,400 g
+superstore,chili_flakes,find,,,,,Red chili flakes,40 g jar
