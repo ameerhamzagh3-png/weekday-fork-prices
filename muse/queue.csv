@@ -55,7 +55,7 @@ costco,aburaage,find,,,,,Fried tofu pouches,200 g
 costco,gochujang,find,,,,,Gochujang,500 g
 costco,curry_roux,find,,,,,Japanese curry roux,220 g
 costco,rice_cakes,find,,,,,Korean rice cakes,600 g
-costco,doenjang,find,,,,,Korean soybean paste,500 g
+costco,doenjang,find,,,,,doenjang korean soybean paste,500 g
 costco,liver_spread,find,,,,,Liver spread,85 g
 costco,massaman_paste,find,,,,,Massaman curry paste,114 g
 costco,mirin,find,,,,,Mirin,300 ml
@@ -308,7 +308,7 @@ freshco,aburaage,find,,,,,Fried tofu pouches,200 g
 freshco,gochujang,find,,,,,Gochujang,500 g
 freshco,curry_roux,find,,,,,Japanese curry roux,220 g
 freshco,rice_cakes,find,,,,,Korean rice cakes,600 g
-freshco,doenjang,find,,,,,Korean soybean paste,500 g
+freshco,doenjang,find,,,,,doenjang korean soybean paste,500 g
 freshco,liver_spread,find,,,,,Liver spread,85 g
 freshco,massaman_paste,find,,,,,Massaman curry paste,114 g
 freshco,mirin,find,,,,,Mirin,300 ml
@@ -561,7 +561,7 @@ no-frills,aburaage,find,,,,,Fried tofu pouches,200 g
 no-frills,gochujang,find,,,,,Gochujang,500 g
 no-frills,curry_roux,find,,,,,Japanese curry roux,220 g
 no-frills,rice_cakes,find,,,,,Korean rice cakes,600 g
-no-frills,doenjang,find,,,,,Korean soybean paste,500 g
+no-frills,doenjang,find,,,,,doenjang korean soybean paste,500 g
 no-frills,liver_spread,find,,,,,Liver spread,85 g
 no-frills,massaman_paste,find,,,,,Massaman curry paste,114 g
 no-frills,mirin,find,,,,,Mirin,300 ml
@@ -814,7 +814,7 @@ pricesmart,aburaage,find,,,,,Fried tofu pouches,200 g
 pricesmart,gochujang,find,,,,,Gochujang,500 g
 pricesmart,curry_roux,find,,,,,Japanese curry roux,220 g
 pricesmart,rice_cakes,find,,,,,Korean rice cakes,600 g
-pricesmart,doenjang,find,,,,,Korean soybean paste,500 g
+pricesmart,doenjang,find,,,,,doenjang korean soybean paste,500 g
 pricesmart,liver_spread,find,,,,,Liver spread,85 g
 pricesmart,massaman_paste,find,,,,,Massaman curry paste,114 g
 pricesmart,mirin,find,,,,,Mirin,300 ml
@@ -1067,7 +1067,7 @@ safeway,aburaage,find,,,,,Fried tofu pouches,200 g
 safeway,gochujang,find,,,,,Gochujang,500 g
 safeway,curry_roux,find,,,,,Japanese curry roux,220 g
 safeway,rice_cakes,find,,,,,Korean rice cakes,600 g
-safeway,doenjang,find,,,,,Korean soybean paste,500 g
+safeway,doenjang,find,,,,,doenjang korean soybean paste,500 g
 safeway,liver_spread,find,,,,,Liver spread,85 g
 safeway,massaman_paste,find,,,,,Massaman curry paste,114 g
 safeway,mirin,find,,,,,Mirin,300 ml
@@ -1320,7 +1320,7 @@ save-on,aburaage,find,,,,,Fried tofu pouches,200 g
 save-on,gochujang,find,,,,,Gochujang,500 g
 save-on,curry_roux,find,,,,,Japanese curry roux,220 g
 save-on,rice_cakes,find,,,,,Korean rice cakes,600 g
-save-on,doenjang,find,,,,,Korean soybean paste,500 g
+save-on,doenjang,find,,,,,doenjang korean soybean paste,500 g
 save-on,liver_spread,find,,,,,Liver spread,85 g
 save-on,massaman_paste,find,,,,,Massaman curry paste,114 g
 save-on,mirin,find,,,,,Mirin,300 ml
@@ -1632,7 +1632,7 @@ superstore,aburaage,find,,,,,Fried tofu pouches,200 g
 superstore,gochujang,refresh,21453162_EA,O Food Gochujang (Korea Chili Sauce),https://www.realcanadiansuperstore.ca/en/gochujang-korea-chili-sauce/p/21453162_EA,2026-12-02,Gochujang,500 g
 superstore,curry_roux,find,,,,,Japanese curry roux,220 g
 superstore,rice_cakes,find,,,,,Korean rice cakes,600 g
-superstore,doenjang,find,,,,,Korean soybean paste,500 g
+superstore,doenjang,find,,,,,doenjang korean soybean paste,500 g
 superstore,liver_spread,refresh,20346473_EA,Corinthians Palm Liver Spread,https://www.realcanadiansuperstore.ca/en/palm-liver-spread/p/20346473_EA,2026-12-02,Liver spread,85 g
 superstore,liver_spread,refresh,21006850_EA,Paris Pâté Liver Spread,https://www.realcanadiansuperstore.ca/en/liver-spread/p/21006850_EA,2026-12-02,Liver spread,85 g
 superstore,liver_spread,refresh,21094739_EA,Reno Liver Spread,https://www.realcanadiansuperstore.ca/en/liver-spread/p/21094739_EA,2026-12-02,Liver spread,85 g
@@ -1689,6 +1689,7 @@ superstore,pork_chop,refresh,21662231_KG,Boneless Centre Pork Chop Club Pack,htt
 superstore,pork_chop,refresh,21662150_KG,Boneless Pork Centre Chops,https://www.realcanadiansuperstore.ca/en/boneless-pork-centre-chops/p/21662150_KG,2026-12-02,boneless pork loin chops,700 g
 superstore,pork_chop,refresh,20857360_KG,Fast Fry Pork Chop Center Club Pack,https://www.realcanadiansuperstore.ca/en/fast-fry-pork-chop-center-club-pack/p/20857360_KG,2026-12-02,boneless pork loin chops,700 g
 superstore,pork_shoulder,refresh,20997999_KG,Pork Picnic Shoulder,https://www.realcanadiansuperstore.ca/en/pork-picnic-shoulder/p/20997999_KG,2026-12-02,boneless pork shoulder,1000 g
+superstore,pork_shoulder,refresh,21662921_KG,Pork Shoulder Blade Club Pack,https://www.realcanadiansuperstore.ca/en/pork-shoulder-blade-club-pack/p/21662921_KG,2026-12-02,boneless pork shoulder,1000 g
 superstore,pork_shoulder,refresh,21662914_KG,Pork Shoulder Blade Roast,https://www.realcanadiansuperstore.ca/en/pork-shoulder-blade-roast/p/21662914_KG,2026-12-02,boneless pork shoulder,1000 g
 superstore,chicken_breast,refresh,21668770_KG,Free From Boneless Skinless Chicken Breasts,https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-breasts/p/21668770_KG,2026-12-02,boneless skinless chicken breast,1000 g
 superstore,chicken_breast,refresh,21668470_KG,"Free From Chicken Breast, Boneless, Skinless",https://www.realcanadiansuperstore.ca/en/free-from-chicken-breast-boneless-skinless/p/21668470_KG,2026-12-02,boneless skinless chicken breast,1000 g
@@ -1894,6 +1895,8 @@ superstore,avocado,refresh,21097012001_EA,Avocado,https://www.realcanadiansupers
 superstore,avocado,refresh,20119760001_EA,Caribbean Avocado,https://www.realcanadiansuperstore.ca/en/caribbean-avocado/p/20119760001_EA,2026-12-02,Avocado,1 piece
 superstore,avocado,refresh,21699907001_EA,Naturally Imperfect Avocados,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-avocados/p/21699907001_EA,2026-12-02,Avocado,1 piece
 superstore,bok_choy,refresh,20082279001_KG,Baby Bok Choy,https://www.realcanadiansuperstore.ca/en/baby-bok-choy/p/20082279001_KG,2026-12-02,Baby bok choy,454 g
+superstore,bok_choy,refresh,20099639001_KG,Baby Bok Choy Jr,https://www.realcanadiansuperstore.ca/en/baby-bok-choy-jr/p/20099639001_KG,2026-12-02,Baby bok choy,454 g
+superstore,bok_choy,refresh,20032454001_KG,Shanghai Bok Choy,https://www.realcanadiansuperstore.ca/en/shanghai-bok-choy/p/20032454001_KG,2026-12-02,Baby bok choy,454 g
 superstore,potato_baby,refresh,21037948001_EA,Ruby & Golden Little Gems Potatoes,https://www.realcanadiansuperstore.ca/en/ruby-golden-little-gems-potatoes/p/21037948001_EA,2026-12-02,Baby potatoes,1360 g
 superstore,potato_baby,refresh,21247299001_EA,Ruby Little Gems Potatoes,https://www.realcanadiansuperstore.ca/en/ruby-little-gems-potatoes/p/21247299001_EA,2026-12-02,Baby potatoes,1360 g
 superstore,potato_baby,refresh,21247300001_EA,Yellow Mini Potatoes,https://www.realcanadiansuperstore.ca/en/yellow-mini-potatoes/p/21247300001_EA,2026-12-02,Baby potatoes,1360 g
@@ -1914,7 +1917,7 @@ superstore,cherry_tomato,refresh,21634164001_EA,Cherry Tomatoes,https://www.real
 superstore,cherry_tomato,refresh,21720721001_EA,Cherry Tomatoes,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21720721001_EA,2026-12-02,Cherry tomatoes,340 g
 superstore,cilantro,refresh,20091825001_EA,Cilantro,https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA,2026-12-02,Cilantro,1 bunch
 superstore,nopales,find,,,,,Cleaned cactus paddles,400 g
-superstore,daikon,find,,,,,Daikon radish,1000 g
+superstore,daikon,refresh,20082109001_KG,LoBok (Daikon Radish),https://www.realcanadiansuperstore.ca/en/lobok-daikon-radish/p/20082109001_KG,2026-12-02,Daikon radish,1000 g
 superstore,eggplant,refresh,20055882001_KG,Indian Eggplant,https://www.realcanadiansuperstore.ca/en/indian-eggplant/p/20055882001_KG,2026-12-02,Eggplant,500 g
 superstore,eggplant,refresh,20159013001_KG,Long Eggplants,https://www.realcanadiansuperstore.ca/en/long-eggplants/p/20159013001_KG,2026-12-02,Eggplant,500 g
 superstore,eggplant,refresh,20155709001_KG,Purple Eggplants,https://www.realcanadiansuperstore.ca/en/purple-eggplants/p/20155709001_KG,2026-12-02,Eggplant,500 g
@@ -1925,7 +1928,7 @@ superstore,basil,refresh,21184798_EA,Basil,https://www.realcanadiansuperstore.ca
 superstore,basil,refresh,21184893_EA,Fresh Basil,https://www.realcanadiansuperstore.ca/en/fresh-basil/p/21184893_EA,2026-12-02,Fresh basil,1 bunch
 superstore,dill,refresh,20185183001_EA,"Fresh Dill, Baby",https://www.realcanadiansuperstore.ca/en/fresh-dill-baby/p/20185183001_EA,2026-12-02,Fresh dill,1 bunch
 superstore,galangal,find,,,,,Fresh galangal,100 g
-superstore,ginger,find,,,,,Fresh ginger,100 g
+superstore,ginger,refresh,20179038001_KG,Ginger,https://www.realcanadiansuperstore.ca/en/ginger/p/20179038001_KG,2026-12-02,Fresh ginger,100 g
 superstore,mint,refresh,21184835_EA,Mint,https://www.realcanadiansuperstore.ca/en/mint/p/21184835_EA,2026-12-02,Fresh mint,1 bunch
 superstore,mint,refresh,20139326001_EA,"Mint, Fresh",https://www.realcanadiansuperstore.ca/en/mint-fresh/p/20139326001_EA,2026-12-02,Fresh mint,1 bunch
 superstore,sage,refresh,21184860_EA,Sage,https://www.realcanadiansuperstore.ca/en/sage/p/21184860_EA,2026-12-02,Fresh sage,20 pieces
@@ -2096,7 +2099,7 @@ thrifty,aburaage,find,,,,,Fried tofu pouches,200 g
 thrifty,gochujang,find,,,,,Gochujang,500 g
 thrifty,curry_roux,find,,,,,Japanese curry roux,220 g
 thrifty,rice_cakes,find,,,,,Korean rice cakes,600 g
-thrifty,doenjang,find,,,,,Korean soybean paste,500 g
+thrifty,doenjang,find,,,,,doenjang korean soybean paste,500 g
 thrifty,liver_spread,find,,,,,Liver spread,85 g
 thrifty,massaman_paste,find,,,,,Massaman curry paste,114 g
 thrifty,mirin,find,,,,,Mirin,300 ml
@@ -2349,7 +2352,7 @@ tnt,aburaage,find,,,,,Fried tofu pouches,200 g
 tnt,gochujang,find,,,,,Gochujang,500 g
 tnt,curry_roux,find,,,,,Japanese curry roux,220 g
 tnt,rice_cakes,find,,,,,Korean rice cakes,600 g
-tnt,doenjang,find,,,,,Korean soybean paste,500 g
+tnt,doenjang,find,,,,,doenjang korean soybean paste,500 g
 tnt,liver_spread,find,,,,,Liver spread,85 g
 tnt,massaman_paste,find,,,,,Massaman curry paste,114 g
 tnt,mirin,find,,,,,Mirin,300 ml
@@ -2602,7 +2605,7 @@ walmart,aburaage,find,,,,,Fried tofu pouches,200 g
 walmart,gochujang,find,,,,,Gochujang,500 g
 walmart,curry_roux,find,,,,,Japanese curry roux,220 g
 walmart,rice_cakes,find,,,,,Korean rice cakes,600 g
-walmart,doenjang,find,,,,,Korean soybean paste,500 g
+walmart,doenjang,find,,,,,doenjang korean soybean paste,500 g
 walmart,liver_spread,find,,,,,Liver spread,85 g
 walmart,massaman_paste,find,,,,,Massaman curry paste,114 g
 walmart,mirin,find,,,,,Mirin,300 ml
