@@ -210,6 +210,13 @@
   "packLabel": "25-pack"
  },
  {
+  "id": "filo",
+  "name": "Plain filo pastry sheets",
+  "unit": "g",
+  "packQty": 454,
+  "packLabel": "454 g box"
+ },
+ {
   "id": "shrimp",
   "name": "Raw shrimp, peeled",
   "unit": "g",
@@ -376,6 +383,13 @@
   "unit": "g",
   "packQty": 500,
   "packLabel": "500 g"
+ },
+ {
+  "id": "hoisin",
+  "name": "Hoisin sauce",
+  "unit": "ml",
+  "packQty": 350,
+  "packLabel": "350 ml bottle"
  },
  {
   "id": "curry_roux",
@@ -609,6 +623,13 @@
   "packLabel": "1.5 kg pack"
  },
  {
+  "id": "pork_belly",
+  "name": "Boneless pork belly",
+  "unit": "g",
+  "packQty": 700,
+  "packLabel": "700 g tray"
+ },
+ {
   "id": "pork_chop",
   "name": "Boneless pork chops",
   "unit": "g",
@@ -728,6 +749,13 @@
   "packLabel": "350 g"
  },
  {
+  "id": "chicken_wings",
+  "name": "Split chicken wings",
+  "unit": "g",
+  "packQty": 1000,
+  "packLabel": "1 kg tray"
+ },
+ {
   "id": "stewing_beef",
   "name": "Stewing beef",
   "unit": "g",
@@ -754,6 +782,13 @@
   "unit": "ml",
   "packQty": 500,
   "packLabel": "500 ml"
+ },
+ {
+  "id": "baking_powder",
+  "name": "Baking powder",
+  "unit": "g",
+  "packQty": 225,
+  "packLabel": "225 g tin"
  },
  {
   "id": "basil_pesto",
@@ -1036,6 +1071,13 @@
   "packLabel": "900 g"
  },
  {
+  "id": "lasagna_noodles",
+  "name": "Oven-ready lasagna noodles",
+  "unit": "g",
+  "packQty": 375,
+  "packLabel": "375 g box"
+ },
+ {
   "id": "panko",
   "name": "Panko breadcrumbs",
   "unit": "g",
@@ -1225,6 +1267,13 @@
   "packLabel": "3-pack"
  },
  {
+  "id": "bitter_melon",
+  "name": "Bitter melon",
+  "unit": "g",
+  "packQty": 450,
+  "packLabel": "450 g melon"
+ },
+ {
   "id": "broccoli",
   "name": "Broccoli",
   "unit": "ea",
@@ -1386,6 +1435,13 @@
   "packLabel": "1 bunch"
  },
  {
+  "id": "green_papaya",
+  "name": "Green papaya",
+  "unit": "g",
+  "packQty": 800,
+  "packLabel": "800 g papaya"
+ },
+ {
   "id": "jalapeno",
   "name": "Jalapeño",
   "unit": "ea",
@@ -1533,6 +1589,13 @@
   "packLabel": "1 bunch"
  },
  {
+  "id": "watercress",
+  "name": "Watercress",
+  "unit": "g",
+  "packQty": 200,
+  "packLabel": "200 g bunch"
+ },
+ {
   "id": "mushroom",
   "name": "White mushrooms",
   "unit": "g",
@@ -1622,6 +1685,13 @@
   "unit": "tsp",
   "packQty": 30,
   "packLabel": "60 g jar"
+ },
+ {
+  "id": "five_spice",
+  "name": "Chinese five-spice powder",
+  "unit": "tsp",
+  "packQty": 60,
+  "packLabel": "100 g jar"
  },
  {
   "id": "cinnamon_stick",
