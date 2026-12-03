@@ -29,6 +29,7 @@ costco,edamame,find,,,,,Frozen shelled edamame,400 g
 costco,udon,find,,,,,frozen udon noodles,1000 g
 costco,fish_cake,find,,,,,Korean fish cakes,300 g
 costco,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+costco,filo,find,,,,,Plain filo pastry sheets,454 g
 costco,shrimp,find,,,,,raw peeled shrimp,340 g
 costco,white_fish,find,,,,,basa fillets,400 g
 costco,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -53,6 +54,7 @@ costco,fish_sauce,find,,,,,Fish sauce,700 ml
 costco,rice_noodle,find,,,,,Flat rice noodles,400 g
 costco,aburaage,find,,,,,Fried tofu pouches,200 g
 costco,gochujang,find,,,,,Gochujang,500 g
+costco,hoisin,find,,,,,Hoisin sauce,350 ml
 costco,curry_roux,find,,,,,Japanese curry roux,220 g
 costco,rice_cakes,find,,,,,Korean rice cakes,600 g
 costco,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -86,6 +88,7 @@ costco,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 costco,mung_beans,find,,,,,Whole mung beans,900 g
 costco,bacon,find,,,,,Bacon,375 g
 costco,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+costco,pork_belly,find,,,,,Boneless pork belly,700 g
 costco,pork_chop,find,,,,,boneless pork loin chops,700 g
 costco,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 costco,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -103,10 +106,12 @@ costco,salmon,find,,,,,salmon fillets,450 g
 costco,sirloin,find,,,,,top sirloin steak,600 g
 costco,ham_steak,find,,,,,Smoked ham steak,500 g
 costco,smoked_turkey,find,,,,,Smoked turkey,350 g
+costco,chicken_wings,find,,,,,Split chicken wings,1000 g
 costco,stewing_beef,find,,,,,stewing beef,700 g
 costco,flour,find,,,,,All-purpose flour,2500 g
 costco,anchovy,find,,,,,Anchovy fillets in oil,50 g
 costco,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+costco,baking_powder,find,,,,,Baking powder,225 g
 costco,basil_pesto,find,,,,,Basil pesto,190 g
 costco,rice_basmati,find,,,,,Basmati rice,2000 g
 costco,beef_stock,find,,,,,Beef stock,900 ml
@@ -147,6 +152,7 @@ costco,mayo,find,,,,,Mayonnaise,890 ml
 costco,peanut_butter,find,,,,,Natural peanut butter,500 g
 costco,olive_oil,find,,,,,Olive oil,1000 ml
 costco,orzo,find,,,,,Orzo,900 g
+costco,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 costco,panko,find,,,,,Panko breadcrumbs,230 g
 costco,barley,find,,,,,Pearl barley,900 g
 costco,penne,find,,,,,Penne,900 g
@@ -174,6 +180,7 @@ costco,bok_choy,find,,,,,Baby bok choy,454 g
 costco,potato_baby,find,,,,,Baby potatoes,1360 g
 costco,spinach,find,,,,,Baby spinach,312 g
 costco,bell_pepper,find,,,,,Bell peppers,3 pieces
+costco,bitter_melon,find,,,,,Bitter melon,450 g
 costco,broccoli,find,,,,,Broccoli,1 head
 costco,carrot,find,,,,,Carrots,907 g
 costco,cauliflower,find,,,,,Cauliflower,1 head
@@ -197,6 +204,7 @@ costco,garlic,find,,,,,garlic bulbs,3 bulbs
 costco,green_beans,find,,,,,Green beans,454 g
 costco,green_cabbage,find,,,,,Green cabbage,1000 g
 costco,green_onion,find,,,,,Green onions,1 bunch
+costco,green_papaya,find,,,,,Green papaya,800 g
 costco,jalapeno,find,,,,,Jalapeño,1 piece
 costco,kabocha,find,,,,,Kabocha squash,1000 g
 costco,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -218,6 +226,7 @@ costco,potato_russet,find,,,,,russet potatoes,2270 g
 costco,snow_peas,find,,,,,Snow peas,200 g
 costco,sweet_potato,find,,,,,Sweet potatoes,1000 g
 costco,thai_basil,find,,,,,Thai basil,1 bunch
+costco,watercress,find,,,,,Watercress,200 g
 costco,mushroom,find,,,,,White mushrooms,227 g
 costco,onion,find,,,,,yellow onions,1360 g
 costco,zucchini,find,,,,,Zucchini,1 piece
@@ -231,6 +240,7 @@ costco,miso,find,,,,,White miso,400 g
 costco,bay_leaf,find,,,,,Bay leaves,20 pieces
 costco,black_pepper,find,,,,,Black pepper,100 g jar
 costco,chili_powder,find,,,,,Chili powder,60 g jar
+costco,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 costco,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 costco,cumin_seed,find,,,,,Cumin seeds,60 g jar
 costco,curry_powder,find,,,,,Curry powder,100 g
@@ -282,6 +292,7 @@ freshco,edamame,find,,,,,Frozen shelled edamame,400 g
 freshco,udon,find,,,,,frozen udon noodles,1000 g
 freshco,fish_cake,find,,,,,Korean fish cakes,300 g
 freshco,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+freshco,filo,find,,,,,Plain filo pastry sheets,454 g
 freshco,shrimp,find,,,,,raw peeled shrimp,340 g
 freshco,white_fish,find,,,,,basa fillets,400 g
 freshco,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -306,6 +317,7 @@ freshco,fish_sauce,find,,,,,Fish sauce,700 ml
 freshco,rice_noodle,find,,,,,Flat rice noodles,400 g
 freshco,aburaage,find,,,,,Fried tofu pouches,200 g
 freshco,gochujang,find,,,,,Gochujang,500 g
+freshco,hoisin,find,,,,,Hoisin sauce,350 ml
 freshco,curry_roux,find,,,,,Japanese curry roux,220 g
 freshco,rice_cakes,find,,,,,Korean rice cakes,600 g
 freshco,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -339,6 +351,7 @@ freshco,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 freshco,mung_beans,find,,,,,Whole mung beans,900 g
 freshco,bacon,find,,,,,Bacon,375 g
 freshco,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+freshco,pork_belly,find,,,,,Boneless pork belly,700 g
 freshco,pork_chop,find,,,,,boneless pork loin chops,700 g
 freshco,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 freshco,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -356,10 +369,12 @@ freshco,salmon,find,,,,,salmon fillets,450 g
 freshco,sirloin,find,,,,,top sirloin steak,600 g
 freshco,ham_steak,find,,,,,Smoked ham steak,500 g
 freshco,smoked_turkey,find,,,,,Smoked turkey,350 g
+freshco,chicken_wings,find,,,,,Split chicken wings,1000 g
 freshco,stewing_beef,find,,,,,stewing beef,700 g
 freshco,flour,find,,,,,All-purpose flour,2500 g
 freshco,anchovy,find,,,,,Anchovy fillets in oil,50 g
 freshco,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+freshco,baking_powder,find,,,,,Baking powder,225 g
 freshco,basil_pesto,find,,,,,Basil pesto,190 g
 freshco,rice_basmati,find,,,,,Basmati rice,2000 g
 freshco,beef_stock,find,,,,,Beef stock,900 ml
@@ -400,6 +415,7 @@ freshco,mayo,find,,,,,Mayonnaise,890 ml
 freshco,peanut_butter,find,,,,,Natural peanut butter,500 g
 freshco,olive_oil,find,,,,,Olive oil,1000 ml
 freshco,orzo,find,,,,,Orzo,900 g
+freshco,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 freshco,panko,find,,,,,Panko breadcrumbs,230 g
 freshco,barley,find,,,,,Pearl barley,900 g
 freshco,penne,find,,,,,Penne,900 g
@@ -427,6 +443,7 @@ freshco,bok_choy,find,,,,,Baby bok choy,454 g
 freshco,potato_baby,find,,,,,Baby potatoes,1360 g
 freshco,spinach,find,,,,,Baby spinach,312 g
 freshco,bell_pepper,find,,,,,Bell peppers,3 pieces
+freshco,bitter_melon,find,,,,,Bitter melon,450 g
 freshco,broccoli,find,,,,,Broccoli,1 head
 freshco,carrot,find,,,,,Carrots,907 g
 freshco,cauliflower,find,,,,,Cauliflower,1 head
@@ -450,6 +467,7 @@ freshco,garlic,find,,,,,garlic bulbs,3 bulbs
 freshco,green_beans,find,,,,,Green beans,454 g
 freshco,green_cabbage,find,,,,,Green cabbage,1000 g
 freshco,green_onion,find,,,,,Green onions,1 bunch
+freshco,green_papaya,find,,,,,Green papaya,800 g
 freshco,jalapeno,find,,,,,Jalapeño,1 piece
 freshco,kabocha,find,,,,,Kabocha squash,1000 g
 freshco,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -471,6 +489,7 @@ freshco,potato_russet,find,,,,,russet potatoes,2270 g
 freshco,snow_peas,find,,,,,Snow peas,200 g
 freshco,sweet_potato,find,,,,,Sweet potatoes,1000 g
 freshco,thai_basil,find,,,,,Thai basil,1 bunch
+freshco,watercress,find,,,,,Watercress,200 g
 freshco,mushroom,find,,,,,White mushrooms,227 g
 freshco,onion,find,,,,,yellow onions,1360 g
 freshco,zucchini,find,,,,,Zucchini,1 piece
@@ -484,6 +503,7 @@ freshco,miso,find,,,,,White miso,400 g
 freshco,bay_leaf,find,,,,,Bay leaves,20 pieces
 freshco,black_pepper,find,,,,,Black pepper,100 g jar
 freshco,chili_powder,find,,,,,Chili powder,60 g jar
+freshco,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 freshco,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 freshco,cumin_seed,find,,,,,Cumin seeds,60 g jar
 freshco,curry_powder,find,,,,,Curry powder,100 g
@@ -535,6 +555,7 @@ no-frills,edamame,find,,,,,Frozen shelled edamame,400 g
 no-frills,udon,find,,,,,frozen udon noodles,1000 g
 no-frills,fish_cake,find,,,,,Korean fish cakes,300 g
 no-frills,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+no-frills,filo,find,,,,,Plain filo pastry sheets,454 g
 no-frills,shrimp,find,,,,,raw peeled shrimp,340 g
 no-frills,white_fish,find,,,,,basa fillets,400 g
 no-frills,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -559,6 +580,7 @@ no-frills,fish_sauce,find,,,,,Fish sauce,700 ml
 no-frills,rice_noodle,find,,,,,Flat rice noodles,400 g
 no-frills,aburaage,find,,,,,Fried tofu pouches,200 g
 no-frills,gochujang,find,,,,,Gochujang,500 g
+no-frills,hoisin,find,,,,,Hoisin sauce,350 ml
 no-frills,curry_roux,find,,,,,Japanese curry roux,220 g
 no-frills,rice_cakes,find,,,,,Korean rice cakes,600 g
 no-frills,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -592,6 +614,7 @@ no-frills,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 no-frills,mung_beans,find,,,,,Whole mung beans,900 g
 no-frills,bacon,find,,,,,Bacon,375 g
 no-frills,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+no-frills,pork_belly,find,,,,,Boneless pork belly,700 g
 no-frills,pork_chop,find,,,,,boneless pork loin chops,700 g
 no-frills,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 no-frills,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -609,10 +632,12 @@ no-frills,salmon,find,,,,,salmon fillets,450 g
 no-frills,sirloin,find,,,,,top sirloin steak,600 g
 no-frills,ham_steak,find,,,,,Smoked ham steak,500 g
 no-frills,smoked_turkey,find,,,,,Smoked turkey,350 g
+no-frills,chicken_wings,find,,,,,Split chicken wings,1000 g
 no-frills,stewing_beef,find,,,,,stewing beef,700 g
 no-frills,flour,find,,,,,All-purpose flour,2500 g
 no-frills,anchovy,find,,,,,Anchovy fillets in oil,50 g
 no-frills,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+no-frills,baking_powder,find,,,,,Baking powder,225 g
 no-frills,basil_pesto,find,,,,,Basil pesto,190 g
 no-frills,rice_basmati,find,,,,,Basmati rice,2000 g
 no-frills,beef_stock,find,,,,,Beef stock,900 ml
@@ -653,6 +678,7 @@ no-frills,mayo,find,,,,,Mayonnaise,890 ml
 no-frills,peanut_butter,find,,,,,Natural peanut butter,500 g
 no-frills,olive_oil,find,,,,,Olive oil,1000 ml
 no-frills,orzo,find,,,,,Orzo,900 g
+no-frills,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 no-frills,panko,find,,,,,Panko breadcrumbs,230 g
 no-frills,barley,find,,,,,Pearl barley,900 g
 no-frills,penne,find,,,,,Penne,900 g
@@ -680,6 +706,7 @@ no-frills,bok_choy,find,,,,,Baby bok choy,454 g
 no-frills,potato_baby,find,,,,,Baby potatoes,1360 g
 no-frills,spinach,find,,,,,Baby spinach,312 g
 no-frills,bell_pepper,find,,,,,Bell peppers,3 pieces
+no-frills,bitter_melon,find,,,,,Bitter melon,450 g
 no-frills,broccoli,find,,,,,Broccoli,1 head
 no-frills,carrot,find,,,,,Carrots,907 g
 no-frills,cauliflower,find,,,,,Cauliflower,1 head
@@ -703,6 +730,7 @@ no-frills,garlic,find,,,,,garlic bulbs,3 bulbs
 no-frills,green_beans,find,,,,,Green beans,454 g
 no-frills,green_cabbage,find,,,,,Green cabbage,1000 g
 no-frills,green_onion,find,,,,,Green onions,1 bunch
+no-frills,green_papaya,find,,,,,Green papaya,800 g
 no-frills,jalapeno,find,,,,,Jalapeño,1 piece
 no-frills,kabocha,find,,,,,Kabocha squash,1000 g
 no-frills,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -724,6 +752,7 @@ no-frills,potato_russet,find,,,,,russet potatoes,2270 g
 no-frills,snow_peas,find,,,,,Snow peas,200 g
 no-frills,sweet_potato,find,,,,,Sweet potatoes,1000 g
 no-frills,thai_basil,find,,,,,Thai basil,1 bunch
+no-frills,watercress,find,,,,,Watercress,200 g
 no-frills,mushroom,find,,,,,White mushrooms,227 g
 no-frills,onion,find,,,,,yellow onions,1360 g
 no-frills,zucchini,find,,,,,Zucchini,1 piece
@@ -737,6 +766,7 @@ no-frills,miso,find,,,,,White miso,400 g
 no-frills,bay_leaf,find,,,,,Bay leaves,20 pieces
 no-frills,black_pepper,find,,,,,Black pepper,100 g jar
 no-frills,chili_powder,find,,,,,Chili powder,60 g jar
+no-frills,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 no-frills,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 no-frills,cumin_seed,find,,,,,Cumin seeds,60 g jar
 no-frills,curry_powder,find,,,,,Curry powder,100 g
@@ -788,6 +818,7 @@ pricesmart,edamame,find,,,,,Frozen shelled edamame,400 g
 pricesmart,udon,find,,,,,frozen udon noodles,1000 g
 pricesmart,fish_cake,find,,,,,Korean fish cakes,300 g
 pricesmart,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+pricesmart,filo,find,,,,,Plain filo pastry sheets,454 g
 pricesmart,shrimp,find,,,,,raw peeled shrimp,340 g
 pricesmart,white_fish,find,,,,,basa fillets,400 g
 pricesmart,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -812,6 +843,7 @@ pricesmart,fish_sauce,find,,,,,Fish sauce,700 ml
 pricesmart,rice_noodle,find,,,,,Flat rice noodles,400 g
 pricesmart,aburaage,find,,,,,Fried tofu pouches,200 g
 pricesmart,gochujang,find,,,,,Gochujang,500 g
+pricesmart,hoisin,find,,,,,Hoisin sauce,350 ml
 pricesmart,curry_roux,find,,,,,Japanese curry roux,220 g
 pricesmart,rice_cakes,find,,,,,Korean rice cakes,600 g
 pricesmart,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -845,6 +877,7 @@ pricesmart,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 pricesmart,mung_beans,find,,,,,Whole mung beans,900 g
 pricesmart,bacon,find,,,,,Bacon,375 g
 pricesmart,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+pricesmart,pork_belly,find,,,,,Boneless pork belly,700 g
 pricesmart,pork_chop,find,,,,,boneless pork loin chops,700 g
 pricesmart,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 pricesmart,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -862,10 +895,12 @@ pricesmart,salmon,find,,,,,salmon fillets,450 g
 pricesmart,sirloin,find,,,,,top sirloin steak,600 g
 pricesmart,ham_steak,find,,,,,Smoked ham steak,500 g
 pricesmart,smoked_turkey,find,,,,,Smoked turkey,350 g
+pricesmart,chicken_wings,find,,,,,Split chicken wings,1000 g
 pricesmart,stewing_beef,find,,,,,stewing beef,700 g
 pricesmart,flour,find,,,,,All-purpose flour,2500 g
 pricesmart,anchovy,find,,,,,Anchovy fillets in oil,50 g
 pricesmart,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+pricesmart,baking_powder,find,,,,,Baking powder,225 g
 pricesmart,basil_pesto,find,,,,,Basil pesto,190 g
 pricesmart,rice_basmati,find,,,,,Basmati rice,2000 g
 pricesmart,beef_stock,find,,,,,Beef stock,900 ml
@@ -906,6 +941,7 @@ pricesmart,mayo,find,,,,,Mayonnaise,890 ml
 pricesmart,peanut_butter,find,,,,,Natural peanut butter,500 g
 pricesmart,olive_oil,find,,,,,Olive oil,1000 ml
 pricesmart,orzo,find,,,,,Orzo,900 g
+pricesmart,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 pricesmart,panko,find,,,,,Panko breadcrumbs,230 g
 pricesmart,barley,find,,,,,Pearl barley,900 g
 pricesmart,penne,find,,,,,Penne,900 g
@@ -933,6 +969,7 @@ pricesmart,bok_choy,find,,,,,Baby bok choy,454 g
 pricesmart,potato_baby,find,,,,,Baby potatoes,1360 g
 pricesmart,spinach,find,,,,,Baby spinach,312 g
 pricesmart,bell_pepper,find,,,,,Bell peppers,3 pieces
+pricesmart,bitter_melon,find,,,,,Bitter melon,450 g
 pricesmart,broccoli,find,,,,,Broccoli,1 head
 pricesmart,carrot,find,,,,,Carrots,907 g
 pricesmart,cauliflower,find,,,,,Cauliflower,1 head
@@ -956,6 +993,7 @@ pricesmart,garlic,find,,,,,garlic bulbs,3 bulbs
 pricesmart,green_beans,find,,,,,Green beans,454 g
 pricesmart,green_cabbage,find,,,,,Green cabbage,1000 g
 pricesmart,green_onion,find,,,,,Green onions,1 bunch
+pricesmart,green_papaya,find,,,,,Green papaya,800 g
 pricesmart,jalapeno,find,,,,,Jalapeño,1 piece
 pricesmart,kabocha,find,,,,,Kabocha squash,1000 g
 pricesmart,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -977,6 +1015,7 @@ pricesmart,potato_russet,find,,,,,russet potatoes,2270 g
 pricesmart,snow_peas,find,,,,,Snow peas,200 g
 pricesmart,sweet_potato,find,,,,,Sweet potatoes,1000 g
 pricesmart,thai_basil,find,,,,,Thai basil,1 bunch
+pricesmart,watercress,find,,,,,Watercress,200 g
 pricesmart,mushroom,find,,,,,White mushrooms,227 g
 pricesmart,onion,find,,,,,yellow onions,1360 g
 pricesmart,zucchini,find,,,,,Zucchini,1 piece
@@ -990,6 +1029,7 @@ pricesmart,miso,find,,,,,White miso,400 g
 pricesmart,bay_leaf,find,,,,,Bay leaves,20 pieces
 pricesmart,black_pepper,find,,,,,Black pepper,100 g jar
 pricesmart,chili_powder,find,,,,,Chili powder,60 g jar
+pricesmart,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 pricesmart,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 pricesmart,cumin_seed,find,,,,,Cumin seeds,60 g jar
 pricesmart,curry_powder,find,,,,,Curry powder,100 g
@@ -1041,6 +1081,7 @@ safeway,edamame,find,,,,,Frozen shelled edamame,400 g
 safeway,udon,find,,,,,frozen udon noodles,1000 g
 safeway,fish_cake,find,,,,,Korean fish cakes,300 g
 safeway,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+safeway,filo,find,,,,,Plain filo pastry sheets,454 g
 safeway,shrimp,find,,,,,raw peeled shrimp,340 g
 safeway,white_fish,find,,,,,basa fillets,400 g
 safeway,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -1065,6 +1106,7 @@ safeway,fish_sauce,find,,,,,Fish sauce,700 ml
 safeway,rice_noodle,find,,,,,Flat rice noodles,400 g
 safeway,aburaage,find,,,,,Fried tofu pouches,200 g
 safeway,gochujang,find,,,,,Gochujang,500 g
+safeway,hoisin,find,,,,,Hoisin sauce,350 ml
 safeway,curry_roux,find,,,,,Japanese curry roux,220 g
 safeway,rice_cakes,find,,,,,Korean rice cakes,600 g
 safeway,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -1098,6 +1140,7 @@ safeway,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 safeway,mung_beans,find,,,,,Whole mung beans,900 g
 safeway,bacon,find,,,,,Bacon,375 g
 safeway,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+safeway,pork_belly,find,,,,,Boneless pork belly,700 g
 safeway,pork_chop,find,,,,,boneless pork loin chops,700 g
 safeway,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 safeway,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -1115,10 +1158,12 @@ safeway,salmon,find,,,,,salmon fillets,450 g
 safeway,sirloin,find,,,,,top sirloin steak,600 g
 safeway,ham_steak,find,,,,,Smoked ham steak,500 g
 safeway,smoked_turkey,find,,,,,Smoked turkey,350 g
+safeway,chicken_wings,find,,,,,Split chicken wings,1000 g
 safeway,stewing_beef,find,,,,,stewing beef,700 g
 safeway,flour,find,,,,,All-purpose flour,2500 g
 safeway,anchovy,find,,,,,Anchovy fillets in oil,50 g
 safeway,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+safeway,baking_powder,find,,,,,Baking powder,225 g
 safeway,basil_pesto,find,,,,,Basil pesto,190 g
 safeway,rice_basmati,find,,,,,Basmati rice,2000 g
 safeway,beef_stock,find,,,,,Beef stock,900 ml
@@ -1159,6 +1204,7 @@ safeway,mayo,find,,,,,Mayonnaise,890 ml
 safeway,peanut_butter,find,,,,,Natural peanut butter,500 g
 safeway,olive_oil,find,,,,,Olive oil,1000 ml
 safeway,orzo,find,,,,,Orzo,900 g
+safeway,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 safeway,panko,find,,,,,Panko breadcrumbs,230 g
 safeway,barley,find,,,,,Pearl barley,900 g
 safeway,penne,find,,,,,Penne,900 g
@@ -1186,6 +1232,7 @@ safeway,bok_choy,find,,,,,Baby bok choy,454 g
 safeway,potato_baby,find,,,,,Baby potatoes,1360 g
 safeway,spinach,find,,,,,Baby spinach,312 g
 safeway,bell_pepper,find,,,,,Bell peppers,3 pieces
+safeway,bitter_melon,find,,,,,Bitter melon,450 g
 safeway,broccoli,find,,,,,Broccoli,1 head
 safeway,carrot,find,,,,,Carrots,907 g
 safeway,cauliflower,find,,,,,Cauliflower,1 head
@@ -1209,6 +1256,7 @@ safeway,garlic,find,,,,,garlic bulbs,3 bulbs
 safeway,green_beans,find,,,,,Green beans,454 g
 safeway,green_cabbage,find,,,,,Green cabbage,1000 g
 safeway,green_onion,find,,,,,Green onions,1 bunch
+safeway,green_papaya,find,,,,,Green papaya,800 g
 safeway,jalapeno,find,,,,,Jalapeño,1 piece
 safeway,kabocha,find,,,,,Kabocha squash,1000 g
 safeway,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -1230,6 +1278,7 @@ safeway,potato_russet,find,,,,,russet potatoes,2270 g
 safeway,snow_peas,find,,,,,Snow peas,200 g
 safeway,sweet_potato,find,,,,,Sweet potatoes,1000 g
 safeway,thai_basil,find,,,,,Thai basil,1 bunch
+safeway,watercress,find,,,,,Watercress,200 g
 safeway,mushroom,find,,,,,White mushrooms,227 g
 safeway,onion,find,,,,,yellow onions,1360 g
 safeway,zucchini,find,,,,,Zucchini,1 piece
@@ -1243,6 +1292,7 @@ safeway,miso,find,,,,,White miso,400 g
 safeway,bay_leaf,find,,,,,Bay leaves,20 pieces
 safeway,black_pepper,find,,,,,Black pepper,100 g jar
 safeway,chili_powder,find,,,,,Chili powder,60 g jar
+safeway,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 safeway,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 safeway,cumin_seed,find,,,,,Cumin seeds,60 g jar
 safeway,curry_powder,find,,,,,Curry powder,100 g
@@ -1294,6 +1344,7 @@ save-on,edamame,find,,,,,Frozen shelled edamame,400 g
 save-on,udon,find,,,,,frozen udon noodles,1000 g
 save-on,fish_cake,find,,,,,Korean fish cakes,300 g
 save-on,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+save-on,filo,find,,,,,Plain filo pastry sheets,454 g
 save-on,shrimp,find,,,,,raw peeled shrimp,340 g
 save-on,white_fish,find,,,,,basa fillets,400 g
 save-on,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -1318,6 +1369,7 @@ save-on,fish_sauce,find,,,,,Fish sauce,700 ml
 save-on,rice_noodle,find,,,,,Flat rice noodles,400 g
 save-on,aburaage,find,,,,,Fried tofu pouches,200 g
 save-on,gochujang,find,,,,,Gochujang,500 g
+save-on,hoisin,find,,,,,Hoisin sauce,350 ml
 save-on,curry_roux,find,,,,,Japanese curry roux,220 g
 save-on,rice_cakes,find,,,,,Korean rice cakes,600 g
 save-on,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -1351,6 +1403,7 @@ save-on,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 save-on,mung_beans,find,,,,,Whole mung beans,900 g
 save-on,bacon,find,,,,,Bacon,375 g
 save-on,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+save-on,pork_belly,find,,,,,Boneless pork belly,700 g
 save-on,pork_chop,find,,,,,boneless pork loin chops,700 g
 save-on,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 save-on,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -1368,10 +1421,12 @@ save-on,salmon,find,,,,,salmon fillets,450 g
 save-on,sirloin,find,,,,,top sirloin steak,600 g
 save-on,ham_steak,find,,,,,Smoked ham steak,500 g
 save-on,smoked_turkey,find,,,,,Smoked turkey,350 g
+save-on,chicken_wings,find,,,,,Split chicken wings,1000 g
 save-on,stewing_beef,find,,,,,stewing beef,700 g
 save-on,flour,find,,,,,All-purpose flour,2500 g
 save-on,anchovy,find,,,,,Anchovy fillets in oil,50 g
 save-on,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+save-on,baking_powder,find,,,,,Baking powder,225 g
 save-on,basil_pesto,find,,,,,Basil pesto,190 g
 save-on,rice_basmati,find,,,,,Basmati rice,2000 g
 save-on,beef_stock,find,,,,,Beef stock,900 ml
@@ -1412,6 +1467,7 @@ save-on,mayo,find,,,,,Mayonnaise,890 ml
 save-on,peanut_butter,find,,,,,Natural peanut butter,500 g
 save-on,olive_oil,find,,,,,Olive oil,1000 ml
 save-on,orzo,find,,,,,Orzo,900 g
+save-on,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 save-on,panko,find,,,,,Panko breadcrumbs,230 g
 save-on,barley,find,,,,,Pearl barley,900 g
 save-on,penne,find,,,,,Penne,900 g
@@ -1439,6 +1495,7 @@ save-on,bok_choy,find,,,,,Baby bok choy,454 g
 save-on,potato_baby,find,,,,,Baby potatoes,1360 g
 save-on,spinach,find,,,,,Baby spinach,312 g
 save-on,bell_pepper,find,,,,,Bell peppers,3 pieces
+save-on,bitter_melon,find,,,,,Bitter melon,450 g
 save-on,broccoli,find,,,,,Broccoli,1 head
 save-on,carrot,find,,,,,Carrots,907 g
 save-on,cauliflower,find,,,,,Cauliflower,1 head
@@ -1462,6 +1519,7 @@ save-on,garlic,find,,,,,garlic bulbs,3 bulbs
 save-on,green_beans,find,,,,,Green beans,454 g
 save-on,green_cabbage,find,,,,,Green cabbage,1000 g
 save-on,green_onion,find,,,,,Green onions,1 bunch
+save-on,green_papaya,find,,,,,Green papaya,800 g
 save-on,jalapeno,find,,,,,Jalapeño,1 piece
 save-on,kabocha,find,,,,,Kabocha squash,1000 g
 save-on,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -1483,6 +1541,7 @@ save-on,potato_russet,find,,,,,russet potatoes,2270 g
 save-on,snow_peas,find,,,,,Snow peas,200 g
 save-on,sweet_potato,find,,,,,Sweet potatoes,1000 g
 save-on,thai_basil,find,,,,,Thai basil,1 bunch
+save-on,watercress,find,,,,,Watercress,200 g
 save-on,mushroom,find,,,,,White mushrooms,227 g
 save-on,onion,find,,,,,yellow onions,1360 g
 save-on,zucchini,find,,,,,Zucchini,1 piece
@@ -1496,6 +1555,7 @@ save-on,miso,find,,,,,White miso,400 g
 save-on,bay_leaf,find,,,,,Bay leaves,20 pieces
 save-on,black_pepper,find,,,,,Black pepper,100 g jar
 save-on,chili_powder,find,,,,,Chili powder,60 g jar
+save-on,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 save-on,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 save-on,cumin_seed,find,,,,,Cumin seeds,60 g jar
 save-on,curry_powder,find,,,,,Curry powder,100 g
@@ -1592,6 +1652,7 @@ superstore,udon,refresh,20354811_EA,Udon Noodles,https://www.realcanadiansuperst
 superstore,udon,refresh,20692709003_EA,Udon Noodles,https://www.realcanadiansuperstore.ca/en/udon-noodles/p/20692709003_EA,2026-12-02,frozen udon noodles,1000 g
 superstore,fish_cake,find,,,,,Korean fish cakes,300 g
 superstore,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+superstore,filo,find,,,,,Plain filo pastry sheets,454 g
 superstore,shrimp,refresh,20789931_EA,Peeled Raw Pacific White Shrimp,https://www.realcanadiansuperstore.ca/en/peeled-raw-pacific-white-shrimp/p/20789931_EA,2026-12-02,raw peeled shrimp,340 g
 superstore,shrimp,refresh,21179250_EA,Raw Shrimp P&D Tail On 16/20,https://www.realcanadiansuperstore.ca/en/raw-shrimp-p-d-tail-on-16-20/p/21179250_EA,2026-12-02,raw peeled shrimp,340 g
 superstore,shrimp,refresh,21671832_EA,"Raw Wild Shrimp, Easy Peel",https://www.realcanadiansuperstore.ca/en/raw-wild-shrimp-easy-peel/p/21671832_EA,2026-12-02,raw peeled shrimp,340 g
@@ -1630,6 +1691,7 @@ superstore,rice_noodle,refresh,20804829_EA,Royal Umbrella Thai Rice Stick Noodle
 superstore,rice_noodle,refresh,20804874_EA,Royal Umbrella Thai Rice Stick Noodles 3mm,https://www.realcanadiansuperstore.ca/en/thai-rice-stick-noodles-3mm/p/20804874_EA,2026-12-02,Flat rice noodles,400 g
 superstore,aburaage,find,,,,,Fried tofu pouches,200 g
 superstore,gochujang,refresh,21453162_EA,O Food Gochujang (Korea Chili Sauce),https://www.realcanadiansuperstore.ca/en/gochujang-korea-chili-sauce/p/21453162_EA,2026-12-02,Gochujang,500 g
+superstore,hoisin,find,,,,,Hoisin sauce,350 ml
 superstore,curry_roux,refresh,21529303_EA,Golden Curry Curry Roux Hot,https://www.realcanadiansuperstore.ca/en/golden-curry-curry-roux-hot/p/21529303_EA,2026-12-02,Japanese curry roux,220 g
 superstore,curry_roux,refresh,21529290_EA,Golden Curry Curry Roux Medium Hot,https://www.realcanadiansuperstore.ca/en/golden-curry-curry-roux-medium-hot/p/21529290_EA,2026-12-02,Japanese curry roux,220 g
 superstore,rice_cakes,find,,,,,Korean rice cakes,600 g
@@ -1686,6 +1748,7 @@ superstore,bacon,refresh,20732366_EA,Original Natural Bacon,https://www.realcana
 superstore,chicken_thigh_bone,refresh,21337133_KG,Chicken Thighs Club Pack,https://www.realcanadiansuperstore.ca/en/chicken-thighs-club-pack/p/21337133_KG,2026-12-02,bone-in chicken thighs,1500 g
 superstore,chicken_thigh_bone,refresh,21341048_EA,Club Pack Chicken Thighs Bone-In,https://www.realcanadiansuperstore.ca/en/club-pack-chicken-thighs-bone-in/p/21341048_EA,2026-12-02,bone-in chicken thighs,1500 g
 superstore,chicken_thigh_bone,refresh,21086035_EA,Sufra Halal Bone in Skin on Chicken Thighs,https://www.realcanadiansuperstore.ca/en/bone-in-skin-on-chicken-thighs/p/21086035_EA,2026-12-02,bone-in chicken thighs,1500 g
+superstore,pork_belly,find,,,,,Boneless pork belly,700 g
 superstore,pork_chop,refresh,21662231_KG,Boneless Centre Pork Chop Club Pack,https://www.realcanadiansuperstore.ca/en/boneless-centre-pork-chop-club-pack/p/21662231_KG,2026-12-02,boneless pork loin chops,700 g
 superstore,pork_chop,refresh,21662150_KG,Boneless Pork Centre Chops,https://www.realcanadiansuperstore.ca/en/boneless-pork-centre-chops/p/21662150_KG,2026-12-02,boneless pork loin chops,700 g
 superstore,pork_chop,refresh,20857360_KG,Fast Fry Pork Chop Center Club Pack,https://www.realcanadiansuperstore.ca/en/fast-fry-pork-chop-center-club-pack/p/20857360_KG,2026-12-02,boneless pork loin chops,700 g
@@ -1726,6 +1789,7 @@ superstore,ham_steak,refresh,20565266_EA,Premium Lean Hickory Smoked Ham Steak,h
 superstore,smoked_turkey,refresh,21626482_EA,"Extra Lean Smoked Turkey, Fixed Weight",https://www.realcanadiansuperstore.ca/en/extra-lean-smoked-turkey-fixed-weight/p/21626482_EA,2026-12-02,Smoked turkey,350 g
 superstore,smoked_turkey,refresh,21460801_EA,Smoked Turkey Breast,https://www.realcanadiansuperstore.ca/en/smoked-turkey-breast/p/21460801_EA,2026-12-02,Smoked turkey,350 g
 superstore,smoked_turkey,refresh,21590279_EA,Smoked Turkey Breast Slices,https://www.realcanadiansuperstore.ca/en/smoked-turkey-breast-slices/p/21590279_EA,2026-12-02,Smoked turkey,350 g
+superstore,chicken_wings,find,,,,,Split chicken wings,1000 g
 superstore,stewing_beef,refresh,20832537_KG,Beef Stew Meat,https://www.realcanadiansuperstore.ca/en/beef-stew-meat/p/20832537_KG,2026-12-02,stewing beef,700 g
 superstore,stewing_beef,refresh,21219169_EA,Free From Boneless Stewing Beef,https://www.realcanadiansuperstore.ca/en/free-from-boneless-stewing-beef/p/21219169_EA,2026-12-02,stewing beef,700 g
 superstore,flour,refresh,20013256_EA,All-Purpose Flour,https://www.realcanadiansuperstore.ca/en/all-purpose-flour/p/20013256_EA,2026-12-02,All-purpose flour,2500 g
@@ -1735,6 +1799,7 @@ superstore,anchovy,find,,,,,Anchovy fillets in oil,50 g
 superstore,apple_cider_vinegar,refresh,20051787_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/20051787_EA,2026-12-02,Apple cider vinegar,500 ml
 superstore,apple_cider_vinegar,refresh,21466969_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/21466969_EA,2026-12-02,Apple cider vinegar,500 ml
 superstore,apple_cider_vinegar,refresh,21038244_EA,Apple Cider Vinegar,https://www.realcanadiansuperstore.ca/en/apple-cider-vinegar/p/21038244_EA,2026-12-02,Apple cider vinegar,500 ml
+superstore,baking_powder,find,,,,,Baking powder,225 g
 superstore,basil_pesto,refresh,20307509001_EA,Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20307509001_EA,2026-12-02,Basil pesto,190 g
 superstore,basil_pesto,refresh,20734165_EA,Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20734165_EA,2026-12-02,Basil pesto,190 g
 superstore,basil_pesto,refresh,20629220_EA,Splendido Basil Pesto,https://www.realcanadiansuperstore.ca/en/basil-pesto/p/20629220_EA,2026-12-02,Basil pesto,190 g
@@ -1837,6 +1902,7 @@ superstore,olive_oil,refresh,20156182001_EA,Rich Taste Extra Virgin Olive Oil,ht
 superstore,orzo,refresh,20081342020_EA,Orzo,https://www.realcanadiansuperstore.ca/en/orzo/p/20081342020_EA,2026-12-02,Orzo,900 g
 superstore,orzo,refresh,21339635_EA,Orzo Pasta,https://www.realcanadiansuperstore.ca/en/orzo-pasta/p/21339635_EA,2026-12-02,Orzo,900 g
 superstore,orzo,refresh,20792919001_EA,"Pasta, Orzo",https://www.realcanadiansuperstore.ca/en/pasta-orzo/p/20792919001_EA,2026-12-02,Orzo,900 g
+superstore,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 superstore,panko,refresh,21620702_EA,Breadcrumbs Panko,https://www.realcanadiansuperstore.ca/en/breadcrumbs-panko/p/21620702_EA,2026-12-02,Panko breadcrumbs,230 g
 superstore,panko,refresh,20069696_EA,Panko Bread Crumbs,https://www.realcanadiansuperstore.ca/en/panko-bread-crumbs/p/20069696_EA,2026-12-02,Panko breadcrumbs,230 g
 superstore,panko,refresh,20742025_EA,Whole Wheat Panko Bread Crumbs,https://www.realcanadiansuperstore.ca/en/whole-wheat-panko-bread-crumbs/p/20742025_EA,2026-12-02,Panko breadcrumbs,230 g
@@ -1904,6 +1970,7 @@ superstore,potato_baby,refresh,21247300001_EA,Yellow Mini Potatoes,https://www.r
 superstore,spinach,refresh,21203746_EA,Baby Spinach,https://www.realcanadiansuperstore.ca/en/baby-spinach/p/21203746_EA,2026-12-02,Baby spinach,312 g
 superstore,spinach,refresh,21204386_EA,Baby Spinach,https://www.realcanadiansuperstore.ca/en/baby-spinach/p/21204386_EA,2026-12-02,Baby spinach,312 g
 superstore,bell_pepper,find,,,,,Bell peppers,3 pieces
+superstore,bitter_melon,find,,,,,Bitter melon,450 g
 superstore,broccoli,refresh,20145621001_EA,Broccoli,https://www.realcanadiansuperstore.ca/en/broccoli/p/20145621001_EA,2026-12-02,Broccoli,1 head
 superstore,broccoli,refresh,20026161001_KG,Broccoli Crowns,https://www.realcanadiansuperstore.ca/en/broccoli-crowns/p/20026161001_KG,2026-12-02,Broccoli,1 head
 superstore,broccoli,refresh,20039812_EA,Broccoli Florets,https://www.realcanadiansuperstore.ca/en/broccoli-florets/p/20039812_EA,2026-12-02,Broccoli,1 head
@@ -1942,6 +2009,7 @@ superstore,green_beans,refresh,20528803_EA,Green Beans,https://www.realcanadians
 superstore,green_beans,refresh,20142683001_KG,Green Beans,https://www.realcanadiansuperstore.ca/en/green-beans/p/20142683001_KG,2026-12-02,Green beans,454 g
 superstore,green_cabbage,refresh,20793034001_KG,"Cabbage, Green",https://www.realcanadiansuperstore.ca/en/cabbage-green/p/20793034001_KG,2026-12-02,Green cabbage,1000 g
 superstore,green_onion,find,,,,,Green onions,1 bunch
+superstore,green_papaya,find,,,,,Green papaya,800 g
 superstore,jalapeno,refresh,21454762001_EA,Jalapeno Hot Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-hot-peppers/p/21454762001_EA,2026-12-02,Jalapeño,1 piece
 superstore,jalapeno,refresh,20088387001_KG,Jalapeno Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-peppers/p/20088387001_KG,2026-12-02,Jalapeño,1 piece
 superstore,kabocha,refresh,20326319001_KG,Kabocha Squash,https://www.realcanadiansuperstore.ca/en/kabocha-squash/p/20326319001_KG,2026-12-02,Kabocha squash,1000 g
@@ -1970,6 +2038,7 @@ superstore,potato_russet,refresh,20616206001_EA,"Russet Potatoes, 5 lb Bag",http
 superstore,snow_peas,refresh,21023553001_EA,Snow Peas,https://www.realcanadiansuperstore.ca/en/snow-peas/p/21023553001_EA,2026-12-02,Snow peas,200 g
 superstore,sweet_potato,refresh,20169868001_KG,Caribbean Sweet Potatoes,https://www.realcanadiansuperstore.ca/en/caribbean-sweet-potatoes/p/20169868001_KG,2026-12-02,Sweet potatoes,1000 g
 superstore,thai_basil,refresh,21185313_EA,Thai Basil,https://www.realcanadiansuperstore.ca/en/thai-basil/p/21185313_EA,2026-12-02,Thai basil,1 bunch
+superstore,watercress,find,,,,,Watercress,200 g
 superstore,mushroom,refresh,20321225001_KG,White Mushrooms,https://www.realcanadiansuperstore.ca/en/white-mushrooms/p/20321225001_KG,2026-12-02,White mushrooms,227 g
 superstore,mushroom,refresh,20743502_EA,Whole White Mushrooms,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20743502_EA,2026-12-02,White mushrooms,227 g
 superstore,mushroom,refresh,20738571_EA,Whole White Mushrooms,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-02,White mushrooms,227 g
@@ -1996,6 +2065,7 @@ superstore,black_pepper,refresh,20145609_EA,Ground Black Pepper,https://www.real
 superstore,chili_powder,refresh,20618363_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/20618363_EA,2026-12-02,Chili powder,60 g jar
 superstore,chili_powder,refresh,20156265_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/20156265_EA,2026-12-02,Chili powder,60 g jar
 superstore,chili_powder,refresh,21116906_EA,Chili Powder,https://www.realcanadiansuperstore.ca/en/chili-powder/p/21116906_EA,2026-12-02,Chili powder,60 g jar
+superstore,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 superstore,cinnamon_stick,refresh,20617830_EA,Cinnamon Sticks,https://www.realcanadiansuperstore.ca/en/cinnamon-sticks/p/20617830_EA,2026-12-02,Cinnamon sticks,10 pieces
 superstore,cinnamon_stick,refresh,20617739_EA,Cinnamon Sticks,https://www.realcanadiansuperstore.ca/en/cinnamon-sticks/p/20617739_EA,2026-12-02,Cinnamon sticks,10 pieces
 superstore,cumin_seed,refresh,21117323_EA,Cumin Seeds,https://www.realcanadiansuperstore.ca/en/cumin-seeds/p/21117323_EA,2026-12-02,Cumin seeds,60 g jar
@@ -2074,6 +2144,7 @@ thrifty,edamame,find,,,,,Frozen shelled edamame,400 g
 thrifty,udon,find,,,,,frozen udon noodles,1000 g
 thrifty,fish_cake,find,,,,,Korean fish cakes,300 g
 thrifty,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+thrifty,filo,find,,,,,Plain filo pastry sheets,454 g
 thrifty,shrimp,find,,,,,raw peeled shrimp,340 g
 thrifty,white_fish,find,,,,,basa fillets,400 g
 thrifty,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -2098,6 +2169,7 @@ thrifty,fish_sauce,find,,,,,Fish sauce,700 ml
 thrifty,rice_noodle,find,,,,,Flat rice noodles,400 g
 thrifty,aburaage,find,,,,,Fried tofu pouches,200 g
 thrifty,gochujang,find,,,,,Gochujang,500 g
+thrifty,hoisin,find,,,,,Hoisin sauce,350 ml
 thrifty,curry_roux,find,,,,,Japanese curry roux,220 g
 thrifty,rice_cakes,find,,,,,Korean rice cakes,600 g
 thrifty,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -2131,6 +2203,7 @@ thrifty,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 thrifty,mung_beans,find,,,,,Whole mung beans,900 g
 thrifty,bacon,find,,,,,Bacon,375 g
 thrifty,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+thrifty,pork_belly,find,,,,,Boneless pork belly,700 g
 thrifty,pork_chop,find,,,,,boneless pork loin chops,700 g
 thrifty,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 thrifty,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -2148,10 +2221,12 @@ thrifty,salmon,find,,,,,salmon fillets,450 g
 thrifty,sirloin,find,,,,,top sirloin steak,600 g
 thrifty,ham_steak,find,,,,,Smoked ham steak,500 g
 thrifty,smoked_turkey,find,,,,,Smoked turkey,350 g
+thrifty,chicken_wings,find,,,,,Split chicken wings,1000 g
 thrifty,stewing_beef,find,,,,,stewing beef,700 g
 thrifty,flour,find,,,,,All-purpose flour,2500 g
 thrifty,anchovy,find,,,,,Anchovy fillets in oil,50 g
 thrifty,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+thrifty,baking_powder,find,,,,,Baking powder,225 g
 thrifty,basil_pesto,find,,,,,Basil pesto,190 g
 thrifty,rice_basmati,find,,,,,Basmati rice,2000 g
 thrifty,beef_stock,find,,,,,Beef stock,900 ml
@@ -2192,6 +2267,7 @@ thrifty,mayo,find,,,,,Mayonnaise,890 ml
 thrifty,peanut_butter,find,,,,,Natural peanut butter,500 g
 thrifty,olive_oil,find,,,,,Olive oil,1000 ml
 thrifty,orzo,find,,,,,Orzo,900 g
+thrifty,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 thrifty,panko,find,,,,,Panko breadcrumbs,230 g
 thrifty,barley,find,,,,,Pearl barley,900 g
 thrifty,penne,find,,,,,Penne,900 g
@@ -2219,6 +2295,7 @@ thrifty,bok_choy,find,,,,,Baby bok choy,454 g
 thrifty,potato_baby,find,,,,,Baby potatoes,1360 g
 thrifty,spinach,find,,,,,Baby spinach,312 g
 thrifty,bell_pepper,find,,,,,Bell peppers,3 pieces
+thrifty,bitter_melon,find,,,,,Bitter melon,450 g
 thrifty,broccoli,find,,,,,Broccoli,1 head
 thrifty,carrot,find,,,,,Carrots,907 g
 thrifty,cauliflower,find,,,,,Cauliflower,1 head
@@ -2242,6 +2319,7 @@ thrifty,garlic,find,,,,,garlic bulbs,3 bulbs
 thrifty,green_beans,find,,,,,Green beans,454 g
 thrifty,green_cabbage,find,,,,,Green cabbage,1000 g
 thrifty,green_onion,find,,,,,Green onions,1 bunch
+thrifty,green_papaya,find,,,,,Green papaya,800 g
 thrifty,jalapeno,find,,,,,Jalapeño,1 piece
 thrifty,kabocha,find,,,,,Kabocha squash,1000 g
 thrifty,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -2263,6 +2341,7 @@ thrifty,potato_russet,find,,,,,russet potatoes,2270 g
 thrifty,snow_peas,find,,,,,Snow peas,200 g
 thrifty,sweet_potato,find,,,,,Sweet potatoes,1000 g
 thrifty,thai_basil,find,,,,,Thai basil,1 bunch
+thrifty,watercress,find,,,,,Watercress,200 g
 thrifty,mushroom,find,,,,,White mushrooms,227 g
 thrifty,onion,find,,,,,yellow onions,1360 g
 thrifty,zucchini,find,,,,,Zucchini,1 piece
@@ -2276,6 +2355,7 @@ thrifty,miso,find,,,,,White miso,400 g
 thrifty,bay_leaf,find,,,,,Bay leaves,20 pieces
 thrifty,black_pepper,find,,,,,Black pepper,100 g jar
 thrifty,chili_powder,find,,,,,Chili powder,60 g jar
+thrifty,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 thrifty,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 thrifty,cumin_seed,find,,,,,Cumin seeds,60 g jar
 thrifty,curry_powder,find,,,,,Curry powder,100 g
@@ -2327,6 +2407,7 @@ tnt,edamame,find,,,,,Frozen shelled edamame,400 g
 tnt,udon,find,,,,,frozen udon noodles,1000 g
 tnt,fish_cake,find,,,,,Korean fish cakes,300 g
 tnt,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+tnt,filo,find,,,,,Plain filo pastry sheets,454 g
 tnt,shrimp,find,,,,,raw peeled shrimp,340 g
 tnt,white_fish,find,,,,,basa fillets,400 g
 tnt,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -2351,6 +2432,7 @@ tnt,fish_sauce,find,,,,,Fish sauce,700 ml
 tnt,rice_noodle,find,,,,,Flat rice noodles,400 g
 tnt,aburaage,find,,,,,Fried tofu pouches,200 g
 tnt,gochujang,find,,,,,Gochujang,500 g
+tnt,hoisin,find,,,,,Hoisin sauce,350 ml
 tnt,curry_roux,find,,,,,Japanese curry roux,220 g
 tnt,rice_cakes,find,,,,,Korean rice cakes,600 g
 tnt,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -2384,6 +2466,7 @@ tnt,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 tnt,mung_beans,find,,,,,Whole mung beans,900 g
 tnt,bacon,find,,,,,Bacon,375 g
 tnt,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+tnt,pork_belly,find,,,,,Boneless pork belly,700 g
 tnt,pork_chop,find,,,,,boneless pork loin chops,700 g
 tnt,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 tnt,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -2401,10 +2484,12 @@ tnt,salmon,find,,,,,salmon fillets,450 g
 tnt,sirloin,find,,,,,top sirloin steak,600 g
 tnt,ham_steak,find,,,,,Smoked ham steak,500 g
 tnt,smoked_turkey,find,,,,,Smoked turkey,350 g
+tnt,chicken_wings,find,,,,,Split chicken wings,1000 g
 tnt,stewing_beef,find,,,,,stewing beef,700 g
 tnt,flour,find,,,,,All-purpose flour,2500 g
 tnt,anchovy,find,,,,,Anchovy fillets in oil,50 g
 tnt,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+tnt,baking_powder,find,,,,,Baking powder,225 g
 tnt,basil_pesto,find,,,,,Basil pesto,190 g
 tnt,rice_basmati,find,,,,,Basmati rice,2000 g
 tnt,beef_stock,find,,,,,Beef stock,900 ml
@@ -2445,6 +2530,7 @@ tnt,mayo,find,,,,,Mayonnaise,890 ml
 tnt,peanut_butter,find,,,,,Natural peanut butter,500 g
 tnt,olive_oil,find,,,,,Olive oil,1000 ml
 tnt,orzo,find,,,,,Orzo,900 g
+tnt,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 tnt,panko,find,,,,,Panko breadcrumbs,230 g
 tnt,barley,find,,,,,Pearl barley,900 g
 tnt,penne,find,,,,,Penne,900 g
@@ -2472,6 +2558,7 @@ tnt,bok_choy,find,,,,,Baby bok choy,454 g
 tnt,potato_baby,find,,,,,Baby potatoes,1360 g
 tnt,spinach,find,,,,,Baby spinach,312 g
 tnt,bell_pepper,find,,,,,Bell peppers,3 pieces
+tnt,bitter_melon,find,,,,,Bitter melon,450 g
 tnt,broccoli,find,,,,,Broccoli,1 head
 tnt,carrot,find,,,,,Carrots,907 g
 tnt,cauliflower,find,,,,,Cauliflower,1 head
@@ -2495,6 +2582,7 @@ tnt,garlic,find,,,,,garlic bulbs,3 bulbs
 tnt,green_beans,find,,,,,Green beans,454 g
 tnt,green_cabbage,find,,,,,Green cabbage,1000 g
 tnt,green_onion,find,,,,,Green onions,1 bunch
+tnt,green_papaya,find,,,,,Green papaya,800 g
 tnt,jalapeno,find,,,,,Jalapeño,1 piece
 tnt,kabocha,find,,,,,Kabocha squash,1000 g
 tnt,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -2516,6 +2604,7 @@ tnt,potato_russet,find,,,,,russet potatoes,2270 g
 tnt,snow_peas,find,,,,,Snow peas,200 g
 tnt,sweet_potato,find,,,,,Sweet potatoes,1000 g
 tnt,thai_basil,find,,,,,Thai basil,1 bunch
+tnt,watercress,find,,,,,Watercress,200 g
 tnt,mushroom,find,,,,,White mushrooms,227 g
 tnt,onion,find,,,,,yellow onions,1360 g
 tnt,zucchini,find,,,,,Zucchini,1 piece
@@ -2529,6 +2618,7 @@ tnt,miso,find,,,,,White miso,400 g
 tnt,bay_leaf,find,,,,,Bay leaves,20 pieces
 tnt,black_pepper,find,,,,,Black pepper,100 g jar
 tnt,chili_powder,find,,,,,Chili powder,60 g jar
+tnt,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 tnt,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 tnt,cumin_seed,find,,,,,Cumin seeds,60 g jar
 tnt,curry_powder,find,,,,,Curry powder,100 g
@@ -2580,6 +2670,7 @@ walmart,edamame,find,,,,,Frozen shelled edamame,400 g
 walmart,udon,find,,,,,frozen udon noodles,1000 g
 walmart,fish_cake,find,,,,,Korean fish cakes,300 g
 walmart,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
+walmart,filo,find,,,,,Plain filo pastry sheets,454 g
 walmart,shrimp,find,,,,,raw peeled shrimp,340 g
 walmart,white_fish,find,,,,,basa fillets,400 g
 walmart,annatto_oil,find,,,,,Annatto oil,250 ml
@@ -2604,6 +2695,7 @@ walmart,fish_sauce,find,,,,,Fish sauce,700 ml
 walmart,rice_noodle,find,,,,,Flat rice noodles,400 g
 walmart,aburaage,find,,,,,Fried tofu pouches,200 g
 walmart,gochujang,find,,,,,Gochujang,500 g
+walmart,hoisin,find,,,,,Hoisin sauce,350 ml
 walmart,curry_roux,find,,,,,Japanese curry roux,220 g
 walmart,rice_cakes,find,,,,,Korean rice cakes,600 g
 walmart,doenjang,find,,,,,doenjang korean soybean paste,500 g
@@ -2637,6 +2729,7 @@ walmart,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 walmart,mung_beans,find,,,,,Whole mung beans,900 g
 walmart,bacon,find,,,,,Bacon,375 g
 walmart,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+walmart,pork_belly,find,,,,,Boneless pork belly,700 g
 walmart,pork_chop,find,,,,,boneless pork loin chops,700 g
 walmart,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
 walmart,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
@@ -2654,10 +2747,12 @@ walmart,salmon,find,,,,,salmon fillets,450 g
 walmart,sirloin,find,,,,,top sirloin steak,600 g
 walmart,ham_steak,find,,,,,Smoked ham steak,500 g
 walmart,smoked_turkey,find,,,,,Smoked turkey,350 g
+walmart,chicken_wings,find,,,,,Split chicken wings,1000 g
 walmart,stewing_beef,find,,,,,stewing beef,700 g
 walmart,flour,find,,,,,All-purpose flour,2500 g
 walmart,anchovy,find,,,,,Anchovy fillets in oil,50 g
 walmart,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+walmart,baking_powder,find,,,,,Baking powder,225 g
 walmart,basil_pesto,find,,,,,Basil pesto,190 g
 walmart,rice_basmati,find,,,,,Basmati rice,2000 g
 walmart,beef_stock,find,,,,,Beef stock,900 ml
@@ -2698,6 +2793,7 @@ walmart,mayo,find,,,,,Mayonnaise,890 ml
 walmart,peanut_butter,find,,,,,Natural peanut butter,500 g
 walmart,olive_oil,find,,,,,Olive oil,1000 ml
 walmart,orzo,find,,,,,Orzo,900 g
+walmart,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 walmart,panko,find,,,,,Panko breadcrumbs,230 g
 walmart,barley,find,,,,,Pearl barley,900 g
 walmart,penne,find,,,,,Penne,900 g
@@ -2725,6 +2821,7 @@ walmart,bok_choy,find,,,,,Baby bok choy,454 g
 walmart,potato_baby,find,,,,,Baby potatoes,1360 g
 walmart,spinach,find,,,,,Baby spinach,312 g
 walmart,bell_pepper,find,,,,,Bell peppers,3 pieces
+walmart,bitter_melon,find,,,,,Bitter melon,450 g
 walmart,broccoli,find,,,,,Broccoli,1 head
 walmart,carrot,find,,,,,Carrots,907 g
 walmart,cauliflower,find,,,,,Cauliflower,1 head
@@ -2748,6 +2845,7 @@ walmart,garlic,find,,,,,garlic bulbs,3 bulbs
 walmart,green_beans,find,,,,,Green beans,454 g
 walmart,green_cabbage,find,,,,,Green cabbage,1000 g
 walmart,green_onion,find,,,,,Green onions,1 bunch
+walmart,green_papaya,find,,,,,Green papaya,800 g
 walmart,jalapeno,find,,,,,Jalapeño,1 piece
 walmart,kabocha,find,,,,,Kabocha squash,1000 g
 walmart,lemongrass,find,,,,,Lemongrass,3 stalks
@@ -2769,6 +2867,7 @@ walmart,potato_russet,find,,,,,russet potatoes,2270 g
 walmart,snow_peas,find,,,,,Snow peas,200 g
 walmart,sweet_potato,find,,,,,Sweet potatoes,1000 g
 walmart,thai_basil,find,,,,,Thai basil,1 bunch
+walmart,watercress,find,,,,,Watercress,200 g
 walmart,mushroom,find,,,,,White mushrooms,227 g
 walmart,onion,find,,,,,yellow onions,1360 g
 walmart,zucchini,find,,,,,Zucchini,1 piece
@@ -2782,6 +2881,7 @@ walmart,miso,find,,,,,White miso,400 g
 walmart,bay_leaf,find,,,,,Bay leaves,20 pieces
 walmart,black_pepper,find,,,,,Black pepper,100 g jar
 walmart,chili_powder,find,,,,,Chili powder,60 g jar
+walmart,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 walmart,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
 walmart,cumin_seed,find,,,,,Cumin seeds,60 g jar
 walmart,curry_powder,find,,,,,Curry powder,100 g
