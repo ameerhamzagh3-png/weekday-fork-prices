@@ -1,8 +1,8 @@
 # Price import report
 
-Built 2026-12-04 16:21 UTC.
+Built 2026-12-04 16:23 UTC.
 
-- Rows in Muse files: **1338**: 1225 passed, 2 flagged, 111 rejected
+- Rows in Muse files: **1338**: 1245 passed, 2 flagged, 91 rejected
 - Published prices in history: **1004**
 - Ingredients with no published price yet (Muse or Statistics Canada): **35** of 263
 
@@ -11,7 +11,7 @@ Built 2026-12-04 16:21 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-- `2026-12-04-walmart.csv`: 221 rows ready
+- `2026-12-04-walmart.csv`: 241 rows ready
 
 ## Flagged for review
 
@@ -54,7 +54,7 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-02-superstore-2.csv:502 | star_anise | Star Anise | not available |
 | 2026-12-02-superstore-missing.csv:2 | chili_oil | Chiu Chow Style Chili Crisp Oil | not available |
 | 2026-12-02-superstore-missing.csv:5 | doenjang | White Soybean Paste | not available |
-| 2026-12-02-superstore-missing.csv:6 | doenjang | Red Soybean Paste | name contains "hanamaruki" |
+| 2026-12-02-superstore-missing.csv:6 | doenjang | Red Soybean Paste | name contains "red" |
 | 2026-12-02-superstore-missing.csv:7 | sesame_seeds | Sesame Seeds | not available |
 | 2026-12-02-superstore-missing.csv:10 | ginger | Ginger | not available |
 | 2026-12-02-superstore.csv:20 | chicken_breast | Boneless Skinless Chicken Breasts | can't compare "1 each" with 1000 g |
@@ -77,15 +77,12 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-03-save-on.csv:299 | coriander | Coriander, Ground | price and size don't match the unit price shown ($20.56/100g) |
 | 2026-12-03-tnt.csv:175 | chili_powder | Cuihong Spicy Chili Powder (1kg) | size 1 kg is too far from 60 g jar |
 | 2026-12-03-tnt.csv:176 | five_spice | Cui Hong Five-Spice Dipping Powder (10x10g) | size 10 g is too far from 100 g jar |
-| 2026-12-04-walmart.csv:2 | apple | Apple, Gala, Sold in singles, 0.13 - 0.18 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:13 | beef_stock | Knorr Beef Instant Stock Mix | size 175 g is too far from 900 ml |
 | 2026-12-04-walmart.csv:15 | bitter_melon | Bitter Melon, Sold in singles | can't compare "1 each" with 450 g |
 | 2026-12-04-walmart.csv:20 | black_pepper | Great Value Ground Black Pepper | can't compare "1 each" with 100 g jar |
 | 2026-12-04-walmart.csv:21 | black_pepper | Great Value Ground Black Pepper | can't compare "1 each" with 100 g jar |
 | 2026-12-04-walmart.csv:22 | black_pepper | Great Value Whole Black Peppercorns | can't compare "1 each" with 100 g jar |
-| 2026-12-04-walmart.csv:23 | bok_choy | Baby Bok Choy Jr, Sold Bulk, 1 Bag, 0.45 - 0.70 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:50 | chicken_stock | Knorr Chicken Instant Stock Mix | size 150 g is too far from 900 ml |
-| 2026-12-04-walmart.csv:52 | chicken_thigh_bone | Lilydale Bone-In Chicken Thighs, 8-12 pieces per tray, 1.50 - 1.83 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:57 | chili_powder | Club House Chili Powder | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:58 | chili_powder | Great Value Chili Powder | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:60 | chow_mein_noodle | Farkay Chinese Style Chow Mein Noodles | can't compare "1 each" with 400 g |
@@ -96,30 +93,16 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-04-walmart.csv:84 | cumin | GV GROUND CUMIN | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:85 | cumin | Great Value Ground Cumin | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:86 | cumin | Pti Cumin Powder | can't compare "1 each" with 60 g jar |
-| 2026-12-04-walmart.csv:88 | daikon | Radish, Daikon, Sold in singles, 0.28 - 1.85 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:102 | eggplant | Chinese Eggplant, Sold in singles, 0.32 - 0.35 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:103 | eggplant | Eggplant, Large, Sold in singles, 0.39 - 0.51 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:104 | eggplant | Eggplant, Sold in singles, 0.39 - 0.51 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-04-walmart.csv:106 | enchilada_sauce | Old El Paso Red Enchilada Sauce | price and size don't match the unit price shown (1.0 ¢/100ml) |
 | 2026-12-04-walmart.csv:116 | garam_masala | McCormick Gourmet Garam Masala Blend | can't compare "1 each" with 60 g jar |
-| 2026-12-04-walmart.csv:120 | ginger | Ginger, Sold in singles, 0.12 - 0.15 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:123 | green_beans | Green Beans, 24 oz, 0.67 - 0.68 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:124 | green_cabbage | Cabbage, Green, Sold in singles, 2.44 - 3.18 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:137 | italian_seasoning | Club House, Italian Seasoning | can't compare "1 each" with 20 g jar |
 | 2026-12-04-walmart.csv:138 | italian_seasoning | Great Value Italian Seasoning | can't compare "1 each" with 20 g jar |
-| 2026-12-04-walmart.csv:171 | napa_cabbage | Napa Cabbage, Sold in singles, 1.36 - 1.89 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:173 | okra | Chinese Okra, Sold in singles, 0.32 - 0.36 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:180 | onion | Onion, Yellow, Sold in singles, 0.15 - 0.43 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-04-walmart.csv:147 | lasagna_noodles | Catelli Express Oven Ready Lasagne Pasta, 200g | price and size don't match the unit price shown (79.0 ¢/100g) |
 | 2026-12-04-walmart.csv:182 | onion_red | Red Onion, 10 lb Bag | size 10 lb is too far from 1 piece |
-| 2026-12-04-walmart.csv:183 | onion_red | Red Onions, Sold in singles | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:185 | orange | Cara Cara Oranges, 3 lb Bag | name contains "candy" |
-| 2026-12-04-walmart.csv:186 | orange | Orange, Seedless, Sold in singles, 0.25 - 0.28 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:189 | oregano | Great Value Oregano Leaves | can't compare "1 each" with 20 g jar |
 | 2026-12-04-walmart.csv:190 | oregano | Great Value Oregano Leaves | can't compare "1 each" with 20 g jar |
 | 2026-12-04-walmart.csv:195 | paprika | Club House Paprika | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:196 | paprika | Great Value Paprika | can't compare "1 each" with 60 g jar |
-| 2026-12-04-walmart.csv:211 | plantain | Plantain, Sold in singles | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:217 | potato_russet | Potato, Russet, Sold in singles, 0.30 - 0.33 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:220 | radish | Radish Bunch, 1 lb | name lacks "radishes" |
 | 2026-12-04-walmart.csv:228 | rice_cakes | Great Value Original Rice Cakes | size 108 g is too far from 600 g |
 | 2026-12-04-walmart.csv:236 | rosemary | Great Value Rosemary Leaves | can't compare "1 each" with 20 g jar |
 | 2026-12-04-walmart.csv:240 | salt | Great Value Iodized Fine Sea Salt | can't compare "1 each" with 1000 g jar |
@@ -127,8 +110,6 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-04-walmart.csv:242 | salt | Windsor® Iodized Table Salt | can't compare "1 each" with 1000 g jar |
 | 2026-12-04-walmart.csv:260 | steak_spice | Club House La Grille Montreal Steak Spice Seasoning | can't compare "1 each" with 100 g |
 | 2026-12-04-walmart.csv:261 | steak_spice | Club House, Montreal Steak Spice Poutine Gravy Mix | can't compare "1 each" with 100 g |
-| 2026-12-04-walmart.csv:264 | sweet_potato | Sweet Potato, Purple, Sold in singles, 0.39 - 0.42 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
-| 2026-12-04-walmart.csv:265 | sweet_potato | Sweet Potato, Sold in singles, 0.39 - 0.42 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:267 | thyme | Great Value Thyme Leaves | can't compare "1 each" with 20 g jar |
 | 2026-12-04-walmart.csv:268 | tofu_firm | Soyganic Extra Firm Tofu | can't compare "1 each" with 454 g |
 | 2026-12-04-walmart.csv:269 | tofu_firm | Soyganic Firm Tofu | can't compare "1 each" with 454 g |
@@ -136,9 +117,8 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-04-walmart.csv:271 | tofu_medium | Soyganic Firm Tofu | can't compare "1 each" with 454 g |
 | 2026-12-04-walmart.csv:272 | tofu_medium | Sunrise Silken Tube Tofu | can't compare "1 each" with 454 g |
 | 2026-12-04-walmart.csv:273 | tofu_medium | Sunrise Soya Foods Sunrise Medium Firm Tofu | can't compare "1 each" with 454 g |
-| 2026-12-04-walmart.csv:274 | tomato | Tomato, Roma, Sold in singles, 0.10 - 0.12 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
 | 2026-12-04-walmart.csv:276 | turmeric | Great Value Ground Turmeric | can't compare "1 each" with 60 g jar |
-| 2026-12-04-walmart.csv:285 | zucchini | Zucchini, Green, Sold in singles, 0.09 - 0.22 KG | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-04-walmart.csv:278 | udon | Heiwa Frozen Sanuki Style Udon, Net Weight (250 g x 5) | price and size don't match the unit price shown (55.0 ¢/100g) |
 
 ## No published price yet
 

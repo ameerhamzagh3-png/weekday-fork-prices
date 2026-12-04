@@ -218,7 +218,7 @@ costco,okra,find,,,,,Okra,400 g
 costco,orange,find,,,,,navel oranges,1 piece
 costco,plantain,find,,,,,Plantains,1 piece
 costco,poblano,find,,,,,Poblano peppers,1 piece
-costco,radish,find,,,,,Radishes,250 g
+costco,radish,find,,,,,radishes,250 g
 costco,onion_red,find,,,,,Red onion,1 piece
 costco,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 costco,lettuce,find,,,,,Romaine lettuce,1 head
@@ -481,7 +481,7 @@ freshco,okra,find,,,,,Okra,400 g
 freshco,orange,find,,,,,navel oranges,1 piece
 freshco,plantain,find,,,,,Plantains,1 piece
 freshco,poblano,find,,,,,Poblano peppers,1 piece
-freshco,radish,find,,,,,Radishes,250 g
+freshco,radish,find,,,,,radishes,250 g
 freshco,onion_red,find,,,,,Red onion,1 piece
 freshco,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 freshco,lettuce,find,,,,,Romaine lettuce,1 head
@@ -744,7 +744,7 @@ no-frills,okra,find,,,,,Okra,400 g
 no-frills,orange,find,,,,,navel oranges,1 piece
 no-frills,plantain,find,,,,,Plantains,1 piece
 no-frills,poblano,find,,,,,Poblano peppers,1 piece
-no-frills,radish,find,,,,,Radishes,250 g
+no-frills,radish,find,,,,,radishes,250 g
 no-frills,onion_red,find,,,,,Red onion,1 piece
 no-frills,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 no-frills,lettuce,find,,,,,Romaine lettuce,1 head
@@ -1007,7 +1007,7 @@ pricesmart,okra,find,,,,,Okra,400 g
 pricesmart,orange,find,,,,,navel oranges,1 piece
 pricesmart,plantain,find,,,,,Plantains,1 piece
 pricesmart,poblano,find,,,,,Poblano peppers,1 piece
-pricesmart,radish,find,,,,,Radishes,250 g
+pricesmart,radish,find,,,,,radishes,250 g
 pricesmart,onion_red,find,,,,,Red onion,1 piece
 pricesmart,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 pricesmart,lettuce,find,,,,,Romaine lettuce,1 head
@@ -1270,7 +1270,7 @@ safeway,okra,find,,,,,Okra,400 g
 safeway,orange,find,,,,,navel oranges,1 piece
 safeway,plantain,find,,,,,Plantains,1 piece
 safeway,poblano,find,,,,,Poblano peppers,1 piece
-safeway,radish,find,,,,,Radishes,250 g
+safeway,radish,find,,,,,radishes,250 g
 safeway,onion_red,find,,,,,Red onion,1 piece
 safeway,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 safeway,lettuce,find,,,,,Romaine lettuce,1 head
@@ -1643,7 +1643,7 @@ save-on,okra,refresh,00700306905039,"Gold Coin - Okra, Fresh, 230 Gram",https://
 save-on,orange,refresh,4012,"Oranges - Navel, Extra Large, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/oranges-navel-extra-large-id-4012,2026-12-03,navel oranges,1 piece
 save-on,plantain,find,,,,,Plantains,1 piece
 save-on,poblano,find,,,,,Poblano peppers,1 piece
-save-on,radish,refresh,4089,"Radishes - Red, Bunch, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/radishes-red-bunch-id-4089,2026-12-03,Radishes,250 g
+save-on,radish,refresh,4089,"Radishes - Red, Bunch, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/radishes-red-bunch-id-4089,2026-12-03,radishes,250 g
 save-on,onion_red,refresh,4082,"Onions - Red, Unpeeled, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-red-unpeeled-id-4082,2026-12-03,Red onion,1 piece
 save-on,tomato,refresh,4087,"Tomatoes - Roma, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/tomatoes-roma-fresh-id-4087,2026-12-03,roma tomatoes,6 roma tomatoes
 save-on,lettuce,refresh,4640,"Lettuce - Romaine, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/lettuce-romaine-fresh-id-4640,2026-12-03,Romaine lettuce,1 head
@@ -2141,7 +2141,7 @@ superstore,okra,refresh,20091263001_KG,Okra,https://www.realcanadiansuperstore.c
 superstore,orange,refresh,20853463001_EA,Navel Oranges,https://www.realcanadiansuperstore.ca/en/navel-oranges/p/20853463001_EA,2026-12-02,navel oranges,1 piece
 superstore,plantain,refresh,20111926001_KG,"Plantains, Single",https://www.realcanadiansuperstore.ca/en/plantains-single/p/20111926001_KG,2026-12-02,Plantains,1 piece
 superstore,poblano,refresh,21454747001_EA,Poblano Hot Peppers,https://www.realcanadiansuperstore.ca/en/poblano-hot-peppers/p/21454747001_EA,2026-12-02,Poblano peppers,1 piece
-superstore,radish,refresh,20032320001_EA,Radishes,https://www.realcanadiansuperstore.ca/en/radishes/p/20032320001_EA,2026-12-02,Radishes,250 g
+superstore,radish,refresh,20032320001_EA,Radishes,https://www.realcanadiansuperstore.ca/en/radishes/p/20032320001_EA,2026-12-02,radishes,250 g
 superstore,onion_red,refresh,20134101001_KG,Red Onion,https://www.realcanadiansuperstore.ca/en/red-onion/p/20134101001_KG,2026-12-02,Red onion,1 piece
 superstore,onion_red,refresh,20811362001_EA,"Red Onions, 3 lb Bag",https://www.realcanadiansuperstore.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-02,Red onion,1 piece
 superstore,tomato,refresh,20143381001_KG,Roma Tomatoes,https://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-02,roma tomatoes,6 roma tomatoes
@@ -2448,7 +2448,7 @@ thrifty,okra,find,,,,,Okra,400 g
 thrifty,orange,find,,,,,navel oranges,1 piece
 thrifty,plantain,find,,,,,Plantains,1 piece
 thrifty,poblano,find,,,,,Poblano peppers,1 piece
-thrifty,radish,find,,,,,Radishes,250 g
+thrifty,radish,find,,,,,radishes,250 g
 thrifty,onion_red,find,,,,,Red onion,1 piece
 thrifty,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 thrifty,lettuce,find,,,,,Romaine lettuce,1 head
@@ -2772,7 +2772,7 @@ tnt,okra,find,,,,,Okra,400 g
 tnt,orange,refresh,05097001,Caracara Orange (3lb),https://www.tntsupermarket.com/eng/05097001-caracara-orange.html,2026-12-03,navel oranges,1 piece
 tnt,plantain,find,,,,,Plantains,1 piece
 tnt,poblano,find,,,,,Poblano peppers,1 piece
-tnt,radish,find,,,,,Radishes,250 g
+tnt,radish,find,,,,,radishes,250 g
 tnt,onion_red,refresh,05014701,Red Onion (1lb),https://www.tntsupermarket.com/eng/05014701-red-onion.html,2026-12-03,Red onion,1 piece
 tnt,tomato,refresh,05019901,Romaine Tomatoes (~1.5lb),https://www.tntsupermarket.com/eng/05019901-roma-tomatoes.html,2026-12-03,roma tomatoes,6 roma tomatoes
 tnt,lettuce,refresh,05010601,Romaine Lettuce,https://www.tntsupermarket.com/eng/05010601-romain-lettuce.html,2026-12-03,Romaine lettuce,1 head
@@ -3035,7 +3035,7 @@ walmart,okra,find,,,,,Okra,400 g
 walmart,orange,find,,,,,navel oranges,1 piece
 walmart,plantain,find,,,,,Plantains,1 piece
 walmart,poblano,find,,,,,Poblano peppers,1 piece
-walmart,radish,find,,,,,Radishes,250 g
+walmart,radish,find,,,,,radishes,250 g
 walmart,onion_red,find,,,,,Red onion,1 piece
 walmart,tomato,find,,,,,roma tomatoes,6 roma tomatoes
 walmart,lettuce,find,,,,,Romaine lettuce,1 head
