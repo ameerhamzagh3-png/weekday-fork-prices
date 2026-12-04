@@ -2383,125 +2383,172 @@ tnt,sub_roll,find,,,,,Crusty sub rolls,4 pieces
 tnt,flour_tortilla,find,,,,,Flour tortillas,10 pieces
 tnt,naan,find,,,,,Naan,4 pieces
 tnt,pita,find,,,,,Pita bread,6 pieces
-tnt,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
-tnt,butter,find,,,,,Butter,454 g
-tnt,eggs,find,,,,,large eggs dozen,12 large eggs
+tnt,wholegrain_bread,refresh,63858901,D'Italiano Whole Wheat Bread (675g),https://www.tntsupermarket.com/eng/63858901-d-italiano-whole-wheat-bread.html,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+tnt,wholegrain_bread,refresh,02251301,T&T Bakery 60 Whole Wheat Bread (400g),https://www.tntsupermarket.com/eng/02251301-60-whole-wheat-bread.html,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+tnt,wholegrain_bread,refresh,02274901,T&T Bakery Multi-Grain Bread (400g),https://www.tntsupermarket.com/eng/02274901-multi-grain-bread.html,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+tnt,butter,refresh,76390901,Dairyland Salted Butter (454g),https://www.tntsupermarket.com/eng/76390901-dairyland-salted-butter.html,2026-12-03,Butter,454 g
+tnt,butter,refresh,68031201,Dairyland Unsalted Butter (454g),https://www.tntsupermarket.com/eng/68031201-dairyland-butter-unsalted.html,2026-12-03,Butter,454 g
+tnt,butter,refresh,68031101,Fraser Valley Creamery Butter (454g),https://www.tntsupermarket.com/eng/68031101-fraser-valley-butter.html,2026-12-03,Butter,454 g
+tnt,eggs,refresh,73596501,Burnbrae Farms Nestlaid Large Eggs (12s),https://www.tntsupermarket.com/eng/73596501-bf-large-egg.html,2026-12-03,large eggs dozen,12 large eggs
+tnt,eggs,refresh,68905101,Golden Valley Large Brown Eggs (12pcs),https://www.tntsupermarket.com/eng/68905101-large-brown-eggs.html,2026-12-03,large eggs dozen,12 large eggs
+tnt,eggs,refresh,51210601,T&T Large White Eggs (12pcs),https://www.tntsupermarket.com/eng/51210601-tnt-white-egg.html,2026-12-03,large eggs dozen,12 large eggs
 tnt,feta,find,,,,,Feta,200 g
 tnt,cheese_curds,find,,,,,Fresh cheese curds,300 g
-tnt,milk,find,,,,,2% milk 2 L,2000 ml
-tnt,cheddar,find,,,,,Old cheddar,400 g
+tnt,milk,refresh,76390001,Dairyland 2% Partly Skimmed Milk (1L),https://www.tntsupermarket.com/eng/76390001-dairyland-2-milk-carton.html,2026-12-03,2% milk 2 L,2000 ml
+tnt,milk,refresh,77899301,Dairyland 2% Partly Skimmed Milk (2L),https://www.tntsupermarket.com/eng/77899301-dairyland-2-milk-carton.html,2026-12-03,2% milk 2 L,2000 ml
+tnt,milk,refresh,68150101,Dairyland 2% Partly Skimmed Milk (4L),https://www.tntsupermarket.com/eng/68150101-dairyland-milk-2-plastic-jug.html,2026-12-03,2% milk 2 L,2000 ml
+tnt,cheddar,refresh,61253101,Armstrong Cheese Medium Cheddar (200g),https://www.tntsupermarket.com/eng/61253101-armstrong-cheese-medium-cheddar.html,2026-12-03,Old cheddar,400 g
 tnt,paneer,find,,,,,Paneer,350 g
 tnt,parmesan,find,,,,,Parmesan,200 g
-tnt,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
+tnt,greek_yogurt,refresh,50208801,Oikos 0% Plain Greek Yogurt No Sugar Add (750g),https://www.tntsupermarket.com/eng/50208801-danone-plain-oikos-0-yogurt.html,2026-12-03,Plain Greek yogurt,750 g
 tnt,queso_fresco,find,,,,,Queso fresco,300 g
 tnt,ricotta,find,,,,,Ricotta,475 g
 tnt,ricotta_salata,find,,,,,Ricotta salata,200 g
 tnt,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-tnt,mozzarella,find,,,,,Shredded mozzarella,320 g
-tnt,sour_cream,find,,,,,Sour cream,500 ml
-tnt,heavy_cream,find,,,,,Whipping cream,473 ml
+tnt,mozzarella,refresh,75880601,Kraft Cracker Barrel Shredded Mozzarella (320g),https://www.tntsupermarket.com/eng/75880601-kraft-cb-shred-mozzarella.html,2026-12-03,Shredded mozzarella,320 g
+tnt,sour_cream,refresh,76370601,Dairyland Regular Sour Cream (500g),https://www.tntsupermarket.com/eng/76370601-dairyland-regular-sour-cream.html,2026-12-03,Sour cream,500 ml
+tnt,heavy_cream,refresh,76382601,Dairyland 33% Whipping Cream (237ml),https://www.tntsupermarket.com/eng/76382601-dairyland-whipping-cream.html,2026-12-03,Whipping cream,473 ml
+tnt,heavy_cream,refresh,76382201,Dairyland 33% Whipping Cream (473mL),https://www.tntsupermarket.com/eng/76382201-dairyland-whipping-cream.html,2026-12-03,Whipping cream,473 ml
+tnt,heavy_cream,refresh,51814201,Dairyland 33% Whipping Cream (946mL),https://www.tntsupermarket.com/eng/51814201-dairyland-whipping-cream-946.html,2026-12-03,Whipping cream,473 ml
 tnt,corn,find,,,,,frozen corn kernels,750 g
 tnt,peas,find,,,,,frozen green peas,750 g
 tnt,pie_pastry,find,,,,,frozen pie shells,400 g
-tnt,edamame,find,,,,,Frozen shelled edamame,400 g
-tnt,udon,find,,,,,frozen udon noodles,1000 g
-tnt,fish_cake,find,,,,,Korean fish cakes,300 g
+tnt,edamame,refresh,72086501,T&T Edamame (454g),https://www.tntsupermarket.com/eng/72086501-t-t-edamame.html,2026-12-03,Frozen shelled edamame,400 g
+tnt,udon,refresh,71410901,Samlip Frozen Udon (250gx5),https://www.tntsupermarket.com/eng/71410901-samlip-frozen-udon.html,2026-12-03,frozen udon noodles,1000 g
+tnt,udon,refresh,79446901,Sanuki Style Frozen Udon (5x230g),https://www.tntsupermarket.com/eng/79446901-sanuki-style-frozen-udon.html,2026-12-03,frozen udon noodles,1000 g
+tnt,udon,refresh,53725401,T&T Frozen Udon (1.25kg),https://www.tntsupermarket.com/eng/53725401-t-t-frozen-udon.html,2026-12-03,frozen udon noodles,1000 g
+tnt,fish_cake,refresh,51977601,T&T Fish Cakes (350g),https://www.tntsupermarket.com/eng/51977601-t-t-fish-cakes.html,2026-12-03,Korean fish cakes,300 g
 tnt,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 tnt,filo,find,,,,,Plain filo pastry sheets,454 g
-tnt,shrimp,find,,,,,raw peeled shrimp,340 g
-tnt,white_fish,find,,,,,basa fillets,400 g
+tnt,shrimp,refresh,76128001,IQF Black Tiger Shrimp Headless 16/20 (~1lb),https://www.tntsupermarket.com/eng/76128001-iqf-black-tiger-shrimp-h-l-16-20.html,2026-12-03,raw peeled shrimp,340 g
+tnt,shrimp,refresh,77001401,IQF Black Tiger Shrimp Headless 31/40 (~1lb),https://www.tntsupermarket.com/eng/77001401-iqf-black-tiger-shrimp-h-l-31-40.html,2026-12-03,raw peeled shrimp,340 g
+tnt,shrimp,refresh,72134201,Ocean Mama Frozen Shrimp P&D 71/90 (~340g),https://www.tntsupermarket.com/eng/72134201-ocean-mama-fzn-shrimp-p-d-71-90.html,2026-12-03,raw peeled shrimp,340 g
+tnt,white_fish,refresh,50538001,Frozen Basa Fillet (500g),https://www.tntsupermarket.com/eng/50538001-frozen-basa-fillet.html,2026-12-03,basa fillets,400 g
+tnt,white_fish,refresh,77688801,Frozen Basa Steak (~680g),https://www.tntsupermarket.com/eng/77688801-frozen-basa-steak.html,2026-12-03,basa fillets,400 g
 tnt,annatto_oil,find,,,,,Annatto oil,250 ml
 tnt,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
 tnt,chili_bean_paste,find,,,,,Chili bean paste,200 g
 tnt,chili_oil,find,,,,,Chili crisp oil,200 ml
-tnt,sesame_paste,find,,,,,Chinese sesame paste,200 g
+tnt,sesame_paste,refresh,72865601,Fu Fann Sesame Paste 250g,https://www.tntsupermarket.com/eng/72865601-fu-fann-sesame-paste.html,2026-12-03,Chinese sesame paste,200 g
+tnt,sesame_paste,refresh,52604701,T&T Mixed Sesame Paste (280g),https://www.tntsupermarket.com/eng/52604701-t-t-mixed-sesame-paste.html,2026-12-03,Chinese sesame paste,200 g
+tnt,sesame_paste,refresh,51977801,T&T Sesame Paste (420g),https://www.tntsupermarket.com/eng/51977801-t-t-sesame-paste.html,2026-12-03,Chinese sesame paste,200 g
 tnt,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
-tnt,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-tnt,coconut_water,find,,,,,Coconut water,1000 ml
+tnt,coconut_milk,refresh,62033001,Aroy-D Coconut Milk (400mL),https://www.tntsupermarket.com/eng/62033001-aroy-d-coconut-milk.html,2026-12-03,Coconut milk,"1 can, 400 ml"
+tnt,coconut_milk,refresh,72648301,Real Thai Coconut Milk (400mL),https://www.tntsupermarket.com/eng/72648301-real-thai-coconut-milk.html,2026-12-03,Coconut milk,"1 can, 400 ml"
+tnt,coconut_milk,refresh,73399501,T&T Coconut Milk (398mL),https://www.tntsupermarket.com/eng/73399501-tnt-coconut-milk.html,2026-12-03,Coconut milk,"1 can, 400 ml"
+tnt,coconut_water,refresh,75391701,Chaokoh Coconut Water (1000mL),https://www.tntsupermarket.com/eng/75391701-chaokoh-100-coconut-water-1l.html,2026-12-03,Coconut water,1000 ml
+tnt,coconut_water,refresh,52947401,IF Local Sensation 100% Natural Coconut Water (1L),https://www.tntsupermarket.com/eng/52947401-if-natural-coconut-water-1l.html,2026-12-03,Coconut water,1000 ml
+tnt,coconut_water,refresh,72994001,UFC Coconut Water (1L),https://www.tntsupermarket.com/eng/72994001-ufc-coconut-water.html,2026-12-03,Coconut water,1000 ml
 tnt,tostadas,find,,,,,Corn tostadas,12 pieces
-tnt,dark_soy,find,,,,,Dark soy sauce,500 ml
-tnt,dashi,find,,,,,Dashi powder,50 g
+tnt,dark_soy,refresh,61513401,Amoy Dark Soy Sauce 500ml,https://www.tntsupermarket.com/eng/61513401-amoy-dark-soy-sauce.html,2026-12-03,Dark soy sauce,500 ml
+tnt,dark_soy,refresh,62554001,Haday Superior Dark Soy Sauce (500ml),https://www.tntsupermarket.com/eng/62554001-haday-superior-dark-soy-sauce.html,2026-12-03,Dark soy sauce,500 ml
+tnt,dark_soy,refresh,74646201,T&T Dark Soy Sauce (500mL),https://www.tntsupermarket.com/eng/74646201-tnt-soy-sauce-dark.html,2026-12-03,Dark soy sauce,500 ml
+tnt,dashi,refresh,53823401,Youki Flying Fish Dashi Powder (110g),https://www.tntsupermarket.com/eng/53823401-youki-flying-fish-dashipowder.html,2026-12-03,Dashi powder,50 g
+tnt,dashi,refresh,53823301,Youki Scallop Dashi Powder (110g),https://www.tntsupermarket.com/eng/53823301-youki-scallop-dashi-powder.html,2026-12-03,Dashi powder,50 g
 tnt,guajillo,find,,,,,Dried guajillo chiles,8 pieces
-tnt,dried_seaweed,find,,,,,Dried seaweed,50 g
-tnt,soba,find,,,,,Dry soba noodles,300 g
+tnt,dried_seaweed,refresh,76270801,Dmdq Dried Seaweed (80g),https://www.tntsupermarket.com/eng/76270801-dmdq-dried-seaweed.html,2026-12-03,Dried seaweed,50 g
+tnt,dried_seaweed,refresh,74115501,Jia Fu Li Dried Seaweed (80g),https://www.tntsupermarket.com/eng/74115501-jia-fu-li-dried-seaweed.html,2026-12-03,Dried seaweed,50 g
+tnt,soba,refresh,51046801,T&T Buckwheat Soba Noodles (908g),https://www.tntsupermarket.com/eng/51046801-tnt-buckwheat-soba-noodles.html,2026-12-03,Dry soba noodles,300 g
 tnt,soya_chunks,find,,,,,Dry soy protein chunks,200 g
-tnt,wheat_noodle,find,,,,,Dry wheat noodles,400 g
+tnt,wheat_noodle,refresh,60291501,ITSUKI YAMAIMO JAPANESE BLACK WHEAT NOODLES 390G,https://www.tntsupermarket.com/eng/60291501-itsuki-yamaimo-soba.html,2026-12-03,Dry wheat noodles,400 g
 tnt,fermented_black_beans,find,,,,,Fermented black beans,200 g
 tnt,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
-tnt,fish_sauce,find,,,,,Fish sauce,700 ml
-tnt,rice_noodle,find,,,,,Flat rice noodles,400 g
+tnt,fish_sauce,refresh,61255501,Squid Brand Fish Sauce (725mL),https://www.tntsupermarket.com/eng/61255501-squid-brand-fish-sauce.html,2026-12-03,Fish sauce,700 ml
+tnt,fish_sauce,refresh,61202001,Three Crabs Fish Sauce (682mL),https://www.tntsupermarket.com/eng/61202001-three-crabs-fish-sauce.html,2026-12-03,Fish sauce,700 ml
+tnt,rice_noodle,refresh,50342601,Rico Rice Noodles 3mm (400g),https://www.tntsupermarket.com/eng/50342601-rico-banh-pho-rice-noodles-3mm.html,2026-12-03,Flat rice noodles,400 g
+tnt,rice_noodle,refresh,50344601,Rico Rice Noodles 5mm (400g),https://www.tntsupermarket.com/eng/50344601-rico-banh-pho-rice-noodles-5mm.html,2026-12-03,Flat rice noodles,400 g
 tnt,aburaage,find,,,,,Fried tofu pouches,200 g
 tnt,gochujang,find,,,,,Gochujang,500 g
-tnt,hoisin,find,,,,,Hoisin sauce,350 ml
+tnt,hoisin,refresh,61673001,Lee Kum Kee Hoisin Sauce (306ml),https://www.tntsupermarket.com/eng/61673001-lkk-hoisin-sauce-l.html,2026-12-03,Hoisin sauce,350 ml
+tnt,hoisin,refresh,60935401,Lee Kum Kee Hoisin Sauce (445ml),https://www.tntsupermarket.com/eng/60935401-lee-kum-kee-hoisin-sauce.html,2026-12-03,Hoisin sauce,350 ml
 tnt,curry_roux,find,,,,,Japanese curry roux,220 g
-tnt,rice_cakes,find,,,,,Korean rice cakes,600 g
-tnt,doenjang,find,,,,,doenjang korean soybean paste,500 g
-tnt,liver_spread,find,,,,,Liver spread,85 g
+tnt,rice_cakes,refresh,54510001,Quan You Ningbo Rice Cakes (500g),https://www.tntsupermarket.com/eng/54510001-qy-ningbo-rice-cakes.html,2026-12-03,Korean rice cakes,600 g
+tnt,rice_cakes,refresh,50975001,Rong Chu Osmanthus Rice Cakes (810g),https://www.tntsupermarket.com/eng/50975001-rc-osmanthus-rice-cake.html,2026-12-03,Korean rice cakes,600 g
+tnt,doenjang,refresh,77754001,Haday Soybean Paste (800g),https://www.tntsupermarket.com/eng/77754001-haday-soybean-sauce.html,2026-12-03,doenjang korean soybean paste,500 g
+tnt,doenjang,refresh,69423201,Sempio Soybean Paste (460g),https://www.tntsupermarket.com/eng/69423201-sempio-soybean-paste.html,2026-12-03,doenjang korean soybean paste,500 g
+tnt,liver_spread,refresh,72162301,Napakasarap Pinoy Style Liver Spread (78g),https://www.tntsupermarket.com/eng/72162301-napakasarap-pinoy-style-liver-spread.html,2026-12-03,Liver spread,85 g
+tnt,liver_spread,refresh,78356801,Reno Liver Spread (78g),https://www.tntsupermarket.com/eng/78356801-reno-liver-spread.html,2026-12-03,Liver spread,85 g
 tnt,massaman_paste,find,,,,,Massaman curry paste,114 g
-tnt,mirin,find,,,,,Mirin,300 ml
-tnt,nori,find,,,,,Nori sheets,10 pieces
-tnt,oyster_sauce,find,,,,,Oyster sauce,255 ml
+tnt,mirin,refresh,61475501,Kikkoman Kotterin Mirin (296mL),https://www.tntsupermarket.com/eng/61475501-kikkoman-mirin-kotterin.html,2026-12-03,Mirin,300 ml
+tnt,mirin,refresh,61420501,Mizkan Mitsukan Sweet Mirin Seasoning 355ml,https://www.tntsupermarket.com/eng/61420501-mizkan-mirin.html,2026-12-03,Mirin,300 ml
+tnt,nori,refresh,74286601,T&T Roasted Seaweed Sheets / Sushi Nori (10pcs / 27g),https://www.tntsupermarket.com/eng/74286601-tnt-sushi-nori.html,2026-12-03,Nori sheets,10 pieces
+tnt,oyster_sauce,refresh,60139401,Kikkoman Oyster Sauce (290ml),https://www.tntsupermarket.com/eng/60139401-kikkoman-oyster-sauce.html,2026-12-03,Oyster sauce,255 ml
+tnt,oyster_sauce,refresh,78377901,Lee Kum Kee Choy Sun Oyster Sauce 510g,https://www.tntsupermarket.com/eng/78377901-lee-kum-kee-choy-sun-oyster-sauce.html,2026-12-03,Oyster sauce,255 ml
 tnt,panang_paste,find,,,,,Panang curry paste,114 g
 tnt,danmuji,find,,,,,Pickled yellow radish,350 g
 tnt,mole_paste,find,,,,,Prepared mole paste,235 g
-tnt,rice_flour,find,,,,,Rice flour,400 g
+tnt,rice_flour,refresh,60711501,Erawan White Rice Flour 400g,https://www.tntsupermarket.com/eng/60711501-erawan-white-rice-flour.html,2026-12-03,Rice flour,400 g
+tnt,rice_flour,refresh,76322401,Ivory Rice Flour (400g),https://www.tntsupermarket.com/eng/76322401-ivory-rice-flour.html,2026-12-03,Rice flour,400 g
 tnt,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-tnt,vermicelli,find,,,,,Rice vermicelli,400 g
-tnt,rice_vinegar,find,,,,,Rice vinegar,355 ml
-tnt,sesame_seeds,find,,,,,Sesame seeds,100 g
-tnt,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
-tnt,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
-tnt,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-tnt,soy_sauce,find,,,,,Soy sauce,500 ml
+tnt,vermicelli,refresh,74312601,Dmdq Rice Vermicelli 400g,https://www.tntsupermarket.com/eng/74312601-dmdb-dongguan-rice-vermicelli.html,2026-12-03,Rice vermicelli,400 g
+tnt,vermicelli,refresh,50344701,Rico Fresh Rice Vermicelli (400g),https://www.tntsupermarket.com/eng/50344701-rico-fresh-rice-vermicelli.html,2026-12-03,Rice vermicelli,400 g
+tnt,rice_vinegar,refresh,61420801,Mitsukan Rice Vinegar 355ml,https://www.tntsupermarket.com/eng/61420801-mizkan-gluten-free-rice-vinegar.html,2026-12-03,Rice vinegar,355 ml
+tnt,rice_vinegar,refresh,61423801,Mizkan Brown Rice Vinegar (500mL),https://www.tntsupermarket.com/eng/61423801-mitsukan-brown-rice-vinegar.html,2026-12-03,Rice vinegar,355 ml
+tnt,sesame_seeds,refresh,52519501,T&T Roasted Black Sesame Seeds (227g),https://www.tntsupermarket.com/eng/52519501-tnt-roasted-black-sesame-seeds.html,2026-12-03,Sesame seeds,100 g
+tnt,sesame_seeds,refresh,78836901,T&T Roasted White Sesame Seeds (1kg),https://www.tntsupermarket.com/eng/78836901-tnt-roasted-white-sesame-seeds.html,2026-12-03,Sesame seeds,100 g
+tnt,rice_wine,refresh,52432801,T&T Shaoxing Cooking Wine 9.5% Alcohol (600mL),https://www.tntsupermarket.com/eng/52432801-tnt-shaoxing-cooking-wine-9-5.html,2026-12-03,Shaoxing cooking wine,500 ml
+tnt,sinigang_mix,refresh,60882801,Mama Sita's Tamarind Soup Mix – Sinigang (50g),https://www.tntsupermarket.com/eng/60882801-mama-sitas-tamarind-soup-mix-sinigang.html,2026-12-03,Sinigang tamarind soup mix,40 g
+tnt,bamboo_shoot,refresh,72218701,WATSON SPRING BAMBOO SHOOTS,https://www.tntsupermarket.com/eng/72218701-watson-spring-bamboo-shoots.html,2026-12-03,Sliced bamboo shoots,227 g
+tnt,soy_sauce,refresh,61563201,Kikkoman Soy Sauce (269mL),https://www.tntsupermarket.com/eng/61563201-kikkoman-soy-sauce.html,2026-12-03,Soy sauce,500 ml
+tnt,soy_sauce,refresh,61711501,Kimlan Pure Soy Sauce (500ml),https://www.tntsupermarket.com/eng/61711501-kimlan-pure-soy-sauce.html,2026-12-03,Soy sauce,500 ml
 tnt,moong_dal,find,,,,,Split yellow mung beans,900 g
-tnt,sriracha,find,,,,,Sriracha,435 ml
+tnt,sriracha,refresh,61919101,Huy Fong Sriracha Chili Sauce,https://www.tntsupermarket.com/eng/61919101-huy-fong-foods-sriracha-chili-sc-433ml.html,2026-12-03,Sriracha,435 ml
+tnt,sriracha,refresh,61919102,Huy Fong Sriracha Chili Sauce,https://www.tntsupermarket.com/eng/61919102-huy-fong-foods-sriracha-chili-sc-714ml.html,2026-12-03,Sriracha,435 ml
+tnt,sriracha,refresh,75534801,Huy Fong Sriracha Hot Chilli Sauce,https://www.tntsupermarket.com/eng/75534801-huy-fong-foods-sriracha-hot-chilli-sc-229ml.html,2026-12-03,Sriracha,435 ml
 tnt,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
-tnt,tamarind,find,,,,,Tamarind concentrate,200 ml
-tnt,green_curry_paste,find,,,,,Thai green curry paste,114 g
+tnt,tamarind,refresh,79273801,Penta Tamarind Concentrate,https://www.tntsupermarket.com/eng/79273801-penta-tamarind-concentrate.html,2026-12-03,Tamarind concentrate,200 ml
+tnt,green_curry_paste,refresh,61211201,Mae Jin Thai Green Curry Paste,https://www.tntsupermarket.com/eng/61211201-mae-jum-thai-green-curry-paste.html,2026-12-03,Thai green curry paste,114 g
 tnt,red_curry_paste,find,,,,,Thai red curry paste,114 g
 tnt,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
 tnt,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
 tnt,sesame_oil,find,,,,,Toasted sesame oil,250 ml
-tnt,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
+tnt,tonkatsu_sauce,refresh,53426001,Otafuku Tonkatsu Sauce,https://www.tntsupermarket.com/eng/53426001-otafuku-tonkatsu-sauce.html,2026-12-03,Tonkatsu sauce,300 ml
 tnt,mung_beans,find,,,,,Whole mung beans,900 g
-tnt,bacon,find,,,,,Bacon,375 g
+tnt,bacon,refresh,70994001,Country Cottage Bacon,https://www.tntsupermarket.com/eng/70994001-country-cottage-bacon.html,2026-12-03,Bacon,375 g
+tnt,bacon,refresh,74957201,Maple Leaf Regular Bacon,https://www.tntsupermarket.com/eng/74957201-maple-leaf-regular-bacon.html,2026-12-03,Bacon,375 g
+tnt,bacon,refresh,75024001,Schneiders Classic Cut Bacon,https://www.tntsupermarket.com/eng/75024001-schneiders-classic-cut-bacon.html,2026-12-03,Bacon,375 g
 tnt,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
 tnt,pork_belly,find,,,,,Boneless pork belly,700 g
 tnt,pork_chop,find,,,,,boneless pork loin chops,700 g
-tnt,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
+tnt,pork_shoulder,refresh,03012301,Fresh Boneless Pork Shoulder Butt,https://www.tntsupermarket.com/eng/03012301-pork-shoulder-butt-boneless.html,2026-12-03,boneless pork shoulder,1000 g
 tnt,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
 tnt,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
 tnt,pancetta,find,,,,,Diced pancetta,150 g
 tnt,ground_beef,find,,,,,lean ground beef,454 g
 tnt,ground_chicken,find,,,,,Lean ground chicken,454 g
-tnt,ground_pork,find,,,,,Lean ground pork,454 g
+tnt,ground_pork,refresh,78516101,Sakura Farms Fresh Lean Ground Pork,https://www.tntsupermarket.com/eng/78516101-sakura-farms-fresh-lean-ground-pork-500g.html,2026-12-03,Lean ground pork,454 g
+tnt,ground_pork,refresh,78354401,Tru-Natural RWA Ground Pork,https://www.tntsupermarket.com/eng/78354401-tru-natural-rwa-ground-pork-500g.html,2026-12-03,Lean ground pork,454 g
 tnt,ground_turkey,find,,,,,Lean ground turkey,454 g
 tnt,mackerel,find,,,,,Mackerel fillets,500 g
 tnt,italian_sausage,find,,,,,mild italian sausage,500 g
-tnt,prosciutto,find,,,,,Prosciutto,100 g
+tnt,prosciutto,refresh,50972001,Marcangelo Smoked Prosciutto,https://www.tntsupermarket.com/eng/50972001-marcangelo-smoked-prosciutto.html,2026-12-03,Prosciutto,100 g
 tnt,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
 tnt,salmon,find,,,,,salmon fillets,450 g
 tnt,sirloin,find,,,,,top sirloin steak,600 g
 tnt,ham_steak,find,,,,,Smoked ham steak,500 g
-tnt,smoked_turkey,find,,,,,Smoked turkey,350 g
+tnt,smoked_turkey,refresh,78322701,Grimms Smoked Turkey Breast,https://www.tntsupermarket.com/eng/78322701-grimms-smoked-turkey-breast-150g.html,2026-12-03,Smoked turkey,350 g
 tnt,chicken_wings,find,,,,,Split chicken wings,1000 g
-tnt,stewing_beef,find,,,,,stewing beef,700 g
-tnt,flour,find,,,,,All-purpose flour,2500 g
+tnt,stewing_beef,refresh,03326601,Angus Stewing Beef,https://www.tntsupermarket.com/eng/03326601-angus-stewing-beef.html,2026-12-03,stewing beef,700 g
+tnt,flour,refresh,60707401,Robin Hood All-Purpose Flour,https://www.tntsupermarket.com/eng/60707401-robin-hood-all-purpose-flour.html,2026-12-03,All-purpose flour,2500 g
 tnt,anchovy,find,,,,,Anchovy fillets in oil,50 g
 tnt,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
-tnt,baking_powder,find,,,,,Baking powder,225 g
+tnt,baking_powder,refresh,60703001,Magic Baking Powder,https://www.tntsupermarket.com/eng/60703001-magic-baking-powder.html,2026-12-03,Baking powder,225 g
 tnt,basil_pesto,find,,,,,Basil pesto,190 g
-tnt,rice_basmati,find,,,,,Basmati rice,2000 g
+tnt,rice_basmati,refresh,67827701,Gia Indian Basmati Rice (8lb),https://www.tntsupermarket.com/eng/67827701-gia-basmati-rice-india.html,2026-12-03,Basmati rice,2000 g
 tnt,beef_stock,find,,,,,Beef stock,900 ml
 tnt,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-tnt,brown_sugar,find,,,,,Brown sugar,1000 g
+tnt,brown_sugar,refresh,75072801,Dong Ming Da Qiao Brown Sugar (808g),https://www.tntsupermarket.com/eng/75072801-dong-ming-da-qiao-brown-sugar-808g.html,2026-12-03,Brown sugar,1000 g
+tnt,brown_sugar,refresh,51437601,T&T Brown Sugar (454g),https://www.tntsupermarket.com/eng/51437601-t-t-brown-sugar.html,2026-12-03,Brown sugar,1000 g
+tnt,brown_sugar,refresh,75072901,Taiwan Wei Sun Brown Sugar 900g,https://www.tntsupermarket.com/eng/75072901-taiwan-wei-sun-black-sugar-900g.html,2026-12-03,Brown sugar,1000 g
 tnt,bulgur,find,,,,,Bulgur,500 g
 tnt,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
 tnt,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
 tnt,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
 tnt,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
 tnt,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
-tnt,canola_oil,find,,,,,Canola oil,1890 ml
+tnt,canola_oil,refresh,51480501,Mazola Canola Oil (1.18l),https://www.tntsupermarket.com/eng/51480501-mazola-canola-oil.html,2026-12-03,Canola oil,1890 ml
+tnt,canola_oil,refresh,69110201,Mazola Canola Oil (2.84L),https://www.tntsupermarket.com/eng/69110201-mazola-canola-oil-2-84l.html,2026-12-03,Canola oil,1890 ml
+tnt,canola_oil,refresh,70674101,T&T Canola Oil (3L),https://www.tntsupermarket.com/eng/70674101-t-t-canola-oil-3l.html,2026-12-03,Canola oil,1890 ml
 tnt,capers,find,,,,,Capers,100 g
 tnt,chicken_stock,find,,,,,Chicken stock,900 ml
 tnt,chickpea_flour,find,,,,,Chickpea flour,900 g
@@ -2510,136 +2557,150 @@ tnt,polenta,find,,,,,Cornmeal,500 g
 tnt,cornstarch,find,,,,,Cornstarch,454 g
 tnt,couscous,find,,,,,Couscous,500 g
 tnt,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-tnt,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
+tnt,diced_tomatoes,refresh,60177701,Unico Diced Tomatoes 796ml,https://www.tntsupermarket.com/eng/60177701-unico-diced-tomatoes-796ml.html,2026-12-03,Diced tomatoes,"1 can, 796 ml"
 tnt,dijon,find,,,,,Dijon mustard,250 ml
 tnt,ditalini,find,,,,,Ditalini,900 g
 tnt,dried_apricots,find,,,,,Dried apricots,200 g
 tnt,brown_lentils,find,,,,,Dry brown lentils,900 g
 tnt,egg_noodle,find,,,,,Dry egg noodles,400 g
 tnt,macaroni,find,,,,,Elbow macaroni,900 g
-tnt,evaporated_milk,find,,,,,Evaporated milk,354 ml
+tnt,evaporated_milk,refresh,76326001,Carnation Evaporated Milk (354mL),https://www.tntsupermarket.com/eng/76326001-carnation-evaporated-milk-354ml.html,2026-12-03,Evaporated milk,354 ml
 tnt,split_peas,find,,,,,Green split peas,900 g
-tnt,rice_jasmine,find,,,,,Jasmine rice,2000 g
+tnt,rice_jasmine,refresh,75321401,C.T.F. JASMINE RICE 2KG,https://www.tntsupermarket.com/eng/75321401-c-t-f-jasmine-rice-2kg.html,2026-12-03,Jasmine rice,2000 g
+tnt,rice_jasmine,refresh,51421701,Gloden Phoenix Thai Jasmine Rice (5lb),https://www.tntsupermarket.com/eng/51421701-gloden-phoenix-thai-jasmine-rice.html,2026-12-03,Jasmine rice,2000 g
+tnt,rice_jasmine,refresh,75517001,Kingo Jasmine Rice (2kg),https://www.tntsupermarket.com/eng/75517001-kingo-jasmine-rice-2kg.html,2026-12-03,Jasmine rice,2000 g
 tnt,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-tnt,ketchup,find,,,,,Ketchup,750 ml
+tnt,ketchup,refresh,61832501,Heinz Ketchup 1l,https://www.tntsupermarket.com/eng/61832501-heinz-ketchup-1l.html,2026-12-03,Ketchup,750 ml
+tnt,ketchup,refresh,72030501,Heinz Ketchup Upside-Down Squeeze (375mL),https://www.tntsupermarket.com/eng/72030501-heinz-ketchup-upside-down-squeeze-375ml.html,2026-12-03,Ketchup,750 ml
+tnt,ketchup,refresh,60262201,Heinz Tomato Ketchup (1.5l),https://www.tntsupermarket.com/eng/60262201-heinz-tomato-ketchup-1-5l.html,2026-12-03,Ketchup,750 ml
 tnt,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
 tnt,linguine,find,,,,,Linguine,900 g
 tnt,honey,find,,,,,Liquid honey,357 ml
-tnt,maple_syrup,find,,,,,Maple syrup,375 ml
-tnt,mayo,find,,,,,Mayonnaise,890 ml
+tnt,maple_syrup,refresh,74769301,Lb Maple Syrup-Plastic Jug 500ml,https://www.tntsupermarket.com/eng/74769301-lb-maple-syrup-plastic-jug-500ml.html,2026-12-03,Maple syrup,375 ml
+tnt,maple_syrup,refresh,74769201,Lb Maple Treat Maple Syrup-Glass Bottle 100ml,https://www.tntsupermarket.com/eng/74769201-lb-maple-treat-maple-syrup-glass-bottle-100ml.html,2026-12-03,Maple syrup,375 ml
+tnt,maple_syrup,refresh,74766401,PRESIDENTS CHOICE PURE MAPLE SYRUP,https://www.tntsupermarket.com/eng/74766401-presidents-choice-pure-maple-syrup.html,2026-12-03,Maple syrup,375 ml
+tnt,mayo,refresh,64098001,Ajinomoto Japanese Mayonnaise (400g),https://www.tntsupermarket.com/eng/64098001-ajinomoto-japanese-mayonnaise-400g.html,2026-12-03,Mayonnaise,890 ml
+tnt,mayo,refresh,77238001,Kewpie Mayonnaise (450g),https://www.tntsupermarket.com/eng/77238001-kewpie-mayonnaise-450g.html,2026-12-03,Mayonnaise,890 ml
+tnt,mayo,refresh,54159501,SSK Foods Japanese Style Mayonnaise (500g),https://www.tntsupermarket.com/eng/54159501-ssk-foods-japanese-style-mayonnaise.html,2026-12-03,Mayonnaise,890 ml
 tnt,peanut_butter,find,,,,,Natural peanut butter,500 g
-tnt,olive_oil,find,,,,,Olive oil,1000 ml
+tnt,olive_oil,refresh,74743601,No Name 100% Extra Virgin Olive Oil (750mL),https://www.tntsupermarket.com/eng/74743601-no-name-100-extra-virgin-olive-oil-750ml.html,2026-12-03,Olive oil,1000 ml
+tnt,olive_oil,refresh,74743901,PC SPLENDIDO EXT VIRGIN OLIVE OIL 500ML,https://www.tntsupermarket.com/eng/74743901-pc-splendido-ext-virgin-olive-oil-500ml.html,2026-12-03,Olive oil,1000 ml
+tnt,olive_oil,refresh,74743801,PC SPLENDIDO EXTRA VIRGIN OLIVE OIL 1L,https://www.tntsupermarket.com/eng/74743801-pc-splendido-extra-virgin-olive-oil-1l.html,2026-12-03,Olive oil,1000 ml
 tnt,orzo,find,,,,,Orzo,900 g
 tnt,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
 tnt,panko,find,,,,,Panko breadcrumbs,230 g
 tnt,barley,find,,,,,Pearl barley,900 g
-tnt,penne,find,,,,,Penne,900 g
-tnt,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
+tnt,penne,refresh,51300601,Italpasta Penne Rigate (750g),https://www.tntsupermarket.com/eng/51300601-italpasta-penne-rigate.html,2026-12-03,Penne,900 g
+tnt,pineapple,refresh,62013101,Dole Pineapple Chunks (398ml),https://www.tntsupermarket.com/eng/62013101-dole-pineapple-chunks-in-pineapple-juice.html,2026-12-03,Pineapple chunks,"1 can, 398 ml"
 tnt,black_olives,find,,,,,Pitted black olives,200 g
-tnt,raisins,find,,,,,Raisins,350 g
+tnt,raisins,refresh,61381701,Dan.D.Pak Thompson Raisins Jumbo (400g),https://www.tntsupermarket.com/eng/61381701-dan-d-pak-raisins.html,2026-12-03,Raisins,350 g
+tnt,raisins,refresh,53721301,Xin Bian Jie Colourful Raisins (500g),https://www.tntsupermarket.com/eng/53721301-xinbianjie-colorful-raisins.html,2026-12-03,Raisins,350 g
 tnt,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
 tnt,red_lentils,find,,,,,Red lentils,900 g
 tnt,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
-tnt,peanuts,find,,,,,Roasted unsalted peanuts,400 g
+tnt,peanuts,refresh,78256401,T&T Salted Roasted Peanuts (500g),https://www.tntsupermarket.com/eng/78256401-tnt-salted-roasted-peanuts.html,2026-12-03,Roasted unsalted peanuts,400 g
 tnt,salsa,find,,,,,Salsa,650 ml
 tnt,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
-tnt,rice_short,find,,,,,Short-grain rice,2000 g
-tnt,spaghetti,find,,,,,Spaghetti,900 g
+tnt,rice_short,refresh,52474101,Kingo Short Grain Sweet Rice (2kg),https://www.tntsupermarket.com/eng/52474101-kingo-short-grain-sweet-rice.html,2026-12-03,Short-grain rice,2000 g
+tnt,spaghetti,refresh,60231301,CATELLI SPAGHETTI- LONG,https://www.tntsupermarket.com/eng/60231301-catelli-spaghetti-900g.html,2026-12-03,Spaghetti,900 g
 tnt,tomato_paste,find,,,,,Tomato paste,156 ml
-tnt,cashews,find,,,,,Unsalted cashews,200 g
+tnt,cashews,refresh,73620201,T&T Unsalted Cashews (800g),https://www.tntsupermarket.com/eng/73620201-tnt-unsalted-cashews.html,2026-12-03,Unsalted cashews,200 g
 tnt,veg_stock,find,,,,,Vegetable stock,900 ml
 tnt,sugar,find,,,,,White sugar,2000 g
 tnt,white_vinegar,find,,,,,White vinegar,1000 ml
 tnt,wild_rice_blend,find,,,,,Wild rice blend,450 g
-tnt,worcestershire,find,,,,,Worcestershire sauce,296 ml
+tnt,worcestershire,refresh,61410101,Lea & Perrins Worchestershire Sauce (284ml),https://www.tntsupermarket.com/eng/61410101-lea-perrins-worcestershire-sauce-284ml.html,2026-12-03,Worcestershire sauce,296 ml
 tnt,apple,find,,,,,Apples,1 piece
-tnt,avocado,find,,,,,Avocado,1 piece
-tnt,bok_choy,find,,,,,Baby bok choy,454 g
+tnt,avocado,refresh,05071001,Large Avocado (1pc),https://www.tntsupermarket.com/eng/05071001-avocado-large.html,2026-12-03,Avocado,1 piece
+tnt,bok_choy,refresh,05040601,Baby Bok Choy Sum (~1.5lb),https://www.tntsupermarket.com/eng/05040601-baby-bok-choy-sum.html,2026-12-03,Baby bok choy,454 g
 tnt,potato_baby,find,,,,,Baby potatoes,1360 g
-tnt,spinach,find,,,,,Baby spinach,312 g
+tnt,spinach,refresh,75175901,Spinach (283g),https://www.tntsupermarket.com/eng/75175901-cooking-with-spinach.html,2026-12-03,Baby spinach,312 g
 tnt,bell_pepper,find,,,,,Bell peppers,3 pieces
-tnt,bitter_melon,find,,,,,Bitter melon,450 g
-tnt,broccoli,find,,,,,Broccoli,1 head
+tnt,bitter_melon,refresh,05041601,Bitter Melon (1.5lb),https://www.tntsupermarket.com/eng/05041601-bitter-melon.html,2026-12-03,Bitter melon,450 g
+tnt,broccoli,refresh,05041201,Crown Broccoli (1.5lb),https://www.tntsupermarket.com/eng/05041201-crown-broccoli.html,2026-12-03,Broccoli,1 head
 tnt,carrot,find,,,,,Carrots,907 g
-tnt,cauliflower,find,,,,,Cauliflower,1 head
-tnt,celery,find,,,,,Celery,1 bunch
-tnt,chayote,find,,,,,Chayote,1 piece
+tnt,cauliflower,refresh,05002801,Cauliflower (1pc),https://www.tntsupermarket.com/eng/05002801-cauliflower.html,2026-12-03,Cauliflower,1 head
+tnt,celery,refresh,05004601,Celery 1 Bunch,https://www.tntsupermarket.com/eng/05004601-celery.html,2026-12-03,Celery,1 bunch
+tnt,chayote,refresh,05003201,Chayote (1.5lb),https://www.tntsupermarket.com/eng/05003201-chayote.html,2026-12-03,Chayote,1 piece
 tnt,cherry_tomato,find,,,,,Cherry tomatoes,340 g
-tnt,cilantro,find,,,,,Cilantro,1 bunch
+tnt,cilantro,refresh,05004501,Cilantro (1bunch),https://www.tntsupermarket.com/eng/05004501-cilantro.html,2026-12-03,Cilantro,1 bunch
 tnt,nopales,find,,,,,Cleaned cactus paddles,400 g
-tnt,daikon,find,,,,,daikon white radish,1000 g
-tnt,eggplant,find,,,,,Eggplant,500 g
-tnt,cucumber,find,,,,,English cucumber,1 piece
+tnt,daikon,refresh,05006801,White Radish (~6lb),https://www.tntsupermarket.com/eng/05006801-white-radish.html,2026-12-03,daikon white radish,1000 g
+tnt,eggplant,refresh,05007301,Eggplant (1.5lbs),https://www.tntsupermarket.com/eng/05007301-eggplant.html,2026-12-03,Eggplant,500 g
+tnt,cucumber,refresh,05005201,English Cucumber (1pc),https://www.tntsupermarket.com/eng/05005201-english-cucumber.html,2026-12-03,English cucumber,1 piece
+tnt,cucumber,refresh,05005212,English Cucumber (3pcs),https://www.tntsupermarket.com/eng/05005212-english-cucumber.html,2026-12-03,English cucumber,1 piece
+tnt,cucumber,refresh,53648301,English Cucumber 3pcs,https://www.tntsupermarket.com/eng/53648301-english-cucumber-3pcs.html,2026-12-03,English cucumber,1 piece
 tnt,parsley,find,,,,,Flat-leaf parsley,1 bunch
-tnt,basil,find,,,,,Fresh basil,1 bunch
+tnt,basil,refresh,05011902,Basil (0.2lbs),https://www.tntsupermarket.com/eng/05011902-basil.html,2026-12-03,Fresh basil,1 bunch
 tnt,dill,find,,,,,Fresh dill,1 bunch
 tnt,galangal,find,,,,,Fresh galangal,100 g
-tnt,ginger,find,,,,,Fresh ginger,100 g
+tnt,ginger,refresh,05008201,Ginger (1lb),https://www.tntsupermarket.com/eng/05008201-ginger.html,2026-12-03,Fresh ginger,100 g
 tnt,mint,find,,,,,Fresh mint,1 bunch
 tnt,sage,find,,,,,Fresh sage,20 pieces
-tnt,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
-tnt,garlic,find,,,,,garlic bulbs,3 bulbs
-tnt,green_beans,find,,,,,Green beans,454 g
-tnt,green_cabbage,find,,,,,Green cabbage,1000 g
-tnt,green_onion,find,,,,,Green onions,1 bunch
+tnt,shiitake,refresh,05013001,Shiitake Mushrooms (1.6lbs),https://www.tntsupermarket.com/eng/05013001-shiitake-mushrooms.html,2026-12-03,Fresh shiitake mushrooms,200 g
+tnt,garlic,refresh,05053201,Bagged Garlic (~1kg),https://www.tntsupermarket.com/eng/05053201-bagged-garlic.html,2026-12-03,garlic bulbs,3 bulbs
+tnt,garlic,refresh,05008501,Garlic 3pcs,https://www.tntsupermarket.com/eng/05008501-garlic-3pcs.html,2026-12-03,garlic bulbs,3 bulbs
+tnt,green_beans,refresh,05041701,Green Beans (1.5lbs),https://www.tntsupermarket.com/eng/05041701-green-beans.html,2026-12-03,Green beans,454 g
+tnt,green_cabbage,refresh,05002901,Green Cabbage (~6lb),https://www.tntsupermarket.com/eng/05002901-green-cabbage.html,2026-12-03,Green cabbage,1000 g
+tnt,green_onion,refresh,05014501,Green Onion (1bunch),https://www.tntsupermarket.com/eng/05014501-green-onion.html,2026-12-03,Green onions,1 bunch
 tnt,green_papaya,find,,,,,Green papaya,800 g
-tnt,jalapeno,find,,,,,Jalapeño,1 piece
-tnt,kabocha,find,,,,,kabocha squash,1000 g
+tnt,jalapeno,refresh,05003908,Jalapeno (225g),https://www.tntsupermarket.com/eng/05003908-jalapeno.html,2026-12-03,Jalapeño,1 piece
+tnt,kabocha,refresh,05009701,Kabocha (5.5lb),https://www.tntsupermarket.com/eng/05009701-kabocha.html,2026-12-03,kabocha squash,1000 g
 tnt,lemongrass,find,,,,,Lemongrass,3 stalks
-tnt,lemon,find,,,,,Lemons,1 piece
-tnt,lime,find,,,,,Limes,1 piece
+tnt,lemon,refresh,05027501,Lemon (1pc),https://www.tntsupermarket.com/eng/05027501-lemon.html,2026-12-03,Lemons,1 piece
+tnt,lime,refresh,05027601,Lime (1pc),https://www.tntsupermarket.com/eng/05027601-lime.html,2026-12-03,Limes,1 piece
 tnt,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
-tnt,mango,find,,,,,Mangoes,1 piece
-tnt,bean_sprouts,find,,,,,mung bean sprouts,340 g
-tnt,napa_cabbage,find,,,,,napa cabbage,1000 g
+tnt,mango,refresh,05028401,Ataulfo Mango (2.8lb),https://www.tntsupermarket.com/eng/05028401-ataulfo-mango.html,2026-12-03,Mangoes,1 piece
+tnt,bean_sprouts,refresh,72350401,Bagged Bean Sprout,https://www.tntsupermarket.com/eng/72350401-bean-sprout-bag.html,2026-12-03,mung bean sprouts,340 g
+tnt,napa_cabbage,refresh,05013701,Napa (~5lb),https://www.tntsupermarket.com/eng/05013701-napa-short.html,2026-12-03,napa cabbage,1000 g
 tnt,okra,find,,,,,Okra,400 g
-tnt,orange,find,,,,,navel oranges,1 piece
+tnt,orange,refresh,05097001,Caracara Orange (3lb),https://www.tntsupermarket.com/eng/05097001-caracara-orange.html,2026-12-03,navel oranges,1 piece
 tnt,plantain,find,,,,,Plantains,1 piece
 tnt,poblano,find,,,,,Poblano peppers,1 piece
 tnt,radish,find,,,,,Radishes,250 g
-tnt,onion_red,find,,,,,Red onion,1 piece
-tnt,tomato,find,,,,,roma tomatoes,6 roma tomatoes
-tnt,lettuce,find,,,,,Romaine lettuce,1 head
-tnt,potato_russet,find,,,,,russet potatoes,2270 g
-tnt,snow_peas,find,,,,,Snow peas,200 g
-tnt,sweet_potato,find,,,,,Sweet potatoes,1000 g
+tnt,onion_red,refresh,05014701,Red Onion (1lb),https://www.tntsupermarket.com/eng/05014701-red-onion.html,2026-12-03,Red onion,1 piece
+tnt,tomato,refresh,05019901,Romaine Tomatoes (~1.5lb),https://www.tntsupermarket.com/eng/05019901-roma-tomatoes.html,2026-12-03,roma tomatoes,6 roma tomatoes
+tnt,lettuce,refresh,05010601,Romaine Lettuce,https://www.tntsupermarket.com/eng/05010601-romain-lettuce.html,2026-12-03,Romaine lettuce,1 head
+tnt,potato_russet,refresh,05015401,Potato (~2.8lb),https://www.tntsupermarket.com/eng/05015401-potatoes.html,2026-12-03,russet potatoes,2270 g
+tnt,snow_peas,refresh,05016603,Snow Peas (1.4lbs),https://www.tntsupermarket.com/eng/05016603-snow-pea.html,2026-12-03,Snow peas,200 g
+tnt,sweet_potato,refresh,05084701,Sweet Potatoes (2lb),https://www.tntsupermarket.com/eng/05084701-sweet-potatoes.html,2026-12-03,Sweet potatoes,1000 g
 tnt,thai_basil,find,,,,,Thai basil,1 bunch
-tnt,watercress,find,,,,,Watercress,200 g
+tnt,watercress,refresh,05020401,Watercress (1bunch),https://www.tntsupermarket.com/eng/05020401-watercress.html,2026-12-03,Watercress,200 g
 tnt,mushroom,find,,,,,White mushrooms,227 g
-tnt,onion,find,,,,,yellow onions,1360 g
-tnt,zucchini,find,,,,,Zucchini,1 piece
-tnt,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
-tnt,tofu_firm,find,,,,,Firm tofu,454 g
+tnt,onion,refresh,05015301,Jumbo Onion (~1lb),https://www.tntsupermarket.com/eng/05015301-jumbo-onions.html,2026-12-03,yellow onions,1360 g
+tnt,zucchini,refresh,05018501,Zucchinis (~1.5lb),https://www.tntsupermarket.com/eng/05018501-italian-squash-zucchinis.html,2026-12-03,Zucchini,1 piece
+tnt,dumpling_wrapper,refresh,67573501,Tak Fung Dumpling Wrappers (454g),https://www.tntsupermarket.com/eng/67573501-tak-fung-dumpling-wrappers.html,2026-12-03,Dumpling wrappers,40 pieces
+tnt,tofu_firm,refresh,75856501,Pulmuone Firm Tofu (454g),https://www.tntsupermarket.com/eng/75856501-pulmuone-firm-tofu.html,2026-12-03,Firm tofu,454 g
 tnt,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
-tnt,tofu_medium,find,,,,,Medium tofu,454 g
+tnt,tofu_medium,refresh,68580601,Sunrise Medium-Firm Tofu (454g),https://www.tntsupermarket.com/eng/68580601-sunrise-medium-firm-tofu.html,2026-12-03,Medium tofu,454 g
 tnt,kimchi,find,,,,,Napa cabbage kimchi,500 g
-tnt,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
-tnt,miso,find,,,,,White miso,400 g
-tnt,bay_leaf,find,,,,,Bay leaves,20 pieces
-tnt,black_pepper,find,,,,,Black pepper,100 g jar
+tnt,chow_mein_noodle,refresh,68456001,Tak Fung Chow Mein Noodles (454g),https://www.tntsupermarket.com/eng/68456001-tak-fung-chow-mein.html,2026-12-03,Steamed chow mein noodles,400 g
+tnt,miso,refresh,51305701,Hikari Miso Savoury White Miso (300g),https://www.tntsupermarket.com/eng/51305701-hikari-savoury-white-miso.html,2026-12-03,White miso,400 g
+tnt,bay_leaf,refresh,52269601,T&T Bay Leaves (15g),https://www.tntsupermarket.com/eng/52269601-tnt-bay-leaves.html,2026-12-03,Bay leaves,20 pieces
+tnt,black_pepper,refresh,51147401,T&T Crushed Black Pepper 45g,https://www.tntsupermarket.com/eng/51147401-tnt-crushed-black-pepper.html,2026-12-03,Black pepper,100 g jar
 tnt,chili_powder,find,,,,,Chili powder,60 g jar
 tnt,five_spice,find,,,,,Chinese five-spice powder,100 g jar
 tnt,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
-tnt,cumin_seed,find,,,,,Cumin seeds,60 g jar
-tnt,curry_powder,find,,,,,Curry powder,100 g
+tnt,cumin_seed,refresh,52269101,T&T Cumin Seeds (55g),https://www.tntsupermarket.com/eng/52269101-tnt-cumin-seeds.html,2026-12-03,Cumin seeds,60 g jar
+tnt,curry_powder,refresh,53388101,S&B Curry Powder (85g),https://www.tntsupermarket.com/eng/53388101-s-b-curry-powder.html,2026-12-03,Curry powder,100 g
 tnt,oregano,find,,,,,Dried oregano,20 g jar
 tnt,rosemary,find,,,,,Dried rosemary,20 g jar
 tnt,thyme,find,,,,,Dried thyme,20 g jar
 tnt,garam_masala,find,,,,,Garam masala,60 g jar
-tnt,cinnamon,find,,,,,Ground cinnamon,60 g jar
+tnt,cinnamon,refresh,52269301,T&T Cinnamon (55g),https://www.tntsupermarket.com/eng/52269301-tnt-cinnamon.html,2026-12-03,Ground cinnamon,60 g jar
 tnt,coriander,find,,,,,Ground coriander,60 g jar
-tnt,cumin,find,,,,,Ground cumin,60 g jar
+tnt,cumin,refresh,78856501,T&T Cumin Powder 26g,https://www.tntsupermarket.com/eng/78856501-tnt-cumin-powder.html,2026-12-03,Ground cumin,60 g jar
 tnt,sumac,find,,,,,Ground sumac,40 g jar
 tnt,turmeric,find,,,,,Ground turmeric,60 g jar
 tnt,white_pepper,find,,,,,Ground white pepper,40 g jar
 tnt,italian_seasoning,find,,,,,Italian seasoning,20 g jar
-tnt,steak_spice,find,,,,,Montreal steak spice,100 g
+tnt,steak_spice,refresh,63672501,La Grille Montreal Steak Spice (188g),https://www.tntsupermarket.com/eng/63672501-la-grille-montreal-steak-spice.html,2026-12-03,Montreal steak spice,100 g
 tnt,mustard_seed,find,,,,,Mustard seeds,100 g jar
 tnt,paprika,find,,,,,Paprika,60 g jar
 tnt,chili_flakes,find,,,,,Red chili flakes,40 g jar
-tnt,salt,find,,,,,Salt,1000 g jar
+tnt,salt,refresh,75532101,Ca Na Natural Sea Salt (1kg),https://www.tntsupermarket.com/eng/75532101-ca-na-iodized-sea-salt-1kg.html,2026-12-03,Salt,1000 g jar
 tnt,smoked_paprika,find,,,,,Smoked paprika,60 g jar
-tnt,star_anise,find,,,,,Star anise,20 pieces
+tnt,star_anise,refresh,52268601,T&T Star Anise (55g),https://www.tntsupermarket.com/eng/52268601-tnt-star-anise.html,2026-12-03,Star anise,20 pieces
 walmart,burger_bun,find,,,,,Burger buns,8 pieces
 walmart,corn_tortilla,find,,,,,Corn tortillas,30 pieces
 walmart,sub_roll,find,,,,,Crusty sub rolls,4 pieces
