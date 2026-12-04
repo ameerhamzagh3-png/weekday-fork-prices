@@ -708,3 +708,4 @@ key,date,storeId,bannerId,ingredientId,sku,brand,productName,cents,packAmount,pa
 2026-12-03-tnt.csv:181,2026-12-03,osm-n745987498,tnt,steak_spice,63672501,La Grille,La Grille Montreal Steak Spice (188g),345,188,649,,188 g,https://www.tntsupermarket.com/eng/63672501-la-grille-montreal-steak-spice.html,2026-12-04T06:14:47.631Z
 2026-12-03-tnt.csv:182,2026-12-03,osm-n745987498,tnt,salt,75532101,Ca Na,Ca Na Natural Sea Salt (1kg),149,1000,149,,1 kg,https://www.tntsupermarket.com/eng/75532101-ca-na-iodized-sea-salt-1kg.html,2026-12-04T06:14:47.631Z
 2026-12-03-tnt.csv:183,2026-12-03,osm-n745987498,tnt,star_anise,52268601,T&T,T&T Star Anise (55g),151,55,415,,55 g,https://www.tntsupermarket.com/eng/52268601-tnt-star-anise.html,2026-12-04T06:14:47.631Z
+2026-12-02-superstore-2.csv:377,2026-12-02,osm-w65535803,superstore,celery,20038258001_KG,,Celery Root,461,1,461,yes,,https://www.realcanadiansuperstore.ca/en/celery-root/p/20038258001_KG,2026-12-04T07:10:07.182Z
