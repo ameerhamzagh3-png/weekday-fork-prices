@@ -583,6 +583,20 @@
    "must": [
     "barley|pearl"
    ]
+  },
+  "radish": {
+   "search": "radishes",
+   "must": [
+    "radish"
+   ],
+   "not": [
+    "daikon",
+    "white radish",
+    "horseradish",
+    "pickled",
+    "sprout",
+    "lobok"
+   ]
   }
  },
  "gramsEach": {

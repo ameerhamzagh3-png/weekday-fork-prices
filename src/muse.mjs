@@ -44,8 +44,10 @@ export function amountIn(buy, size, unit, gramsEach) {
 }
 
 /** Why a product name doesn't fit the spec, or null when it does. */
-export function nameProblem(spec, productName) {
-  const name = productName.toLowerCase();
+export function nameProblem(spec, productName, brand = '') {
+  // The brand can supply a must-word ("Broccoli" + "Crowns, Fresh") but never rules a product out ("Sun Candy" oranges).
+  const name = `${brand ? `${brand} ` : ''}${productName}`.toLowerCase();
+  const own = productName.toLowerCase();
   const words = new Set(tokens(productName).map(stem));
   // "Chick Peas Flour" has "chickpea"; "Corn Starch" has "cornstarch": also compare with the spaces taken out.
   const squeezed = name.replace(/[\s-]+/g, '');
@@ -53,7 +55,7 @@ export function nameProblem(spec, productName) {
   const missing = spec.must.map((g) => g.split('|')).find((alts) => !alts.some(has));
   if (missing) return `name lacks "${missing.join(' or ')}"`;
   // Whole words only: "Thai Kitchen" is not a "kit".
-  const bad = spec.not.find((w) => new RegExp(`(^|[^a-z])${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(name) && new RegExp(`${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z]|s\\b|es\\b|ed\\b)`).test(name));
+  const bad = spec.not.find((w) => new RegExp(`(^|[^a-z])${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(own) && new RegExp(`${w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-z]|s\\b|es\\b|ed\\b)`).test(own));
   return bad ? `name contains "${bad}"` : null;
 }
 
@@ -63,10 +65,11 @@ export function nameProblem(spec, productName) {
  */
 export function parseUnitPrices(text) {
   const out = {};
-  for (const m of String(text ?? '').matchAll(/\$\s*([\d.,]+)\s*\/\s*([\d.]*)\s*([a-zA-Z]+)/g)) {
-    const price = Number(m[1].replace(/,/g, ''));
-    const n = Number(m[2] || 1);
-    const u = m[3].toLowerCase();
+  // "$1.32/100g", "$21.58/1kg", and cents as Walmart shows them: "44.0 ¢/100g".
+  for (const m of String(text ?? '').matchAll(/(\$\s*([\d.,]+)|([\d.,]+)\s*¢)\s*\/\s*([\d.]*)\s*([a-zA-Z]+)/g)) {
+    const price = m[2] != null ? Number(m[2].replace(/,/g, '')) : Number(m[3].replace(/,/g, '')) / 100;
+    const n = Number(m[4] || 1);
+    const u = m[5].toLowerCase();
     if (!(price > 0) || !(n > 0)) continue;
     if (WEIGHT[u]) out.perGram ??= price / (n * WEIGHT[u]);
     else if (VOLUME[u]) out.perMl ??= price / (n * VOLUME[u]);
@@ -114,7 +117,7 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     if (no(r.available)) return reject('not available');
     // Some sites split the name: "Broccoli - Crowns, Fresh" arrives as brand "Broccoli", name "Crowns, Fresh".
     const fullName = r.brand && !r.productName.toLowerCase().includes(String(r.brand).toLowerCase()) ? `${r.brand} ${r.productName}` : r.productName;
-    const why = nameProblem(s, fullName);
+    const why = nameProblem(s, r.productName, fullName === r.productName ? '' : r.brand);
     if (why) return reject(why);
 
     const onSale = yes(r.onSale) || (money(r.promoPrice) ?? 0) > 0;

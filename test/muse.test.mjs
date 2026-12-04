@@ -195,3 +195,12 @@ test('Save-On habits: name split into brand, multi-buy deals, 3-packs, gluten-fr
   assert.match(res[2].reasons[0], /3-pack/);
   assert.match(res[3].reasons[0], /gluten/);
 });
+
+test('Walmart habits: unit prices in cents, singles with a weight range, brand words never exclude', () => {
+  const res = run([
+    row({ ingredientId: 'potato_russet', brand: 'Unbranded', productName: 'Potato, Russet, Sold in singles, 0.30 - 0.33 KG', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '2.80', unitPriceShown: '28.0 ¢/100g' }),
+    row({ ingredientId: 'orange', brand: 'Sun Candy', productName: 'Cara Cara Oranges, 3 lb Bag', listedSize: '3', listedUnit: 'lb', shelfPrice: '7.97' }),
+  ]);
+  assert.deepEqual(states(res), ['accepted', 'accepted']);
+  assert.equal(res[0].obs.cents, 636); // 2.27 kg at $2.80/kg
+});

@@ -78,6 +78,7 @@ Package size rules (copy, don't convert):
 - Sold by the piece: how many pieces the price buys and `each`. "Avocado $1.79 ea" → `1`, `each`. "8 buns $3.49" →
   `8`, `each`. "Eggs, 1 dozen" → `1`, `dozen`. "Bunch of cilantro" → `1`, `bunch`.
 - Multipacks: one package's size, plus `multipack`. "4 × 400 ml cans for $6.00" → `400`, `ml`, multipack `4`, `6.00`.
+- **Always copy the package size** (weight, volume or count) from the product page, even when the search results only show "1 each": jars of spices, salt, tofu, noodles and so on all have a size on the page. Use `each` only for produce priced per piece.
 - Multi-buy deals ("2 for $5", "4 for $3", "buy 2 save $1") are **not** multipacks: leave `multipack` empty, write the price of **one** item in `shelfPrice`, its regular single price in `regularPrice`, and `onSale` = yes.
 - Packs of pieces ("Cucumbers, 3Pk", "Buns, 8 ct"): `listedSize` is the count (`3`, `8`) and `listedUnit` is `each`.
 - Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`
