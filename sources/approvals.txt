@@ -9,3 +9,4 @@
 2026-12-02-superstore.csv:40  # spaghetti club size, genuine
 2026-12-02-superstore-2.csv
 2026-12-02-superstore-missing.csv
+2026-12-03-tnt.csv
