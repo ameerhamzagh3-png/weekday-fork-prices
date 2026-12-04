@@ -1,8 +1,8 @@
 # Price import report
 
-Built 2026-12-04 06:08 UTC.
+Built 2026-12-04 06:11 UTC.
 
-- Rows in Muse files: **746**: 703 passed, 0 flagged, 43 rejected
+- Rows in Muse files: **746**: 709 passed, 0 flagged, 37 rejected
 - Published prices in history: **529**
 - Ingredients with no published price yet (Muse or Statistics Canada): **52** of 263
 
@@ -11,7 +11,7 @@ Built 2026-12-04 06:08 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-- `2026-12-03-tnt.csv`: 174 rows ready
+- `2026-12-03-tnt.csv`: 180 rows ready
 
 ## Flagged for review
 
@@ -60,14 +60,8 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-02-superstore.csv:32 | chickpeas | Chickpeas | not available |
 | 2026-12-02-superstore.csv:43 | carrot | Carrots, Bunched | can't compare "1 each" with 907 g |
 | 2026-12-02-superstore.csv:55 | onion | Diced Onions | name contains "diced" |
-| 2026-12-03-tnt.csv:138 | daikon | White Radish (~6lb) | name lacks "daikon" |
-| 2026-12-03-tnt.csv:152 | kabocha | Kabocha (5.5lb) | name lacks "squash" |
-| 2026-12-03-tnt.csv:156 | bean_sprouts | Bagged Bean Sprout | name lacks "mung" |
-| 2026-12-03-tnt.csv:157 | napa_cabbage | Napa (~5lb) | name lacks "cabbage" |
-| 2026-12-03-tnt.csv:165 | watercress | Watercress (1bunch) | can't compare "1 bunch" with 200 g |
 | 2026-12-03-tnt.csv:175 | chili_powder | Cuihong Spicy Chili Powder (1kg) | size 1 kg is too far from 60 g jar |
 | 2026-12-03-tnt.csv:176 | five_spice | Cui Hong Five-Spice Dipping Powder (10x10g) | size 10 g is too far from 100 g jar |
-| 2026-12-03-tnt.csv:180 | cumin | T&T Cumin Powder 26g | name contains "powder" |
 
 ## No published price yet
 

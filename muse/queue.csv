@@ -189,7 +189,7 @@ costco,chayote,find,,,,,Chayote,1 piece
 costco,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 costco,cilantro,find,,,,,Cilantro,1 bunch
 costco,nopales,find,,,,,Cleaned cactus paddles,400 g
-costco,daikon,find,,,,,Daikon radish,1000 g
+costco,daikon,find,,,,,daikon white radish,1000 g
 costco,eggplant,find,,,,,Eggplant,500 g
 costco,cucumber,find,,,,,English cucumber,1 piece
 costco,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -206,14 +206,14 @@ costco,green_cabbage,find,,,,,Green cabbage,1000 g
 costco,green_onion,find,,,,,Green onions,1 bunch
 costco,green_papaya,find,,,,,Green papaya,800 g
 costco,jalapeno,find,,,,,Jalapeño,1 piece
-costco,kabocha,find,,,,,Kabocha squash,1000 g
+costco,kabocha,find,,,,,kabocha squash,1000 g
 costco,lemongrass,find,,,,,Lemongrass,3 stalks
 costco,lemon,find,,,,,Lemons,1 piece
 costco,lime,find,,,,,Limes,1 piece
 costco,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 costco,mango,find,,,,,Mangoes,1 piece
-costco,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-costco,napa_cabbage,find,,,,,Napa cabbage,1000 g
+costco,bean_sprouts,find,,,,,mung bean sprouts,340 g
+costco,napa_cabbage,find,,,,,napa cabbage,1000 g
 costco,okra,find,,,,,Okra,400 g
 costco,orange,find,,,,,navel oranges,1 piece
 costco,plantain,find,,,,,Plantains,1 piece
@@ -452,7 +452,7 @@ freshco,chayote,find,,,,,Chayote,1 piece
 freshco,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 freshco,cilantro,find,,,,,Cilantro,1 bunch
 freshco,nopales,find,,,,,Cleaned cactus paddles,400 g
-freshco,daikon,find,,,,,Daikon radish,1000 g
+freshco,daikon,find,,,,,daikon white radish,1000 g
 freshco,eggplant,find,,,,,Eggplant,500 g
 freshco,cucumber,find,,,,,English cucumber,1 piece
 freshco,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -469,14 +469,14 @@ freshco,green_cabbage,find,,,,,Green cabbage,1000 g
 freshco,green_onion,find,,,,,Green onions,1 bunch
 freshco,green_papaya,find,,,,,Green papaya,800 g
 freshco,jalapeno,find,,,,,Jalapeño,1 piece
-freshco,kabocha,find,,,,,Kabocha squash,1000 g
+freshco,kabocha,find,,,,,kabocha squash,1000 g
 freshco,lemongrass,find,,,,,Lemongrass,3 stalks
 freshco,lemon,find,,,,,Lemons,1 piece
 freshco,lime,find,,,,,Limes,1 piece
 freshco,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 freshco,mango,find,,,,,Mangoes,1 piece
-freshco,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-freshco,napa_cabbage,find,,,,,Napa cabbage,1000 g
+freshco,bean_sprouts,find,,,,,mung bean sprouts,340 g
+freshco,napa_cabbage,find,,,,,napa cabbage,1000 g
 freshco,okra,find,,,,,Okra,400 g
 freshco,orange,find,,,,,navel oranges,1 piece
 freshco,plantain,find,,,,,Plantains,1 piece
@@ -715,7 +715,7 @@ no-frills,chayote,find,,,,,Chayote,1 piece
 no-frills,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 no-frills,cilantro,find,,,,,Cilantro,1 bunch
 no-frills,nopales,find,,,,,Cleaned cactus paddles,400 g
-no-frills,daikon,find,,,,,Daikon radish,1000 g
+no-frills,daikon,find,,,,,daikon white radish,1000 g
 no-frills,eggplant,find,,,,,Eggplant,500 g
 no-frills,cucumber,find,,,,,English cucumber,1 piece
 no-frills,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -732,14 +732,14 @@ no-frills,green_cabbage,find,,,,,Green cabbage,1000 g
 no-frills,green_onion,find,,,,,Green onions,1 bunch
 no-frills,green_papaya,find,,,,,Green papaya,800 g
 no-frills,jalapeno,find,,,,,Jalapeño,1 piece
-no-frills,kabocha,find,,,,,Kabocha squash,1000 g
+no-frills,kabocha,find,,,,,kabocha squash,1000 g
 no-frills,lemongrass,find,,,,,Lemongrass,3 stalks
 no-frills,lemon,find,,,,,Lemons,1 piece
 no-frills,lime,find,,,,,Limes,1 piece
 no-frills,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 no-frills,mango,find,,,,,Mangoes,1 piece
-no-frills,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-no-frills,napa_cabbage,find,,,,,Napa cabbage,1000 g
+no-frills,bean_sprouts,find,,,,,mung bean sprouts,340 g
+no-frills,napa_cabbage,find,,,,,napa cabbage,1000 g
 no-frills,okra,find,,,,,Okra,400 g
 no-frills,orange,find,,,,,navel oranges,1 piece
 no-frills,plantain,find,,,,,Plantains,1 piece
@@ -978,7 +978,7 @@ pricesmart,chayote,find,,,,,Chayote,1 piece
 pricesmart,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 pricesmart,cilantro,find,,,,,Cilantro,1 bunch
 pricesmart,nopales,find,,,,,Cleaned cactus paddles,400 g
-pricesmart,daikon,find,,,,,Daikon radish,1000 g
+pricesmart,daikon,find,,,,,daikon white radish,1000 g
 pricesmart,eggplant,find,,,,,Eggplant,500 g
 pricesmart,cucumber,find,,,,,English cucumber,1 piece
 pricesmart,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -995,14 +995,14 @@ pricesmart,green_cabbage,find,,,,,Green cabbage,1000 g
 pricesmart,green_onion,find,,,,,Green onions,1 bunch
 pricesmart,green_papaya,find,,,,,Green papaya,800 g
 pricesmart,jalapeno,find,,,,,Jalapeño,1 piece
-pricesmart,kabocha,find,,,,,Kabocha squash,1000 g
+pricesmart,kabocha,find,,,,,kabocha squash,1000 g
 pricesmart,lemongrass,find,,,,,Lemongrass,3 stalks
 pricesmart,lemon,find,,,,,Lemons,1 piece
 pricesmart,lime,find,,,,,Limes,1 piece
 pricesmart,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 pricesmart,mango,find,,,,,Mangoes,1 piece
-pricesmart,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-pricesmart,napa_cabbage,find,,,,,Napa cabbage,1000 g
+pricesmart,bean_sprouts,find,,,,,mung bean sprouts,340 g
+pricesmart,napa_cabbage,find,,,,,napa cabbage,1000 g
 pricesmart,okra,find,,,,,Okra,400 g
 pricesmart,orange,find,,,,,navel oranges,1 piece
 pricesmart,plantain,find,,,,,Plantains,1 piece
@@ -1241,7 +1241,7 @@ safeway,chayote,find,,,,,Chayote,1 piece
 safeway,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 safeway,cilantro,find,,,,,Cilantro,1 bunch
 safeway,nopales,find,,,,,Cleaned cactus paddles,400 g
-safeway,daikon,find,,,,,Daikon radish,1000 g
+safeway,daikon,find,,,,,daikon white radish,1000 g
 safeway,eggplant,find,,,,,Eggplant,500 g
 safeway,cucumber,find,,,,,English cucumber,1 piece
 safeway,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -1258,14 +1258,14 @@ safeway,green_cabbage,find,,,,,Green cabbage,1000 g
 safeway,green_onion,find,,,,,Green onions,1 bunch
 safeway,green_papaya,find,,,,,Green papaya,800 g
 safeway,jalapeno,find,,,,,Jalapeño,1 piece
-safeway,kabocha,find,,,,,Kabocha squash,1000 g
+safeway,kabocha,find,,,,,kabocha squash,1000 g
 safeway,lemongrass,find,,,,,Lemongrass,3 stalks
 safeway,lemon,find,,,,,Lemons,1 piece
 safeway,lime,find,,,,,Limes,1 piece
 safeway,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 safeway,mango,find,,,,,Mangoes,1 piece
-safeway,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-safeway,napa_cabbage,find,,,,,Napa cabbage,1000 g
+safeway,bean_sprouts,find,,,,,mung bean sprouts,340 g
+safeway,napa_cabbage,find,,,,,napa cabbage,1000 g
 safeway,okra,find,,,,,Okra,400 g
 safeway,orange,find,,,,,navel oranges,1 piece
 safeway,plantain,find,,,,,Plantains,1 piece
@@ -1504,7 +1504,7 @@ save-on,chayote,find,,,,,Chayote,1 piece
 save-on,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 save-on,cilantro,find,,,,,Cilantro,1 bunch
 save-on,nopales,find,,,,,Cleaned cactus paddles,400 g
-save-on,daikon,find,,,,,Daikon radish,1000 g
+save-on,daikon,find,,,,,daikon white radish,1000 g
 save-on,eggplant,find,,,,,Eggplant,500 g
 save-on,cucumber,find,,,,,English cucumber,1 piece
 save-on,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -1521,14 +1521,14 @@ save-on,green_cabbage,find,,,,,Green cabbage,1000 g
 save-on,green_onion,find,,,,,Green onions,1 bunch
 save-on,green_papaya,find,,,,,Green papaya,800 g
 save-on,jalapeno,find,,,,,Jalapeño,1 piece
-save-on,kabocha,find,,,,,Kabocha squash,1000 g
+save-on,kabocha,find,,,,,kabocha squash,1000 g
 save-on,lemongrass,find,,,,,Lemongrass,3 stalks
 save-on,lemon,find,,,,,Lemons,1 piece
 save-on,lime,find,,,,,Limes,1 piece
 save-on,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 save-on,mango,find,,,,,Mangoes,1 piece
-save-on,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-save-on,napa_cabbage,find,,,,,Napa cabbage,1000 g
+save-on,bean_sprouts,find,,,,,mung bean sprouts,340 g
+save-on,napa_cabbage,find,,,,,napa cabbage,1000 g
 save-on,okra,find,,,,,Okra,400 g
 save-on,orange,find,,,,,navel oranges,1 piece
 save-on,plantain,find,,,,,Plantains,1 piece
@@ -1985,7 +1985,7 @@ superstore,cherry_tomato,refresh,21634164001_EA,Cherry Tomatoes,https://www.real
 superstore,cherry_tomato,refresh,21720721001_EA,Cherry Tomatoes,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21720721001_EA,2026-12-02,Cherry tomatoes,340 g
 superstore,cilantro,refresh,20091825001_EA,Cilantro,https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA,2026-12-02,Cilantro,1 bunch
 superstore,nopales,find,,,,,Cleaned cactus paddles,400 g
-superstore,daikon,refresh,20082109001_KG,LoBok (Daikon Radish),https://www.realcanadiansuperstore.ca/en/lobok-daikon-radish/p/20082109001_KG,2026-12-02,Daikon radish,1000 g
+superstore,daikon,refresh,20082109001_KG,LoBok (Daikon Radish),https://www.realcanadiansuperstore.ca/en/lobok-daikon-radish/p/20082109001_KG,2026-12-02,daikon white radish,1000 g
 superstore,eggplant,refresh,20055882001_KG,Indian Eggplant,https://www.realcanadiansuperstore.ca/en/indian-eggplant/p/20055882001_KG,2026-12-02,Eggplant,500 g
 superstore,eggplant,refresh,20159013001_KG,Long Eggplants,https://www.realcanadiansuperstore.ca/en/long-eggplants/p/20159013001_KG,2026-12-02,Eggplant,500 g
 superstore,eggplant,refresh,20155709001_KG,Purple Eggplants,https://www.realcanadiansuperstore.ca/en/purple-eggplants/p/20155709001_KG,2026-12-02,Eggplant,500 g
@@ -2012,15 +2012,15 @@ superstore,green_onion,find,,,,,Green onions,1 bunch
 superstore,green_papaya,find,,,,,Green papaya,800 g
 superstore,jalapeno,refresh,21454762001_EA,Jalapeno Hot Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-hot-peppers/p/21454762001_EA,2026-12-02,Jalapeño,1 piece
 superstore,jalapeno,refresh,20088387001_KG,Jalapeno Peppers,https://www.realcanadiansuperstore.ca/en/jalapeno-peppers/p/20088387001_KG,2026-12-02,Jalapeño,1 piece
-superstore,kabocha,refresh,20326319001_KG,Kabocha Squash,https://www.realcanadiansuperstore.ca/en/kabocha-squash/p/20326319001_KG,2026-12-02,Kabocha squash,1000 g
+superstore,kabocha,refresh,20326319001_KG,Kabocha Squash,https://www.realcanadiansuperstore.ca/en/kabocha-squash/p/20326319001_KG,2026-12-02,kabocha squash,1000 g
 superstore,lemongrass,refresh,20562078_EA,Lemongrass,https://www.realcanadiansuperstore.ca/en/lemongrass/p/20562078_EA,2026-12-02,Lemongrass,3 stalks
 superstore,lemon,refresh,20798811001_EA,"Lemons, 3 lb bag",https://www.realcanadiansuperstore.ca/en/lemons-3-lb-bag/p/20798811001_EA,2026-12-02,Lemons,1 piece
 superstore,lime,refresh,20040489001_EA,Limes,https://www.realcanadiansuperstore.ca/en/limes/p/20040489001_EA,2026-12-02,Limes,1 piece
 superstore,lime,refresh,21673921001_EA,Naturally Imperfect Limes,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-limes/p/21673921001_EA,2026-12-02,Limes,1 piece
 superstore,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 superstore,mango,refresh,21624837001_EA,Naturally Imperfect Mangoes,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-mangoes/p/21624837001_EA,2026-12-02,Mangoes,1 piece
-superstore,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-superstore,napa_cabbage,refresh,20015025001_KG,Chinese Napa Cabbage,https://www.realcanadiansuperstore.ca/en/chinese-napa-cabbage/p/20015025001_KG,2026-12-02,Napa cabbage,1000 g
+superstore,bean_sprouts,find,,,,,mung bean sprouts,340 g
+superstore,napa_cabbage,refresh,20015025001_KG,Chinese Napa Cabbage,https://www.realcanadiansuperstore.ca/en/chinese-napa-cabbage/p/20015025001_KG,2026-12-02,napa cabbage,1000 g
 superstore,okra,refresh,20113382001_KG,Chinese Okra,https://www.realcanadiansuperstore.ca/en/chinese-okra/p/20113382001_KG,2026-12-02,Okra,400 g
 superstore,okra,refresh,20091263001_KG,Okra,https://www.realcanadiansuperstore.ca/en/okra/p/20091263001_KG,2026-12-02,Okra,400 g
 superstore,orange,refresh,20853463001_EA,Navel Oranges,https://www.realcanadiansuperstore.ca/en/navel-oranges/p/20853463001_EA,2026-12-02,navel oranges,1 piece
@@ -2304,7 +2304,7 @@ thrifty,chayote,find,,,,,Chayote,1 piece
 thrifty,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 thrifty,cilantro,find,,,,,Cilantro,1 bunch
 thrifty,nopales,find,,,,,Cleaned cactus paddles,400 g
-thrifty,daikon,find,,,,,Daikon radish,1000 g
+thrifty,daikon,find,,,,,daikon white radish,1000 g
 thrifty,eggplant,find,,,,,Eggplant,500 g
 thrifty,cucumber,find,,,,,English cucumber,1 piece
 thrifty,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -2321,14 +2321,14 @@ thrifty,green_cabbage,find,,,,,Green cabbage,1000 g
 thrifty,green_onion,find,,,,,Green onions,1 bunch
 thrifty,green_papaya,find,,,,,Green papaya,800 g
 thrifty,jalapeno,find,,,,,Jalapeño,1 piece
-thrifty,kabocha,find,,,,,Kabocha squash,1000 g
+thrifty,kabocha,find,,,,,kabocha squash,1000 g
 thrifty,lemongrass,find,,,,,Lemongrass,3 stalks
 thrifty,lemon,find,,,,,Lemons,1 piece
 thrifty,lime,find,,,,,Limes,1 piece
 thrifty,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 thrifty,mango,find,,,,,Mangoes,1 piece
-thrifty,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-thrifty,napa_cabbage,find,,,,,Napa cabbage,1000 g
+thrifty,bean_sprouts,find,,,,,mung bean sprouts,340 g
+thrifty,napa_cabbage,find,,,,,napa cabbage,1000 g
 thrifty,okra,find,,,,,Okra,400 g
 thrifty,orange,find,,,,,navel oranges,1 piece
 thrifty,plantain,find,,,,,Plantains,1 piece
@@ -2567,7 +2567,7 @@ tnt,chayote,find,,,,,Chayote,1 piece
 tnt,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 tnt,cilantro,find,,,,,Cilantro,1 bunch
 tnt,nopales,find,,,,,Cleaned cactus paddles,400 g
-tnt,daikon,find,,,,,Daikon radish,1000 g
+tnt,daikon,find,,,,,daikon white radish,1000 g
 tnt,eggplant,find,,,,,Eggplant,500 g
 tnt,cucumber,find,,,,,English cucumber,1 piece
 tnt,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -2584,14 +2584,14 @@ tnt,green_cabbage,find,,,,,Green cabbage,1000 g
 tnt,green_onion,find,,,,,Green onions,1 bunch
 tnt,green_papaya,find,,,,,Green papaya,800 g
 tnt,jalapeno,find,,,,,Jalapeño,1 piece
-tnt,kabocha,find,,,,,Kabocha squash,1000 g
+tnt,kabocha,find,,,,,kabocha squash,1000 g
 tnt,lemongrass,find,,,,,Lemongrass,3 stalks
 tnt,lemon,find,,,,,Lemons,1 piece
 tnt,lime,find,,,,,Limes,1 piece
 tnt,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 tnt,mango,find,,,,,Mangoes,1 piece
-tnt,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-tnt,napa_cabbage,find,,,,,Napa cabbage,1000 g
+tnt,bean_sprouts,find,,,,,mung bean sprouts,340 g
+tnt,napa_cabbage,find,,,,,napa cabbage,1000 g
 tnt,okra,find,,,,,Okra,400 g
 tnt,orange,find,,,,,navel oranges,1 piece
 tnt,plantain,find,,,,,Plantains,1 piece
@@ -2830,7 +2830,7 @@ walmart,chayote,find,,,,,Chayote,1 piece
 walmart,cherry_tomato,find,,,,,Cherry tomatoes,340 g
 walmart,cilantro,find,,,,,Cilantro,1 bunch
 walmart,nopales,find,,,,,Cleaned cactus paddles,400 g
-walmart,daikon,find,,,,,Daikon radish,1000 g
+walmart,daikon,find,,,,,daikon white radish,1000 g
 walmart,eggplant,find,,,,,Eggplant,500 g
 walmart,cucumber,find,,,,,English cucumber,1 piece
 walmart,parsley,find,,,,,Flat-leaf parsley,1 bunch
@@ -2847,14 +2847,14 @@ walmart,green_cabbage,find,,,,,Green cabbage,1000 g
 walmart,green_onion,find,,,,,Green onions,1 bunch
 walmart,green_papaya,find,,,,,Green papaya,800 g
 walmart,jalapeno,find,,,,,Jalapeño,1 piece
-walmart,kabocha,find,,,,,Kabocha squash,1000 g
+walmart,kabocha,find,,,,,kabocha squash,1000 g
 walmart,lemongrass,find,,,,,Lemongrass,3 stalks
 walmart,lemon,find,,,,,Lemons,1 piece
 walmart,lime,find,,,,,Limes,1 piece
 walmart,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 walmart,mango,find,,,,,Mangoes,1 piece
-walmart,bean_sprouts,find,,,,,Mung bean sprouts,340 g
-walmart,napa_cabbage,find,,,,,Napa cabbage,1000 g
+walmart,bean_sprouts,find,,,,,mung bean sprouts,340 g
+walmart,napa_cabbage,find,,,,,napa cabbage,1000 g
 walmart,okra,find,,,,,Okra,400 g
 walmart,orange,find,,,,,navel oranges,1 piece
 walmart,plantain,find,,,,,Plantains,1 piece
