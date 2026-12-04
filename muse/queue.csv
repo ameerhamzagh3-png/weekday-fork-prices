@@ -1314,269 +1314,383 @@ safeway,chili_flakes,find,,,,,Red chili flakes,40 g jar
 safeway,salt,find,,,,,Salt,1000 g jar
 safeway,smoked_paprika,find,,,,,Smoked paprika,60 g jar
 safeway,star_anise,find,,,,,Star anise,20 pieces
-save-on,burger_bun,find,,,,,Burger buns,8 pieces
-save-on,corn_tortilla,find,,,,,Corn tortillas,30 pieces
+save-on,burger_bun,refresh,00062639172206,Hamburger Buns,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-hamburger-buns-id-00062639172206,2026-12-03,Burger buns,8 pieces
+save-on,burger_bun,refresh,00068721620921,Signature Gold Burger Buns,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dempsters-signature-gold-burger-buns-id-00068721620921,2026-12-03,Burger buns,8 pieces
+save-on,burger_bun,refresh,00068721300151,Signature The Classic Burger Buns,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dempsters-signature-the-classic-burger-buns-id-00068721300151,2026-12-03,Burger buns,8 pieces
+save-on,corn_tortilla,refresh,00063400121355,50/50 Corn-Wheat Medium Tortillas,https://www.saveonfoods.com/sm/planning/rsid/2225/product/casa-mendosa-5050-cornwheat-medium-tortillas-id-00063400121355,2026-12-03,Corn tortillas,30 pieces
+save-on,corn_tortilla,refresh,00043354276165,Corn Tortillas Soft Taco Size,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mannys-corn-tortillas-soft-taco-size-id-00043354276165,2026-12-03,Corn tortillas,30 pieces
+save-on,corn_tortilla,refresh,00062639378554,Stone Ground Corn Tortillas,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-stone-ground-corn-tortillas-id-00062639378554,2026-12-03,Corn tortillas,30 pieces
 save-on,sub_roll,find,,,,,Crusty sub rolls,4 pieces
-save-on,flour_tortilla,find,,,,,Flour tortillas,10 pieces
-save-on,naan,find,,,,,Naan,4 pieces
+save-on,flour_tortilla,refresh,00043354007608,Flour Tortillas Soft Taco Size,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mannys-flour-tortillas-soft-taco-size-id-00043354007608,2026-12-03,Flour tortillas,10 pieces
+save-on,flour_tortilla,refresh,00062639359881,Mexican Flour Tortillas Large,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mexican-flour-tortillas-large-id-00062639359881,2026-12-03,Flour tortillas,10 pieces
+save-on,flour_tortilla,refresh,00062639359874,Mexican Flour Tortillas Medium,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mexican-flour-tortillas-medium-id-00062639359874,2026-12-03,Flour tortillas,10 pieces
+save-on,naan,refresh,00876681007375,Authentic Flatbreads Original Naan 2 Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/stonefire-authentic-flatbreads-original-naan-2-pack-id-00876681007375,2026-12-03,Naan,4 pieces
+save-on,naan,refresh,00062639368081,Naan Original,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sundar-naan-original-id-00062639368081,2026-12-03,Naan,4 pieces
+save-on,naan,refresh,00062639428938,Naan Plain,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bake-shop-naan-plain-id-00062639428938,2026-12-03,Naan,4 pieces
 save-on,pita,find,,,,,Pita bread,6 pieces
-save-on,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
-save-on,butter,find,,,,,Butter,454 g
-save-on,eggs,find,,,,,large eggs dozen,12 large eggs
-save-on,feta,find,,,,,Feta,200 g
+save-on,wholegrain_bread,refresh,00056573000343,100% Whole Grain Multigrain Bread,https://www.saveonfoods.com/sm/planning/rsid/2225/product/country-harvest-100-whole-grain-multigrain-bread-id-00056573000343,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+save-on,wholegrain_bread,refresh,00062639364250,100% Whole Wheat Traditional Loaf,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-whole-wheat-traditional-loaf-id-00062639364250,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+save-on,wholegrain_bread,refresh,00056573000206,Farmhouse Whole Wheat Bread Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/country-harvest-farmhouse-whole-wheat-bread-fresh-id-00056573000206,2026-12-03,whole grain bread loaf,1 loaf (about 675 g)
+save-on,butter,refresh,00068700045059,Creamery Salted Butter,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-creamery-salted-butter-id-00068700045059,2026-12-03,Butter,454 g
+save-on,butter,refresh,00068700045066,Creamery Unsalted Butter,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-creamery-unsalted-butter-id-00068700045066,2026-12-03,Butter,454 g
+save-on,butter,refresh,00062639328511,Salted Creamery Butter,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-salted-creamery-butter-id-00062639328511,2026-12-03,Butter,454 g
+save-on,eggs,refresh,00062639410117,Extra Large White Eggs,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-extra-large-white-eggs-id-00062639410117,2026-12-03,large eggs dozen,12 large eggs
+save-on,eggs,refresh,00062639411572,Large Brown Eggs,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-large-brown-eggs-id-00062639411572,2026-12-03,large eggs dozen,12 large eggs
+save-on,eggs,refresh,00062639410124,Large White Eggs,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-large-white-eggs-id-00062639410124,2026-12-03,large eggs dozen,12 large eggs
+save-on,feta,refresh,00062639325350,Feta Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-feta-cheese-id-00062639325350,2026-12-03,Feta,200 g
+save-on,feta,refresh,00059441185364,Feta Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/tre-stelle-feta-cheese-id-00059441185364,2026-12-03,Feta,200 g
+save-on,feta,refresh,00062639231378,Feta Cheese Tub,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-feta-cheese-tub-id-00062639231378,2026-12-03,Feta,200 g
 save-on,cheese_curds,find,,,,,Fresh cheese curds,300 g
-save-on,milk,find,,,,,2% milk 2 L,2000 ml
-save-on,cheddar,find,,,,,Old cheddar,400 g
-save-on,paneer,find,,,,,Paneer,350 g
-save-on,parmesan,find,,,,,Parmesan,200 g
-save-on,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
+save-on,milk,refresh,00068700115004,2% Regular Milk,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-2-regular-milk-id-00068700115004,2026-12-03,2% milk 2 L,2000 ml
+save-on,milk,refresh,00628011256225,Partly Skimmed Milk 2% M.F.,https://www.saveonfoods.com/sm/planning/rsid/2225/product/a2-partly-skimmed-milk-2-mf-id-00628011256225,2026-12-03,2% milk 2 L,2000 ml
+save-on,cheddar,refresh,00062639363604,Old Cheddar Block,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-old-cheddar-block-id-00062639363604,2026-12-03,Old cheddar,400 g
+save-on,cheddar,refresh,00062639363833,Old Cheddar Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-old-cheddar-cheese-id-00062639363833,2026-12-03,Old cheddar,400 g
+save-on,paneer,refresh,00059441185678,Paneer Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/tre-stelle-paneer-cheese-id-00059441185678,2026-12-03,Paneer,350 g
+save-on,parmesan,refresh,00068200479057,Grated Parmesan,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kraft-grated-parmesan-id-00068200479057,2026-12-03,Parmesan,200 g
+save-on,parmesan,refresh,00241226000003,Parmesan Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-parmesan-cheese-id-00241226000003,2026-12-03,Parmesan,200 g
+save-on,greek_yogurt,refresh,00056800202465,Greek Yogurt 2% Plain,https://www.saveonfoods.com/sm/planning/rsid/2225/product/oikos-greek-yogurt-2-plain-id-00056800202465,2026-12-03,Plain Greek yogurt,750 g
+save-on,greek_yogurt,refresh,00062639381349,Plain Greek Yogurt 2%,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-plain-greek-yogurt-2-id-00062639381349,2026-12-03,Plain Greek yogurt,750 g
 save-on,queso_fresco,find,,,,,Queso fresco,300 g
-save-on,ricotta,find,,,,,Ricotta,475 g
+save-on,ricotta,refresh,00059441001343,Traditional Ricotta Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/tre-stelle-traditional-ricotta-cheese-id-00059441001343,2026-12-03,Ricotta,475 g
 save-on,ricotta_salata,find,,,,,Ricotta salata,200 g
-save-on,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-save-on,mozzarella,find,,,,,Shredded mozzarella,320 g
-save-on,sour_cream,find,,,,,Sour cream,500 ml
-save-on,heavy_cream,find,,,,,Whipping cream,473 ml
-save-on,corn,find,,,,,frozen corn kernels,750 g
-save-on,peas,find,,,,,frozen green peas,750 g
-save-on,pie_pastry,find,,,,,frozen pie shells,400 g
-save-on,edamame,find,,,,,Frozen shelled edamame,400 g
-save-on,udon,find,,,,,frozen udon noodles,1000 g
+save-on,texmex_cheese,refresh,00062639350765,Tex Mex Shredded Cheese Blend,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-tex-mex-shredded-cheese-blend-id-00062639350765,2026-12-03,Shredded Tex-Mex cheese,320 g
+save-on,mozzarella,refresh,00062639350758,Pizza Mozzarella Shredded Cheese,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pizza-mozzarella-shredded-cheese-id-00062639350758,2026-12-03,Shredded mozzarella,320 g
+save-on,sour_cream,refresh,00068700267000,14% Sour Cream,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-14-sour-cream-id-00068700267000,2026-12-03,Sour cream,500 ml
+save-on,heavy_cream,refresh,00068700100451,Whipping Cream 33% M.F.,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-whipping-cream-33-mf-id-00068700100451,2026-12-03,Whipping cream,473 ml
+save-on,corn,refresh,00062639331726,Whole Kernel Corn,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-whole-kernel-corn-id-00062639331726,2026-12-03,frozen corn kernels,750 g
+save-on,peas,refresh,00062639331719,Green Peas,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-peas-id-00062639331719,2026-12-03,frozen green peas,750 g
+save-on,pie_pastry,refresh,00062639309534,Deep Dish Pie Shells,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-deep-dish-pie-shells-id-00062639309534,2026-12-03,frozen pie shells,400 g
+save-on,edamame,refresh,00627843051749,Edamame Soybeans Shelled,https://www.saveonfoods.com/sm/planning/rsid/2225/product/natures-classic-edamame-soybeans-shelled-id-00627843051749,2026-12-03,Frozen shelled edamame,400 g
+save-on,udon,refresh,00062639384647,Sanuki Style Udon Noodles 5 Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-sanuki-style-udon-noodles-5-pack-id-00062639384647,2026-12-03,frozen udon noodles,1000 g
 save-on,fish_cake,find,,,,,Korean fish cakes,300 g
 save-on,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 save-on,filo,find,,,,,Plain filo pastry sheets,454 g
-save-on,shrimp,find,,,,,raw peeled shrimp,340 g
-save-on,white_fish,find,,,,,basa fillets,400 g
+save-on,shrimp,refresh,00062639366360,Raw Black Tiger Shrimp Medium Peeled Deveined Tail Off,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-raw-black-tiger-shrimp-medium-peeled-deveined-tail-off-id-00062639366360,2026-12-03,raw peeled shrimp,340 g
+save-on,white_fish,refresh,00062639361792,Basa Fillets,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-basa-fillets-id-00062639361792,2026-12-03,basa fillets,400 g
 save-on,annatto_oil,find,,,,,Annatto oil,250 ml
 save-on,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
 save-on,chili_bean_paste,find,,,,,Chili bean paste,200 g
 save-on,chili_oil,find,,,,,Chili crisp oil,200 ml
 save-on,sesame_paste,find,,,,,Chinese sesame paste,200 g
 save-on,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
-save-on,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-save-on,coconut_water,find,,,,,Coconut water,1000 ml
+save-on,coconut_milk,refresh,00016229001711,"Aroy-D - Coconut Milk, 400 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/aroyd-coconut-milk-id-00016229001711,2026-12-03,Coconut milk,"1 can, 400 ml"
+save-on,coconut_milk,refresh,00737628011506,"Thai Kitchen - Premium Coconut Milk - Unsweetened, 400 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-kitchen-premium-coconut-milk-unsweetened-id-00737628011506,2026-12-03,Coconut milk,"1 can, 400 ml"
+save-on,coconut_milk,refresh,00062639292973,"Western Family - Premium Coconut Milk, 400 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-premium-coconut-milk-id-00062639292973,2026-12-03,Coconut milk,"1 can, 400 ml"
+save-on,coconut_water,refresh,00894467000082,"Kosa - Coconut Water, 1000 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/kosa-coconut-water-id-00894467000082,2026-12-03,Coconut water,1000 ml
+save-on,coconut_water,refresh,08850227021140,"Thai Coco - Coconut Water, 1 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-coco-coconut-water-id-08850227021140,2026-12-03,Coconut water,1000 ml
 save-on,tostadas,find,,,,,Corn tostadas,12 pieces
 save-on,dark_soy,find,,,,,Dark soy sauce,500 ml
 save-on,dashi,find,,,,,Dashi powder,50 g
 save-on,guajillo,find,,,,,Dried guajillo chiles,8 pieces
-save-on,dried_seaweed,find,,,,,Dried seaweed,50 g
+save-on,dried_seaweed,refresh,00062639375850,"Western Family - Roasted Seaweed Sushi Nori, 28 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-seaweed-sushi-nori-id-00062639375850,2026-12-03,Dried seaweed,50 g
 save-on,soba,find,,,,,Dry soba noodles,300 g
 save-on,soya_chunks,find,,,,,Dry soy protein chunks,200 g
 save-on,wheat_noodle,find,,,,,Dry wheat noodles,400 g
 save-on,fermented_black_beans,find,,,,,Fermented black beans,200 g
 save-on,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
-save-on,fish_sauce,find,,,,,Fish sauce,700 ml
-save-on,rice_noodle,find,,,,,Flat rice noodles,400 g
+save-on,fish_sauce,refresh,00774310112103,"Marca Pina - Patis Fish Sauce, 1000 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/marca-pina-patis-fish-sauce-id-00774310112103,2026-12-03,Fish sauce,700 ml
+save-on,fish_sauce,refresh,08850620888012,"Squid - Fish Sauce, 300 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/squid-fish-sauce-id-08850620888012,2026-12-03,Fish sauce,700 ml
+save-on,rice_noodle,refresh,00062639351328,"YU Thai - Rice Stick Noodles, 250 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/yu-thai-rice-stick-noodles-id-00062639351328,2026-12-03,Flat rice noodles,400 g
 save-on,aburaage,find,,,,,Fried tofu pouches,200 g
-save-on,gochujang,find,,,,,Gochujang,500 g
-save-on,hoisin,find,,,,,Hoisin sauce,350 ml
+save-on,gochujang,refresh,00041390014574,"Kikkoman - Takumi Teriyaki Gochujang, 472 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/kikkoman-takumi-teriyaki-gochujang-id-00041390014574,2026-12-03,Gochujang,500 g
+save-on,hoisin,refresh,00062639348328,"Western Family - Hoisin Sauce, 350 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-hoisin-sauce-id-00062639348328,2026-12-03,Hoisin sauce,350 ml
 save-on,curry_roux,find,,,,,Japanese curry roux,220 g
 save-on,rice_cakes,find,,,,,Korean rice cakes,600 g
 save-on,doenjang,find,,,,,doenjang korean soybean paste,500 g
-save-on,liver_spread,find,,,,,Liver spread,85 g
+save-on,liver_spread,refresh,00635168300831,"Palm - Liver Spread, 227 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/palm-liver-spread-id-00635168300831,2026-12-03,Liver spread,85 g
 save-on,massaman_paste,find,,,,,Massaman curry paste,114 g
 save-on,mirin,find,,,,,Mirin,300 ml
 save-on,nori,find,,,,,Nori sheets,10 pieces
-save-on,oyster_sauce,find,,,,,Oyster sauce,255 ml
+save-on,oyster_sauce,refresh,00064757230240,"Golden Dragon - Oyster Sauce, 455 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/golden-dragon-oyster-sauce-id-00064757230240,2026-12-03,Oyster sauce,255 ml
 save-on,panang_paste,find,,,,,Panang curry paste,114 g
 save-on,danmuji,find,,,,,Pickled yellow radish,350 g
 save-on,mole_paste,find,,,,,Prepared mole paste,235 g
-save-on,rice_flour,find,,,,,Rice flour,400 g
+save-on,rice_flour,refresh,00039978001986,"Bob's Red Mill - White Rice Flour - Gluten Free, 680 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-white-rice-flour-gluten-free-id-00039978001986,2026-12-03,Rice flour,400 g
 save-on,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-save-on,vermicelli,find,,,,,Rice vermicelli,400 g
-save-on,rice_vinegar,find,,,,,Rice vinegar,355 ml
-save-on,sesame_seeds,find,,,,,Sesame seeds,100 g
+save-on,vermicelli,refresh,00064821122808,"Asian Family - Rice Vermicelli, 250 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/asian-family-rice-vermicelli-id-00064821122808,2026-12-03,Rice vermicelli,400 g
+save-on,rice_vinegar,refresh,00070641000066,"Marukan - Rice Vinegar, 355 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/marukan-rice-vinegar-id-00070641000066,2026-12-03,Rice vinegar,355 ml
+save-on,sesame_seeds,refresh,00062639355418,"Western Family - Sesame Seeds, 145 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-sesame-seeds-id-00062639355418,2026-12-03,Sesame seeds,100 g
 save-on,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
 save-on,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
-save-on,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-save-on,soy_sauce,find,,,,,Soy sauce,500 ml
+save-on,bamboo_shoot,refresh,00062639177683,"Western Family - Sliced Bamboo Shoots, 227 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-sliced-bamboo-shoots-id-00062639177683,2026-12-03,Sliced bamboo shoots,227 g
+save-on,soy_sauce,refresh,00062639356736,"Western Family - Soy Sauce, 450 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-soy-sauce-id-00062639356736,2026-12-03,Soy sauce,500 ml
 save-on,moong_dal,find,,,,,Split yellow mung beans,900 g
 save-on,sriracha,find,,,,,Sriracha,435 ml
 save-on,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
 save-on,tamarind,find,,,,,Tamarind concentrate,200 ml
-save-on,green_curry_paste,find,,,,,Thai green curry paste,114 g
-save-on,red_curry_paste,find,,,,,Thai red curry paste,114 g
+save-on,green_curry_paste,refresh,00737628004003,Green Curry Paste,https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-kitchen-green-curry-paste-id-00737628004003,2026-12-03,Thai green curry paste,114 g
+save-on,green_curry_paste,refresh,00062639334888,Green Thai Curry Paste,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-thai-curry-paste-id-00062639334888,2026-12-03,Thai green curry paste,114 g
+save-on,red_curry_paste,refresh,00737628003006,Red Curry Paste,https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-kitchen-red-curry-paste-id-00737628003006,2026-12-03,Thai red curry paste,114 g
+save-on,red_curry_paste,refresh,00062639334895,Red Thai Curry Paste,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-red-thai-curry-paste-id-00062639334895,2026-12-03,Thai red curry paste,114 g
 save-on,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
 save-on,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
-save-on,sesame_oil,find,,,,,Toasted sesame oil,250 ml
+save-on,sesame_oil,refresh,00810042990210,Oi! Toasted Sesame Oil,https://www.saveonfoods.com/sm/planning/rsid/2225/product/chosen-foods-oi-toasted-sesame-oil-id-00810042990210,2026-12-03,Toasted sesame oil,250 ml
+save-on,sesame_oil,refresh,00062639375874,Pure Sesame Oil,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-sesame-oil-id-00062639375874,2026-12-03,Toasted sesame oil,250 ml
+save-on,sesame_oil,refresh,00894467000365,Pure Sesame Oil,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kosa-pure-sesame-oil-id-00894467000365,2026-12-03,Toasted sesame oil,250 ml
 save-on,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
 save-on,mung_beans,find,,,,,Whole mung beans,900 g
-save-on,bacon,find,,,,,Bacon,375 g
-save-on,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+save-on,bacon,refresh,00062639348908,Natural Bacon Sliced,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-natural-bacon-sliced-id-00062639348908,2026-12-03,Bacon,375 g
+save-on,bacon,refresh,00062639288556,Naturally Hardwood Smoked Bacon Slices,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-naturally-hardwood-smoked-bacon-slices-id-00062639288556,2026-12-03,Bacon,375 g
+save-on,bacon,refresh,00063100219406,Original Natural Bacon,https://www.saveonfoods.com/sm/planning/rsid/2225/product/maple-leaf-original-natural-bacon-id-00063100219406,2026-12-03,Bacon,375 g
+save-on,chicken_thigh_bone,refresh,00292518000003,Chicken Thighs Skin On & Bone In Family Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-thighs-skin-on-&-bone-in-family-pack-id-00292518000003,2026-12-03,bone-in chicken thighs,1500 g
+save-on,chicken_thigh_bone,refresh,00292622000005,Chicken Thighs Skin On Bone In Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-chicken-thighs-skin-on-bone-in-fresh-id-00292622000005,2026-12-03,bone-in chicken thighs,1500 g
+save-on,chicken_thigh_bone,refresh,00293497000008,Raised Without Antibiotics - Chicken Thighs Skin On Bone In,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-raised-without-antibiotics-chicken-thighs-skin-on-bone-in-id-00293497000008,2026-12-03,bone-in chicken thighs,1500 g
 save-on,pork_belly,find,,,,,Boneless pork belly,700 g
-save-on,pork_chop,find,,,,,boneless pork loin chops,700 g
-save-on,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
-save-on,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
-save-on,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
-save-on,pancetta,find,,,,,Diced pancetta,150 g
-save-on,ground_beef,find,,,,,lean ground beef,454 g
-save-on,ground_chicken,find,,,,,Lean ground chicken,454 g
-save-on,ground_pork,find,,,,,Lean ground pork,454 g
-save-on,ground_turkey,find,,,,,Lean ground turkey,454 g
+save-on,pork_chop,refresh,00294827000002,Pork Loin Chops Boneless Center Cut/Rib End,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-pork-loin-chops-boneless-center-cutrib-end-id-00294827000002,2026-12-03,boneless pork loin chops,700 g
+save-on,pork_chop,refresh,00294828000001,Pork Loin Chops Boneless Value Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-pork-loin-chops-boneless-value-pack-id-00294828000001,2026-12-03,boneless pork loin chops,700 g
+save-on,pork_chop,refresh,00294821000008,Pork Loin Chops Center Cut Value Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pork-loin-chops-center-cut-value-pack-id-00294821000008,2026-12-03,boneless pork loin chops,700 g
+save-on,pork_shoulder,refresh,00294859000001,Pork Roast Shoulder Blade Boneless,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-pork-roast-shoulder-blade-boneless-id-00294859000001,2026-12-03,boneless pork shoulder,1000 g
+save-on,chicken_breast,refresh,00249763000005,Boneless Skinless Chicken Breast Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hallmark-boneless-skinless-chicken-breast-fresh-id-00249763000005,2026-12-03,boneless skinless chicken breast,1000 g
+save-on,chicken_breast,refresh,00263229000002,Boneless Skinless Chicken Breast Warehouse Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-boneless-skinless-chicken-breast-warehouse-pack-id-00263229000002,2026-12-03,boneless skinless chicken breast,1000 g
+save-on,chicken_breast,refresh,00292614000006,Chicken Breast Boneless Skinless Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-breast-boneless-skinless-fresh-id-00292614000006,2026-12-03,boneless skinless chicken breast,1000 g
+save-on,chicken_thigh,refresh,00268954000006,Boneless Skinless Chicken Thighs Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hallmark-boneless-skinless-chicken-thighs-fresh-id-00268954000006,2026-12-03,boneless skinless chicken thighs,1200 g
+save-on,chicken_thigh,refresh,00292624000003,Chicken Thighs Boneless and Skinless Value Pack,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-thighs-boneless-and-skinless-value-pack-id-00292624000003,2026-12-03,boneless skinless chicken thighs,1200 g
+save-on,chicken_thigh,refresh,00292628000009,Chicken Thighs Boneless Skinless Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-thighs-boneless-skinless-fresh-id-00292628000009,2026-12-03,boneless skinless chicken thighs,1200 g
+save-on,pancetta,refresh,00629002072398,Diced Original Cooked Pancetta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/fantino-&-mondello-diced-original-cooked-pancetta-id-00629002072398,2026-12-03,Diced pancetta,150 g
+save-on,pancetta,refresh,00289379000006,Imported Pancetta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/deli-fresh-imported-pancetta-id-00289379000006,2026-12-03,Diced pancetta,150 g
+save-on,pancetta,refresh,00292828000007,Pancetta Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mastro-pancetta-fresh-id-00292828000007,2026-12-03,Diced pancetta,150 g
+save-on,ground_beef,refresh,00062639374884,Lean Ground Beef,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-lean-ground-beef-id-00062639374884,2026-12-03,lean ground beef,454 g
+save-on,ground_beef,refresh,00056364902603,Lean Ground Beef,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-lean-ground-beef-id-00056364902603,2026-12-03,lean ground beef,454 g
+save-on,ground_chicken,refresh,00292249000006,Lean Ground Chicken Breast,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-lean-ground-chicken-breast-id-00292249000006,2026-12-03,Lean ground chicken,454 g
+save-on,ground_pork,refresh,00290004000001,Ground Pork Lean,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-ground-pork-lean-id-00290004000001,2026-12-03,Lean ground pork,454 g
+save-on,ground_turkey,refresh,00292281000002,Ground Turkey Breast Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-ground-turkey-breast-fresh-id-00292281000002,2026-12-03,Lean ground turkey,454 g
 save-on,mackerel,find,,,,,Mackerel fillets,500 g
-save-on,italian_sausage,find,,,,,mild italian sausage,500 g
-save-on,prosciutto,find,,,,,Prosciutto,100 g
-save-on,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
-save-on,salmon,find,,,,,salmon fillets,450 g
-save-on,sirloin,find,,,,,top sirloin steak,600 g
+save-on,italian_sausage,refresh,00077782195507,Mild Italian Sausages,https://www.saveonfoods.com/sm/planning/rsid/2225/product/johnsonville-mild-italian-sausages-id-00077782195507,2026-12-03,mild italian sausage,500 g
+save-on,prosciutto,refresh,00292832000000,"Prosciutto, Fresh",https://www.saveonfoods.com/sm/planning/rsid/2225/product/san-daniele-prosciutto-fresh-id-00292832000000,2026-12-03,Prosciutto,100 g
+save-on,mexican_chorizo,refresh,00295757000001,Chorizo Sausage,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chorizo-sausage-id-00295757000001,2026-12-03,Raw Mexican chorizo,450 g
+save-on,salmon,refresh,00234026000007,Wild Sockeye Salmon Fillets,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-wild-sockeye-salmon-fillets-id-00234026000007,2026-12-03,salmon fillets,450 g
+save-on,sirloin,refresh,00294726000004,Top Sirloin Steak AAA CDN,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-top-sirloin-steak-aaa-cdn-id-00294726000004,2026-12-03,top sirloin steak,600 g
 save-on,ham_steak,find,,,,,Smoked ham steak,500 g
-save-on,smoked_turkey,find,,,,,Smoked turkey,350 g
-save-on,chicken_wings,find,,,,,Split chicken wings,1000 g
-save-on,stewing_beef,find,,,,,stewing beef,700 g
-save-on,flour,find,,,,,All-purpose flour,2500 g
+save-on,smoked_turkey,refresh,00063100438746,Natural Selections Hickory Smoked Turkey,https://www.saveonfoods.com/sm/planning/rsid/2225/product/maple-leaf-natural-selections-hickory-smoked-turkey-id-00063100438746,2026-12-03,Smoked turkey,350 g
+save-on,smoked_turkey,refresh,00063100438715,"Natural Selections Hickory Smoked Turkey, Family Size",https://www.saveonfoods.com/sm/planning/rsid/2225/product/maple-leaf-natural-selections-hickory-smoked-turkey-family-size-id-00063100438715,2026-12-03,Smoked turkey,350 g
+save-on,smoked_turkey,refresh,00239720000001,"Turkey Breast, Smoked",https://www.saveonfoods.com/sm/planning/rsid/2225/product/lilydale-turkey-breast-smoked-id-00239720000001,2026-12-03,Smoked turkey,350 g
+save-on,chicken_wings,refresh,00062639296476,Chicken Wings,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chicken-wings-id-00062639296476,2026-12-03,Split chicken wings,1000 g
+save-on,chicken_wings,refresh,00292523000005,"Chicken Wings Split, Fresh Family Pack",https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-wings-split-fresh-family-pack-id-00292523000005,2026-12-03,Split chicken wings,1000 g
+save-on,stewing_beef,refresh,00294643000002,Boneless Beef Stew AAA CDN,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-boneless-beef-stew-aaa-cdn-id-00294643000002,2026-12-03,stewing beef,700 g
+save-on,stewing_beef,refresh,00242839000008,Boneless Beef Stew OW AAA CDN,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-boneless-beef-stew-ow-aaa-cdn-id-00242839000008,2026-12-03,stewing beef,700 g
+save-on,stewing_beef,refresh,00279839000004,"Boneless Stewing Beef AAA, Family Pack",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-boneless-stewing-beef-aaa-family-pack-id-00279839000004,2026-12-03,stewing beef,700 g
+save-on,flour,refresh,00060179020216,All Purpose Flour,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-all-purpose-flour-id-00060179020216,2026-12-03,All-purpose flour,2500 g
+save-on,flour,refresh,00062639193362,"All Purpose Flour, Unbleached",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-flour-unbleached-id-00062639193362,2026-12-03,All-purpose flour,2500 g
+save-on,flour,refresh,00062639171261,All Purpose White Flour,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-white-flour-id-00062639171261,2026-12-03,All-purpose flour,2500 g
 save-on,anchovy,find,,,,,Anchovy fillets in oil,50 g
-save-on,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
-save-on,baking_powder,find,,,,,Baking powder,225 g
-save-on,basil_pesto,find,,,,,Basil pesto,190 g
-save-on,rice_basmati,find,,,,,Basmati rice,2000 g
+save-on,apple_cider_vinegar,refresh,00062639195236,Apple Cider Vinegar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-apple-cider-vinegar-id-00062639195236,2026-12-03,Apple cider vinegar,500 ml
+save-on,apple_cider_vinegar,refresh,00064013120247,Pure Apple Cider Vinegar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/allens-pure-apple-cider-vinegar-id-00064013120247,2026-12-03,Apple cider vinegar,500 ml
+save-on,apple_cider_vinegar,refresh,00064013120261,"Pure Apple Cider Vinegar, Non Pasteurized",https://www.saveonfoods.com/sm/planning/rsid/2225/product/allens-pure-apple-cider-vinegar-non-pasteurized-id-00064013120261,2026-12-03,Apple cider vinegar,500 ml
+save-on,baking_powder,refresh,00062639230814,Baking Powder,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-baking-powder-id-00062639230814,2026-12-03,Baking powder,225 g
+save-on,baking_powder,refresh,00062639184407,Baking Powder,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-baking-powder-id-00062639184407,2026-12-03,Baking powder,225 g
+save-on,baking_powder,refresh,00067200260016,Baking Powder,https://www.saveonfoods.com/sm/planning/rsid/2225/product/ed-smith-baking-powder-id-00067200260016,2026-12-03,Baking powder,225 g
+save-on,basil_pesto,refresh,00057000336189,Pesto di Genova Basil,https://www.saveonfoods.com/sm/planning/rsid/2225/product/classico-pesto-di-genova-basil-id-00057000336189,2026-12-03,Basil pesto,190 g
+save-on,rice_basmati,refresh,00183837000181,"Gia Natural - Premium White Basmati Rice, 2 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/gia-natural-premium-white-basmati-rice-id-00183837000181,2026-12-03,Basmati rice,2000 g
+save-on,rice_basmati,refresh,00062639300104,"Western Family - White Basmati Rice, 2 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300104,2026-12-03,Basmati rice,2000 g
+save-on,rice_basmati,refresh,00062639300098,"Western Family - White Basmati Rice, 907 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300098,2026-12-03,Basmati rice,2000 g
 save-on,beef_stock,find,,,,,Beef stock,900 ml
-save-on,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-save-on,brown_sugar,find,,,,,Brown sugar,1000 g
-save-on,bulgur,find,,,,,Bulgur,500 g
+save-on,black_beans,refresh,00062639371012,"Only Goodness - Black Beans No Salt Added, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-black-beans-no-salt-added-id-00062639371012,2026-12-03,Black beans,"1 can, 540 ml"
+save-on,black_beans,refresh,00067800002528,"Unico - Black Beans, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-black-beans-id-00067800002528,2026-12-03,Black beans,"1 can, 540 ml"
+save-on,black_beans,refresh,00062639288020,"Western Family - Black Beans, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-black-beans-id-00062639288020,2026-12-03,Black beans,"1 can, 540 ml"
+save-on,brown_sugar,refresh,855,"Rogers - Best Brown Sugar, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-best-brown-sugar-id-855,2026-12-03,Brown sugar,1000 g
+save-on,brown_sugar,refresh,00058891652310,"Rogers - Dark Brown Sugar, 1 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-dark-brown-sugar-1kg-id-00058891652310,2026-12-03,Brown sugar,1000 g
+save-on,brown_sugar,refresh,00063111125734,"Rogers - Demerara Brown Sugar, 1 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-demerara-brown-sugar-id-00063111125734,2026-12-03,Brown sugar,1000 g
+save-on,bulgur,refresh,00039978002488,"Bob's Red Mill - Red Bulgur Whole Grain, 680 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-red-bulgur-whole-grain-id-00039978002488,2026-12-03,Bulgur,500 g
 save-on,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
-save-on,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
-save-on,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
-save-on,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
-save-on,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
-save-on,canola_oil,find,,,,,Canola oil,1890 ml
-save-on,capers,find,,,,,Capers,100 g
+save-on,canned_tuna,refresh,00061362434308,"Clover Leaf - Flaked Light Tuna in Water, 170 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/clover-leaf-flaked-light-tuna-in-water-id-00061362434308,2026-12-03,Canned light tuna,"1 can, 170 g"
+save-on,canned_tuna,refresh,00065302000134,"Ocean's - Flaked Light Tuna In Water, 170 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/oceans-flaked-light-tuna-in-water-id-00065302000134,2026-12-03,Canned light tuna,"1 can, 170 g"
+save-on,canned_tuna,refresh,00062639298524,"Western Family - Flaked Light Tuna Skipjack In Water, 170 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-flaked-light-tuna-skipjack-in-water-id-00062639298524,2026-12-03,Canned light tuna,"1 can, 170 g"
+save-on,canned_salmon,refresh,00061362407005,"Clover Leaf - Wild Pacific Pink Salmon, 213 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/clover-leaf-wild-pacific-pink-salmon-id-00061362407005,2026-12-03,Canned pink salmon,"1 can, 213 g"
+save-on,canned_salmon,refresh,00063816063300,"Gold Seal - Wild Pink Salmon, 213 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-seal-wild-pink-salmon-id-00063816063300,2026-12-03,Canned pink salmon,"1 can, 213 g"
+save-on,canned_salmon,refresh,00062639177072,"Western Family - Wild Pacific Pink Salmon, 213 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-wild-pacific-pink-salmon-id-00062639177072,2026-12-03,Canned pink salmon,"1 can, 213 g"
+save-on,pinto_beans,refresh,00062639355814,"Western Family - Pinto Beans, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pinto-beans-id-00062639355814,2026-12-03,Canned pinto beans,"1 can, 540 ml"
+save-on,white_beans,refresh,00778518007063,"Italissima - Cannellini Beans White, 398 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-cannellini-beans-white-id-00778518007063,2026-12-03,Cannellini beans,"1 can, 540 ml"
+save-on,canola_oil,refresh,00761720985199,"Mazola - Canola Oil, 2.84 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/mazola-canola-oil-id-00761720985199,2026-12-03,Canola oil,1890 ml
+save-on,canola_oil,refresh,00062639354862,"Western Family - Pure Canola Oil, 1.42 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639354862,2026-12-03,Canola oil,1890 ml
+save-on,canola_oil,refresh,00062639332532,"Western Family - Pure Canola Oil, 3 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639332532,2026-12-03,Canola oil,1890 ml
+save-on,capers,refresh,00073214004034,"Mezzetta - Non-Pariel Capers, 118 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/mezzetta-nonpariel-capers-id-00073214004034,2026-12-03,Capers,100 g
+save-on,capers,refresh,00062639191382,"Western Family - Non-Pareilles Capers, 100 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-nonpareilles-capers-id-00062639191382,2026-12-03,Capers,100 g
 save-on,chicken_stock,find,,,,,Chicken stock,900 ml
 save-on,chickpea_flour,find,,,,,Chickpea flour,900 g
 save-on,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
-save-on,polenta,find,,,,,Cornmeal,500 g
+save-on,polenta,refresh,00039978001962,"Bob's Red Mill - Cornmeal Medium Grind, 680 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-cornmeal-medium-grind-id-00039978001962,2026-12-03,Cornmeal,500 g
+save-on,polenta,refresh,661,"Cornmeal - Course, Bulk, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/cornmeal-course-bulk-id-661,2026-12-03,Cornmeal,500 g
 save-on,cornstarch,find,,,,,Cornstarch,454 g
-save-on,couscous,find,,,,,Couscous,500 g
-save-on,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-save-on,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
-save-on,dijon,find,,,,,Dijon mustard,250 ml
-save-on,ditalini,find,,,,,Ditalini,900 g
-save-on,dried_apricots,find,,,,,Dried apricots,200 g
+save-on,couscous,refresh,00039978002587,"Bob's Red Mill - Golden Couscous, 680 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-golden-couscous-id-00039978002587,2026-12-03,Couscous,500 g
+save-on,couscous,refresh,00072934692477,"Casbah - Couscous Original, 340 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/casbah-couscous-original-id-00072934692477,2026-12-03,Couscous,500 g
+save-on,couscous,refresh,1018,"Couscous - Golden, Bulk, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/couscous-golden-bulk-id-1018,2026-12-03,Couscous,500 g
+save-on,crushed_tomatoes,refresh,00058807656104,"Aylmer - Canned Crushed Tomatoes, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-crushed-tomatoes-id-00058807656104,2026-12-03,Crushed tomatoes,"1 can, 796 ml"
+save-on,crushed_tomatoes,refresh,00062639369552,"Only Goodness - Crushed Tomatoes, No Salt Added, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-crushed-tomatoes-no-salt-added-id-00062639369552,2026-12-03,Crushed tomatoes,"1 can, 796 ml"
+save-on,crushed_tomatoes,refresh,00067800002306,"Unico - Crushed Tomatoes, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-crushed-tomatoes-id-00067800002306,2026-12-03,Crushed tomatoes,"1 can, 796 ml"
+save-on,diced_tomatoes,refresh,00058807665618,"Aylmer - Canned Diced Tomatoes, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-diced-tomatoes-id-00058807665618,2026-12-03,Diced tomatoes,"1 can, 796 ml"
+save-on,diced_tomatoes,refresh,00067800002351,"Unico - Diced Tomatoes, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-diced-tomatoes-id-00067800002351,2026-12-03,Diced tomatoes,"1 can, 796 ml"
+save-on,diced_tomatoes,refresh,00062639177300,"Western Family - Diced Tomatoes In Juice, 796 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-diced-tomatoes-in-juice-id-00062639177300,2026-12-03,Diced tomatoes,"1 can, 796 ml"
+save-on,dijon,refresh,00056200762279,"French's - Original Dijon Mustard, 325 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/frenchs-original-dijon-mustard-id-00056200762279,2026-12-03,Dijon mustard,250 ml
+save-on,dijon,refresh,00043646201288,"Maille - Dijon Original Mustard, 200 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/maille-dijon-original-mustard-id-00043646201288,2026-12-03,Dijon mustard,250 ml
+save-on,dijon,refresh,00062639354411,"Western Family - Prepared Dijon Mustard, 325 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-prepared-dijon-mustard-id-00062639354411,2026-12-03,Dijon mustard,250 ml
+save-on,ditalini,refresh,00062639382841,"Western Family - Signature Ditalini Rigati Pasta, 500 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-ditalini-rigati-pasta-id-00062639382841,2026-12-03,Ditalini,900 g
+save-on,dried_apricots,refresh,613,"Apricots - Dried Turkish, Bulk, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/apricots-dried-turkish-bulk-id-613,2026-12-03,Dried apricots,200 g
+save-on,dried_apricots,refresh,00628678530652,"Growers Own - Dried Apricots Value Pack, 700 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/growers-own-dried-apricots-value-pack-id-00628678530652,2026-12-03,Dried apricots,200 g
+save-on,dried_apricots,refresh,00062639348083,"Western Family - Whole Dried Apricots, 700 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-whole-dried-apricots-id-00062639348083,2026-12-03,Dried apricots,200 g
 save-on,brown_lentils,find,,,,,Dry brown lentils,900 g
-save-on,egg_noodle,find,,,,,Dry egg noodles,400 g
+save-on,egg_noodle,refresh,00062639172619,"Western Family - BROAD EGG NOODLES, 375 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-broad-egg-noodles-id-00062639172619,2026-12-03,Dry egg noodles,400 g
+save-on,egg_noodle,refresh,00062639172602,"Western Family - Fine Egg Noodles, 375 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-fine-egg-noodles-id-00062639172602,2026-12-03,Dry egg noodles,400 g
+save-on,egg_noodle,refresh,00062639172626,"Western Family - Medium Egg Noodles, 375 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-medium-egg-noodles-id-00062639172626,2026-12-03,Dry egg noodles,400 g
 save-on,macaroni,find,,,,,Elbow macaroni,900 g
-save-on,evaporated_milk,find,,,,,Evaporated milk,354 ml
-save-on,split_peas,find,,,,,Green split peas,900 g
-save-on,rice_jasmine,find,,,,,Jasmine rice,2000 g
+save-on,evaporated_milk,refresh,00059000003115,"Carnation - Evaporated Milk, 354 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/carnation-evaporated-milk-id-00059000003115,2026-12-03,Evaporated milk,354 ml
+save-on,evaporated_milk,refresh,00068700103247,"Pacific - Evaporated Milk, 354 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/pacific-evaporated-milk-id-00068700103247,2026-12-03,Evaporated milk,354 ml
+save-on,evaporated_milk,refresh,00062639351373,"Western Family - Regular Evaporated Milk, 354 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-regular-evaporated-milk-id-00062639351373,2026-12-03,Evaporated milk,354 ml
+save-on,split_peas,refresh,520,"Peas - Split Green, Bulk, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/peas-split-green-bulk-id-520,2026-12-03,Green split peas,900 g
+save-on,split_peas,refresh,00062639364083,"Western Family - Green Split Peas, 900 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-split-peas-id-00062639364083,2026-12-03,Green split peas,900 g
+save-on,rice_jasmine,refresh,00061052406912,"Texana - Thai Jasmine Rice, 2 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/texana-thai-jasmine-rice-id-00061052406912,2026-12-03,Jasmine rice,2000 g
+save-on,rice_jasmine,refresh,00062639184605,"Western Family - Jasmine Rice, 1.81 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-jasmine-rice-id-00062639184605,2026-12-03,Jasmine rice,2000 g
+save-on,rice_jasmine,refresh,00062639184582,"Western Family - Jasmine Rice, 907 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-jasmine-rice-id-00062639184582,2026-12-03,Jasmine rice,2000 g
 save-on,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-save-on,ketchup,find,,,,,Ketchup,750 ml
-save-on,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
-save-on,linguine,find,,,,,Linguine,900 g
-save-on,honey,find,,,,,Liquid honey,357 ml
-save-on,maple_syrup,find,,,,,Maple syrup,375 ml
-save-on,mayo,find,,,,,Mayonnaise,890 ml
-save-on,peanut_butter,find,,,,,Natural peanut butter,500 g
-save-on,olive_oil,find,,,,,Olive oil,1000 ml
-save-on,orzo,find,,,,,Orzo,900 g
-save-on,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
-save-on,panko,find,,,,,Panko breadcrumbs,230 g
-save-on,barley,find,,,,,Pearl barley,900 g
-save-on,penne,find,,,,,Penne,900 g
-save-on,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
-save-on,black_olives,find,,,,,Pitted black olives,200 g
-save-on,raisins,find,,,,,Raisins,350 g
+save-on,ketchup,refresh,00056200926459,"French's - Tomato Ketchup, 750 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/frenchs-tomato-ketchup-id-00056200926459,2026-12-03,Ketchup,750 ml
+save-on,ketchup,refresh,00057000013165,"Heinz - Tomato Ketchup, 750 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/heinz-tomato-ketchup-id-00057000013165,2026-12-03,Ketchup,750 ml
+save-on,ketchup,refresh,00062639314606,"Western Family - Tomato Ketchup, 750 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-tomato-ketchup-id-00062639314606,2026-12-03,Ketchup,750 ml
+save-on,kidney_beans,refresh,00062639371050,"Only Goodness - Red Kidney Beans No Salt Added, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-red-kidney-beans-no-salt-added-id-00062639371050,2026-12-03,Kidney beans,"1 can, 540 ml"
+save-on,kidney_beans,refresh,00067800002467,"Unico - Red Kidney Beans, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-red-kidney-beans-id-00067800002467,2026-12-03,Kidney beans,"1 can, 540 ml"
+save-on,kidney_beans,refresh,00062639198756,"Western Family - Dark Red Kidney Beans, 540 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-dark-red-kidney-beans-id-00062639198756,2026-12-03,Kidney beans,"1 can, 540 ml"
+save-on,linguine,refresh,00064200115810,"Catelli - Classic Linguine Pasta, 900 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/catelli-classic-linguine-pasta-id-00064200115810,2026-12-03,Linguine,900 g
+save-on,linguine,refresh,00062639172572,"Western Family - Pasta Linguine, 900 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pasta-linguine-id-00062639172572,2026-12-03,Linguine,900 g
+save-on,linguine,refresh,00062639382377,"Western Family - Signature Linguine Pasta, 500 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-linguine-pasta-id-00062639382377,2026-12-03,Linguine,900 g
+save-on,honey,refresh,00062639182854,"Western Family - Honey Liquid, 500 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-honey-liquid-id-00062639182854,2026-12-03,Liquid honey,357 ml
+save-on,honey,refresh,00062639288853,"Western Family - Liquid Honey Bear, 375 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-liquid-honey-bear-id-00062639288853,2026-12-03,Liquid honey,357 ml
+save-on,honey,refresh,00062639182861,"Western Family - Liquid Honey, 1 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-liquid-honey-id-00062639182861,2026-12-03,Liquid honey,357 ml
+save-on,maple_syrup,refresh,00062639284565,"Western Family - 100% Pure Maple Syrup Grade A Dark, 375 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-pure-maple-syrup-grade-a-dark-id-00062639284565,2026-12-03,Maple syrup,375 ml
+save-on,maple_syrup,refresh,00062639200909,"Western Family - 100% Pure Maple Syrup, 375 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-pure-maple-syrup-id-00062639200909,2026-12-03,Maple syrup,375 ml
+save-on,maple_syrup,refresh,00062639363932,"Western Family - Pure Maple Syrup, 1 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-maple-syrup-id-00062639363932,2026-12-03,Maple syrup,375 ml
+save-on,mayo,refresh,00068400662907,"Hellmann's - Real Mayonnaise, 1.42 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662907,2026-12-03,Mayonnaise,890 ml
+save-on,mayo,refresh,00068400662600,"Hellmann's - Real Mayonnaise, 890 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662600,2026-12-03,Mayonnaise,890 ml
+save-on,mayo,refresh,00062639365318,"Western Family - Mayonnaise, 890 Millilitre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mayonnaise-id-00062639365318,2026-12-03,Mayonnaise,890 ml
+save-on,peanut_butter,refresh,00068100084665,"Kraft - Only Peanuts All Natural Smooth Peanut Butter, 750 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/kraft-only-peanuts-all-natural-smooth-peanut-butter-id-00068100084665,2026-12-03,Natural peanut butter,500 g
+save-on,peanut_butter,refresh,00062639362805,"Western Family - Natural Smooth Peanut Butter, 1 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-natural-smooth-peanut-butter-id-00062639362805,2026-12-03,Natural peanut butter,500 g
+save-on,peanut_butter,refresh,00062639362799,"Western Family - Peanut Butter - Natural Smooth, 500 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-peanut-butter-natural-smooth-id-00062639362799,2026-12-03,Natural peanut butter,500 g
+save-on,olive_oil,refresh,00041736010123,"FILIPPO BERIO - Extra Virgin Olive Oil, 1 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/filippo-berio-extra-virgin-olive-oil-id-00041736010123,2026-12-03,Olive oil,1000 ml
+save-on,olive_oil,refresh,00062639205584,"Western Family - Extra Virgin Olive Oil, 1 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-extra-virgin-olive-oil-id-00062639205584,2026-12-03,Olive oil,1000 ml
+save-on,olive_oil,refresh,00062639185732,"Western Family - Pure Olive Oil, 1 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-olive-oil-id-00062639185732,2026-12-03,Olive oil,1000 ml
+save-on,orzo,refresh,00062639357184,Orzo Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-orzo-pasta-id-00062639357184,2026-12-03,Orzo,900 g
+save-on,orzo,refresh,00889398070280,Orzo Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/preferisco-orzo-pasta-id-00889398070280,2026-12-03,Orzo,900 g
+save-on,orzo,refresh,00062639382865,Signature Orzo Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-orzo-pasta-id-00062639382865,2026-12-03,Orzo,900 g
+save-on,lasagna_noodles,refresh,00062639172633,Oven-Ready Lasagne Noodles,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-ovenready-lasagne-noodles-id-00062639172633,2026-12-03,Oven-ready lasagna noodles,375 g
+save-on,panko,refresh,00041390050039,Panko Japenese Style Bread Crumbs,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kikkoman-panko-japenese-style-bread-crumbs-id-00041390050039,2026-12-03,Panko breadcrumbs,230 g
+save-on,panko,refresh,00062639354107,Panko Plain Bread Crumbs,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-panko-plain-bread-crumbs-id-00062639354107,2026-12-03,Panko breadcrumbs,230 g
+save-on,barley,refresh,00062639364045,Pearl Barley,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pearl-barley-id-00062639364045,2026-12-03,Pearl barley,900 g
+save-on,barley,refresh,1093,"Pearl, Bulk",https://www.saveonfoods.com/sm/planning/rsid/2225/product/barley-pearl-bulk-id-1093,2026-12-03,Pearl barley,900 g
+save-on,penne,refresh,00064200116220,"Classic, Penne Rigate Pasta",https://www.saveonfoods.com/sm/planning/rsid/2225/product/catelli-classic-penne-rigate-pasta-id-00064200116220,2026-12-03,Penne,900 g
+save-on,penne,refresh,00062639247652,Penne Rigate Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-penne-rigate-pasta-id-00062639247652,2026-12-03,Penne,900 g
+save-on,penne,refresh,00076808011159,Penne Rigate Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/barilla-penne-rigate-pasta-id-00076808011159,2026-12-03,Penne,900 g
+save-on,pineapple,refresh,00062639180256,Chunks Pineapple,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chunks-pineapple-id-00062639180256,2026-12-03,Pineapple chunks,"1 can, 398 ml"
+save-on,pineapple,refresh,00065250004765,Pineapple Chunks,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dole-pineapple-chunks-id-00065250004765,2026-12-03,Pineapple chunks,"1 can, 398 ml"
+save-on,black_olives,refresh,00062639365929,Pitted Large Ripe Black Olives,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pitted-large-ripe-black-olives-id-00062639365929,2026-12-03,Pitted black olives,200 g
+save-on,black_olives,refresh,00062639365912,Pitted Medium Ripe Black Olives,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pitted-medium-ripe-black-olives-id-00062639365912,2026-12-03,Pitted black olives,200 g
+save-on,raisins,refresh,00041143027936,Natural California Raisins,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunmaid-natural-california-raisins-id-00041143027936,2026-12-03,Raisins,350 g
+save-on,raisins,refresh,00062639348205,Seedless Thompson Raisins,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-seedless-thompson-raisins-id-00062639348205,2026-12-03,Raisins,350 g
 save-on,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
-save-on,red_lentils,find,,,,,Red lentils,900 g
-save-on,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
-save-on,peanuts,find,,,,,Roasted unsalted peanuts,400 g
-save-on,salsa,find,,,,,Salsa,650 ml
-save-on,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
-save-on,rice_short,find,,,,,Short-grain rice,2000 g
-save-on,spaghetti,find,,,,,Spaghetti,900 g
-save-on,tomato_paste,find,,,,,Tomato paste,156 ml
-save-on,cashews,find,,,,,Unsalted cashews,200 g
+save-on,red_lentils,refresh,00062639364076,Red Split Lentils,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-red-split-lentils-id-00062639364076,2026-12-03,Red lentils,900 g
+save-on,red_wine_vinegar,refresh,00778518052704,Aceto Di Vino Red Wine Vinegar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-aceto-di-vino-red-wine-vinegar-id-00778518052704,2026-12-03,Red wine vinegar,500 ml
+save-on,red_wine_vinegar,refresh,00062639353742,Red Wine Vinegar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-red-wine-vinegar-id-00062639353742,2026-12-03,Red wine vinegar,500 ml
+save-on,peanuts,refresh,00062639378523,Roasted Unsalted Peanuts,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-unsalted-peanuts-id-00062639378523,2026-12-03,Roasted unsalted peanuts,400 g
+save-on,salsa,refresh,00062639337759,Medium Salsa,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-medium-salsa-id-00062639337759,2026-12-03,Salsa,650 ml
+save-on,gnocchi,refresh,00062639382872,Signature Potato Gnocchi Pasta,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-potato-gnocchi-pasta-id-00062639382872,2026-12-03,Shelf-stable potato gnocchi,500 g
+save-on,rice_short,refresh,2988,"Short Grain Brown Rice, Original",https://www.saveonfoods.com/sm/planning/rsid/2225/product/lundberg-short-grain-brown-rice-original-id-2988,2026-12-03,Short-grain rice,2000 g
+save-on,spaghetti,refresh,00062639172558,Spaghetti,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-spaghetti-id-00062639172558,2026-12-03,Spaghetti,900 g
+save-on,tomato_paste,refresh,00058807388135,Tomato Paste,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hunts-tomato-paste-id-00058807388135,2026-12-03,Tomato paste,156 ml
+save-on,cashews,refresh,00062639379087,Roasted Unsalted Cashews,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-unsalted-cashews-id-00062639379087,2026-12-03,Unsalted cashews,200 g
 save-on,veg_stock,find,,,,,Vegetable stock,900 ml
-save-on,sugar,find,,,,,White sugar,2000 g
-save-on,white_vinegar,find,,,,,White vinegar,1000 ml
-save-on,wild_rice_blend,find,,,,,Wild rice blend,450 g
-save-on,worcestershire,find,,,,,Worcestershire sauce,296 ml
-save-on,apple,find,,,,,Apples,1 piece
-save-on,avocado,find,,,,,Avocado,1 piece
-save-on,bok_choy,find,,,,,Baby bok choy,454 g
-save-on,potato_baby,find,,,,,Baby potatoes,1360 g
-save-on,spinach,find,,,,,Baby spinach,312 g
+save-on,sugar,refresh,00063111103411,Granulated White Sugar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-granulated-white-sugar-id-00063111103411,2026-12-03,White sugar,2000 g
+save-on,white_vinegar,refresh,00062639185916,Pure White Vinegar,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-white-vinegar-id-00062639185916,2026-12-03,White vinegar,1000 ml
+save-on,wild_rice_blend,refresh,00628149278182,Wild Rice Blend,https://www.saveonfoods.com/sm/planning/rsid/2225/product/floating-leaf-wild-rice-blend-id-00628149278182,2026-12-03,Wild rice blend,450 g
+save-on,worcestershire,refresh,00062639341954,Worcestershire Sauce,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-worcestershire-sauce-id-00062639341954,2026-12-03,Worcestershire sauce,296 ml
+save-on,apple,refresh,3283,"Honeycrisp, Large",https://www.saveonfoods.com/sm/planning/rsid/2225/product/apples-honeycrisp-large-id-3283,2026-12-03,Apples,1 piece
+save-on,avocado,refresh,4046,"Ripe, Fresh",https://www.saveonfoods.com/sm/planning/rsid/2225/product/avocados-ripe-fresh-id-4046,2026-12-03,Avocado,1 piece
+save-on,bok_choy,refresh,4544,"Baby Bok Choy, Fresh, Bunch",https://www.saveonfoods.com/sm/planning/rsid/2225/product/yu-baby-bok-choy-fresh-bunch-id-4544,2026-12-03,Baby bok choy,454 g
+save-on,potato_baby,refresh,00629307040115,"Little Yellows Fresh Potatoes, Family Size",https://www.saveonfoods.com/sm/planning/rsid/2225/product/little-potato-co-little-yellows-fresh-potatoes-family-size-id-00629307040115,2026-12-03,Baby potatoes,1360 g
+save-on,spinach,refresh,00062639374655,Baby Spinach,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-baby-spinach-id-00062639374655,2026-12-03,Baby spinach,312 g
 save-on,bell_pepper,find,,,,,Bell peppers,3 pieces
 save-on,bitter_melon,find,,,,,Bitter melon,450 g
-save-on,broccoli,find,,,,,Broccoli,1 head
-save-on,carrot,find,,,,,Carrots,907 g
-save-on,cauliflower,find,,,,,Cauliflower,1 head
-save-on,celery,find,,,,,Celery,1 bunch
-save-on,chayote,find,,,,,Chayote,1 piece
-save-on,cherry_tomato,find,,,,,Cherry tomatoes,340 g
-save-on,cilantro,find,,,,,Cilantro,1 bunch
+save-on,broccoli,refresh,4548,"Crowns, Fresh",https://www.saveonfoods.com/sm/planning/rsid/2225/product/broccoli-crowns-fresh-id-4548,2026-12-03,Broccoli,1 head
+save-on,carrot,refresh,10,"Cello Bag, 3lb",https://www.saveonfoods.com/sm/planning/rsid/2225/product/carrots-cello-bag-3lb-id-10,2026-12-03,Carrots,907 g
+save-on,cauliflower,refresh,4079,"Fresh, Cello Wrapped",https://www.saveonfoods.com/sm/planning/rsid/2225/product/cauliflower-fresh-cello-wrapped-id-4079,2026-12-03,Cauliflower,1 head
+save-on,celery,refresh,4070,"Bunch, Fresh",https://www.saveonfoods.com/sm/planning/rsid/2225/product/celery-bunch-fresh-id-4070,2026-12-03,Celery,1 bunch
+save-on,chayote,refresh,4761,Chayote,https://www.saveonfoods.com/sm/planning/rsid/2225/product/squash-chayote-id-4761,2026-12-03,Chayote,1 piece
+save-on,cherry_tomato,refresh,00062639376291,"Signature Red Cherry Tomatoes, on the Vine",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-red-cherry-tomatoes-on-the-vine-id-00062639376291,2026-12-03,Cherry tomatoes,340 g
+save-on,cilantro,refresh,4889,"Bunch, Fresh",https://www.saveonfoods.com/sm/planning/rsid/2225/product/cilantro-bunch-fresh-id-4889,2026-12-03,Cilantro,1 bunch
 save-on,nopales,find,,,,,Cleaned cactus paddles,400 g
-save-on,daikon,find,,,,,daikon white radish,1000 g
-save-on,eggplant,find,,,,,Eggplant,500 g
-save-on,cucumber,find,,,,,English cucumber,1 piece
-save-on,parsley,find,,,,,Flat-leaf parsley,1 bunch
-save-on,basil,find,,,,,Fresh basil,1 bunch
-save-on,dill,find,,,,,Fresh dill,1 bunch
+save-on,daikon,refresh,4598,"Radish - Daikon, Lo Bok, 645 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/radish-daikon-lo-bok-id-4598,2026-12-03,daikon white radish,1000 g
+save-on,eggplant,refresh,4081,"Eggplant - Purple, Regular, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/eggplant-purple-regular-id-4081,2026-12-03,Eggplant,500 g
+save-on,cucumber,refresh,4593,"Cucumber - Long English, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/cucumber-long-english-id-4593,2026-12-03,English cucumber,1 piece
+save-on,parsley,refresh,4899,"Parsley - Fresh, Bunch, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/parsley-fresh-bunch-id-4899,2026-12-03,Flat-leaf parsley,1 bunch
+save-on,basil,refresh,00062639359713,"Western Family - Fresh Sweet Basil, 84 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-fresh-sweet-basil-id-00062639359713,2026-12-03,Fresh basil,1 bunch
+save-on,dill,refresh,4892,"Dill - Bunched, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/dill-bunched-fresh-id-4892,2026-12-03,Fresh dill,1 bunch
 save-on,galangal,find,,,,,Fresh galangal,100 g
-save-on,ginger,find,,,,,Fresh ginger,100 g
-save-on,mint,find,,,,,Fresh mint,1 bunch
+save-on,ginger,refresh,4612,"Ginger Root - Fresh, 1 Pound",https://www.saveonfoods.com/sm/planning/rsid/2225/product/ginger-root-fresh-id-4612,2026-12-03,Fresh ginger,100 g
+save-on,mint,refresh,4896,"Mint Leaves - Bunched, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/mint-leaves-bunched-fresh-id-4896,2026-12-03,Fresh mint,1 bunch
 save-on,sage,find,,,,,Fresh sage,20 pieces
-save-on,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
-save-on,garlic,find,,,,,garlic bulbs,3 bulbs
-save-on,green_beans,find,,,,,Green beans,454 g
-save-on,green_cabbage,find,,,,,Green cabbage,1000 g
+save-on,shiitake,refresh,00062639374501,"Only Goodness - Shiitake Mushrooms, 100 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-shiitake-mushrooms-id-00062639374501,2026-12-03,Fresh shiitake mushrooms,200 g
+save-on,garlic,refresh,00625195100030,"Garlic - Bulb, Mesh, 3 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/garlic-bulb-mesh-id-00625195100030,2026-12-03,garlic bulbs,3 bulbs
+save-on,green_beans,refresh,4066,"Beans - Green, Whole, Fresh, 1 Pound",https://www.saveonfoods.com/sm/planning/rsid/2225/product/beans-green-whole-fresh-id-4066,2026-12-03,Green beans,454 g
+save-on,green_cabbage,refresh,4069,"Cabbage - Green, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/cabbage-green-fresh-id-4069,2026-12-03,Green cabbage,1000 g
 save-on,green_onion,find,,,,,Green onions,1 bunch
 save-on,green_papaya,find,,,,,Green papaya,800 g
-save-on,jalapeno,find,,,,,Jalapeño,1 piece
-save-on,kabocha,find,,,,,kabocha squash,1000 g
-save-on,lemongrass,find,,,,,Lemongrass,3 stalks
+save-on,jalapeno,refresh,4693,"Jalapeno Peppers - Hot Green, 25 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/jalapeno-peppers-hot-green-id-4693,2026-12-03,Jalapeño,1 piece
+save-on,kabocha,refresh,4769,"Squash - Buttercup ""Kabocha"", Fresh, 782.5 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/squash-buttercup-kabocha-fresh-id-4769,2026-12-03,kabocha squash,1000 g
+save-on,lemongrass,refresh,00772365000796,"Gold Coin - Lemongrass, 150 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-coin-lemongrass-id-00772365000796,2026-12-03,Lemongrass,3 stalks
+save-on,lemongrass,refresh,00062639359522,"Western Family - Fresh Lemongrass, 28 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-fresh-lemongrass-id-00062639359522,2026-12-03,Lemongrass,3 stalks
 save-on,lemon,find,,,,,Lemons,1 piece
 save-on,lime,find,,,,,Limes,1 piece
 save-on,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
 save-on,mango,find,,,,,Mangoes,1 piece
-save-on,bean_sprouts,find,,,,,mung bean sprouts,340 g
+save-on,bean_sprouts,refresh,00853487001271,"Zimmerman Farm - Bean Sprouts, 227 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/zimmerman-farm-bean-sprouts-id-00853487001271,2026-12-03,mung bean sprouts,340 g
 save-on,napa_cabbage,find,,,,,napa cabbage,1000 g
-save-on,okra,find,,,,,Okra,400 g
-save-on,orange,find,,,,,navel oranges,1 piece
+save-on,okra,refresh,00700306905039,"Gold Coin - Okra, Fresh, 230 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-coin-okra-fresh-id-00700306905039,2026-12-03,Okra,400 g
+save-on,orange,refresh,4012,"Oranges - Navel, Extra Large, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/oranges-navel-extra-large-id-4012,2026-12-03,navel oranges,1 piece
 save-on,plantain,find,,,,,Plantains,1 piece
 save-on,poblano,find,,,,,Poblano peppers,1 piece
-save-on,radish,find,,,,,Radishes,250 g
-save-on,onion_red,find,,,,,Red onion,1 piece
-save-on,tomato,find,,,,,roma tomatoes,6 roma tomatoes
-save-on,lettuce,find,,,,,Romaine lettuce,1 head
-save-on,potato_russet,find,,,,,russet potatoes,2270 g
-save-on,snow_peas,find,,,,,Snow peas,200 g
-save-on,sweet_potato,find,,,,,Sweet potatoes,1000 g
+save-on,radish,refresh,4089,"Radishes - Red, Bunch, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/radishes-red-bunch-id-4089,2026-12-03,Radishes,250 g
+save-on,onion_red,refresh,4082,"Onions - Red, Unpeeled, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-red-unpeeled-id-4082,2026-12-03,Red onion,1 piece
+save-on,tomato,refresh,4087,"Tomatoes - Roma, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/tomatoes-roma-fresh-id-4087,2026-12-03,roma tomatoes,6 roma tomatoes
+save-on,lettuce,refresh,4640,"Lettuce - Romaine, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/lettuce-romaine-fresh-id-4640,2026-12-03,Romaine lettuce,1 head
+save-on,potato_russet,refresh,00064879101053,"BC Fresh - Russet Potatotes, 5lb Bag, 2.27 Kilogram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/bc-fresh-russet-potatotes-5lb-bag-id-00064879101053,2026-12-03,russet potatoes,2270 g
+save-on,snow_peas,refresh,00033383703008,"Veggie - Sugar Snow Peas, 200 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/veggie-sugar-snow-peas-id-00033383703008,2026-12-03,Snow peas,200 g
+save-on,sweet_potato,refresh,4091,"Potatoes - Sweet, Fresh, 1 Each",https://www.saveonfoods.com/sm/planning/rsid/2225/product/potatoes-sweet-fresh-id-4091,2026-12-03,Sweet potatoes,1000 g
 save-on,thai_basil,find,,,,,Thai basil,1 bunch
 save-on,watercress,find,,,,,Watercress,200 g
-save-on,mushroom,find,,,,,White mushrooms,227 g
-save-on,onion,find,,,,,yellow onions,1360 g
-save-on,zucchini,find,,,,,Zucchini,1 piece
-save-on,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
-save-on,tofu_firm,find,,,,,Firm tofu,454 g
+save-on,mushroom,refresh,4085,Mushrooms - White - Bulk Fresh,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mushrooms-white-bulk-fresh-id-4085,2026-12-03,White mushrooms,227 g
+save-on,onion,refresh,4093,"Onions - Yellow, Large, 425 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-large-id-4093,2026-12-03,yellow onions,1360 g
+save-on,onion,refresh,4665,"Onions - Yellow, Medium, 215 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-medium-id-4665,2026-12-03,yellow onions,1360 g
+save-on,onion,refresh,52,"Onions - Yellow, Mesh Bagged, 3lb",https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-mesh-bagged-3lb-id-52,2026-12-03,yellow onions,1360 g
+save-on,zucchini,refresh,4067,"Zucchini - Green Squash, Fresh, 400 Gram",https://www.saveonfoods.com/sm/planning/rsid/2225/product/zucchini-green-squash-fresh-id-4067,2026-12-03,Zucchini,1 piece
+save-on,dumpling_wrapper,refresh,00066279007119,Shanghai Dumpling Wrappers,https://www.saveonfoods.com/sm/planning/rsid/2225/product/double-happiness-foods-shanghai-dumpling-wrappers-id-00066279007119,2026-12-03,Dumpling wrappers,40 pieces
+save-on,tofu_firm,refresh,00057864001445,Firm Tofu,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-firm-tofu-id-00057864001445,2026-12-03,Firm tofu,454 g
+save-on,tofu_firm,refresh,00057864000080,"Tofu, Extra Firm",https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-tofu-extra-firm-id-00057864000080,2026-12-03,Firm tofu,454 g
 save-on,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
-save-on,tofu_medium,find,,,,,Medium tofu,454 g
+save-on,tofu_medium,refresh,00777433001200,Fresh Medium Firm Tofu,https://www.saveonfoods.com/sm/planning/rsid/2225/product/superior-fresh-medium-firm-tofu-id-00777433001200,2026-12-03,Medium tofu,454 g
+save-on,tofu_medium,refresh,00057864000011,Red Label Medium Firm Tofu,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-red-label-medium-firm-tofu-id-00057864000011,2026-12-03,Medium tofu,454 g
 save-on,kimchi,find,,,,,Napa cabbage kimchi,500 g
-save-on,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
+save-on,chow_mein_noodle,refresh,00062639186098,Chow Mein Noodles,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chow-mein-noodles-id-00062639186098,2026-12-03,Steamed chow mein noodles,400 g
 save-on,miso,find,,,,,White miso,400 g
-save-on,bay_leaf,find,,,,,Bay leaves,20 pieces
-save-on,black_pepper,find,,,,,Black pepper,100 g jar
-save-on,chili_powder,find,,,,,Chili powder,60 g jar
+save-on,bay_leaf,refresh,00062639359546,Bay Leaves,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-bay-leaves-id-00062639359546,2026-12-03,Bay leaves,20 pieces
+save-on,black_pepper,refresh,00062639355333,Ground Black Pepper,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-ground-black-pepper-id-00062639355333,2026-12-03,Black pepper,100 g jar
+save-on,chili_powder,refresh,00062639355210,Chili Powder,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chili-powder-id-00062639355210,2026-12-03,Chili powder,60 g jar
 save-on,five_spice,find,,,,,Chinese five-spice powder,100 g jar
-save-on,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
+save-on,cinnamon_stick,refresh,00062639355234,Cinnamon - Sticks,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-cinnamon-sticks-id-00062639355234,2026-12-03,Cinnamon sticks,10 pieces
 save-on,cumin_seed,find,,,,,Cumin seeds,60 g jar
-save-on,curry_powder,find,,,,,Curry powder,100 g
-save-on,oregano,find,,,,,Dried oregano,20 g jar
-save-on,rosemary,find,,,,,Dried rosemary,20 g jar
-save-on,thyme,find,,,,,Dried thyme,20 g jar
-save-on,garam_masala,find,,,,,Garam masala,60 g jar
-save-on,cinnamon,find,,,,,Ground cinnamon,60 g jar
+save-on,curry_powder,refresh,00062639355258,Curry Powder,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-curry-powder-id-00062639355258,2026-12-03,Curry powder,100 g
+save-on,oregano,refresh,00062639355302,Oregano Leaves,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-oregano-leaves-id-00062639355302,2026-12-03,Dried oregano,20 g jar
+save-on,rosemary,refresh,00062639355395,Rosemary Leaves,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-rosemary-leaves-id-00062639355395,2026-12-03,Dried rosemary,20 g jar
+save-on,thyme,refresh,00066200019938,Thyme Leaves,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-thyme-leaves-id-00066200019938,2026-12-03,Dried thyme,20 g jar
+save-on,garam_masala,refresh,00062639333775,Garam Masala Mix,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sundar-garam-masala-mix-id-00062639333775,2026-12-03,Garam masala,60 g jar
+save-on,cinnamon,refresh,00062639355227,"Cinnamon, Ground",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-cinnamon-ground-id-00062639355227,2026-12-03,Ground cinnamon,60 g jar
 save-on,coriander,find,,,,,Ground coriander,60 g jar
-save-on,cumin,find,,,,,Ground cumin,60 g jar
+save-on,cumin,refresh,00062639355241,Ground Cumin,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-ground-cumin-id-00062639355241,2026-12-03,Ground cumin,60 g jar
 save-on,sumac,find,,,,,Ground sumac,40 g jar
-save-on,turmeric,find,,,,,Ground turmeric,60 g jar
-save-on,white_pepper,find,,,,,Ground white pepper,40 g jar
-save-on,italian_seasoning,find,,,,,Italian seasoning,20 g jar
-save-on,steak_spice,find,,,,,Montreal steak spice,100 g
-save-on,mustard_seed,find,,,,,Mustard seeds,100 g jar
-save-on,paprika,find,,,,,Paprika,60 g jar
+save-on,turmeric,refresh,00066200019945,Ground Turmeric,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-ground-turmeric-id-00066200019945,2026-12-03,Ground turmeric,60 g jar
+save-on,white_pepper,refresh,00066200000219,Ground White Pepper,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-ground-white-pepper-id-00066200000219,2026-12-03,Ground white pepper,40 g jar
+save-on,italian_seasoning,refresh,00062639355289,Italian Seasoning,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-italian-seasoning-id-00062639355289,2026-12-03,Italian seasoning,20 g jar
+save-on,steak_spice,refresh,00066200020989,La Grille Montreal Steak Spice,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-la-grille-montreal-steak-spice-id-00066200020989,2026-12-03,Montreal steak spice,100 g
+save-on,mustard_seed,refresh,998,"Mustard Seeds, Whole, Bulk",https://www.saveonfoods.com/sm/planning/rsid/2225/product/loose-spice-mustard-seeds-whole-bulk-id-998,2026-12-03,Mustard seeds,100 g jar
+save-on,paprika,refresh,00062639355319,Paprika,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-paprika-id-00062639355319,2026-12-03,Paprika,60 g jar
 save-on,chili_flakes,find,,,,,Red chili flakes,40 g jar
-save-on,salt,find,,,,,Salt,1000 g jar
-save-on,smoked_paprika,find,,,,,Smoked paprika,60 g jar
-save-on,star_anise,find,,,,,Star anise,20 pieces
+save-on,salt,refresh,00066010001055,Table Salt,https://www.saveonfoods.com/sm/planning/rsid/2225/product/windsor-table-salt-id-00066010001055,2026-12-03,Salt,1000 g jar
+save-on,smoked_paprika,refresh,00066200019860,Smoked Paprika,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-smoked-paprika-id-00066200019860,2026-12-03,Smoked paprika,60 g jar
+save-on,star_anise,refresh,00628451734093,Star Anise,https://www.saveonfoods.com/sm/planning/rsid/2225/product/taam-spice-gallery-star-anise-id-00628451734093,2026-12-03,Star anise,20 pieces
 superstore,burger_bun,refresh,20371958_EA,Burger Buns Gigantico,https://www.realcanadiansuperstore.ca/en/burger-buns-gigantico/p/20371958_EA,2026-12-02,Burger buns,8 pieces
 superstore,burger_bun,refresh,21596485_EA,Gusto! Original Hamburger Buns,https://www.realcanadiansuperstore.ca/en/gusto-original-hamburger-buns/p/21596485_EA,2026-12-02,Burger buns,8 pieces
 superstore,burger_bun,refresh,21509645_EA,Hamburger Buns,https://www.realcanadiansuperstore.ca/en/hamburger-buns/p/21509645_EA,2026-12-02,Burger buns,8 pieces

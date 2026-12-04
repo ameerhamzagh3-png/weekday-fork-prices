@@ -1,17 +1,17 @@
 # Price import report
 
-Built 2026-12-04 07:10 UTC.
+Built 2026-12-04 07:11 UTC.
 
 - Rows in Muse files: **1054**: 1004 passed, 1 flagged, 49 rejected
-- Published prices in history: **710**
-- Ingredients with no published price yet (Muse or Statistics Canada): **38** of 263
+- Published prices in history: **1004**
+- Ingredients with no published price yet (Muse or Statistics Canada): **35** of 263
 
 ## Waiting for your approval
 
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-- `2026-12-03-save-on.csv`: 294 rows ready
+Nothing waiting.
 
 ## Flagged for review
 
@@ -81,4 +81,4 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 
 Approved Muse rows and Statistics Canada averages count; staged files do not.
 
-`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `chili_oil`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `pork_belly`, `mackerel`, `chicken_wings`, `anchovy`, `beef_stock`, `chicken_stock`, `ditalini`, `lasagna_noodles`, `veg_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
+`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `chili_oil`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `pork_belly`, `mackerel`, `anchovy`, `beef_stock`, `chicken_stock`, `veg_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
