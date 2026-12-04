@@ -11,3 +11,5 @@
 2026-12-02-superstore-missing.csv
 2026-12-03-tnt.csv
 2026-12-03-save-on.csv
+2026-12-04-walmart.csv
+2026-12-04-walmart.csv:179  # 10 lb onion bag, genuine Walmart price
