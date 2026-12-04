@@ -51,10 +51,10 @@ and checks your work, and the owner approves every file before anything is publi
 | `ingredientId` | from the queue, exactly | chicken_thigh |
 | `sku` | the retailer's product number or code shown on the page or in its address; empty if none | 21000123_KG |
 | `brand` | brand as shown | PC |
-| `productName` | full product name exactly as shown | PC Boneless Skinless Chicken Thighs Value Pack |
+| `productName` | the **full** product name exactly as shown, including the item itself ("Broccoli - Crowns, Fresh", not "Crowns, Fresh") | PC Boneless Skinless Chicken Thighs Value Pack |
 | `listedSize` | the number from the package size (one package) | 1.4 |
 | `listedUnit` | its unit as shown | kg |
-| `multipack` | how many packages the price buys, if it's a multipack; else empty | 4 |
+| `multipack` | how many packages are **physically sealed together** and sold as one item; else empty. Never for "2 for $5" or "4 for $3" deals | 4 |
 | `pricingBasis` | `fixed` for packaged items, `variable` when priced per kg/lb and weighed at the till | fixed |
 | `shelfPrice` | the price shown now, number only | 16.80 |
 | `regularPrice` | the regular ("was") price if on sale; otherwise the same as shelfPrice | 18.99 |
@@ -78,6 +78,8 @@ Package size rules (copy, don't convert):
 - Sold by the piece: how many pieces the price buys and `each`. "Avocado $1.79 ea" → `1`, `each`. "8 buns $3.49" →
   `8`, `each`. "Eggs, 1 dozen" → `1`, `dozen`. "Bunch of cilantro" → `1`, `bunch`.
 - Multipacks: one package's size, plus `multipack`. "4 × 400 ml cans for $6.00" → `400`, `ml`, multipack `4`, `6.00`.
+- Multi-buy deals ("2 for $5", "4 for $3", "buy 2 save $1") are **not** multipacks: leave `multipack` empty, write the price of **one** item in `shelfPrice`, its regular single price in `regularPrice`, and `onSale` = yes.
+- Packs of pieces ("Cucumbers, 3Pk", "Buns, 8 ct"): `listedSize` is the count (`3`, `8`) and `listedUnit` is `each`.
 - Never use the site's "/100 g" unit price instead of the package price; just copy it into `unitPriceShown`
   exactly as shown. Always fill `unitPriceShown` when the site shows one: the program uses it to catch reading
   mistakes in the size or price.

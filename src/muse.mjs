@@ -112,7 +112,9 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     if (!bannerId || !banners.has(bannerId)) return reject('needs a storeId or a known bannerId');
     if (r.bannerId && storeId && r.bannerId !== bannerId) return reject(`storeId ${storeId} belongs to ${bannerId}, not ${r.bannerId}`);
     if (no(r.available)) return reject('not available');
-    const why = nameProblem(s, r.productName);
+    // Some sites split the name: "Broccoli - Crowns, Fresh" arrives as brand "Broccoli", name "Crowns, Fresh".
+    const fullName = r.brand && !r.productName.toLowerCase().includes(String(r.brand).toLowerCase()) ? `${r.brand} ${r.productName}` : r.productName;
+    const why = nameProblem(s, fullName);
     if (why) return reject(why);
 
     const onSale = yes(r.onSale) || (money(r.promoPrice) ?? 0) > 0;
@@ -127,6 +129,12 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     // "no" / empty = one package. "yes" without a count: the listed size is the whole package (e.g. "8 ct, 334 g").
     const multipack = /^(|no|n|false|0|1|yes|y|true)$/i.test(mpText) ? mpFromSize : Number(mpText) * (mx ? mpFromSize : 1);
     if (!(multipack >= 1) || !Number.isFinite(multipack)) return reject('multipack must be the number of packages (or empty)');
+    // A multipack must match the name: "4 for $5" deals are not multipacks, and a "3Pk" is not one piece.
+    const namePack = fullName.match(/(\d+)\s*(?:-\s*)?(?:pk|pack|ct|count)\b/i);
+    const nameSingle = /\b1\s*each\b/i.test(fullName);
+    if (nameSingle && multipack > 1) return reject(`multipack ${multipack} contradicts "1 Each" in the name (multi-buy deals are not multipacks)`);
+    const countUnit = /^(each|ea|count|ct|pc|pcs|piece|pieces|pack|pk)$/i.test(String(r.listedUnit ?? '').trim());
+    if (namePack && countUnit && Number(namePack[1]) > 1 && Number(rawSize) * multipack !== Number(namePack[1])) return reject(`name says ${namePack[1]}-pack but size is ${Number(rawSize) * multipack} ${r.listedUnit}`);
     const variable = /^var/i.test(r.pricingBasis ?? '');
     const shown = parseUnitPrices(r.unitPriceShown);
     let listedSize = rawSize, listedUnit = r.listedUnit;

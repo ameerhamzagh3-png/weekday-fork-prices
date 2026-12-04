@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Statistics Canada, Table 18-10-0245-01, Monthly average retail prices for selected products, British Columbia. Statistics Canada Open Licence.",
- "note": "factor = the app's pack size divided by the StatCan reference size. match: exact = same product and pack; approx = closest StatCan product.",
+ "note": "factor = the app's pack size divided by the StatCan reference size. match: exact = same product and pack; approx = closest StatCan product. Pasta shapes are not mapped: StatCan's 'dry or fresh pasta' average is skewed by fresh pasta (about 3x dry).",
  "map": [
   {
    "ingredientId": "stewing_beef",
@@ -383,48 +383,6 @@
    "factor": 1.5,
    "match": "approx",
    "why": "yogurt, not specifically Greek"
-  },
-  {
-   "ingredientId": "penne",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
-  },
-  {
-   "ingredientId": "spaghetti",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
-  },
-  {
-   "ingredientId": "linguine",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
-  },
-  {
-   "ingredientId": "macaroni",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
-  },
-  {
-   "ingredientId": "orzo",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
-  },
-  {
-   "ingredientId": "ditalini",
-   "product": "Dry or fresh pasta, 500 grams",
-   "factor": 1.8,
-   "match": "approx",
-   "why": "900 g from the 500 g price"
   },
   {
    "ingredientId": "brown_lentils",

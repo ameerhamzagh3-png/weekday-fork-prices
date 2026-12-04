@@ -1,52 +1,637 @@
 {
- "note": "Adjusts the generated shopping spec (src/spec.mjs) where the defaults are not enough. must: groups of words a product name must contain (alternatives separated by |). not: words that rule a product out. search: what to type into the retailer's search box. gramsEach: weight of one piece, to convert per-kg produce prices. buy: override the target as {measure: g|ml|count, qty, text}.",
+ "note": "Adjusts the generated shopping spec (src/spec.mjs) where the defaults are not enough. must: groups of words a product name must contain (alternatives separated by |). not: words that rule a product out. search: what to type into the retailer's search box. gramsEach: weight of one piece, to convert per-kg produce prices. buy: override the target as {measure: g|ml|count, qty, text}. alsoNot: words added to the default exclusions.",
  "items": {
-  "chicken_breast": { "search": "boneless skinless chicken breast", "must": ["chicken", "breast", "boneless"], "not": ["bone-in", "breaded", "marinated", "cooked", "strips", "nuggets"] },
-  "chicken_thigh": { "search": "boneless skinless chicken thighs", "must": ["chicken", "thigh", "boneless"], "not": ["bone-in", "breaded", "marinated", "cooked"] },
-  "chicken_thigh_bone": { "search": "bone-in chicken thighs", "must": ["chicken", "thigh"], "not": ["boneless", "breaded", "marinated", "cooked"] },
-  "pork_chop": { "search": "boneless pork loin chops", "must": ["pork", "chop|loin"], "not": ["bone-in", "marinated", "breaded", "cooked"] },
-  "pork_shoulder": { "search": "boneless pork shoulder", "must": ["pork", "shoulder|butt"], "not": ["bone-in", "pulled", "cooked"] },
-  "ground_beef": { "search": "lean ground beef", "must": ["ground", "beef"], "not": ["extra lean", "patties", "burger"] },
-  "ground_chicken": { "must": ["ground", "chicken"] },
-  "ground_pork": { "must": ["ground", "pork"] },
-  "ground_turkey": { "must": ["ground", "turkey"] },
-  "stewing_beef": { "search": "stewing beef", "must": ["beef", "stew"] },
-  "sirloin": { "search": "top sirloin steak", "must": ["sirloin"], "not": ["ground", "marinated"] },
-  "salmon": { "search": "salmon fillets", "must": ["salmon", "fillet"], "not": ["smoked", "canned", "marinated"] },
-  "shrimp": { "search": "raw peeled shrimp", "must": ["shrimp"], "not": ["cooked", "breaded", "tempura", "ring"] },
-  "white_fish": { "search": "basa fillets", "must": ["basa|tilapia|cod|pollock|sole|haddock"], "not": ["breaded", "battered", "smoked"] },
-  "bacon": { "must": ["bacon"], "not": ["turkey", "bits", "cooked", "precooked"] },
-  "italian_sausage": { "search": "mild italian sausage", "must": ["italian", "sausage"], "not": ["hot", "cooked"] },
-  "eggs": { "search": "large eggs dozen", "must": ["egg"], "not": ["whites", "liquid", "chocolate"], "buy": { "measure": "count", "qty": 12, "text": "12 large eggs" } },
-  "milk": { "search": "2% milk 2 L", "must": ["milk", "2%"], "not": ["chocolate", "lactose", "almond", "oat", "soy", "evaporated", "condensed"] },
-  "butter": { "must": ["butter"], "not": ["peanut", "almond", "apple", "margarine", "chicken"] },
-  "wholegrain_bread": { "search": "whole grain bread loaf", "must": ["bread|loaf"], "not": ["crumbs", "buns", "rolls"], "buy": { "measure": "count", "qty": 1, "text": "1 loaf (about 675 g)" } },
-  "garlic": { "search": "garlic bulbs", "must": ["garlic"], "not": ["minced", "powder", "salt", "peeled", "sauce", "bread"], "gramsEach": 50, "buy": { "measure": "count", "qty": 3, "text": "3 bulbs" } },
-  "celery": { "must": ["celery"], "not": ["salt", "seed", "hearts", "sticks"], "buy": { "measure": "count", "qty": 1, "text": "1 bunch" } },
-  "tomato": { "search": "roma tomatoes", "must": ["roma|plum"], "gramsEach": 100, "buy": { "measure": "count", "qty": 6, "text": "6 roma tomatoes" } },
-  "onion": { "search": "yellow onions", "must": ["onion"], "not": ["green", "red", "sweet", "rings", "powder", "soup", "diced", "chopped", "frozen", "fried", "pickled"] },
-  "potato_russet": { "search": "russet potatoes", "must": ["potato"], "not": ["sweet", "baby", "mini", "chips", "fries", "mashed", "diced", "frozen", "hash"] },
-  "corn": { "search": "frozen corn kernels", "must": ["corn"], "not": ["cob", "creamed", "cream style", "canned", "chips", "starch", "meal", "flour", "tortilla", "dog", "pops"] },
-  "peas": { "search": "frozen green peas", "must": ["peas"], "not": ["snow", "snap", "chick", "split", "canned", "dried", "pigeon", "black-eyed", "wasabi"] },
-  "doenjang": { "search": "doenjang korean soybean paste", "must": ["doenjang|soybean paste|bean paste"], "not": ["miso", "hanamaruki", "marukome", "white", "red", "chili", "gochujang", "black bean", "sweet"] },
-  "orange": { "search": "navel oranges", "must": ["orange"], "not": ["mandarin", "clementine", "blood", "juice", "marmalade", "dried", "candy"] },
-  "pie_pastry": { "search": "frozen pie shells", "must": ["pie", "shell|pastry|crust|dough"], "not": ["filled", "graham", "cookie", "cream", "apple", "cherry", "pumpkin", "chicken", "tart"] },
-  "udon": { "search": "frozen udon noodles", "must": ["udon"], "not": ["soup", "bowl", "instant", "cup", "kit"] },
-  "worcestershire": { "must": ["worcestershire|worchestershire|worcester"] },
-  "daikon": { "search": "daikon white radish", "must": ["daikon|white radish|lobok|radish"], "not": ["pickled", "kimchi", "red radish", "sprout", "dried"] },
-  "napa_cabbage": { "search": "napa cabbage", "must": ["napa"], "not": ["kimchi", "salad", "pickled"] },
-  "kabocha": { "search": "kabocha squash", "must": ["kabocha"] },
-  "bean_sprouts": { "search": "mung bean sprouts", "must": ["sprout"], "not": ["soy", "alfalfa", "pea", "broccoli", "radish", "brussels"] },
-  "chipotle_adobo": { "allow": ["sauce"] },
-  "gochujang": { "allow": ["sauce"] },
-  "sriracha": { "allow": ["sauce"] },
-  "mole_paste": { "allow": ["sauce"] },
-  "curry_roux": { "allow": ["sauce"] }
+  "chicken_breast": {
+   "search": "boneless skinless chicken breast",
+   "must": [
+    "chicken",
+    "breast",
+    "boneless"
+   ],
+   "not": [
+    "bone-in",
+    "breaded",
+    "marinated",
+    "cooked",
+    "strips",
+    "nuggets"
+   ]
+  },
+  "chicken_thigh": {
+   "search": "boneless skinless chicken thighs",
+   "must": [
+    "chicken",
+    "thigh",
+    "boneless"
+   ],
+   "not": [
+    "bone-in",
+    "breaded",
+    "marinated",
+    "cooked"
+   ]
+  },
+  "chicken_thigh_bone": {
+   "search": "bone-in chicken thighs",
+   "must": [
+    "chicken",
+    "thigh"
+   ],
+   "not": [
+    "boneless",
+    "breaded",
+    "marinated",
+    "cooked"
+   ]
+  },
+  "pork_chop": {
+   "search": "boneless pork loin chops",
+   "must": [
+    "pork",
+    "chop|loin"
+   ],
+   "not": [
+    "bone-in",
+    "marinated",
+    "breaded",
+    "cooked"
+   ]
+  },
+  "pork_shoulder": {
+   "search": "boneless pork shoulder",
+   "must": [
+    "pork",
+    "shoulder|butt"
+   ],
+   "not": [
+    "bone-in",
+    "pulled",
+    "cooked"
+   ]
+  },
+  "ground_beef": {
+   "search": "lean ground beef",
+   "must": [
+    "ground",
+    "beef"
+   ],
+   "not": [
+    "extra lean",
+    "patties",
+    "burger"
+   ]
+  },
+  "ground_chicken": {
+   "must": [
+    "ground",
+    "chicken"
+   ]
+  },
+  "ground_pork": {
+   "must": [
+    "ground",
+    "pork"
+   ]
+  },
+  "ground_turkey": {
+   "must": [
+    "ground",
+    "turkey"
+   ]
+  },
+  "stewing_beef": {
+   "search": "stewing beef",
+   "must": [
+    "beef",
+    "stew"
+   ]
+  },
+  "sirloin": {
+   "search": "top sirloin steak",
+   "must": [
+    "sirloin"
+   ],
+   "not": [
+    "ground",
+    "marinated"
+   ]
+  },
+  "salmon": {
+   "search": "salmon fillets",
+   "must": [
+    "salmon",
+    "fillet"
+   ],
+   "not": [
+    "smoked",
+    "canned",
+    "marinated"
+   ]
+  },
+  "shrimp": {
+   "search": "raw peeled shrimp",
+   "must": [
+    "shrimp"
+   ],
+   "not": [
+    "cooked",
+    "breaded",
+    "tempura",
+    "ring"
+   ]
+  },
+  "white_fish": {
+   "search": "basa fillets",
+   "must": [
+    "basa|tilapia|cod|pollock|sole|haddock"
+   ],
+   "not": [
+    "breaded",
+    "battered",
+    "smoked"
+   ]
+  },
+  "bacon": {
+   "must": [
+    "bacon"
+   ],
+   "not": [
+    "turkey",
+    "bits",
+    "cooked",
+    "precooked"
+   ]
+  },
+  "italian_sausage": {
+   "search": "mild italian sausage",
+   "must": [
+    "italian",
+    "sausage"
+   ],
+   "not": [
+    "hot",
+    "cooked"
+   ]
+  },
+  "eggs": {
+   "search": "large eggs dozen",
+   "must": [
+    "egg"
+   ],
+   "not": [
+    "whites",
+    "liquid",
+    "chocolate"
+   ],
+   "buy": {
+    "measure": "count",
+    "qty": 12,
+    "text": "12 large eggs"
+   }
+  },
+  "milk": {
+   "search": "2% milk 2 L",
+   "must": [
+    "milk",
+    "2%"
+   ],
+   "not": [
+    "chocolate",
+    "lactose",
+    "almond",
+    "oat",
+    "soy",
+    "evaporated",
+    "condensed"
+   ]
+  },
+  "butter": {
+   "must": [
+    "butter"
+   ],
+   "not": [
+    "peanut",
+    "almond",
+    "apple",
+    "margarine",
+    "chicken"
+   ]
+  },
+  "wholegrain_bread": {
+   "search": "whole grain bread loaf",
+   "must": [
+    "bread|loaf"
+   ],
+   "not": [
+    "crumbs",
+    "buns",
+    "rolls"
+   ],
+   "buy": {
+    "measure": "count",
+    "qty": 1,
+    "text": "1 loaf (about 675 g)"
+   }
+  },
+  "garlic": {
+   "search": "garlic bulbs",
+   "must": [
+    "garlic"
+   ],
+   "not": [
+    "minced",
+    "powder",
+    "salt",
+    "peeled",
+    "sauce",
+    "bread"
+   ],
+   "gramsEach": 50,
+   "buy": {
+    "measure": "count",
+    "qty": 3,
+    "text": "3 bulbs"
+   }
+  },
+  "celery": {
+   "must": [
+    "celery"
+   ],
+   "not": [
+    "salt",
+    "seed",
+    "hearts",
+    "sticks"
+   ],
+   "buy": {
+    "measure": "count",
+    "qty": 1,
+    "text": "1 bunch"
+   }
+  },
+  "tomato": {
+   "search": "roma tomatoes",
+   "must": [
+    "roma|plum"
+   ],
+   "gramsEach": 100,
+   "buy": {
+    "measure": "count",
+    "qty": 6,
+    "text": "6 roma tomatoes"
+   }
+  },
+  "onion": {
+   "search": "yellow onions",
+   "must": [
+    "onion"
+   ],
+   "not": [
+    "green",
+    "red",
+    "sweet",
+    "rings",
+    "powder",
+    "soup",
+    "diced",
+    "chopped",
+    "frozen",
+    "fried",
+    "pickled"
+   ]
+  },
+  "potato_russet": {
+   "search": "russet potatoes",
+   "must": [
+    "potato"
+   ],
+   "not": [
+    "sweet",
+    "baby",
+    "mini",
+    "chips",
+    "fries",
+    "mashed",
+    "diced",
+    "frozen",
+    "hash"
+   ]
+  },
+  "corn": {
+   "search": "frozen corn kernels",
+   "must": [
+    "corn"
+   ],
+   "not": [
+    "cob",
+    "creamed",
+    "cream style",
+    "canned",
+    "chips",
+    "starch",
+    "meal",
+    "flour",
+    "tortilla",
+    "dog",
+    "pops"
+   ]
+  },
+  "peas": {
+   "search": "frozen green peas",
+   "must": [
+    "peas"
+   ],
+   "not": [
+    "snow",
+    "snap",
+    "chick",
+    "split",
+    "canned",
+    "dried",
+    "pigeon",
+    "black-eyed",
+    "wasabi"
+   ]
+  },
+  "doenjang": {
+   "search": "doenjang korean soybean paste",
+   "must": [
+    "doenjang|soybean paste|bean paste"
+   ],
+   "not": [
+    "miso",
+    "hanamaruki",
+    "marukome",
+    "white",
+    "red",
+    "chili",
+    "gochujang",
+    "black bean",
+    "sweet"
+   ]
+  },
+  "orange": {
+   "search": "navel oranges",
+   "must": [
+    "orange"
+   ],
+   "not": [
+    "mandarin",
+    "clementine",
+    "blood",
+    "juice",
+    "marmalade",
+    "dried",
+    "candy"
+   ]
+  },
+  "pie_pastry": {
+   "search": "frozen pie shells",
+   "must": [
+    "pie",
+    "shell|pastry|crust|dough"
+   ],
+   "not": [
+    "filled",
+    "graham",
+    "cookie",
+    "cream",
+    "apple",
+    "cherry",
+    "pumpkin",
+    "chicken",
+    "tart"
+   ]
+  },
+  "udon": {
+   "search": "frozen udon noodles",
+   "must": [
+    "udon"
+   ],
+   "not": [
+    "soup",
+    "bowl",
+    "instant",
+    "cup",
+    "kit",
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "worcestershire": {
+   "must": [
+    "worcestershire|worchestershire|worcester"
+   ]
+  },
+  "daikon": {
+   "search": "daikon white radish",
+   "must": [
+    "daikon|white radish|lobok|radish"
+   ],
+   "not": [
+    "pickled",
+    "kimchi",
+    "red radish",
+    "sprout",
+    "dried"
+   ]
+  },
+  "napa_cabbage": {
+   "search": "napa cabbage",
+   "must": [
+    "napa"
+   ],
+   "not": [
+    "kimchi",
+    "salad",
+    "pickled"
+   ]
+  },
+  "kabocha": {
+   "search": "kabocha squash",
+   "must": [
+    "kabocha"
+   ]
+  },
+  "bean_sprouts": {
+   "search": "mung bean sprouts",
+   "must": [
+    "sprout"
+   ],
+   "not": [
+    "soy",
+    "alfalfa",
+    "pea",
+    "broccoli",
+    "radish",
+    "brussels"
+   ]
+  },
+  "chipotle_adobo": {
+   "allow": [
+    "sauce"
+   ]
+  },
+  "gochujang": {
+   "allow": [
+    "sauce"
+   ]
+  },
+  "sriracha": {
+   "allow": [
+    "sauce"
+   ]
+  },
+  "mole_paste": {
+   "allow": [
+    "sauce"
+   ]
+  },
+  "curry_roux": {
+   "allow": [
+    "sauce"
+   ]
+  },
+  "macaroni": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "penne": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "spaghetti": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "linguine": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "orzo": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "ditalini": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "jumbo_shells": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "egg_noodle": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "lasagna_noodles": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ],
+   "must": [
+    "lasagna|lasagne"
+   ]
+  },
+  "flour": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "panko": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "couscous": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "soba": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "wheat_noodle": {
+   "alsoNot": [
+    "gluten free",
+    "gluten-free"
+   ]
+  },
+  "barley": {
+   "must": [
+    "barley|pearl"
+   ]
+  }
  },
  "gramsEach": {
-  "apple": 180, "avocado": 200, "bell_pepper": 170, "broccoli": 450, "cauliflower": 900, "chayote": 300, "cucumber": 400, "jalapeno": 25, "lemon": 120, "lime": 70, "mango": 350, "orange": 200, "plantain": 250, "poblano": 100, "onion_red": 200, "lettuce": 600, "zucchini": 250,
-  "basil": 30, "mint": 30, "dill": 30, "thai_basil": 30, "cilantro": 60, "parsley": 60, "green_onion": 100,
-  "sage": 1, "bay_leaf": 0.3, "makrut_lime_leaf": 0.5, "star_anise": 1, "cinnamon_stick": 4,
-  "nori": 2.7, "dumpling_wrapper": 10, "lumpia_wrapper": 20, "rice_paper": 12, "tostadas": 15, "guajillo": 6, "corn_tortilla": 26, "flour_tortilla": 45, "burger_bun": 65, "sub_roll": 100, "naan": 90, "pita": 75, "wholegrain_bread": 675, "radish": 250, "watercress": 200
+  "apple": 180,
+  "avocado": 200,
+  "bell_pepper": 170,
+  "broccoli": 450,
+  "cauliflower": 900,
+  "chayote": 300,
+  "cucumber": 400,
+  "jalapeno": 25,
+  "lemon": 120,
+  "lime": 70,
+  "mango": 350,
+  "orange": 200,
+  "plantain": 250,
+  "poblano": 100,
+  "onion_red": 200,
+  "lettuce": 600,
+  "zucchini": 250,
+  "basil": 30,
+  "mint": 30,
+  "dill": 30,
+  "thai_basil": 30,
+  "cilantro": 60,
+  "parsley": 60,
+  "green_onion": 100,
+  "sage": 1,
+  "bay_leaf": 0.3,
+  "makrut_lime_leaf": 0.5,
+  "star_anise": 1,
+  "cinnamon_stick": 4,
+  "nori": 2.7,
+  "dumpling_wrapper": 10,
+  "lumpia_wrapper": 20,
+  "rice_paper": 12,
+  "tostadas": 15,
+  "guajillo": 6,
+  "corn_tortilla": 26,
+  "flour_tortilla": 45,
+  "burger_bun": 65,
+  "sub_roll": 100,
+  "naan": 90,
+  "pita": 75,
+  "wholegrain_bread": 675,
+  "radish": 250,
+  "watercress": 200,
+  "eggplant": 450,
+  "lemongrass": 30,
+  "celery": 700
  }
 }

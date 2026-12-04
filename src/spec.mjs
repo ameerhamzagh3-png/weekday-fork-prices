@@ -40,7 +40,7 @@ export function buildSpec(ingredients = readJson('catalog/ingredients.json'), ov
     // `allow` drops words from the default exclusions (e.g. sriracha is sold as "Sriracha Sauce").
     // Spices are sold as "cumin powder", "chili powder": powder only rules out non-spices.
     const spice = i.unit === 'tsp' || /powder|ground|seasoning|spice/i.test(i.name);
-    const not = o.not ?? [...NOT, ...CONDITIONAL_NOT.filter((w) => !name.includes(w) && !(spice && w === 'powder'))].filter((w) => !must.some((g) => g.includes(w)) && !(o.allow ?? []).includes(w));
+    const not = o.not ?? [...NOT, ...CONDITIONAL_NOT.filter((w) => !name.includes(w) && !(spice && w === 'powder'))].filter((w) => !must.some((g) => g.includes(w)) && !(o.allow ?? []).includes(w)).concat(o.alsoNot ?? []);
     return {
       ingredientId: i.id,
       name: i.name,

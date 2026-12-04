@@ -181,3 +181,17 @@ test('Japanese miso is not Korean doenjang', () => {
   const [r] = run([row({ ingredientId: 'doenjang', productName: 'Hanamaruki Red Soybean Paste', listedSize: '500', listedUnit: 'g', shelfPrice: '5.89' })]);
   assert.equal(r.state, 'rejected');
 });
+
+test('Save-On habits: name split into brand, multi-buy deals, 3-packs, gluten-free pasta', () => {
+  const res = run([
+    row({ ingredientId: 'broccoli', brand: 'Broccoli', productName: 'Crowns, Fresh', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '2.46', unitPriceShown: '$0.88/100g' }),
+    row({ ingredientId: 'lemon', productName: 'Lemons - Large, Fresh, 1 Each', listedSize: '1', listedUnit: 'each', multipack: '4', shelfPrice: '0.99', regularPrice: '1.49', onSale: 'yes' }),
+    row({ ingredientId: 'cucumber', brand: 'Windset Farms', productName: 'Windset Farms - Long English Cucumbers, 3Pk', listedSize: '1', listedUnit: 'each', shelfPrice: '7.99' }),
+    row({ ingredientId: 'macaroni', brand: 'Barilla', productName: 'Barilla - Gluten Free Elbows Macaroni Pasta, 340 Gram', listedSize: '340', listedUnit: 'g', shelfPrice: '4.49' }),
+    row({ ingredientId: 'lemon', productName: 'Lemons - Large, Fresh, 1 Each', listedSize: '1', listedUnit: 'each', shelfPrice: '1.49' }),
+  ]);
+  assert.deepEqual(states(res), ['accepted', 'rejected', 'rejected', 'rejected', 'accepted']);
+  assert.match(res[1].reasons[0], /1 Each/);
+  assert.match(res[2].reasons[0], /3-pack/);
+  assert.match(res[3].reasons[0], /gluten/);
+});
