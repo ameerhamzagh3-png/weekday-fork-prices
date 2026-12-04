@@ -1,9 +1,9 @@
 # Price import report
 
-Built 2026-12-04 16:23 UTC.
+Built 2026-12-04 16:25 UTC.
 
 - Rows in Muse files: **1338**: 1245 passed, 2 flagged, 91 rejected
-- Published prices in history: **1004**
+- Published prices in history: **1246**
 - Ingredients with no published price yet (Muse or Statistics Canada): **35** of 263
 
 ## Waiting for your approval
@@ -11,7 +11,7 @@ Built 2026-12-04 16:23 UTC.
 New Muse files are not published until you approve them. Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-- `2026-12-04-walmart.csv`: 241 rows ready
+Nothing waiting.
 
 ## Flagged for review
 
@@ -20,7 +20,6 @@ Unusual but possibly genuine prices. Check the product page, then approve the ro
 | Row | Ingredient | Product | Why |
 |---|---|---|---|
 | 2026-12-03-save-on.csv:140 | white_beans | San Remo - Oils Cannellini Beans, 398 Millilitre | $5.41 is more than 3x away from the BC average $1.80 |
-| 2026-12-04-walmart.csv:179 | onion | Onion, Yellow, 4.54 kg/ 10 lb bag | $1.27 is more than 3x away from the BC average $5.15 |
 
 ## Rejected rows
 

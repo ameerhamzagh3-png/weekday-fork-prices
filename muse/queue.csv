@@ -2816,49 +2816,52 @@ tnt,chili_flakes,find,,,,,Red chili flakes,40 g jar
 tnt,salt,refresh,75532101,Ca Na Natural Sea Salt (1kg),https://www.tntsupermarket.com/eng/75532101-ca-na-iodized-sea-salt-1kg.html,2026-12-03,Salt,1000 g jar
 tnt,smoked_paprika,find,,,,,Smoked paprika,60 g jar
 tnt,star_anise,refresh,52268601,T&T Star Anise (55g),https://www.tntsupermarket.com/eng/52268601-tnt-star-anise.html,2026-12-03,Star anise,20 pieces
-walmart,burger_bun,find,,,,,Burger buns,8 pieces
-walmart,corn_tortilla,find,,,,,Corn tortillas,30 pieces
+walmart,burger_bun,refresh,6000188080451,Dempster's® Signature The Classic Burger Buns,https://www.walmart.ca/en/ip/Dempster-s-Signature-The-Classic-Burger-Buns/6000188080451,2026-12-04,Burger buns,8 pieces
+walmart,burger_bun,refresh,6000197074402,"Dempster's® Signature The Gold Burger Buns, Pack of 8",https://www.walmart.ca/en/ip/Dempster-s-Signature-The-Gold-Burger-Buns-Pack-of-8/6000197074402,2026-12-04,Burger buns,8 pieces
+walmart,corn_tortilla,refresh,6000208190776,"Tia Rosa Yellow Corn Tortillas, Pack of 8",https://www.walmart.ca/en/ip/Tia-Rosa-Yellow-Corn-Tortillas-Pack-of-8/6000208190776,2026-12-04,Corn tortillas,30 pieces
 walmart,sub_roll,find,,,,,Crusty sub rolls,4 pieces
-walmart,flour_tortilla,find,,,,,Flour tortillas,10 pieces
-walmart,naan,find,,,,,Naan,4 pieces
+walmart,flour_tortilla,refresh,6000208190684,"Tia Rosa White Flour Tortillas, Pack of 10",https://www.walmart.ca/en/ip/Tia-Rosa-White-Flour-Tortillas-Pack-of-10/6000208190684,2026-12-04,Flour tortillas,10 pieces
+walmart,naan,refresh,715NXEO0CHUT,Your Fresh Market Original Naan,https://www.walmart.ca/en/ip/Your-Fresh-Market-Original-Naan/715NXEO0CHUT,2026-12-04,Naan,4 pieces
 walmart,pita,find,,,,,Pita bread,6 pieces
-walmart,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
-walmart,butter,find,,,,,Butter,454 g
-walmart,eggs,find,,,,,large eggs dozen,12 large eggs
-walmart,feta,find,,,,,Feta,200 g
-walmart,cheese_curds,find,,,,,Fresh cheese curds,300 g
-walmart,milk,find,,,,,2% milk 2 L,2000 ml
-walmart,cheddar,find,,,,,Old cheddar,400 g
-walmart,paneer,find,,,,,Paneer,350 g
-walmart,parmesan,find,,,,,Parmesan,200 g
-walmart,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
+walmart,wholegrain_bread,refresh,6000207432667,"Great Value Ancient Grains Multigrain Loaf, Source of 11 Essential Nutrients, 600 g",https://www.walmart.ca/en/ip/Great-Value-Ancient-Grains-Multigrain-Loaf-Source-of-11-Essential-Nutrients-600-g/6000207432667,2026-12-04,whole grain bread loaf,1 loaf (about 675 g)
+walmart,butter,refresh,6000200237828,Great Value Salted Butter,https://www.walmart.ca/en/ip/Great-Value-Salted-Butter/6000200237828,2026-12-04,Butter,454 g
+walmart,eggs,refresh,10052944,Great Value Large 12 Eggs,https://www.walmart.ca/en/ip/Great-Value-Large-12-Eggs/10052944,2026-12-04,large eggs dozen,12 large eggs
+walmart,feta,refresh,6000191270645,Tre Stelle Traditional Feta Cheese 200 g,https://www.walmart.ca/en/ip/Tre-Stelle-Traditional-Feta-Cheese-200-g/6000191270645,2026-12-04,Feta,200 g
+walmart,cheese_curds,refresh,6000199413626,Bothwell Cheese. White Cheese Curds,https://www.walmart.ca/en/ip/Bothwell-Cheese-White-Cheese-Curds/6000199413626,2026-12-04,Fresh cheese curds,300 g
+walmart,milk,refresh,10183930,Dairyland 2% Milk,https://www.walmart.ca/en/ip/Dairyland-2-Milk/10183930,2026-12-04,2% milk 2 L,2000 ml
+walmart,cheddar,refresh,6000208884796,Great Value Old Cheddar Cheese,https://www.walmart.ca/en/ip/Great-Value-Old-Cheddar-Cheese/6000208884796,2026-12-04,Old cheddar,400 g
+walmart,paneer,refresh,7IV2GU7SZ8YQ,"Verka Fresh Paneer, 300g",https://www.walmart.ca/en/ip/Verka-Fresh-Paneer-300g/7IV2GU7SZ8YQ,2026-12-04,Paneer,350 g
+walmart,parmesan,refresh,6000208884646,Great Value Parmesan Shredded Cheese,https://www.walmart.ca/en/ip/Great-Value-Parmesan-Shredded-Cheese/6000208884646,2026-12-04,Parmesan,200 g
+walmart,greek_yogurt,refresh,6000194124296,"Liberté Greek 0% Yogurt, Plain, High Protein, 750 g",https://www.walmart.ca/en/ip/Libert-Greek-0-Yogurt-Plain-High-Protein-750-g/6000194124296,2026-12-04,Plain Greek yogurt,750 g
 walmart,queso_fresco,find,,,,,Queso fresco,300 g
-walmart,ricotta,find,,,,,Ricotta,475 g
+walmart,ricotta,refresh,6000195940157,Your Fresh Market Ricotta Cheese 475 g,https://www.walmart.ca/en/ip/Your-Fresh-Market-Ricotta-Cheese-475-g/6000195940157,2026-12-04,Ricotta,475 g
 walmart,ricotta_salata,find,,,,,Ricotta salata,200 g
-walmart,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-walmart,mozzarella,find,,,,,Shredded mozzarella,320 g
-walmart,sour_cream,find,,,,,Sour cream,500 ml
-walmart,heavy_cream,find,,,,,Whipping cream,473 ml
-walmart,corn,find,,,,,frozen corn kernels,750 g
-walmart,peas,find,,,,,frozen green peas,750 g
-walmart,pie_pastry,find,,,,,frozen pie shells,400 g
-walmart,edamame,find,,,,,Frozen shelled edamame,400 g
+walmart,texmex_cheese,refresh,6000208884588,Great Value Tex Mex Shredded Cheese,https://www.walmart.ca/en/ip/Great-Value-Tex-Mex-Shredded-Cheese/6000208884588,2026-12-04,Shredded Tex-Mex cheese,320 g
+walmart,mozzarella,refresh,6000208884127,Great Value Pizza Mozzarella Shredded Cheese,https://www.walmart.ca/en/ip/Great-Value-Pizza-Mozzarella-Shredded-Cheese/6000208884127,2026-12-04,Shredded mozzarella,320 g
+walmart,sour_cream,refresh,6000196397990,Great Value Sour Cream,https://www.walmart.ca/en/ip/Great-Value-Sour-Cream/6000196397990,2026-12-04,Sour cream,500 ml
+walmart,heavy_cream,refresh,6000196712520,Dairyland 33% Whipping Cream,https://www.walmart.ca/en/ip/Dairyland-33-Whipping-Cream/6000196712520,2026-12-04,Whipping cream,473 ml
+walmart,corn,refresh,6000192235348,"Great Value Whole Kernel Corn, 750 g",https://www.walmart.ca/en/ip/Great-Value-Whole-Kernel-Corn-750-g/6000192235348,2026-12-04,frozen corn kernels,750 g
+walmart,peas,refresh,6000198512914,"Great Value Frozen Green Peas, 750 g",https://www.walmart.ca/en/ip/Great-Value-Frozen-Green-Peas-750-g/6000198512914,2026-12-04,frozen green peas,750 g
+walmart,pie_pastry,refresh,6000191274042,"Great Value Deep Dish Pie Shells, 380 g",https://www.walmart.ca/en/ip/Great-Value-Deep-Dish-Pie-Shells-380-g/6000191274042,2026-12-04,frozen pie shells,400 g
+walmart,edamame,refresh,6000196642634,"Len Xiang Frozen Shelled Edamame - Peeled Soy Beans 400g - Contain Soy, Net Wt. 400g",https://www.walmart.ca/en/ip/Len-Xiang-Frozen-Shelled-Edamame-Peeled-Soy-Beans-400g-Contain-Soy-Net-Wt-400g/6000196642634,2026-12-04,Frozen shelled edamame,400 g
 walmart,udon,find,,,,,frozen udon noodles,1000 g
 walmart,fish_cake,find,,,,,Korean fish cakes,300 g
 walmart,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
 walmart,filo,find,,,,,Plain filo pastry sheets,454 g
-walmart,shrimp,find,,,,,raw peeled shrimp,340 g
-walmart,white_fish,find,,,,,basa fillets,400 g
+walmart,shrimp,refresh,2CMBO41BYDTL,"Great Value Raw Wild Argentinian Shrimp, GV Argentinian Shrimp, Raw Peeled 340g",https://www.walmart.ca/en/ip/Great-Value-Raw-Wild-Argentinian-Shrimp-GV-Argentinian-Shrimp-Raw-Peeled-340g/2CMBO41BYDTL,2026-12-04,raw peeled shrimp,340 g
+walmart,white_fish,refresh,68NX9SLQ3ZYX,"Great Value Skinless Basa Fillets, 500 g",https://www.walmart.ca/en/ip/Great-Value-Skinless-Basa-Fillets-500-g/68NX9SLQ3ZYX,2026-12-04,basa fillets,400 g
 walmart,annatto_oil,find,,,,,Annatto oil,250 ml
 walmart,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
 walmart,chili_bean_paste,find,,,,,Chili bean paste,200 g
 walmart,chili_oil,find,,,,,Chili crisp oil,200 ml
 walmart,sesame_paste,find,,,,,Chinese sesame paste,200 g
 walmart,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
-walmart,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-walmart,coconut_water,find,,,,,Coconut water,1000 ml
+walmart,coconut_milk,refresh,6000200284903,Delicious Kitchen Premium Coconut Milk 400ml,https://www.walmart.ca/en/ip/Delicious-Kitchen-Premium-Coconut-Milk-400ml/6000200284903,2026-12-04,Coconut milk,"1 can, 400 ml"
+walmart,coconut_milk,refresh,6000188760747,"Grace Coconut Milk, 400ml Can",https://www.walmart.ca/en/ip/Grace-Coconut-Milk-400ml-Can/6000188760747,2026-12-04,Coconut milk,"1 can, 400 ml"
+walmart,coconut_milk,refresh,10225775,Thai Kitchen Pure Coconut Milk,https://www.walmart.ca/en/ip/Thai-Kitchen-Pure-Coconut-Milk/10225775,2026-12-04,Coconut milk,"1 can, 400 ml"
+walmart,coconut_water,refresh,6000200284711,Delicious Kitchen 100% Pure Coconut Water 1L,https://www.walmart.ca/en/ip/Delicious-Kitchen-100-Pure-Coconut-Water-1L/6000200284711,2026-12-04,Coconut water,1000 ml
 walmart,tostadas,find,,,,,Corn tostadas,12 pieces
-walmart,dark_soy,find,,,,,Dark soy sauce,500 ml
+walmart,dark_soy,refresh,10278824,"Pearl River Bridge PRB Dark Soy Sauce, 500 ml",https://www.walmart.ca/en/ip/Pearl-River-Bridge-PRB-Dark-Soy-Sauce-500-ml/10278824,2026-12-04,Dark soy sauce,500 ml
 walmart,dashi,find,,,,,Dashi powder,50 g
 walmart,guajillo,find,,,,,Dried guajillo chiles,8 pieces
 walmart,dried_seaweed,find,,,,,Dried seaweed,50 g
@@ -2867,186 +2870,248 @@ walmart,soya_chunks,find,,,,,Dry soy protein chunks,200 g
 walmart,wheat_noodle,find,,,,,Dry wheat noodles,400 g
 walmart,fermented_black_beans,find,,,,,Fermented black beans,200 g
 walmart,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
-walmart,fish_sauce,find,,,,,Fish sauce,700 ml
-walmart,rice_noodle,find,,,,,Flat rice noodles,400 g
+walmart,fish_sauce,refresh,77U7DWXUO6G9,Squid Brand Fish Sauce,https://www.walmart.ca/en/ip/Squid-Brand-Fish-Sauce/77U7DWXUO6G9,2026-12-04,Fish sauce,700 ml
+walmart,rice_noodle,refresh,32KU7DHN99RQ,"Blue Dragon Pad Thai Rice Noodles, 300g",https://www.walmart.ca/en/ip/Blue-Dragon-Pad-Thai-Rice-Noodles-300g/32KU7DHN99RQ,2026-12-04,Flat rice noodles,400 g
 walmart,aburaage,find,,,,,Fried tofu pouches,200 g
 walmart,gochujang,find,,,,,Gochujang,500 g
-walmart,hoisin,find,,,,,Hoisin sauce,350 ml
+walmart,hoisin,refresh,10316022,Lkk Hoisin Sauce 445Ml,https://www.walmart.ca/en/ip/Lkk-Hoisin-Sauce-445Ml/10316022,2026-12-04,Hoisin sauce,350 ml
 walmart,curry_roux,find,,,,,Japanese curry roux,220 g
 walmart,rice_cakes,find,,,,,Korean rice cakes,600 g
 walmart,doenjang,find,,,,,doenjang korean soybean paste,500 g
-walmart,liver_spread,find,,,,,Liver spread,85 g
+walmart,liver_spread,refresh,6000197100086,Palm Liver Spread,https://www.walmart.ca/en/ip/Palm-Liver-Spread/6000197100086,2026-12-04,Liver spread,85 g
 walmart,massaman_paste,find,,,,,Massaman curry paste,114 g
-walmart,mirin,find,,,,,Mirin,300 ml
-walmart,nori,find,,,,,Nori sheets,10 pieces
-walmart,oyster_sauce,find,,,,,Oyster sauce,255 ml
+walmart,mirin,refresh,6000188762793,Kikkoman Manjo Aji-Mirin sweet cooking rice wine seasoning,https://www.walmart.ca/en/ip/Kikkoman-Manjo-Aji-Mirin-sweet-cooking-rice-wine-seasoning/6000188762793,2026-12-04,Mirin,300 ml
+walmart,nori,refresh,6000201549041,Delicious Kitchen Sushi Nori Roasted Seaweed Sheets,https://www.walmart.ca/en/ip/Delicious-Kitchen-Sushi-Nori-Roasted-Seaweed-Sheets/6000201549041,2026-12-04,Nori sheets,10 pieces
+walmart,oyster_sauce,refresh,6XJL3120M5ES,Haday Superior Oyster Sauce,https://www.walmart.ca/en/ip/Haday-Superior-Oyster-Sauce/6XJL3120M5ES,2026-12-04,Oyster sauce,255 ml
 walmart,panang_paste,find,,,,,Panang curry paste,114 g
 walmart,danmuji,find,,,,,Pickled yellow radish,350 g
 walmart,mole_paste,find,,,,,Prepared mole paste,235 g
-walmart,rice_flour,find,,,,,Rice flour,400 g
+walmart,rice_flour,refresh,6000188763067,Rice Flour,https://www.walmart.ca/en/ip/Rice-Flour/6000188763067,2026-12-04,Rice flour,400 g
 walmart,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-walmart,vermicelli,find,,,,,Rice vermicelli,400 g
-walmart,rice_vinegar,find,,,,,Rice vinegar,355 ml
-walmart,sesame_seeds,find,,,,,Sesame seeds,100 g
+walmart,vermicelli,refresh,6000188764184,Kongmoon rice vermicelli,https://www.walmart.ca/en/ip/Kongmoon-rice-vermicelli/6000188764184,2026-12-04,Rice vermicelli,400 g
+walmart,rice_vinegar,refresh,6TP7E7GJXEHS,Great Value Rice Vinegar,https://www.walmart.ca/en/ip/Great-Value-Rice-Vinegar/6TP7E7GJXEHS,2026-12-04,Rice vinegar,355 ml
+walmart,sesame_seeds,refresh,10303377,Great Value Sesame Seeds,https://www.walmart.ca/en/ip/Great-Value-Sesame-Seeds/10303377,2026-12-04,Sesame seeds,100 g
 walmart,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
 walmart,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
 walmart,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-walmart,soy_sauce,find,,,,,Soy sauce,500 ml
+walmart,soy_sauce,refresh,10268884,Kikkoman Soy Sauce 591mL,https://www.walmart.ca/en/ip/Kikkoman-Soy-Sauce-591mL/10268884,2026-12-04,Soy sauce,500 ml
 walmart,moong_dal,find,,,,,Split yellow mung beans,900 g
-walmart,sriracha,find,,,,,Sriracha,435 ml
+walmart,sriracha,refresh,23382,Huy Fong Sriracha Hot Chili Sauce,https://www.walmart.ca/en/ip/Huy-Fong-Sriracha-Hot-Chili-Sauce/23382,2026-12-04,Sriracha,435 ml
+walmart,sriracha,refresh,10315648,Lee Kum Kee - Sriracha Chili Sauce,https://www.walmart.ca/en/ip/Lee-Kum-Kee-Sriracha-Chili-Sauce/10315648,2026-12-04,Sriracha,435 ml
 walmart,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
 walmart,tamarind,find,,,,,Tamarind concentrate,200 ml
-walmart,green_curry_paste,find,,,,,Thai green curry paste,114 g
-walmart,red_curry_paste,find,,,,,Thai red curry paste,114 g
+walmart,green_curry_paste,refresh,6000200540678,Thai Kitchen Green Curry Paste,https://www.walmart.ca/en/ip/Thai-Kitchen-Green-Curry-Paste/6000200540678,2026-12-04,Thai green curry paste,114 g
+walmart,red_curry_paste,refresh,6000200540148,Thai Kitchen Red Curry Paste,https://www.walmart.ca/en/ip/Thai-Kitchen-Red-Curry-Paste/6000200540148,2026-12-04,Thai red curry paste,114 g
 walmart,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
 walmart,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
-walmart,sesame_oil,find,,,,,Toasted sesame oil,250 ml
+walmart,sesame_oil,refresh,41OW6LZHO2LX,Great Value Pure Sesame Oil,https://www.walmart.ca/en/ip/Great-Value-Pure-Sesame-Oil/41OW6LZHO2LX,2026-12-04,Toasted sesame oil,250 ml
 walmart,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
-walmart,mung_beans,find,,,,,Whole mung beans,900 g
-walmart,bacon,find,,,,,Bacon,375 g
-walmart,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
+walmart,mung_beans,refresh,5MLQR95T5MJR,Sitara Whole Mung Beans - 4 LB 1.8 kg,https://www.walmart.ca/en/ip/Sitara-Whole-Mung-Beans-4-LB-1-8-kg/5MLQR95T5MJR,2026-12-04,Whole mung beans,900 g
+walmart,bacon,refresh,6000191272205,"Great Value Naturally Smoked Bacon, 375 g",https://www.walmart.ca/en/ip/Great-Value-Naturally-Smoked-Bacon-375-g/6000191272205,2026-12-04,Bacon,375 g
+walmart,chicken_thigh_bone,refresh,6000191270448,"Lilydale Bone-In Chicken Thighs, 8-12 pieces per tray, 1.50 - 1.83 KG",https://www.walmart.ca/en/ip/Lilydale-Bone-In-Chicken-Thighs-8-12-pieces-per-tray-1-50-1-83-KG/6000191270448,2026-12-04,bone-in chicken thighs,1500 g
 walmart,pork_belly,find,,,,,Boneless pork belly,700 g
-walmart,pork_chop,find,,,,,boneless pork loin chops,700 g
-walmart,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
-walmart,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
-walmart,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
+walmart,pork_chop,refresh,5MHDYO22G8EH,"Maple Leaf Raised Without Antibiotics Boneless Pork Loin Centre and Rib Chops, 4 chops",https://www.walmart.ca/en/ip/Maple-Leaf-Raised-Without-Antibiotics-Boneless-Pork-Loin-Centre-and-Rib-Chops-4-chops/5MHDYO22G8EH,2026-12-04,boneless pork loin chops,700 g
+walmart,pork_shoulder,refresh,6000196382842,"Maple Leaf Fresh Boneless Pork Shoulder Roast, 1 Roast, 0.75 - 1.35 KG",https://www.walmart.ca/en/ip/Maple-Leaf-Fresh-Boneless-Pork-Shoulder-Roast-1-Roast-0-75-1-35-KG/6000196382842,2026-12-04,boneless pork shoulder,1000 g
+walmart,chicken_breast,refresh,6R6I4P26OOYP,"Prime Boneless Skinless Chicken Breasts Raised Without Antibiotics, 6-7 pc, 1.23 - 1.99 KG",https://www.walmart.ca/en/ip/Prime-Boneless-Skinless-Chicken-Breasts-Raised-Without-Antibiotics-6-7-pc-1-23-1-99-KG/6R6I4P26OOYP,2026-12-04,boneless skinless chicken breast,1000 g
+walmart,chicken_thigh,refresh,6000201049805,"Mina Halal Boneless Skinless Chicken Thighs, 8 Thighs, 0.51 - 0.89 KG",https://www.walmart.ca/en/ip/Mina-Halal-Boneless-Skinless-Chicken-Thighs-8-Thighs-0-51-0-89-KG/6000201049805,2026-12-04,boneless skinless chicken thighs,1200 g
 walmart,pancetta,find,,,,,Diced pancetta,150 g
-walmart,ground_beef,find,,,,,lean ground beef,454 g
-walmart,ground_chicken,find,,,,,Lean ground chicken,454 g
-walmart,ground_pork,find,,,,,Lean ground pork,454 g
-walmart,ground_turkey,find,,,,,Lean ground turkey,454 g
+walmart,ground_beef,refresh,2M3T57SUFPCW,Our Promise Lean Ground Beef,https://www.walmart.ca/en/ip/Our-Promise-Lean-Ground-Beef/2M3T57SUFPCW,2026-12-04,lean ground beef,454 g
+walmart,ground_chicken,refresh,6000191272122,"Mina Halal Lean Ground Chicken, 454 g",https://www.walmart.ca/en/ip/Mina-Halal-Lean-Ground-Chicken-454-g/6000191272122,2026-12-04,Lean ground chicken,454 g
+walmart,ground_pork,refresh,6000205305439,"Maple Leaf Lean Ground Pork, 1.36 kg",https://www.walmart.ca/en/ip/Maple-Leaf-Lean-Ground-Pork-1-36-kg/6000205305439,2026-12-04,Lean ground pork,454 g
+walmart,ground_turkey,refresh,10243879,"Prime Extra Lean Ground Turkey, 454 g",https://www.walmart.ca/en/ip/Prime-Extra-Lean-Ground-Turkey-454-g/10243879,2026-12-04,Lean ground turkey,454 g
 walmart,mackerel,find,,,,,Mackerel fillets,500 g
-walmart,italian_sausage,find,,,,,mild italian sausage,500 g
-walmart,prosciutto,find,,,,,Prosciutto,100 g
-walmart,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
-walmart,salmon,find,,,,,salmon fillets,450 g
-walmart,sirloin,find,,,,,top sirloin steak,600 g
+walmart,italian_sausage,refresh,6000198391963,"Johnsonville Mild Italian Dinner Sausages, (5) 500g",https://www.walmart.ca/en/ip/Johnsonville-Mild-Italian-Dinner-Sausages-5-500g/6000198391963,2026-12-04,mild italian sausage,500 g
+walmart,prosciutto,refresh,6000206673377,"Our Finest Prosciutto, 100 g",https://www.walmart.ca/en/ip/Our-Finest-Prosciutto-100-g/6000206673377,2026-12-04,Prosciutto,100 g
+walmart,mexican_chorizo,refresh,6000200925943,"Butcher Style Chorizo Dinner Sausages, Your Fresh Market, 500 g",https://www.walmart.ca/en/ip/Butcher-Style-Chorizo-Dinner-Sausages-Your-Fresh-Market-500-g/6000200925943,2026-12-04,Raw Mexican chorizo,450 g
+walmart,salmon,refresh,1FP74ZR5ZKAK,"Great Value Wild Caught Pink Salmon Fillets, 600 g",https://www.walmart.ca/en/ip/Great-Value-Wild-Caught-Pink-Salmon-Fillets-600-g/1FP74ZR5ZKAK,2026-12-04,salmon fillets,450 g
+walmart,sirloin,refresh,4QSYAL0RB8KI,"Our Promise Top Sirloin Steak, OP Top Sirloin Steak, 0.29 - 0.38 KG",https://www.walmart.ca/en/ip/Our-Promise-Top-Sirloin-Steak-OP-Top-Sirloin-Steak-0-29-0-38-KG/4QSYAL0RB8KI,2026-12-04,top sirloin steak,600 g
 walmart,ham_steak,find,,,,,Smoked ham steak,500 g
-walmart,smoked_turkey,find,,,,,Smoked turkey,350 g
-walmart,chicken_wings,find,,,,,Split chicken wings,1000 g
-walmart,stewing_beef,find,,,,,stewing beef,700 g
-walmart,flour,find,,,,,All-purpose flour,2500 g
+walmart,smoked_turkey,refresh,6000201804393,"Your Fresh Market Smoked Turkey Breast, 175 g",https://www.walmart.ca/en/ip/Your-Fresh-Market-Smoked-Turkey-Breast-175-g/6000201804393,2026-12-04,Smoked turkey,350 g
+walmart,chicken_wings,refresh,6000196360145,"Split Chicken Wings, Variable Weight, 0.88 - 1.15 KG",https://www.walmart.ca/en/ip/Split-Chicken-Wings-Variable-Weight-0-88-1-15-KG/6000196360145,2026-12-04,Split chicken wings,1000 g
+walmart,stewing_beef,refresh,6000193605427,"Stewing Beef Cubes, Your Fresh Market, 1 Tray, AAA Angus Beef, 0.40 - 1.00 KG",https://www.walmart.ca/en/ip/Stewing-Beef-Cubes-Your-Fresh-Market-1-Tray-AAA-Angus-Beef-0-40-1-00-KG/6000193605427,2026-12-04,stewing beef,700 g
+walmart,flour,refresh,6000196138271,Great Value Original All-Purpose Flour,https://www.walmart.ca/en/ip/Great-Value-Original-All-Purpose-Flour/6000196138271,2026-12-04,All-purpose flour,2500 g
 walmart,anchovy,find,,,,,Anchovy fillets in oil,50 g
-walmart,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
-walmart,baking_powder,find,,,,,Baking powder,225 g
-walmart,basil_pesto,find,,,,,Basil pesto,190 g
-walmart,rice_basmati,find,,,,,Basmati rice,2000 g
+walmart,apple_cider_vinegar,refresh,10275116,Great Value Apple Cider Vinegar,https://www.walmart.ca/en/ip/Great-Value-Apple-Cider-Vinegar/10275116,2026-12-04,Apple cider vinegar,500 ml
+walmart,baking_powder,refresh,6000200843972,Great Value Baking Powder,https://www.walmart.ca/en/ip/Great-Value-Baking-Powder/6000200843972,2026-12-04,Baking powder,225 g
+walmart,basil_pesto,refresh,10296574,Classico Basil Pesto,https://www.walmart.ca/en/ip/Classico-Basil-Pesto/10296574,2026-12-04,Basil pesto,190 g
+walmart,rice_basmati,refresh,6000203077609,Great Value Basmati Rice,https://www.walmart.ca/en/ip/Great-Value-Basmati-Rice/6000203077609,2026-12-04,Basmati rice,2000 g
+walmart,rice_basmati,refresh,42PX5L0T82BK,Great Value Basmati Rice,https://www.walmart.ca/en/ip/Great-Value-Basmati-Rice/42PX5L0T82BK,2026-12-04,Basmati rice,2000 g
+walmart,rice_basmati,refresh,6000200507373,"Sitara Premium Basmati Rice, 3.62 Kg Bag",https://www.walmart.ca/en/ip/Sitara-Premium-Basmati-Rice-3-62-Kg-Bag/6000200507373,2026-12-04,Basmati rice,2000 g
 walmart,beef_stock,find,,,,,Beef stock,900 ml
-walmart,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-walmart,brown_sugar,find,,,,,Brown sugar,1000 g
+walmart,black_beans,refresh,10275057,Great Value Black Turtle Beans,https://www.walmart.ca/en/ip/Great-Value-Black-Turtle-Beans/10275057,2026-12-04,Black beans,"1 can, 540 ml"
+walmart,black_beans,refresh,6000188768749,La Costena Whole Black Beans,https://www.walmart.ca/en/ip/La-Costena-Whole-Black-Beans/6000188768749,2026-12-04,Black beans,"1 can, 540 ml"
+walmart,black_beans,refresh,6000202411064,Unico No Salt Added Black Beans,https://www.walmart.ca/en/ip/Unico-No-Salt-Added-Black-Beans/6000202411064,2026-12-04,Black beans,"1 can, 540 ml"
+walmart,brown_sugar,refresh,10053619,Redpath Dark Brown Sugar,https://www.walmart.ca/en/ip/Redpath-Dark-Brown-Sugar/10053619,2026-12-04,Brown sugar,1000 g
+walmart,brown_sugar,refresh,6000200054200,"Sugrain Brown Cane Sugar, 1kg",https://www.walmart.ca/en/ip/Sugrain-Brown-Cane-Sugar-1kg/6000200054200,2026-12-04,Brown sugar,1000 g
+walmart,brown_sugar,refresh,19H8RR38BJU4,"Verka Brown Cane Sugar, 4lbs",https://www.walmart.ca/en/ip/Verka-Brown-Cane-Sugar-4lbs/19H8RR38BJU4,2026-12-04,Brown sugar,1000 g
 walmart,bulgur,find,,,,,Bulgur,500 g
 walmart,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
-walmart,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
-walmart,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
-walmart,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
+walmart,canned_tuna,refresh,10182520,"Clover LEAF® Flaked Light Tuna, Skipjack in Water",https://www.walmart.ca/en/ip/Clover-LEAF-Flaked-Light-Tuna-Skipjack-in-Water/10182520,2026-12-04,Canned light tuna,"1 can, 170 g"
+walmart,canned_tuna,refresh,6000196142927,Great Value Chunk Light Tuna,https://www.walmart.ca/en/ip/Great-Value-Chunk-Light-Tuna/6000196142927,2026-12-04,Canned light tuna,"1 can, 170 g"
+walmart,canned_tuna,refresh,6000196142933,Great Value Flaked Light Tuna,https://www.walmart.ca/en/ip/Great-Value-Flaked-Light-Tuna/6000196142933,2026-12-04,Canned light tuna,"1 can, 170 g"
+walmart,canned_salmon,refresh,10187268,Clover Leaf Pink Salmon,https://www.walmart.ca/en/ip/Clover-Leaf-Pink-Salmon/10187268,2026-12-04,Canned pink salmon,"1 can, 213 g"
+walmart,canned_salmon,refresh,10187196,Clover LEAF® Low Sodium Pink Salmon,https://www.walmart.ca/en/ip/Clover-LEAF-Low-Sodium-Pink-Salmon/10187196,2026-12-04,Canned pink salmon,"1 can, 213 g"
+walmart,canned_salmon,refresh,10187160,Clover LEAF® Pink Salmon,https://www.walmart.ca/en/ip/Clover-LEAF-Pink-Salmon/10187160,2026-12-04,Canned pink salmon,"1 can, 213 g"
+walmart,pinto_beans,refresh,10275047,Great Value Pinto Beans,https://www.walmart.ca/en/ip/Great-Value-Pinto-Beans/10275047,2026-12-04,Canned pinto beans,"1 can, 540 ml"
+walmart,pinto_beans,refresh,6000188768752,La Costena Whole Pinto Beans,https://www.walmart.ca/en/ip/La-Costena-Whole-Pinto-Beans/6000188768752,2026-12-04,Canned pinto beans,"1 can, 540 ml"
 walmart,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
-walmart,canola_oil,find,,,,,Canola oil,1890 ml
-walmart,capers,find,,,,,Capers,100 g
+walmart,canola_oil,refresh,6000202595785,Great Value Canola Oil,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil/6000202595785,2026-12-04,Canola oil,1890 ml
+walmart,canola_oil,refresh,3JHCFYRKQ9CI,Great Value Canola Oil,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil/3JHCFYRKQ9CI,2026-12-04,Canola oil,1890 ml
+walmart,canola_oil,refresh,1TE5EOKSPEMR,Great Value Canola Oil 1L,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil-1L/1TE5EOKSPEMR,2026-12-04,Canola oil,1890 ml
+walmart,capers,refresh,6000200219361,"Great Value Capers in Brine, Tangy Salad & Pizza Topping, 90 ml",https://www.walmart.ca/en/ip/Great-Value-Capers-in-Brine-Tangy-Salad-Pizza-Topping-90-ml/6000200219361,2026-12-04,Capers,100 g
 walmart,chicken_stock,find,,,,,Chicken stock,900 ml
 walmart,chickpea_flour,find,,,,,Chickpea flour,900 g
-walmart,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
-walmart,polenta,find,,,,,Cornmeal,500 g
-walmart,cornstarch,find,,,,,Cornstarch,454 g
-walmart,couscous,find,,,,,Couscous,500 g
-walmart,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-walmart,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
-walmart,dijon,find,,,,,Dijon mustard,250 ml
+walmart,chickpeas,refresh,6AWYE99EOA86,Sitara Brown Chickpeas,https://www.walmart.ca/en/ip/Sitara-Brown-Chickpeas/6AWYE99EOA86,2026-12-04,Chickpeas,"1 can, 540 ml"
+walmart,chickpeas,refresh,10287530,Unico Chick Peas,https://www.walmart.ca/en/ip/Unico-Chick-Peas/10287530,2026-12-04,Chickpeas,"1 can, 540 ml"
+walmart,chickpeas,refresh,6000202410975,Unico No Salt Added Chick Peas,https://www.walmart.ca/en/ip/Unico-No-Salt-Added-Chick-Peas/6000202410975,2026-12-04,Chickpeas,"1 can, 540 ml"
+walmart,polenta,refresh,4QIGCNVSCDIV,Bob's Red Mill Med Grind Cornmeal,https://www.walmart.ca/en/ip/Bob-s-Red-Mill-Med-Grind-Cornmeal/4QIGCNVSCDIV,2026-12-04,Cornmeal,500 g
+walmart,cornstarch,refresh,10278718,Flesichmann's Corn Starch,https://www.walmart.ca/en/ip/Flesichmann-s-Corn-Starch/10278718,2026-12-04,Cornstarch,454 g
+walmart,cornstarch,refresh,10317740,Great Value Corn Starch,https://www.walmart.ca/en/ip/Great-Value-Corn-Starch/10317740,2026-12-04,Cornstarch,454 g
+walmart,cornstarch,refresh,6000197096072,Kingsford Corn Starch,https://www.walmart.ca/en/ip/Kingsford-Corn-Starch/6000197096072,2026-12-04,Cornstarch,454 g
+walmart,couscous,refresh,31HJVYNKJTHI,Great Value Couscous Pearls,https://www.walmart.ca/en/ip/Great-Value-Couscous-Pearls/31HJVYNKJTHI,2026-12-04,Couscous,500 g
+walmart,crushed_tomatoes,refresh,6000200290531,Aylmer Tomatoes Crushed,https://www.walmart.ca/en/ip/Aylmer-Tomatoes-Crushed/6000200290531,2026-12-04,Crushed tomatoes,"1 can, 796 ml"
+walmart,crushed_tomatoes,refresh,1EIVRNQ1CRL8,Rodolfi Crushed Tomatoes,https://www.walmart.ca/en/ip/Rodolfi-Crushed-Tomatoes/1EIVRNQ1CRL8,2026-12-04,Crushed tomatoes,"1 can, 796 ml"
+walmart,crushed_tomatoes,refresh,10287396,Unico Crushed Tomatoes 796ml,https://www.walmart.ca/en/ip/Unico-Crushed-Tomatoes-796ml/10287396,2026-12-04,Crushed tomatoes,"1 can, 796 ml"
+walmart,diced_tomatoes,refresh,10303924,Great Value Diced Tomatoes,https://www.walmart.ca/en/ip/Great-Value-Diced-Tomatoes/10303924,2026-12-04,Diced tomatoes,"1 can, 796 ml"
+walmart,diced_tomatoes,refresh,10303608,Great Value No Salt Added Diced Tomatoes,https://www.walmart.ca/en/ip/Great-Value-No-Salt-Added-Diced-Tomatoes/10303608,2026-12-04,Diced tomatoes,"1 can, 796 ml"
+walmart,diced_tomatoes,refresh,10287585,Unico Diced Tomatoes 796ml,https://www.walmart.ca/en/ip/Unico-Diced-Tomatoes-796ml/10287585,2026-12-04,Diced tomatoes,"1 can, 796 ml"
+walmart,dijon,refresh,10192129,"French's, Dijon Mustard, 325ml",https://www.walmart.ca/en/ip/French-s-Dijon-Mustard-325ml/10192129,2026-12-04,Dijon mustard,250 ml
+walmart,dijon,refresh,10277383,Great Value Prepared Dijon Mustard,https://www.walmart.ca/en/ip/Great-Value-Prepared-Dijon-Mustard/10277383,2026-12-04,Dijon mustard,250 ml
+walmart,dijon,refresh,10292448,"Maille Original Dijon Mustard, Authentic French Recipe, 200 mL",https://www.walmart.ca/en/ip/Maille-Original-Dijon-Mustard-Authentic-French-Recipe-200-mL/10292448,2026-12-04,Dijon mustard,250 ml
 walmart,ditalini,find,,,,,Ditalini,900 g
-walmart,dried_apricots,find,,,,,Dried apricots,200 g
-walmart,brown_lentils,find,,,,,Dry brown lentils,900 g
-walmart,egg_noodle,find,,,,,Dry egg noodles,400 g
+walmart,dried_apricots,refresh,10299935,Great Value Dried Apricots 300g,https://www.walmart.ca/en/ip/Great-Value-Dried-Apricots-300g/10299935,2026-12-04,Dried apricots,200 g
+walmart,dried_apricots,refresh,5SYM2LOL09HX,"Great Value Dried Apricots, 800 g",https://www.walmart.ca/en/ip/Great-Value-Dried-Apricots-800-g/5SYM2LOL09HX,2026-12-04,Dried apricots,200 g
+walmart,brown_lentils,refresh,55449VCAFV48,Sitara Brown Lentil - 4LB 1.8 kg,https://www.walmart.ca/en/ip/Sitara-Brown-Lentil-4LB-1-8-kg/55449VCAFV48,2026-12-04,Dry brown lentils,900 g
+walmart,egg_noodle,refresh,10283957,Y&Y Instant Longlife Egg Noodles,https://www.walmart.ca/en/ip/Y-Y-Instant-Longlife-Egg-Noodles/10283957,2026-12-04,Dry egg noodles,400 g
 walmart,macaroni,find,,,,,Elbow macaroni,900 g
-walmart,evaporated_milk,find,,,,,Evaporated milk,354 ml
-walmart,split_peas,find,,,,,Green split peas,900 g
-walmart,rice_jasmine,find,,,,,Jasmine rice,2000 g
+walmart,evaporated_milk,refresh,6000195391449,"Carnation Evaporated Milk, 354mL",https://www.walmart.ca/en/ip/Carnation-Evaporated-Milk-354mL/6000195391449,2026-12-04,Evaporated milk,354 ml
+walmart,evaporated_milk,refresh,6000197148103,Great Value 2% Partly Skimmed Evaporated Milk,https://www.walmart.ca/en/ip/Great-Value-2-Partly-Skimmed-Evaporated-Milk/6000197148103,2026-12-04,Evaporated milk,354 ml
+walmart,evaporated_milk,refresh,6000197148100,Great Value Vitamins C & D Added Evaporated Milk,https://www.walmart.ca/en/ip/Great-Value-Vitamins-C-D-Added-Evaporated-Milk/6000197148100,2026-12-04,Evaporated milk,354 ml
+walmart,split_peas,refresh,6000196181061,Great Value Green Split Peas,https://www.walmart.ca/en/ip/Great-Value-Green-Split-Peas/6000196181061,2026-12-04,Green split peas,900 g
+walmart,rice_jasmine,refresh,5DXQKNGPE8NB,Great Value Thai Jasmine Rice,https://www.walmart.ca/en/ip/Great-Value-Thai-Jasmine-Rice/5DXQKNGPE8NB,2026-12-04,Jasmine rice,2000 g
+walmart,rice_jasmine,refresh,17DYK5AUMNHW,Great Value Thai Jasmine Rice,https://www.walmart.ca/en/ip/Great-Value-Thai-Jasmine-Rice/17DYK5AUMNHW,2026-12-04,Jasmine rice,2000 g
+walmart,rice_jasmine,refresh,2RQQEJF8SJMX,"Silver Elephant Thai Hom Mali Jasmine Rice, 7kg",https://www.walmart.ca/en/ip/Silver-Elephant-Thai-Hom-Mali-Jasmine-Rice-7kg/2RQQEJF8SJMX,2026-12-04,Jasmine rice,2000 g
 walmart,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-walmart,ketchup,find,,,,,Ketchup,750 ml
-walmart,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
-walmart,linguine,find,,,,,Linguine,900 g
-walmart,honey,find,,,,,Liquid honey,357 ml
-walmart,maple_syrup,find,,,,,Maple syrup,375 ml
-walmart,mayo,find,,,,,Mayonnaise,890 ml
-walmart,peanut_butter,find,,,,,Natural peanut butter,500 g
-walmart,olive_oil,find,,,,,Olive oil,1000 ml
-walmart,orzo,find,,,,,Orzo,900 g
+walmart,ketchup,refresh,6000191596893,"French's, 100% Canadian Tomato Ketchup",https://www.walmart.ca/en/ip/French-s-100-Canadian-Tomato-Ketchup/6000191596893,2026-12-04,Ketchup,750 ml
+walmart,ketchup,refresh,1SKFMEBCJNZT,Great Value Tomato Ketchup,https://www.walmart.ca/en/ip/Great-Value-Tomato-Ketchup/1SKFMEBCJNZT,2026-12-04,Ketchup,750 ml
+walmart,ketchup,refresh,206038,"Heinz Tomato Ketchup, 1 L Bottle",https://www.walmart.ca/en/ip/Heinz-Tomato-Ketchup-1-L-Bottle/206038,2026-12-04,Ketchup,750 ml
+walmart,kidney_beans,refresh,10275226,Great Value Dark Red Kidney Beans,https://www.walmart.ca/en/ip/Great-Value-Dark-Red-Kidney-Beans/10275226,2026-12-04,Kidney beans,"1 can, 540 ml"
+walmart,kidney_beans,refresh,10275118,Great Value No Salt Added Dark Red Kidney Beans,https://www.walmart.ca/en/ip/Great-Value-No-Salt-Added-Dark-Red-Kidney-Beans/10275118,2026-12-04,Kidney beans,"1 can, 540 ml"
+walmart,kidney_beans,refresh,6000202408864,Unico No Salt Added Red Kidney Beans,https://www.walmart.ca/en/ip/Unico-No-Salt-Added-Red-Kidney-Beans/6000202408864,2026-12-04,Kidney beans,"1 can, 540 ml"
+walmart,linguine,refresh,7GCU4IBVC73C,De Cecco Linguine 454g,https://www.walmart.ca/en/ip/De-Cecco-Linguine-454g/7GCU4IBVC73C,2026-12-04,Linguine,900 g
+walmart,linguine,refresh,6000200626363,Fiorfiore bronze dyed 12.5% proteins Linguine Pasta,https://www.walmart.ca/en/ip/Fiorfiore-bronze-dyed-12-5-proteins-Linguine-Pasta/6000200626363,2026-12-04,Linguine,900 g
+walmart,honey,refresh,6000202164073,Great Value Pure Liquid Honey,https://www.walmart.ca/en/ip/Great-Value-Pure-Liquid-Honey/6000202164073,2026-12-04,Liquid honey,357 ml
+walmart,honey,refresh,6000202164605,Great Value Pure Liquid Honey,https://www.walmart.ca/en/ip/Great-Value-Pure-Liquid-Honey/6000202164605,2026-12-04,Liquid honey,357 ml
+walmart,honey,refresh,6000202164088,Great Value Pure Liquid Honey,https://www.walmart.ca/en/ip/Great-Value-Pure-Liquid-Honey/6000202164088,2026-12-04,Liquid honey,357 ml
+walmart,maple_syrup,refresh,10179837,Decacer Pure Maple Syrup,https://www.walmart.ca/en/ip/Decacer-Pure-Maple-Syrup/10179837,2026-12-04,Maple syrup,375 ml
+walmart,maple_syrup,refresh,6000198485771,"Our Finest 100% Pure Maple Syrup Canada Grade A Very Dark, Strong Taste",https://www.walmart.ca/en/ip/Our-Finest-100-Pure-Maple-Syrup-Canada-Grade-A-Very-Dark-Strong-Taste/6000198485771,2026-12-04,Maple syrup,375 ml
+walmart,maple_syrup,refresh,10163114,"Our Finest 100% Pure Maple Syrup Grade A Amber, Rich Taste",https://www.walmart.ca/en/ip/Our-Finest-100-Pure-Maple-Syrup-Grade-A-Amber-Rich-Taste/10163114,2026-12-04,Maple syrup,375 ml
+walmart,mayo,refresh,6000201258276,Great Value Real Mayonnaise,https://www.walmart.ca/en/ip/Great-Value-Real-Mayonnaise/6000201258276,2026-12-04,Mayonnaise,890 ml
+walmart,mayo,refresh,6000198482249,"Heinz Real Mayonnaise, 675 mL Bottle",https://www.walmart.ca/en/ip/Heinz-Real-Mayonnaise-675-mL-Bottle/6000198482249,2026-12-04,Mayonnaise,890 ml
+walmart,mayo,refresh,10139933,"Hellmann’s Real Mayonnaise, Gluten-Free and Kosher, Made with Canadian Free-Run Eggs and Canola Oil, 890 ml Jar",https://www.walmart.ca/en/ip/Hellmann-s-Real-Mayonnaise-Gluten-Free-and-Kosher-Made-with-Canadian-Free-Run-Eggs-and-Canola-Oil-890-ml-Jar/10139933,2026-12-04,Mayonnaise,890 ml
+walmart,peanut_butter,refresh,6000198656935,Great Value Crunchy Natural Peanut Butter,https://www.walmart.ca/en/ip/Great-Value-Crunchy-Natural-Peanut-Butter/6000198656935,2026-12-04,Natural peanut butter,500 g
+walmart,peanut_butter,refresh,6000197838597,Great Value Smooth Natural Peanut Butter,https://www.walmart.ca/en/ip/Great-Value-Smooth-Natural-Peanut-Butter/6000197838597,2026-12-04,Natural peanut butter,500 g
+walmart,peanut_butter,refresh,10298675,"Kraft Only Peanuts All Natural Smooth Peanut Butter, 750 g Jar",https://www.walmart.ca/en/ip/Kraft-Only-Peanuts-All-Natural-Smooth-Peanut-Butter-750-g-Jar/10298675,2026-12-04,Natural peanut butter,500 g
+walmart,olive_oil,refresh,6000203408497,Great Value Extra Virgin Olive Oil 1L,https://www.walmart.ca/en/ip/Great-Value-Extra-Virgin-Olive-Oil-1L/6000203408497,2026-12-04,Olive oil,1000 ml
+walmart,olive_oil,refresh,6000203394688,Great Value Pure Olive Oil 1L,https://www.walmart.ca/en/ip/Great-Value-Pure-Olive-Oil-1L/6000203394688,2026-12-04,Olive oil,1000 ml
+walmart,olive_oil,refresh,6000202702733,Saporito Foods Extra Virgin Olive Oil,https://www.walmart.ca/en/ip/Saporito-Foods-Extra-Virgin-Olive-Oil/6000202702733,2026-12-04,Olive oil,1000 ml
+walmart,orzo,refresh,6000204983509,Barilla Orzo Pasta,https://www.walmart.ca/en/ip/Barilla-Orzo-Pasta/6000204983509,2026-12-04,Orzo,900 g
 walmart,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
-walmart,panko,find,,,,,Panko breadcrumbs,230 g
-walmart,barley,find,,,,,Pearl barley,900 g
-walmart,penne,find,,,,,Penne,900 g
-walmart,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
-walmart,black_olives,find,,,,,Pitted black olives,200 g
-walmart,raisins,find,,,,,Raisins,350 g
+walmart,panko,refresh,6000198099929,"4C Panko Plain Japanese Style Bread Crumbs, 227g",https://www.walmart.ca/en/ip/4C-Panko-Plain-Japanese-Style-Bread-Crumbs-227g/6000198099929,2026-12-04,Panko breadcrumbs,230 g
+walmart,barley,refresh,6000196181091,Great Value Pearl Barley,https://www.walmart.ca/en/ip/Great-Value-Pearl-Barley/6000196181091,2026-12-04,Pearl barley,900 g
+walmart,penne,refresh,435XOWBKYV86,Great Value Penne Rigate Pasta,https://www.walmart.ca/en/ip/Great-Value-Penne-Rigate-Pasta/435XOWBKYV86,2026-12-04,Penne,900 g
+walmart,pineapple,refresh,6000197713659,Great Value Pineapple Chunks,https://www.walmart.ca/en/ip/Great-Value-Pineapple-Chunks/6000197713659,2026-12-04,Pineapple chunks,"1 can, 398 ml"
+walmart,black_olives,refresh,6000197517197,Great Value Pitted Black Olives,https://www.walmart.ca/en/ip/Great-Value-Pitted-Black-Olives/6000197517197,2026-12-04,Pitted black olives,200 g
+walmart,raisins,refresh,6000195574002,Great Value Seedless Thompson Raisins 375g,https://www.walmart.ca/en/ip/Great-Value-Seedless-Thompson-Raisins-375g/6000195574002,2026-12-04,Raisins,350 g
 walmart,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
-walmart,red_lentils,find,,,,,Red lentils,900 g
-walmart,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
-walmart,peanuts,find,,,,,Roasted unsalted peanuts,400 g
-walmart,salsa,find,,,,,Salsa,650 ml
-walmart,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
+walmart,red_lentils,refresh,6000196181073,Great Value Red Lentils,https://www.walmart.ca/en/ip/Great-Value-Red-Lentils/6000196181073,2026-12-04,Red lentils,900 g
+walmart,red_wine_vinegar,refresh,5S15F87HCWV4,Great Value Red Wine Vinegar,https://www.walmart.ca/en/ip/Great-Value-Red-Wine-Vinegar/5S15F87HCWV4,2026-12-04,Red wine vinegar,500 ml
+walmart,peanuts,refresh,4JRK3H6W9OX5,"Great Value Roasted & Unsalted Peanuts, 1.5 kg",https://www.walmart.ca/en/ip/Great-Value-Roasted-Unsalted-Peanuts-1-5-kg/4JRK3H6W9OX5,2026-12-04,Roasted unsalted peanuts,400 g
+walmart,salsa,refresh,10036275,"Old El Paso Thick 'n Chunky Mild Salsa, 650 ml",https://www.walmart.ca/en/ip/Old-El-Paso-Thick-n-Chunky-Mild-Salsa-650-ml/10036275,2026-12-04,Salsa,650 ml
+walmart,gnocchi,refresh,6000206411066,Potato Gnocchi,https://www.walmart.ca/en/ip/Potato-Gnocchi/6000206411066,2026-12-04,Shelf-stable potato gnocchi,500 g
 walmart,rice_short,find,,,,,Short-grain rice,2000 g
-walmart,spaghetti,find,,,,,Spaghetti,900 g
-walmart,tomato_paste,find,,,,,Tomato paste,156 ml
-walmart,cashews,find,,,,,Unsalted cashews,200 g
+walmart,spaghetti,refresh,2QV9LGU46RLX,Great Value Spaghetti Pasta,https://www.walmart.ca/en/ip/Great-Value-Spaghetti-Pasta/2QV9LGU46RLX,2026-12-04,Spaghetti,900 g
+walmart,tomato_paste,refresh,206247,Hunt's Original Tomato Paste 156ml,https://www.walmart.ca/en/ip/Hunt-s-Original-Tomato-Paste-156ml/206247,2026-12-04,Tomato paste,156 ml
+walmart,cashews,refresh,6000202116328,Great Value Roasted Cashews Unsalted 200g,https://www.walmart.ca/en/ip/Great-Value-Roasted-Cashews-Unsalted-200g/6000202116328,2026-12-04,Unsalted cashews,200 g
 walmart,veg_stock,find,,,,,Vegetable stock,900 ml
-walmart,sugar,find,,,,,White sugar,2000 g
-walmart,white_vinegar,find,,,,,White vinegar,1000 ml
-walmart,wild_rice_blend,find,,,,,Wild rice blend,450 g
-walmart,worcestershire,find,,,,,Worcestershire sauce,296 ml
-walmart,apple,find,,,,,Apples,1 piece
-walmart,avocado,find,,,,,Avocado,1 piece
-walmart,bok_choy,find,,,,,Baby bok choy,454 g
-walmart,potato_baby,find,,,,,Baby potatoes,1360 g
-walmart,spinach,find,,,,,Baby spinach,312 g
-walmart,bell_pepper,find,,,,,Bell peppers,3 pieces
+walmart,sugar,refresh,5KZW1XXWIBB7,"Verka White Sugar, 10lbs",https://www.walmart.ca/en/ip/Verka-White-Sugar-10lbs/5KZW1XXWIBB7,2026-12-04,White sugar,2000 g
+walmart,white_vinegar,refresh,10275327,Great Value Pure White Vinegar,https://www.walmart.ca/en/ip/Great-Value-Pure-White-Vinegar/10275327,2026-12-04,White vinegar,1000 ml
+walmart,wild_rice_blend,refresh,6000202698466,Dainty Long grain & Wild rice blend,https://www.walmart.ca/en/ip/Dainty-Long-grain-Wild-rice-blend/6000202698466,2026-12-04,Wild rice blend,450 g
+walmart,worcestershire,refresh,10298565,Lea & Perrins Worchestershire Sauce,https://www.walmart.ca/en/ip/Lea-Perrins-Worchestershire-Sauce/10298565,2026-12-04,Worcestershire sauce,296 ml
+walmart,apple,refresh,6000195494285,"Apple, Gala, Sold in singles, 0.13 - 0.18 KG",https://www.walmart.ca/en/ip/Apple-Gala-Sold-in-singles-0-13-0-18-KG/6000195494285,2026-12-04,Apples,1 piece
+walmart,avocado,refresh,6000191271834,"Avocado, Sold in singles",https://www.walmart.ca/en/ip/Avocado-Sold-in-singles/6000191271834,2026-12-04,Avocado,1 piece
+walmart,bok_choy,refresh,6000196119370,"Baby Bok Choy Jr, Sold Bulk, 1 Bag, 0.45 - 0.70 KG",https://www.walmart.ca/en/ip/Baby-Bok-Choy-Jr-Sold-Bulk-1-Bag-0-45-0-70-KG/6000196119370,2026-12-04,Baby bok choy,454 g
+walmart,potato_baby,refresh,6000199107355,"Your Fresh Market Mini Yellow Potatoes, 1.5 lb",https://www.walmart.ca/en/ip/Your-Fresh-Market-Mini-Yellow-Potatoes-1-5-lb/6000199107355,2026-12-04,Baby potatoes,1360 g
+walmart,spinach,refresh,4A5ANSDNRVIH,"Baby Spinach, 312g",https://www.walmart.ca/en/ip/Baby-Spinach-312g/4A5ANSDNRVIH,2026-12-04,Baby spinach,312 g
+walmart,bell_pepper,refresh,6000191284684,"Rainbow Bell XL Peppers, 3ct",https://www.walmart.ca/en/ip/Rainbow-Bell-XL-Peppers-3ct/6000191284684,2026-12-04,Bell peppers,3 pieces
 walmart,bitter_melon,find,,,,,Bitter melon,450 g
-walmart,broccoli,find,,,,,Broccoli,1 head
-walmart,carrot,find,,,,,Carrots,907 g
-walmart,cauliflower,find,,,,,Cauliflower,1 head
-walmart,celery,find,,,,,Celery,1 bunch
-walmart,chayote,find,,,,,Chayote,1 piece
+walmart,broccoli,refresh,205531,"Broccoli Stalks, Sold in singles",https://www.walmart.ca/en/ip/Broccoli-Stalks-Sold-in-singles/205531,2026-12-04,Broccoli,1 head
+walmart,carrot,refresh,6000197111435,"Carrots, Your Fresh Market",https://www.walmart.ca/en/ip/Carrots-Your-Fresh-Market/6000197111435,2026-12-04,Carrots,907 g
+walmart,cauliflower,refresh,6000191272324,"Cauliflower, Sold in singles",https://www.walmart.ca/en/ip/Cauliflower-Sold-in-singles/6000191272324,2026-12-04,Cauliflower,1 head
+walmart,celery,refresh,6000191272227,Celery,https://www.walmart.ca/en/ip/Celery/6000191272227,2026-12-04,Celery,1 bunch
+walmart,chayote,refresh,6000196795237,"Squash, Chayote, Sold in singles",https://www.walmart.ca/en/ip/Squash-Chayote-Sold-in-singles/6000196795237,2026-12-04,Chayote,1 piece
 walmart,cherry_tomato,find,,,,,Cherry tomatoes,340 g
-walmart,cilantro,find,,,,,Cilantro,1 bunch
+walmart,cilantro,refresh,981708,"Cilantro, Sold in bunches",https://www.walmart.ca/en/ip/Cilantro-Sold-in-bunches/981708,2026-12-04,Cilantro,1 bunch
 walmart,nopales,find,,,,,Cleaned cactus paddles,400 g
-walmart,daikon,find,,,,,daikon white radish,1000 g
-walmart,eggplant,find,,,,,Eggplant,500 g
-walmart,cucumber,find,,,,,English cucumber,1 piece
-walmart,parsley,find,,,,,Flat-leaf parsley,1 bunch
-walmart,basil,find,,,,,Fresh basil,1 bunch
-walmart,dill,find,,,,,Fresh dill,1 bunch
+walmart,daikon,refresh,6000187795861,"Radish, Daikon, Sold in singles, 0.28 - 1.85 KG",https://www.walmart.ca/en/ip/Radish-Daikon-Sold-in-singles-0-28-1-85-KG/6000187795861,2026-12-04,daikon white radish,1000 g
+walmart,eggplant,refresh,6000196795053,"Chinese Eggplant, Sold in singles, 0.32 - 0.35 KG",https://www.walmart.ca/en/ip/Chinese-Eggplant-Sold-in-singles-0-32-0-35-KG/6000196795053,2026-12-04,Eggplant,500 g
+walmart,eggplant,refresh,6000197063695,"Eggplant, Large, Sold in singles, 0.39 - 0.51 KG",https://www.walmart.ca/en/ip/Eggplant-Large-Sold-in-singles-0-39-0-51-KG/6000197063695,2026-12-04,Eggplant,500 g
+walmart,eggplant,refresh,6000191270103,"Eggplant, Sold in singles, 0.39 - 0.51 KG",https://www.walmart.ca/en/ip/Eggplant-Sold-in-singles-0-39-0-51-KG/6000191270103,2026-12-04,Eggplant,500 g
+walmart,cucumber,refresh,6000188920596,"Cucumber, English, Sold in Single Wrap",https://www.walmart.ca/en/ip/Cucumber-English-Sold-in-Single-Wrap/6000188920596,2026-12-04,English cucumber,1 piece
+walmart,parsley,refresh,6000191272062,"Parsley, Curly, Fresh, Sold in bunches",https://www.walmart.ca/en/ip/Parsley-Curly-Fresh-Sold-in-bunches/6000191272062,2026-12-04,Flat-leaf parsley,1 bunch
+walmart,parsley,refresh,6000191272078,"Parsley, Flat, Fresh, Sold in bunches",https://www.walmart.ca/en/ip/Parsley-Flat-Fresh-Sold-in-bunches/6000191272078,2026-12-04,Flat-leaf parsley,1 bunch
+walmart,basil,refresh,6000207633451,"Fresh Basil, Your Fresh Market, 28 g",https://www.walmart.ca/en/ip/Fresh-Basil-Your-Fresh-Market-28-g/6000207633451,2026-12-04,Fresh basil,1 bunch
+walmart,dill,refresh,6000195495159,"Dill, 1 Bunch",https://www.walmart.ca/en/ip/Dill-1-Bunch/6000195495159,2026-12-04,Fresh dill,1 bunch
+walmart,dill,refresh,6000207634543,"Fresh Dill, Your Fresh Market, 7g",https://www.walmart.ca/en/ip/Fresh-Dill-Your-Fresh-Market-7g/6000207634543,2026-12-04,Fresh dill,1 bunch
 walmart,galangal,find,,,,,Fresh galangal,100 g
-walmart,ginger,find,,,,,Fresh ginger,100 g
-walmart,mint,find,,,,,Fresh mint,1 bunch
-walmart,sage,find,,,,,Fresh sage,20 pieces
-walmart,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
-walmart,garlic,find,,,,,garlic bulbs,3 bulbs
-walmart,green_beans,find,,,,,Green beans,454 g
-walmart,green_cabbage,find,,,,,Green cabbage,1000 g
-walmart,green_onion,find,,,,,Green onions,1 bunch
+walmart,ginger,refresh,6000191271867,"Ginger, Sold in singles, 0.12 - 0.15 KG",https://www.walmart.ca/en/ip/Ginger-Sold-in-singles-0-12-0-15-KG/6000191271867,2026-12-04,Fresh ginger,100 g
+walmart,mint,refresh,6000207633542,"Fresh Mint, Your Fresh Market, 7g",https://www.walmart.ca/en/ip/Fresh-Mint-Your-Fresh-Market-7g/6000207633542,2026-12-04,Fresh mint,1 bunch
+walmart,mint,refresh,6000196088273,"Mint, Fresh, Sold in bunches",https://www.walmart.ca/en/ip/Mint-Fresh-Sold-in-bunches/6000196088273,2026-12-04,Fresh mint,1 bunch
+walmart,sage,refresh,6000207634744,"Fresh Sage, Your Fresh Market, 7g",https://www.walmart.ca/en/ip/Fresh-Sage-Your-Fresh-Market-7g/6000207634744,2026-12-04,Fresh sage,20 pieces
+walmart,shiitake,refresh,6000196148750,"Fresh Shiitake Mushrooms, Your Fresh Market, 113 g",https://www.walmart.ca/en/ip/Fresh-Shiitake-Mushrooms-Your-Fresh-Market-113-g/6000196148750,2026-12-04,Fresh shiitake mushrooms,200 g
+walmart,garlic,refresh,6000196795581,"Garlic, 1 kg Bag",https://www.walmart.ca/en/ip/Garlic-1-kg-Bag/6000196795581,2026-12-04,garlic bulbs,3 bulbs
+walmart,garlic,refresh,6000191273739,"Garlic, Pack of 3",https://www.walmart.ca/en/ip/Garlic-Pack-of-3/6000191273739,2026-12-04,garlic bulbs,3 bulbs
+walmart,garlic,refresh,6000197449992,"Garlic, Sold in singles, 0.06 - 0.15 KG",https://www.walmart.ca/en/ip/Garlic-Sold-in-singles-0-06-0-15-KG/6000197449992,2026-12-04,garlic bulbs,3 bulbs
+walmart,green_beans,refresh,6000191270129,"Green Beans, 24 oz, 0.67 - 0.68 KG",https://www.walmart.ca/en/ip/Green-Beans-24-oz-0-67-0-68-KG/6000191270129,2026-12-04,Green beans,454 g
+walmart,green_cabbage,refresh,6000191272109,"Cabbage, Green, Sold in singles, 2.44 - 3.18 KG",https://www.walmart.ca/en/ip/Cabbage-Green-Sold-in-singles-2-44-3-18-KG/6000191272109,2026-12-04,Green cabbage,1000 g
+walmart,green_onion,refresh,6000191275348,"Green Onions, Sold in bunches",https://www.walmart.ca/en/ip/Green-Onions-Sold-in-bunches/6000191275348,2026-12-04,Green onions,1 bunch
 walmart,green_papaya,find,,,,,Green papaya,800 g
-walmart,jalapeno,find,,,,,Jalapeño,1 piece
+walmart,jalapeno,refresh,6000208642821,"Jalapeño Hot Peppers, Your Fresh Market, 225 g",https://www.walmart.ca/en/ip/Jalape%C3%B1o-Hot-Peppers-Your-Fresh-Market-225-g/6000208642821,2026-12-04,Jalapeño,1 piece
 walmart,kabocha,find,,,,,kabocha squash,1000 g
 walmart,lemongrass,find,,,,,Lemongrass,3 stalks
-walmart,lemon,find,,,,,Lemons,1 piece
-walmart,lime,find,,,,,Limes,1 piece
+walmart,lemon,refresh,6000191268551,"Lemon, Sold in singles",https://www.walmart.ca/en/ip/Lemon-Sold-in-singles/6000191268551,2026-12-04,Lemons,1 piece
+walmart,lemon,refresh,6000199360630,"Lemons, Your Fresh Market, 2 lb",https://www.walmart.ca/en/ip/Lemons-Your-Fresh-Market-2-lb/6000199360630,2026-12-04,Lemons,1 piece
+walmart,lime,refresh,6000191268571,"Lime, Sold in singles",https://www.walmart.ca/en/ip/Lime-Sold-in-singles/6000191268571,2026-12-04,Limes,1 piece
 walmart,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
-walmart,mango,find,,,,,Mangoes,1 piece
-walmart,bean_sprouts,find,,,,,mung bean sprouts,340 g
-walmart,napa_cabbage,find,,,,,napa cabbage,1000 g
-walmart,okra,find,,,,,Okra,400 g
-walmart,orange,find,,,,,navel oranges,1 piece
-walmart,plantain,find,,,,,Plantains,1 piece
+walmart,mango,refresh,6000191271889,"Mango, Red, Sold in singles",https://www.walmart.ca/en/ip/Mango-Red-Sold-in-singles/6000191271889,2026-12-04,Mangoes,1 piece
+walmart,bean_sprouts,refresh,6000197257498,"Bean sprouts, 1 lb",https://www.walmart.ca/en/ip/Bean-sprouts-1-lb/6000197257498,2026-12-04,mung bean sprouts,340 g
+walmart,napa_cabbage,refresh,6000196794987,"Napa Cabbage, Sold in singles, 1.36 - 1.89 KG",https://www.walmart.ca/en/ip/Napa-Cabbage-Sold-in-singles-1-36-1-89-KG/6000196794987,2026-12-04,napa cabbage,1000 g
+walmart,okra,refresh,6000187517257,"Chinese Okra, Sold in singles, 0.32 - 0.36 KG",https://www.walmart.ca/en/ip/Chinese-Okra-Sold-in-singles-0-32-0-36-KG/6000187517257,2026-12-04,Okra,400 g
+walmart,okra,refresh,6000200898114,"Okra, 12 oz",https://www.walmart.ca/en/ip/Okra-12-oz/6000200898114,2026-12-04,Okra,400 g
+walmart,okra,refresh,6000201548006,"Okra, Sold in singles, 0.01 - 0.02 KG",https://www.walmart.ca/en/ip/Okra-Sold-in-singles-0-01-0-02-KG/6000201548006,2026-12-04,Okra,400 g
+walmart,orange,refresh,6000197059928,"Cara Cara Oranges, 3 lb Bag",https://www.walmart.ca/en/ip/Cara-Cara-Oranges-3-lb-Bag/6000197059928,2026-12-04,navel oranges,1 piece
+walmart,orange,refresh,6000191272346,"Orange, Seedless, Sold in singles, 0.25 - 0.28 KG",https://www.walmart.ca/en/ip/Orange-Seedless-Sold-in-singles-0-25-0-28-KG/6000191272346,2026-12-04,navel oranges,1 piece
+walmart,orange,refresh,6000205667837,"Oranges, Seedless, Your Fresh Market, 3 lb Bag",https://www.walmart.ca/en/ip/Oranges-Seedless-Your-Fresh-Market-3-lb-Bag/6000205667837,2026-12-04,navel oranges,1 piece
+walmart,plantain,refresh,6000196180853,"Plantain, Sold in singles",https://www.walmart.ca/en/ip/Plantain-Sold-in-singles/6000196180853,2026-12-04,Plantains,1 piece
 walmart,poblano,find,,,,,Poblano peppers,1 piece
-walmart,radish,find,,,,,radishes,250 g
-walmart,onion_red,find,,,,,Red onion,1 piece
-walmart,tomato,find,,,,,roma tomatoes,6 roma tomatoes
-walmart,lettuce,find,,,,,Romaine lettuce,1 head
-walmart,potato_russet,find,,,,,russet potatoes,2270 g
-walmart,snow_peas,find,,,,,Snow peas,200 g
-walmart,sweet_potato,find,,,,,Sweet potatoes,1000 g
+walmart,radish,refresh,6000191272032,"Radish Bunch, 1 lb",https://www.walmart.ca/en/ip/Radish-Bunch-1-lb/6000191272032,2026-12-04,radishes,250 g
+walmart,onion_red,refresh,6000196142911,"Red Onions, Sold in singles",https://www.walmart.ca/en/ip/Red-Onions-Sold-in-singles/6000196142911,2026-12-04,Red onion,1 piece
+walmart,onion_red,refresh,6000207639553,"Red Onions, Your Fresh Market, Bagged, 1.36 kg",https://www.walmart.ca/en/ip/Red-Onions-Your-Fresh-Market-Bagged-1-36-kg/6000207639553,2026-12-04,Red onion,1 piece
+walmart,tomato,refresh,6000191272055,"Tomato, Roma, Sold in singles, 0.10 - 0.12 KG",https://www.walmart.ca/en/ip/Tomato-Roma-Sold-in-singles-0-10-0-12-KG/6000191272055,2026-12-04,roma tomatoes,6 roma tomatoes
+walmart,lettuce,refresh,6000194232139,"Lettuce, Romaine, Sold in singles",https://www.walmart.ca/en/ip/Lettuce-Romaine-Sold-in-singles/6000194232139,2026-12-04,Romaine lettuce,1 head
+walmart,potato_russet,refresh,6000194575236,"Potato, Russet, 10 lb Bag",https://www.walmart.ca/en/ip/Potato-Russet-10-lb-Bag/6000194575236,2026-12-04,russet potatoes,2270 g
+walmart,potato_russet,refresh,6000194575286,"Potato, Russet, Sold in singles, 0.30 - 0.33 KG",https://www.walmart.ca/en/ip/Potato-Russet-Sold-in-singles-0-30-0-33-KG/6000194575286,2026-12-04,russet potatoes,2270 g
+walmart,potato_russet,refresh,6000196075655,"Russet Potatoes, Your Fresh Market, 5 lb Bag",https://www.walmart.ca/en/ip/Russet-Potatoes-Your-Fresh-Market-5-lb-Bag/6000196075655,2026-12-04,russet potatoes,2270 g
+walmart,snow_peas,refresh,6000197602202,"Snow Peas, 200g",https://www.walmart.ca/en/ip/Snow-Peas-200g/6000197602202,2026-12-04,Snow peas,200 g
+walmart,sweet_potato,refresh,6000197189776,"Sweet Potato, Purple, Sold in singles, 0.39 - 0.42 KG",https://www.walmart.ca/en/ip/Sweet-Potato-Purple-Sold-in-singles-0-39-0-42-KG/6000197189776,2026-12-04,Sweet potatoes,1000 g
+walmart,sweet_potato,refresh,6000190025746,"Sweet Potato, Sold in singles, 0.39 - 0.42 KG",https://www.walmart.ca/en/ip/Sweet-Potato-Sold-in-singles-0-39-0-42-KG/6000190025746,2026-12-04,Sweet potatoes,1000 g
 walmart,thai_basil,find,,,,,Thai basil,1 bunch
 walmart,watercress,find,,,,,Watercress,200 g
-walmart,mushroom,find,,,,,White mushrooms,227 g
-walmart,onion,find,,,,,yellow onions,1360 g
-walmart,zucchini,find,,,,,Zucchini,1 piece
+walmart,mushroom,refresh,6000196142666,"Mushrooms, Whole White, Your Fresh Market, 8 oz",https://www.walmart.ca/en/ip/Mushrooms-Whole-White-Your-Fresh-Market-8-oz/6000196142666,2026-12-04,White mushrooms,227 g
+walmart,onion,refresh,6000200232192,"Onion, Yellow, 4.54 kg/ 10 lb bag",https://www.walmart.ca/en/ip/Onion-Yellow-4-54-kg-10-lb-bag/6000200232192,2026-12-04,yellow onions,1360 g
+walmart,onion,refresh,6000196795029,"Onion, Yellow, Sold in singles, 0.15 - 0.43 KG",https://www.walmart.ca/en/ip/Onion-Yellow-Sold-in-singles-0-15-0-43-KG/6000196795029,2026-12-04,yellow onions,1360 g
+walmart,onion,refresh,6000197111438,"Yellow onions, bagged, Your Fresh Market, 3 lb bag",https://www.walmart.ca/en/ip/Yellow-onions-bagged-Your-Fresh-Market-3-lb-bag/6000197111438,2026-12-04,yellow onions,1360 g
+walmart,zucchini,refresh,6000191270110,"Zucchini, Green, Sold in singles, 0.09 - 0.22 KG",https://www.walmart.ca/en/ip/Zucchini-Green-Sold-in-singles-0-09-0-22-KG/6000191270110,2026-12-04,Zucchini,1 piece
 walmart,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
 walmart,tofu_firm,find,,,,,Firm tofu,454 g
 walmart,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
@@ -3054,28 +3119,32 @@ walmart,tofu_medium,find,,,,,Medium tofu,454 g
 walmart,kimchi,find,,,,,Napa cabbage kimchi,500 g
 walmart,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
 walmart,miso,find,,,,,White miso,400 g
-walmart,bay_leaf,find,,,,,Bay leaves,20 pieces
+walmart,bay_leaf,refresh,6000197081356,Bay Leaves,https://www.walmart.ca/en/ip/Bay-Leaves/6000197081356,2026-12-04,Bay leaves,20 pieces
+walmart,bay_leaf,refresh,10302682,"Great Value Bay Leaves, 15g bag",https://www.walmart.ca/en/ip/Great-Value-Bay-Leaves-15g-bag/10302682,2026-12-04,Bay leaves,20 pieces
 walmart,black_pepper,find,,,,,Black pepper,100 g jar
-walmart,chili_powder,find,,,,,Chili powder,60 g jar
+walmart,chili_powder,refresh,7KXKSCWGEU89,"Great Value Chili Powder, 70g",https://www.walmart.ca/en/ip/Great-Value-Chili-Powder-70g/7KXKSCWGEU89,2026-12-04,Chili powder,60 g jar
 walmart,five_spice,find,,,,,Chinese five-spice powder,100 g jar
-walmart,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
+walmart,cinnamon_stick,refresh,3E7MGY50EYTJ,"Applewood Signature Cinnamon Sticks (Grade A), 120g",https://www.walmart.ca/en/ip/Applewood-Signature-Cinnamon-Sticks-Grade-A-120g/3E7MGY50EYTJ,2026-12-04,Cinnamon sticks,10 pieces
 walmart,cumin_seed,find,,,,,Cumin seeds,60 g jar
-walmart,curry_powder,find,,,,,Curry powder,100 g
-walmart,oregano,find,,,,,Dried oregano,20 g jar
+walmart,curry_powder,refresh,10304004,Cool Runnings Jamaican Style Curry Powder 500g,https://www.walmart.ca/en/ip/Cool-Runnings-Jamaican-Style-Curry-Powder-500g/10304004,2026-12-04,Curry powder,100 g
+walmart,oregano,refresh,6000200917114,8g Litehouse Freeze Dried Oregano,https://www.walmart.ca/en/ip/8g-Litehouse-Freeze-Dried-Oregano/6000200917114,2026-12-04,Dried oregano,20 g jar
 walmart,rosemary,find,,,,,Dried rosemary,20 g jar
 walmart,thyme,find,,,,,Dried thyme,20 g jar
-walmart,garam_masala,find,,,,,Garam masala,60 g jar
-walmart,cinnamon,find,,,,,Ground cinnamon,60 g jar
-walmart,coriander,find,,,,,Ground coriander,60 g jar
+walmart,garam_masala,refresh,6000197032718,"Everest Garam Masala, 100g",https://www.walmart.ca/en/ip/Everest-Garam-Masala-100g/6000197032718,2026-12-04,Garam masala,60 g jar
+walmart,garam_masala,refresh,6000196867397,Garam Masala Powder,https://www.walmart.ca/en/ip/Garam-Masala-Powder/6000196867397,2026-12-04,Garam masala,60 g jar
+walmart,cinnamon,refresh,10059236,"Club House, Quality Natural Herbs & Spices, Ground Cinnamon, 125g",https://www.walmart.ca/en/ip/Club-House-Quality-Natural-Herbs-Spices-Ground-Cinnamon-125g/10059236,2026-12-04,Ground cinnamon,60 g jar
+walmart,cinnamon,refresh,75MVX3P31FFQ,"Great Value Cinnamon Powder, 60g",https://www.walmart.ca/en/ip/Great-Value-Cinnamon-Powder-60g/75MVX3P31FFQ,2026-12-04,Ground cinnamon,60 g jar
+walmart,coriander,refresh,6000188764660,Coriander Powder,https://www.walmart.ca/en/ip/Coriander-Powder/6000188764660,2026-12-04,Ground coriander,60 g jar
 walmart,cumin,find,,,,,Ground cumin,60 g jar
 walmart,sumac,find,,,,,Ground sumac,40 g jar
-walmart,turmeric,find,,,,,Ground turmeric,60 g jar
+walmart,turmeric,refresh,5Q0S8GHD26X2,"Great Value Ground Turmeric, 50g",https://www.walmart.ca/en/ip/Great-Value-Ground-Turmeric-50g/5Q0S8GHD26X2,2026-12-04,Ground turmeric,60 g jar
 walmart,white_pepper,find,,,,,Ground white pepper,40 g jar
-walmart,italian_seasoning,find,,,,,Italian seasoning,20 g jar
+walmart,italian_seasoning,refresh,6JSSQ7EZTKQ0,"Great Value Italian-Style Seasoning, 105g",https://www.walmart.ca/en/ip/Great-Value-Italian-Style-Seasoning-105g/6JSSQ7EZTKQ0,2026-12-04,Italian seasoning,20 g jar
 walmart,steak_spice,find,,,,,Montreal steak spice,100 g
 walmart,mustard_seed,find,,,,,Mustard seeds,100 g jar
-walmart,paprika,find,,,,,Paprika,60 g jar
+walmart,paprika,refresh,2GA39DEAXZJ2,"Great Value Smoked Paprika, 40g",https://www.walmart.ca/en/ip/Great-Value-Smoked-Paprika-40g/2GA39DEAXZJ2,2026-12-04,Paprika,60 g jar
 walmart,chili_flakes,find,,,,,Red chili flakes,40 g jar
 walmart,salt,find,,,,,Salt,1000 g jar
-walmart,smoked_paprika,find,,,,,Smoked paprika,60 g jar
-walmart,star_anise,find,,,,,Star anise,20 pieces
+walmart,smoked_paprika,refresh,6000196836250,"Club House, Quality Natural Herbs & Spices, Smoked Paprika, 116g",https://www.walmart.ca/en/ip/Club-House-Quality-Natural-Herbs-Spices-Smoked-Paprika-116g/6000196836250,2026-12-04,Smoked paprika,60 g jar
+walmart,smoked_paprika,refresh,2GA39DEAXZJ2,"Great Value Smoked Paprika, 40g",https://www.walmart.ca/en/ip/Great-Value-Smoked-Paprika-40g/2GA39DEAXZJ2,2026-12-04,Smoked paprika,60 g jar
+walmart,star_anise,refresh,6000196867463,Star Anise,https://www.walmart.ca/en/ip/Star-Anise/6000196867463,2026-12-04,Star anise,20 pieces
