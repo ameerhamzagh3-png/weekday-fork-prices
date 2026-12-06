@@ -68,10 +68,16 @@ and checks your work, and the owner approves every file before anything is publi
 Package size rules (copy, don't convert):
 
 - Weight or volume on the package: "1.4 kg" → `1.4`, `kg`. "500 g" → `500`, `g`. "2 L" → `2`, `L`. "16 oz" → `16`, `oz`.
-- Priced per kg or per lb and weighed at the till (meat packs marked "$x/kg", loose produce): `listedSize` `1`,
-  `listedUnit` `kg`, `pricingBasis` `variable`, and **always copy the per-kg / per-lb text into `unitPriceShown`**
-  (for example `$21.58/1kg $9.79/1lb`). Many sites also show an estimated item price ("$10.10 ea, approx."); that
-  is not the per-kg price. The program uses `unitPriceShown` for these items.
+- **Pre-packed meat and fish trays priced by weight** (ground meat, chicken pieces, chops, fish fillets in a
+  sealed tray) when the page shows an estimated item price or an average weight ("$7.74 ea, approx.",
+  "avg. 0.47 kg"): these are sold as whole trays, so record **one tray**. `pricingBasis` `fixed`, `listedSize` /
+  `listedUnit` the average weight if shown (e.g. `0.47`, `kg`), else leave the size empty and skip the product;
+  `shelfPrice` the estimated item price (`7.74`); and copy the per-kg / per-100 g text into `unitPriceShown`
+  (`$1.65/100g`). The program checks that price ÷ weight matches the unit price.
+- Priced per kg or per lb and weighed at the till with **no** tray estimate (loose produce, the deli or butcher
+  counter, bulk bins): `listedSize` `1`, `listedUnit` `kg`, `pricingBasis` `variable`, and **always copy the per-kg /
+  per-lb text into `unitPriceShown`** (for example `$21.58/1kg $9.79/1lb`). The program uses `unitPriceShown` for
+  these items.
 - A pack sold at a fixed price but with **no weight shown** (for example "Chicken breasts, $15.00 ea"): open the
   product page and look for the weight ("approx. 0.7 kg", "avg. 700 g"). If found, use it as `listedSize` /
   `listedUnit`; if not, skip that product.
