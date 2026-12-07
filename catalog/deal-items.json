@@ -1,0 +1,325 @@
+{
+ "note": "Written by weeknight-fork scripts/prices/export-deal-items.mjs. Ingredients Muse checks for sales each Thursday.",
+ "items": [
+  {
+   "id": "canola_oil",
+   "recipes": 400
+  },
+  {
+   "id": "garlic",
+   "recipes": 351
+  },
+  {
+   "id": "onion",
+   "recipes": 259
+  },
+  {
+   "id": "rice_jasmine",
+   "recipes": 195
+  },
+  {
+   "id": "ginger",
+   "recipes": 144
+  },
+  {
+   "id": "carrot",
+   "recipes": 131
+  },
+  {
+   "id": "green_onion",
+   "recipes": 127
+  },
+  {
+   "id": "olive_oil",
+   "recipes": 115
+  },
+  {
+   "id": "eggs",
+   "recipes": 114
+  },
+  {
+   "id": "sugar",
+   "recipes": 104
+  },
+  {
+   "id": "lime",
+   "recipes": 95
+  },
+  {
+   "id": "rice_short",
+   "recipes": 94
+  },
+  {
+   "id": "lemon",
+   "recipes": 92
+  },
+  {
+   "id": "tomato",
+   "recipes": 90
+  },
+  {
+   "id": "chicken_thigh",
+   "recipes": 88
+  },
+  {
+   "id": "cucumber",
+   "recipes": 86
+  },
+  {
+   "id": "bell_pepper",
+   "recipes": 64
+  },
+  {
+   "id": "chicken_stock",
+   "recipes": 63
+  },
+  {
+   "id": "potato_russet",
+   "recipes": 63
+  },
+  {
+   "id": "chicken_breast",
+   "recipes": 62
+  },
+  {
+   "id": "green_cabbage",
+   "recipes": 62
+  },
+  {
+   "id": "butter",
+   "recipes": 58
+  },
+  {
+   "id": "cilantro",
+   "recipes": 54
+  },
+  {
+   "id": "flour",
+   "recipes": 51
+  },
+  {
+   "id": "veg_stock",
+   "recipes": 51
+  },
+  {
+   "id": "brown_sugar",
+   "recipes": 48
+  },
+  {
+   "id": "cornstarch",
+   "recipes": 48
+  },
+  {
+   "id": "tofu_firm",
+   "recipes": 47
+  },
+  {
+   "id": "crushed_tomatoes",
+   "recipes": 45
+  },
+  {
+   "id": "rice_basmati",
+   "recipes": 44
+  },
+  {
+   "id": "sirloin",
+   "recipes": 43
+  },
+  {
+   "id": "ground_beef",
+   "recipes": 42
+  },
+  {
+   "id": "green_beans",
+   "recipes": 39
+  },
+  {
+   "id": "panko",
+   "recipes": 38
+  },
+  {
+   "id": "shrimp",
+   "recipes": 38
+  },
+  {
+   "id": "parsley",
+   "recipes": 37
+  },
+  {
+   "id": "greek_yogurt",
+   "recipes": 35
+  },
+  {
+   "id": "mushroom",
+   "recipes": 35
+  },
+  {
+   "id": "peas",
+   "recipes": 35
+  },
+  {
+   "id": "ground_pork",
+   "recipes": 33
+  },
+  {
+   "id": "onion_red",
+   "recipes": 31
+  },
+  {
+   "id": "chickpeas",
+   "recipes": 30
+  },
+  {
+   "id": "mint",
+   "recipes": 28
+  },
+  {
+   "id": "potato_baby",
+   "recipes": 28
+  },
+  {
+   "id": "spinach",
+   "recipes": 27
+  },
+  {
+   "id": "white_fish",
+   "recipes": 26
+  },
+  {
+   "id": "beef_stock",
+   "recipes": 24
+  },
+  {
+   "id": "bok_choy",
+   "recipes": 24
+  },
+  {
+   "id": "corn_tortilla",
+   "recipes": 24
+  },
+  {
+   "id": "lettuce",
+   "recipes": 24
+  },
+  {
+   "id": "pork_shoulder",
+   "recipes": 24
+  },
+  {
+   "id": "broccoli",
+   "recipes": 23
+  },
+  {
+   "id": "cheddar",
+   "recipes": 23
+  },
+  {
+   "id": "eggplant",
+   "recipes": 22
+  },
+  {
+   "id": "pork_chop",
+   "recipes": 22
+  },
+  {
+   "id": "tomato_paste",
+   "recipes": 22
+  },
+  {
+   "id": "corn",
+   "recipes": 21
+  },
+  {
+   "id": "peanuts",
+   "recipes": 21
+  },
+  {
+   "id": "ketchup",
+   "recipes": 20
+  },
+  {
+   "id": "milk",
+   "recipes": 20
+  },
+  {
+   "id": "ground_chicken",
+   "recipes": 19
+  },
+  {
+   "id": "mayo",
+   "recipes": 19
+  },
+  {
+   "id": "pita",
+   "recipes": 19
+  },
+  {
+   "id": "celery",
+   "recipes": 18
+  },
+  {
+   "id": "jalapeno",
+   "recipes": 18
+  },
+  {
+   "id": "naan",
+   "recipes": 18
+  },
+  {
+   "id": "stewing_beef",
+   "recipes": 18
+  },
+  {
+   "id": "white_beans",
+   "recipes": 18
+  },
+  {
+   "id": "zucchini",
+   "recipes": 18
+  },
+  {
+   "id": "bean_sprouts",
+   "recipes": 17
+  },
+  {
+   "id": "black_beans",
+   "recipes": 17
+  },
+  {
+   "id": "lemongrass",
+   "recipes": 17
+  },
+  {
+   "id": "shiitake",
+   "recipes": 17
+  },
+  {
+   "id": "thai_basil",
+   "recipes": 17
+  },
+  {
+   "id": "wholegrain_bread",
+   "recipes": 17
+  },
+  {
+   "id": "diced_tomatoes",
+   "recipes": 16
+  },
+  {
+   "id": "mozzarella",
+   "recipes": 16
+  },
+  {
+   "id": "avocado",
+   "recipes": 15
+  },
+  {
+   "id": "daikon",
+   "recipes": 15
+  },
+  {
+   "id": "ground_turkey",
+   "recipes": 15
+  }
+ ]
+}

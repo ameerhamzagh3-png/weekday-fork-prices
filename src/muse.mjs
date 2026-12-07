@@ -12,7 +12,7 @@ import { productKey } from './history.mjs';
 import { stem, tokens } from './spec.mjs';
 import { parseCsv, validCents } from './util.mjs';
 
-export const COLUMNS = ['date', 'storeId', 'bannerId', 'ingredientId', 'sku', 'brand', 'productName', 'listedSize', 'listedUnit', 'multipack', 'pricingBasis', 'shelfPrice', 'regularPrice', 'promoPrice', 'onSale', 'unitPriceShown', 'available', 'url', 'observedAt'];
+export const COLUMNS = ['date', 'storeId', 'bannerId', 'ingredientId', 'sku', 'brand', 'productName', 'listedSize', 'listedUnit', 'multipack', 'pricingBasis', 'shelfPrice', 'regularPrice', 'promoPrice', 'onSale', 'unitPriceShown', 'available', 'url', 'observedAt', 'saleEnds'];
 /** Columns a row must have; the rest are optional (older files have only the first version's columns). */
 export const REQUIRED = ['date', 'ingredientId', 'productName', 'listedSize', 'listedUnit'];
 
@@ -24,6 +24,20 @@ const COUNT = { each: 1, ea: 1, count: 1, ct: 1, pc: 1, pcs: 1, piece: 1, pieces
 export const FLAG_VS_BC_AVG = 3;
 export const FLAG_VS_LAST = 1.5;
 export const FLAG_VS_BC_AVG_APPROX = 4;
+/** A sale below this share of the regular price is flagged (likely a misread). */
+export const FLAG_SALE_RATIO = 0.25;
+/** A sale with no end date shown lasts a flyer week: the day read plus 6 days. */
+export const DEFAULT_SALE_DAYS = 6;
+
+/** Last day of a sale: the date Muse read ("saleEnds"), else a flyer week from the reading; null when unusable. */
+export function saleUntil(date, saleEnds) {
+  const ends = String(saleEnds ?? '').trim();
+  if (ends) return /^\d{4}-\d{2}-\d{2}$/.test(ends) && ends >= date ? ends : null;
+  const d = new Date(`${date}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + DEFAULT_SALE_DAYS);
+  return d.toISOString().slice(0, 10);
+}
+
 /** Largest package accepted, as a multiple of the app's pack. */
 export const MAX_PACK_RATIO = 12;
 
@@ -170,7 +184,18 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
     const cents = Math.round((regular / amount) * s.buy.qty * 100);
     if (!validCents(cents)) return reject('price out of range');
 
+    // On sale: the sale price of the same package, as a share of the regular one (sold by weight: the item prices).
+    let sale = null;
+    if (onSale) {
+      const saleItem = money(r.promoPrice) || money(r.shelfPrice);
+      const regItem = money(r.regularPrice);
+      const until = saleUntil(r.date, r.saleEnds);
+      if (r.saleEnds && !until) return reject(`saleEnds must be YYYY-MM-DD on or after ${r.date}`);
+      if (saleItem > 0 && regItem > 0 && saleItem < regItem && until) sale = { ratio: saleItem / regItem, until };
+    }
+
     const reasons = [];
+    if (sale && sale.ratio < FLAG_SALE_RATIO) reasons.push(`sale price is under a quarter of the regular price`);
     const ref = bcAvg[r.ingredientId]?.cents;
     // Approximate StatCan matches (e.g. "dry or fresh pasta" for spaghetti) get more room before a flag.
     const limit = bcAvg[r.ingredientId]?.match === 'approx' ? FLAG_VS_BC_AVG_APPROX : FLAG_VS_BC_AVG;
@@ -182,12 +207,15 @@ export function importMuseRows(rows, { spec, stores, bcAvg = {}, last = new Map(
       key, storeId, bannerId, ingredientId: r.ingredientId, cents, date: r.date, source: 'muse',
       ref: r.productName, sku: r.sku || null, brand: r.brand || null, url: r.url || null,
       // The package as sold, for v2: its amount in the spec's measure and its whole regular price.
-      pack: variable ? { perUnit: true, amount: s.buy.qty, cents } : { amount, cents: Math.round(regular * 100), listed: `${multipack > 1 ? `${multipack} x ` : ''}${rawSize} ${r.listedUnit}` },
+      pack: withSale(variable ? { perUnit: true, amount: s.buy.qty, cents } : { amount, cents: Math.round(regular * 100), listed: `${multipack > 1 ? `${multipack} x ` : ''}${rawSize} ${r.listedUnit}` }, sale),
       raw: { listedSize: r.listedSize, listedUnit: r.listedUnit, multipack: r.multipack || null, pricingBasis: r.pricingBasis || null, shelfPrice: r.shelfPrice || null, regularPrice: r.regularPrice || null, promoPrice: r.promoPrice || null, unitPriceShown: r.unitPriceShown || null, observedAt: r.observedAt || null },
     };
     return { ...base, state: reasons.length ? 'flagged' : 'accepted', reasons, obs };
   });
 }
+
+/** The package with its sale price (whole package, cents) and last sale day, when on sale. */
+const withSale = (pack, sale) => (sale ? { ...pack, sale: { cents: Math.round(pack.cents * sale.ratio), until: sale.until } } : pack);
 
 /**
  * What it really costs to buy `need` from the packages on offer: the cheapest mix of whole packages, or the exact

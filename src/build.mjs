@@ -9,7 +9,7 @@
 // Muse files are staged: only rows the owner approved (sources/approvals.txt) are published, and once published they
 // live in history/observations.csv. A source that fails keeps its previous values, so one outage never wipes prices.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { KNOWN_COLUMNS, QUEUE_COLUMNS, appendHistory, collectionQueue, fromHistory, knownProducts, lastPrices, readHistory, toCsv } from './history.mjs';
+import { DEALS_COLUMNS, KNOWN_COLUMNS, QUEUE_COLUMNS, appendHistory, collectionQueue, dealsQueue, fromHistory, knownProducts, lastPrices, readHistory, toCsv } from './history.mjs';
 import { readManual } from './manual.mjs';
 import { isPublished, packPricePerKey, readApprovals, readMuse } from './muse.mjs';
 import { fetchOpenPrices, matchOpenPrices } from './openprices.mjs';
@@ -69,18 +69,23 @@ export function buildBook({ cat, bcAvg, observations, now = Date.now() }) {
  * Pure: the v2 book is the v1 book plus `packs` on store and chain entries: the packages actually sold, newest
  * sighting per product, up to 4, cheapest per unit first. `q` is the package size in the ingredient's base unit
  * (the unit of its app pack), `c` the whole-package regular price in cents; `per: true` means sold by weight, so `c`
- * is the price of `q` and any amount can be bought.
+ * is the price of `q` and any amount can be bought. On sale: `sc` the sale price of the package and `su` the last day
+ * of the sale (older app builds ignore both).
  */
 export function buildBookV2({ v1, cat, spec, museObservations, now = Date.now() }) {
   const ing = new Map(cat.ingredients.map((i) => [i.id, i]));
   const specOf = new Map(spec.map((s) => [s.ingredientId, s]));
   const bannerOf = new Map(cat.stores.map((s) => [s.id, s.bannerId]));
   const groups = new Map();
+  const today = new Date(now).toISOString().slice(0, 10);
   for (const o of museObservations) {
     if (daysAgo(o.date, now) > STORE_MAX_DAYS || daysAgo(o.date, now) < -1) continue;
     const i = ing.get(o.ingredientId), s = specOf.get(o.ingredientId);
     if (!i || !s || !(o.pack?.amount > 0)) continue;
-    const pack = { q: +((o.pack.amount / s.buy.qty) * i.packQty).toFixed(3), c: o.pack.cents, ...(o.pack.perUnit ? { per: true } : {}), ...(o.pack.listed && !o.pack.perUnit ? { l: o.pack.listed } : {}), name: o.ref, sku: o.sku ?? undefined, at: o.date };
+    // A sale still running today: `sc` sale price of the whole package (cents), `su` its last day. Expired ones drop out
+    // at the next daily build.
+    const sale = o.pack.sale && o.pack.sale.until >= today ? { sc: o.pack.sale.cents, su: o.pack.sale.until } : {};
+    const pack = { q: +((o.pack.amount / s.buy.qty) * i.packQty).toFixed(3), c: o.pack.cents, ...sale, ...(o.pack.perUnit ? { per: true } : {}), ...(o.pack.listed && !o.pack.perUnit ? { l: o.pack.listed } : {}), name: o.ref, sku: o.sku ?? undefined, at: o.date };
     const product = o.sku || o.ref.toLowerCase();
     const keys = [`banner|${o.bannerId ?? bannerOf.get(o.storeId)}|${o.ingredientId}`, ...(o.storeId ? [`store|${o.storeId}|${o.ingredientId}`] : [])];
     for (const k of keys) {
@@ -149,6 +154,9 @@ async function main() {
   const known = knownProducts(all);
   writeFileSync(new URL('../muse/known-products.csv', import.meta.url), toCsv(KNOWN_COLUMNS, known));
   writeFileSync(new URL('../muse/queue.csv', import.meta.url), toCsv(QUEUE_COLUMNS, collectionQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known)));
+  const dealsFile = new URL('../catalog/deal-items.json', import.meta.url);
+  const dealItems = existsSync(dealsFile) ? JSON.parse(readFileSync(dealsFile, 'utf8')).items : [];
+  writeFileSync(new URL('../muse/deals-queue.csv', import.meta.url), toCsv(DEALS_COLUMNS, dealsQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealItems)));
   writeReport({ cat, rows, approvals, bcAvg, all });
   console.log(log.join('\n'));
   console.log(`Book: ${JSON.stringify(book.coverage)} of ${book.ingredientCount} ingredients`);

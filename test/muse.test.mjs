@@ -204,3 +204,35 @@ test('Walmart habits: unit prices in cents, singles with a weight range, brand w
   assert.deepEqual(states(res), ['accepted', 'accepted']);
   assert.equal(res[0].obs.cents, 636); // 2.27 kg at $2.80/kg
 });
+
+test('sales: the sale price and its last day travel with the package; expired sales leave the book', () => {
+  const [butter, weighed, noEnd, badEnd, misread] = run([
+    row({ ingredientId: 'butter', productName: 'Gay Lea Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '4.97', regularPrice: '8.29', promoPrice: '4.97', onSale: 'yes', unitPriceShown: '$1.83/100g', saleEnds: '2026-12-09' }),
+    row({ ingredientId: 'ginger', productName: 'Ginger', listedSize: '1', listedUnit: 'kg', pricingBasis: 'variable', shelfPrice: '0.46', regularPrice: '0.91', promoPrice: '0.46', onSale: 'yes', unitPriceShown: '$2.18/1kg', saleEnds: '2026-12-08' }),
+    row({ ingredientId: 'butter', productName: 'No Name Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '5.49', regularPrice: '5.99', onSale: 'yes', unitPriceShown: '$1.21/100g' }),
+    row({ ingredientId: 'butter', productName: 'Lactantia Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '5.49', regularPrice: '5.99', onSale: 'yes', unitPriceShown: '$1.21/100g', saleEnds: 'next week' }),
+    row({ ingredientId: 'butter', productName: 'Compliments Salted Butter', listedSize: '454', listedUnit: 'g', shelfPrice: '1.00', regularPrice: '5.99', onSale: 'yes', unitPriceShown: '$1.32/100g' }),
+  ]);
+  assert.deepEqual(butter.obs.pack.sale, { cents: 497, until: '2026-12-09' });
+  assert.equal(butter.obs.pack.cents, 829);
+  assert.deepEqual(weighed.obs.pack.sale, { cents: Math.round(weighed.obs.pack.cents * (0.46 / 0.91)), until: '2026-12-08' });
+  assert.equal(noEnd.obs.pack.sale.until, '2026-12-08'); // a flyer week from the reading
+  assert.equal(badEnd.state, 'rejected');
+  assert.equal(misread.state, 'flagged');
+
+  const hist = fromHistory([{ key: 'k', date: '2026-12-02', storeId: store.id, bannerId: 'superstore', ingredientId: 'butter', sku: '', brand: '', productName: 'Gay Lea Salted Butter', cents: '829', packAmount: '454', packCents: '829', perUnit: '', listed: '454 g', url: '', saleCents: '497', saleUntil: '2026-12-09' }]);
+  assert.deepEqual(hist[0].pack.sale, { cents: 497, until: '2026-12-09' });
+  const v1 = buildBook({ cat, bcAvg: {}, observations: [{ storeId: store.id, ingredientId: 'butter', cents: 829, date: '2026-12-02', source: 'muse' }], now: NOW });
+  const during = buildBookV2({ v1, cat, spec, museObservations: hist, now: NOW });
+  const after = buildBookV2({ v1, cat, spec, museObservations: hist, now: Date.parse('2026-12-10T12:00:00Z') });
+  assert.equal(during.ingredients.butter.stores[store.id].packs[0].sc, 497);
+  assert.equal(during.ingredients.butter.stores[store.id].packs[0].su, '2026-12-09');
+  assert.equal(after.ingredients.butter.stores?.[store.id]?.packs?.[0]?.sc, undefined);
+});
+
+test('deals queue: each chain gets the watched ingredients, with known products to open directly', async () => {
+  const { dealsQueue } = await import('../src/history.mjs');
+  const known = [{ bannerId: 'superstore', ingredientId: 'butter', sku: '1', productName: 'Salted Butter', url: 'u', lastSeen: '2026-12-02' }];
+  const rows = dealsQueue(spec, ['superstore', 'walmart'], known, [{ id: 'butter' }, { id: 'nope' }]);
+  assert.deepEqual(rows.map((r) => [r.bannerId, r.ingredientId, r.sku]), [['superstore', 'butter', '1'], ['walmart', 'butter', '']]);
+});

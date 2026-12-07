@@ -7,6 +7,7 @@ download button). They are rebuilt every day, so download fresh copies before ea
 - `shopping-list.csv`: how to recognise the right product for each ingredient
 - `known-products.csv`: products already chosen, with their SKU and page
 - `stores.csv`: the store ids
+- `deals-queue.csv`: only for the **Thursday deals run** (see the end)
 
 ---
 
@@ -64,6 +65,7 @@ and checks your work, and the owner approves every file before anything is publi
 | `available` | yes, or no if out of stock / unavailable | yes |
 | `url` | the product page address | https://… |
 | `observedAt` | date and time you read the page | 2026-12-02T10:15 |
+| `saleEnds` | when on sale: the last day of the sale as shown ("Sale ends Dec 9", "Valid until…"), YYYY-MM-DD; else empty | 2026-12-09 |
 
 Package size rules (copy, don't convert):
 
@@ -100,7 +102,7 @@ Package size rules (copy, don't convert):
 One CSV per chain per day, named like `2026-12-02-superstore.csv`, with this exact first line:
 
 ```
-date,storeId,bannerId,ingredientId,sku,brand,productName,listedSize,listedUnit,multipack,pricingBasis,shelfPrice,regularPrice,promoPrice,onSale,unitPriceShown,available,url,observedAt
+date,storeId,bannerId,ingredientId,sku,brand,productName,listedSize,listedUnit,multipack,pricingBasis,shelfPrice,regularPrice,promoPrice,onSale,unitPriceShown,available,url,observedAt,saleEnds
 ```
 
 Put quotes around any value that contains a comma.
@@ -110,3 +112,17 @@ Put quotes around any value that contains a comma.
 Upload the file to the GitHub repo `weekday-fork-prices`, folder `sources/muse/` (Add file → Upload files → Commit).
 Within a few minutes `reports/import.md` shows every row as passed, flagged or rejected, with reasons. Nothing is
 published until the owner adds the file name to `sources/approvals.txt`.
+
+## Thursday deals run (every week)
+
+BC flyers change on Thursdays. Once a week, after the new flyers are up, do a short run for sales only:
+
+1. Download a fresh `deals-queue.csv` (plus `shopping-list.csv` and `stores.csv`). It lists, per chain, the
+   ingredients the app uses most, with the products already known there (`sku`, `url`).
+2. For each row, open the product page (or search `searchFor` when there is no product yet). **Record a row only if
+   the product is on sale now.** Skip everything at its regular price.
+3. Fill the row exactly as above, with `onSale` = yes, `promoPrice` the sale price, `regularPrice` the regular
+   ("was") price, and `saleEnds` the last day of the sale if the page or flyer shows it (leave it empty otherwise;
+   the program then assumes the sale lasts a week).
+4. Name the file like `2026-12-04-superstore-deals.csv` and upload it as usual. The owner approves it in
+   `sources/approvals.txt`, and the app plans around the deals until each one ends.
