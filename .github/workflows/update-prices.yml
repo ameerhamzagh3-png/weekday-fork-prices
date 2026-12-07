@@ -20,12 +20,17 @@ jobs:
         with: { node-version: 22 }
       - run: npm test
       - run: npm run spec
+      - name: Anonymous household price totals (skipped until the Supabase secrets are set)
+        run: node src/household.mjs
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
       - run: npm run build
       - name: Save the price files, history, report and Muse lists in the repo
         run: |
           git config user.name "price-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public reports muse history
+          git add public reports muse history sources/household
           git diff --cached --quiet || git commit -m "Prices $(date -u +%F)"
           git pull --rebase -X theirs origin main && git push
       - uses: actions/configure-pages@v5

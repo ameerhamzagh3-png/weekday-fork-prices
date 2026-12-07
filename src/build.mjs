@@ -10,6 +10,7 @@
 // live in history/observations.csv. A source that fails keeps its previous values, so one outage never wipes prices.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { DEALS_COLUMNS, KNOWN_COLUMNS, QUEUE_COLUMNS, appendHistory, collectionQueue, dealsQueue, fromHistory, knownProducts, lastPrices, readHistory, toCsv } from './history.mjs';
+import { householdKey, householdObservations, readLatest } from './household.mjs';
 import { readManual } from './manual.mjs';
 import { isPublished, packPricePerKey, readApprovals, readMuse } from './muse.mjs';
 import { fetchOpenPrices, matchOpenPrices } from './openprices.mjs';
@@ -59,6 +60,7 @@ export function buildBook({ cat, bcAvg, observations, now = Date.now() }) {
       'statcan-18-10-0245': 'Statistics Canada, Table 18-10-0245-01, Monthly average retail prices, British Columbia. Statistics Canada Open Licence.',
       'open-prices': 'Open Prices by Open Food Facts, Open Database Licence (ODbL). https://prices.openfoodfacts.org',
       manual: 'Shelf prices recorded from receipts or store visits.',
+      households: 'Shelf prices entered by at least 3 app households that agree within 15%, combined anonymously and approved by the owner.',
       muse: "Shelf prices read from retailer websites by the owner's Muse agent, converted and checked by this engine.",
     },
     ingredients,
@@ -144,6 +146,10 @@ async function main() {
   const targetOf = new Map(spec.map((s) => [s.ingredientId, s.buy.qty]));
   observations.push(...packPricePerKey(museObs, (id) => targetOf.get(id)));
   log.push(`Muse: ${rows.length} rows; ${added} newly published; ${all.length} in history`);
+  const household = readLatest().proposals ?? [];
+  const householdObs = householdObservations(household, approvals.rows);
+  observations.push(...householdObs);
+  log.push(`Households: ${household.length} proposals, ${householdObs.length} approved`);
 
   const book = buildBook({ cat, bcAvg, observations });
   const v2 = buildBookV2({ v1: book, cat, spec, museObservations: museObs });
@@ -157,13 +163,13 @@ async function main() {
   const dealsFile = new URL('../catalog/deal-items.json', import.meta.url);
   const dealItems = existsSync(dealsFile) ? JSON.parse(readFileSync(dealsFile, 'utf8')).items : [];
   writeFileSync(new URL('../muse/deals-queue.csv', import.meta.url), toCsv(DEALS_COLUMNS, dealsQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealItems)));
-  writeReport({ cat, rows, approvals, bcAvg, all });
+  writeReport({ cat, rows, approvals, bcAvg, all, household });
   console.log(log.join('\n'));
   console.log(`Book: ${JSON.stringify(book.coverage)} of ${book.ingredientCount} ingredients`);
 }
 
 /** reports/import.md: what needs the owner (approvals, flags), what was rejected and why, and what is unpriced. */
-function writeReport({ cat, rows, approvals, bcAvg, all }) {
+function writeReport({ cat, rows, approvals, bcAvg, all, household = [] }) {
   const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
   const by = (st) => rows.filter((r) => r.state === st);
   const waitingFiles = [...new Set(by('accepted').filter((r) => !approvals.files.has(r.file)).map((r) => r.file))];
@@ -180,6 +186,12 @@ function writeReport({ cat, rows, approvals, bcAvg, all }) {
     'New Muse files are not published until you approve them. Add each file name on its own line in',
     '`sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).', '',
     waitingFiles.length ? waitingFiles.map((f) => `- \`${f}\`: ${by('accepted').filter((r) => r.file === f).length} rows ready`).join('\n') : 'Nothing waiting.', '',
+    '## Household prices waiting', '',
+    'Prices from 3 or more app households at one store that agree within 15% (anonymous totals only). To publish one,',
+    'add its key on its own line in `sources/approvals.txt`.', '',
+    ...(household.filter((p) => !approvals.rows.has(householdKey(p))).length
+      ? ['| Key | Households | Price (app pack) | Latest |', '|---|---|---|---|', ...household.filter((p) => !approvals.rows.has(householdKey(p))).map((p) => `| ${householdKey(p)} | ${p.households} | $${(p.cents / 100).toFixed(2)} | ${p.date} |`)]
+      : ['None.']), '',
     '## Flagged for review', '', 'Unusual but possibly genuine prices. Check the product page, then approve the row or leave it out.', '',
     ...(flagged.length ? table(flagged, 'Why') : ['None.']), '',
     '## Rejected rows', '', 'Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.', '',

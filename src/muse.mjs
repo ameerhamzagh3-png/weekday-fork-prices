@@ -284,7 +284,7 @@ export function readApprovals(text) {
   for (const raw of text.split('\n')) {
     const l = raw.replace(/#.*/, '').trim();
     if (!l) continue;
-    if (/:\d+$/.test(l)) rows.add(l);
+    if (/:\d+$/.test(l) || l.startsWith('household:')) rows.add(l);
     else files.add(l);
   }
   return { files, rows };
