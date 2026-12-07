@@ -1,36 +1,46 @@
-name: Muse pull request
-# Muse sends each run as a pull request from a branch named muse/<anything>. This checks it with main's own code
-# (pull_request_target: nothing from the pull request runs) and merges it when it only adds new price files.
+name: Muse pull requests
+# Muse sends each run as a pull request from a branch named muse/<anything>. Every 30 minutes this job checks open
+# Muse pull requests with main's own code (nothing from a pull request runs) and merges each one that only adds new
+# price files. GitHub blocks pull_request_target on public repositories, so this runs on a schedule instead.
 # The price build then publishes the files that pass auto-approval (sources/auto-approve.json); anything unusual
 # waits in reports/import.md for the owner.
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened]
-    branches: [main]
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
 permissions:
   contents: write
   pull-requests: write
   actions: write
 concurrency:
-  group: muse-pr-${{ github.event.pull_request.number }}
-  cancel-in-progress: true
+  group: muse-pr
+  cancel-in-progress: false
 jobs:
-  check:
-    if: startsWith(github.head_ref, 'muse/') && github.event.pull_request.head.repo.full_name == github.repository
+  merge:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with: { ref: main, fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Fetch the pull request's files (read only, never run)
-        run: git fetch origin "pull/${{ github.event.pull_request.number }}/head:pr"
-      - name: Only new Muse price files
-        run: node scripts/check-muse-pr.mjs main pr
-      - name: Merge and rebuild the price book
+      - name: Check and merge open Muse pull requests
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ github.event.pull_request.number }}
         run: |
-          gh pr merge "$PR" --squash --delete-branch --repo "$GITHUB_REPOSITORY"
-          gh workflow run update-prices.yml --ref main --repo "$GITHUB_REPOSITORY"
+          merged=0
+          prs=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --base main --limit 50 \
+            --json number,headRefName,headRefOid,isCrossRepository \
+            -q '.[] | select(.isCrossRepository == false and (.headRefName | startswith("muse/"))) | "\(.number) \(.headRefOid)"')
+          while read -r pr sha; do
+            [ -z "$pr" ] && continue
+            echo "::group::Pull request #$pr ($sha)"
+            git fetch -q origin "pull/$pr/head:pr-$pr"
+            if [ "$(git rev-parse "pr-$pr")" = "$sha" ] && node scripts/check-muse-pr.mjs origin/main "pr-$pr"; then
+              gh pr merge "$pr" --squash --delete-branch --match-head-commit "$sha" --repo "$GITHUB_REPOSITORY" && merged=1
+              git fetch -q origin main
+            else
+              echo "Pull request #$pr was not merged; it waits for the owner."
+            fi
+            echo "::endgroup::"
+          done <<< "$prs"
+          if [ "$merged" = 1 ]; then gh workflow run update-prices.yml --ref main --repo "$GITHUB_REPOSITORY"; fi

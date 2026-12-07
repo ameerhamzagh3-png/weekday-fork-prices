@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Gate for Muse pull requests (.github/workflows/muse-pr.yml). A Muse pull request may only ADD new price files under
+// Gate for Muse pull requests (.github/workflows/muse-pr.yml, every 30 minutes). A Muse pull request may only ADD new price files under
 // sources/muse/. It can't change code, approvals, settings or earlier files. Runs from main's copy of this script and
 // reads the pull request's files with `git show`, so nothing from the pull request is executed.
 // Usage: node scripts/check-muse-pr.mjs <base ref> <head ref>
