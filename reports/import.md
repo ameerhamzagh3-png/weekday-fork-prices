@@ -1,6 +1,6 @@
 # Price import report
 
-Built 2026-12-07 06:29 UTC.
+Built 2026-12-07 06:59 UTC.
 
 - Rows in Muse files: **1338**: 1245 passed, 2 flagged, 91 rejected
 - Published prices in history: **1246**
@@ -12,6 +12,13 @@ New Muse files are not published until you approve them. Add each file name on i
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
 Nothing waiting.
+
+## Household prices waiting
+
+Prices from 3 or more app households at one store that agree within 15% (anonymous totals only). To publish one,
+add its key on its own line in `sources/approvals.txt`.
+
+None.
 
 ## Flagged for review
 
