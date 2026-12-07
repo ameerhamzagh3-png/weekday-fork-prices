@@ -525,266 +525,472 @@ priority,bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buy
 261,freshco,watercress,find,,,,,Watercress,200 g
 262,freshco,wild_rice_blend,find,,,,,Wild rice blend,450 g
 263,freshco,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
-1,no-frills,canola_oil,find,,,,,Canola oil,1890 ml
-2,no-frills,garlic,find,,,,,garlic bulbs,3 bulbs
-3,no-frills,salt,find,,,,,Salt,1000 g jar
-4,no-frills,onion,find,,,,,yellow onions,1360 g
-5,no-frills,soy_sauce,find,,,,,Soy sauce,500 ml
-6,no-frills,rice_jasmine,find,,,,,Jasmine rice,2000 g
-7,no-frills,ginger,find,,,,,Fresh ginger,100 g
-8,no-frills,carrot,find,,,,,Carrots,907 g
-9,no-frills,green_onion,find,,,,,Green onions,1 bunch
-10,no-frills,olive_oil,find,,,,,Olive oil,1000 ml
-11,no-frills,eggs,find,,,,,large eggs dozen,12 large eggs
-12,no-frills,sugar,find,,,,,White sugar,2000 g
-13,no-frills,black_pepper,find,,,,,Black pepper,100 g jar
-14,no-frills,lime,find,,,,,Limes,1 piece
+1,no-frills,canola_oil,refresh,20028656_EA,No Name 100% Pure Canola Oil,https://www.nofrills.ca/en/100-pure-canola-oil/p/20028656_EA,2026-12-07,Canola oil,1890 ml
+1,no-frills,canola_oil,refresh,21594669_EA,No Name 100% Pure Canola Oil,https://www.nofrills.ca/en/100-pure-canola-oil/p/21594669_EA,2026-12-07,Canola oil,1890 ml
+1,no-frills,canola_oil,refresh,21762689_EA,Unico 100% Pure Canola Oil,https://www.nofrills.ca/en/100-pure-canola-oil/p/21762689_EA,2026-12-07,Canola oil,1890 ml
+2,no-frills,garlic,refresh,20135581001_KG,Colossal Fresh Garlic,https://www.nofrills.ca/en/colossal-fresh-garlic/p/20135581001_KG,2026-12-07,garlic bulbs,3 bulbs
+2,no-frills,garlic,refresh,21238843001_EA,Garlic Bulbs,https://www.nofrills.ca/en/garlic-bulbs/p/21238843001_EA,2026-12-07,garlic bulbs,3 bulbs
+2,no-frills,garlic,refresh,21004355001_EA,"Rooster Garlic Bulbs, 3-count",https://www.nofrills.ca/en/garlic-bulbs-3-count/p/21004355001_EA,2026-12-07,garlic bulbs,3 bulbs
+3,no-frills,salt,refresh,21106011_EA,No Name Kosher Salt,https://www.nofrills.ca/en/kosher-salt/p/21106011_EA,2026-12-07,Salt,1000 g jar
+3,no-frills,salt,refresh,20126203_EA,Windsor Iodized Table Salt,https://www.nofrills.ca/en/iodized-table-salt/p/20126203_EA,2026-12-07,Salt,1000 g jar
+3,no-frills,salt,refresh,20165112_EA,"Windsor Kosher Salt, Coarse",https://www.nofrills.ca/en/kosher-salt-coarse/p/20165112_EA,2026-12-07,Salt,1000 g jar
+4,no-frills,onion,refresh,20600991001_EA,"Farmer's Market Yellow Onions, 10 lb bag",https://www.nofrills.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-07,yellow onions,1360 g
+4,no-frills,onion,refresh,20811994001_EA,"Farmer's Market Yellow Onions, 3 lb Bag",https://www.nofrills.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-07,yellow onions,1360 g
+5,no-frills,soy_sauce,refresh,20072045_EA,China Lily Soy Sauce,https://www.nofrills.ca/en/soy-sauce/p/20072045_EA,2026-12-07,Soy sauce,500 ml
+5,no-frills,soy_sauce,refresh,20139275_EA,Kikkoman Soy Sauce,https://www.nofrills.ca/en/soy-sauce/p/20139275_EA,2026-12-07,Soy sauce,500 ml
+5,no-frills,soy_sauce,refresh,20324462002_EA,No Name Soy Sauce,https://www.nofrills.ca/en/soy-sauce/p/20324462002_EA,2026-12-07,Soy sauce,500 ml
+6,no-frills,rice_jasmine,refresh,21035720_EA,Dainty Jasmine Rice,https://www.nofrills.ca/en/jasmine-rice/p/21035720_EA,2026-12-07,Jasmine rice,2000 g
+6,no-frills,rice_jasmine,refresh,20961292_EA,President's Choice Jasmine Rice,https://www.nofrills.ca/en/jasmine-rice/p/20961292_EA,2026-12-07,Jasmine rice,2000 g
+6,no-frills,rice_jasmine,refresh,20144395_EA,Rooster Thai Hom Mali Scented Jasmine Rice,https://www.nofrills.ca/en/thai-hom-mali-scented-jasmine-rice/p/20144395_EA,2026-12-07,Jasmine rice,2000 g
+7,no-frills,ginger,refresh,20179038001_KG,Ginger,https://www.nofrills.ca/en/ginger/p/20179038001_KG,2026-12-07,Fresh ginger,100 g
+8,no-frills,carrot,refresh,20116186001_KG,Carrots,https://www.nofrills.ca/en/carrots/p/20116186001_KG,2026-12-07,Carrots,907 g
+8,no-frills,carrot,refresh,20626628001_EA,"Farmer's Market Carrots, 2 lb bag",https://www.nofrills.ca/en/carrots-2-lb-bag/p/20626628001_EA,2026-12-07,Carrots,907 g
+8,no-frills,carrot,refresh,20600928001_EA,"Farmer's Market Carrots, 5LB",https://www.nofrills.ca/en/carrots-5lb/p/20600928001_EA,2026-12-07,Carrots,907 g
+9,no-frills,green_onion,refresh,20107500001_EA,Green Onion,https://www.nofrills.ca/en/green-onion/p/20107500001_EA,2026-12-07,Green onions,1 bunch
+10,no-frills,olive_oil,refresh,20156182001_EA,Bertolli Rich Taste Extra Virgin Olive Oil,https://www.nofrills.ca/en/rich-taste-extra-virgin-olive-oil/p/20156182001_EA,2026-12-07,Olive oil,1000 ml
+10,no-frills,olive_oil,refresh,20105368_EA,Gallo Extra Virgin Olive Oil,https://www.nofrills.ca/en/extra-virgin-olive-oil/p/20105368_EA,2026-12-07,Olive oil,1000 ml
+10,no-frills,olive_oil,refresh,20047715_EA,No Name 100% Extra Virgin Olive Oil,https://www.nofrills.ca/en/100-extra-virgin-olive-oil/p/20047715_EA,2026-12-07,Olive oil,1000 ml
+11,no-frills,eggs,refresh,20814983001_EA,"Burnbrae Farms Nature's Best White Eggs, Large",https://www.nofrills.ca/en/nature-s-best-white-eggs-large/p/20814983001_EA,2026-12-07,large eggs dozen,12 large eggs
+11,no-frills,eggs,refresh,20813936001_EA,No Name Large Size Brown Eggs 12 Pack,https://www.nofrills.ca/en/large-size-brown-eggs-12-pack/p/20813936001_EA,2026-12-07,large eggs dozen,12 large eggs
+11,no-frills,eggs,refresh,20812144001_EA,No Name Large Size Eggs 12 Pack,https://www.nofrills.ca/en/large-size-eggs-12-pack/p/20812144001_EA,2026-12-07,large eggs dozen,12 large eggs
+12,no-frills,sugar,refresh,20032352_EA,Rogers Granulated White Sugar,https://www.nofrills.ca/en/granulated-white-sugar/p/20032352_EA,2026-12-07,White sugar,2000 g
+12,no-frills,sugar,refresh,20171831_EA,Rogers Granulated White Sugar,https://www.nofrills.ca/en/granulated-white-sugar/p/20171831_EA,2026-12-07,White sugar,2000 g
+13,no-frills,black_pepper,refresh,20182350_EA,Club House Coarse Grind Black Pepper,https://www.nofrills.ca/en/coarse-grind-black-pepper/p/20182350_EA,2026-12-07,Black pepper,100 g jar
+13,no-frills,black_pepper,refresh,20618777_EA,"Suraj Black Peppercorns, Kali Mirch",https://www.nofrills.ca/en/black-peppercorns-kali-mirch/p/20618777_EA,2026-12-07,Black pepper,100 g jar
+14,no-frills,lime,refresh,20040489001_EA,Limes,https://www.nofrills.ca/en/limes/p/20040489001_EA,2026-12-07,Limes,1 piece
+14,no-frills,lime,refresh,21673921001_EA,No Name Naturally Imperfect Limes,https://www.nofrills.ca/en/naturally-imperfect-limes/p/21673921001_EA,2026-12-07,Limes,1 piece
 15,no-frills,rice_short,find,,,,,Short-grain rice,2000 g
-16,no-frills,lemon,find,,,,,Lemons,1 piece
-17,no-frills,fish_sauce,find,,,,,Fish sauce,700 ml
-18,no-frills,tomato,find,,,,,roma tomatoes,6 roma tomatoes
-19,no-frills,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
-20,no-frills,cucumber,find,,,,,English cucumber,1 piece
-21,no-frills,cumin,find,,,,,Ground cumin,60 g jar
+16,no-frills,lemon,refresh,20798811001_EA,"Farmer's Market Lemons, 3 lb bag",https://www.nofrills.ca/en/lemons-3-lb-bag/p/20798811001_EA,2026-12-07,Lemons,1 piece
+16,no-frills,lemon,refresh,20028593001_EA,Lemon,https://www.nofrills.ca/en/lemon/p/20028593001_EA,2026-12-07,Lemons,1 piece
+17,no-frills,fish_sauce,refresh,21603212_EA,Squid Brand Fish Sauce,https://www.nofrills.ca/en/fish-sauce/p/21603212_EA,2026-12-07,Fish sauce,700 ml
+18,no-frills,tomato,refresh,21720762001_EA,President's Choice Solerama San Marzano-Type Roma Tomatoes,https://www.nofrills.ca/en/solerama-san-marzano-type-roma-tomatoes/p/21720762001_EA,2026-12-07,roma tomatoes,6 roma tomatoes
+18,no-frills,tomato,refresh,20143381001_KG,Roma Tomatoes,https://www.nofrills.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-07,roma tomatoes,6 roma tomatoes
+19,no-frills,chicken_thigh,refresh,20162170_KG,Chicken Thigh Boneless Skinless Club Pack,https://www.nofrills.ca/en/chicken-thigh-boneless-skinless-club-pack/p/20162170_KG,2026-12-07,boneless skinless chicken thighs,1200 g
+19,no-frills,chicken_thigh,refresh,21606306_EA,PC Blue Menu Boneless Skinless Chicken Thighs,https://www.nofrills.ca/en/boneless-skinless-chicken-thighs/p/21606306_EA,2026-12-07,boneless skinless chicken thighs,1200 g
+19,no-frills,chicken_thigh,refresh,21669347_EA,Sufra Halal Chicken Thigh Boneless Skinless,https://www.nofrills.ca/en/halal-chicken-thigh-boneless-skinless/p/21669347_EA,2026-12-07,boneless skinless chicken thighs,1200 g
+20,no-frills,cucumber,refresh,20070132001_EA,English Cucumber,https://www.nofrills.ca/en/english-cucumber/p/20070132001_EA,2026-12-07,English cucumber,1 piece
+20,no-frills,cucumber,refresh,20828461001_EA,Farmer's Market English Cucumber 3Ct,https://www.nofrills.ca/en/english-cucumber-3ct/p/20828461001_EA,2026-12-07,English cucumber,1 piece
+20,no-frills,cucumber,refresh,21046471001_EA,No Name Naturally Imperfect English Cucumber 3lb Bag,https://www.nofrills.ca/en/naturally-imperfect-english-cucumber-3lb-bag/p/21046471001_EA,2026-12-07,English cucumber,1 piece
+21,no-frills,cumin,refresh,20057991_EA,Club House Ground Cumin,https://www.nofrills.ca/en/ground-cumin/p/20057991_EA,2026-12-07,Ground cumin,60 g jar
+21,no-frills,cumin,refresh,20618033_EA,No Name Ground Cumin,https://www.nofrills.ca/en/ground-cumin/p/20618033_EA,2026-12-07,Ground cumin,60 g jar
+21,no-frills,cumin,refresh,20618031_EA,"Suraj Ground Cumin, Pisa Jeera",https://www.nofrills.ca/en/ground-cumin-pisa-jeera/p/20618031_EA,2026-12-07,Ground cumin,60 g jar
 22,no-frills,bell_pepper,find,,,,,Bell peppers,3 pieces
 23,no-frills,chicken_stock,find,,,,,Chicken stock,900 ml
-24,no-frills,potato_russet,find,,,,,russet potatoes,2270 g
-25,no-frills,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
-26,no-frills,green_cabbage,find,,,,,Green cabbage,1000 g
-27,no-frills,butter,find,,,,,Butter,454 g
-28,no-frills,cilantro,find,,,,,Cilantro,1 bunch
-29,no-frills,rice_vinegar,find,,,,,Rice vinegar,355 ml
-30,no-frills,flour,find,,,,,All-purpose flour,2500 g
-31,no-frills,sesame_oil,find,,,,,Toasted sesame oil,250 ml
+24,no-frills,potato_russet,refresh,20025548001_KG,Baking Russet Potato,https://www.nofrills.ca/en/baking-russet-potato/p/20025548001_KG,2026-12-07,russet potatoes,2270 g
+24,no-frills,potato_russet,refresh,20601020001_EA,"Farmer's Market Russet Potatoes, 10 lb Bag",https://www.nofrills.ca/en/russet-potatoes-10-lb-bag/p/20601020001_EA,2026-12-07,russet potatoes,2270 g
+24,no-frills,potato_russet,refresh,20616206001_EA,"President's Choice Russet Potatoes, 5 lb Bag",https://www.nofrills.ca/en/russet-potatoes-5-lb-bag/p/20616206001_EA,2026-12-07,russet potatoes,2270 g
+25,no-frills,chicken_breast,refresh,20028450_KG,Chicken Breast Boneless Skinless Club Pack,https://www.nofrills.ca/en/chicken-breast-boneless-skinless-club-pack/p/20028450_KG,2026-12-07,boneless skinless chicken breast,1000 g
+25,no-frills,chicken_breast,refresh,20568928_EA,"Maple Leaf Boneless Skinless Chicken Breasts, Raised on Canadian Farms",https://www.nofrills.ca/en/boneless-skinless-chicken-breasts-raised-on-canadi/p/20568928_EA,2026-12-07,boneless skinless chicken breast,1000 g
+25,no-frills,chicken_breast,refresh,21606270_EA,PC Blue Menu Extra Lean Boneless Skinless Chicken Breasts,https://www.nofrills.ca/en/extra-lean-boneless-skinless-chicken-breasts/p/21606270_EA,2026-12-07,boneless skinless chicken breast,1000 g
+26,no-frills,green_cabbage,refresh,20793034001_KG,"Cabbage, Green",https://www.nofrills.ca/en/cabbage-green/p/20793034001_KG,2026-12-07,Green cabbage,1000 g
+27,no-frills,butter,refresh,20559466_EA,Gay Lea Unsalted Butter,https://www.nofrills.ca/en/unsalted-butter/p/20559466_EA,2026-12-07,Butter,454 g
+27,no-frills,butter,refresh,20325029_EA,No Name Salted Butter,https://www.nofrills.ca/en/salted-butter/p/20325029_EA,2026-12-07,Butter,454 g
+27,no-frills,butter,refresh,20316543002_EA,No Name Unsalted Butter,https://www.nofrills.ca/en/unsalted-butter/p/20316543002_EA,2026-12-07,Butter,454 g
+28,no-frills,cilantro,refresh,20091825001_EA,Cilantro,https://www.nofrills.ca/en/cilantro/p/20091825001_EA,2026-12-07,Cilantro,1 bunch
+29,no-frills,rice_vinegar,refresh,20321753001_EA,Marukan Rice Vinegar,https://www.nofrills.ca/en/rice-vinegar/p/20321753001_EA,2026-12-07,Rice vinegar,355 ml
+30,no-frills,flour,refresh,20013256_EA,No Name All-Purpose Flour,https://www.nofrills.ca/en/all-purpose-flour/p/20013256_EA,2026-12-07,All-purpose flour,2500 g
+30,no-frills,flour,refresh,21030802_EA,No Name Unbleached All-Purpose Flour,https://www.nofrills.ca/en/unbleached-all-purpose-flour/p/21030802_EA,2026-12-07,All-purpose flour,2500 g
+30,no-frills,flour,refresh,20039497001_EA,Robin Hood Original All Purpose Flour,https://www.nofrills.ca/en/original-all-purpose-flour/p/20039497001_EA,2026-12-07,All-purpose flour,2500 g
+31,no-frills,sesame_oil,refresh,20287680_EA,Foreway Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20287680_EA,2026-12-07,Toasted sesame oil,250 ml
+31,no-frills,sesame_oil,refresh,20165080_EA,Lee Kum Kee Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20165080_EA,2026-12-07,Toasted sesame oil,250 ml
+31,no-frills,sesame_oil,refresh,20187332_EA,President's Choice Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20187332_EA,2026-12-07,Toasted sesame oil,250 ml
 32,no-frills,veg_stock,find,,,,,Vegetable stock,900 ml
-33,no-frills,brown_sugar,find,,,,,Brown sugar,1000 g
-34,no-frills,cornstarch,find,,,,,Cornstarch,454 g
-35,no-frills,tofu_firm,find,,,,,Firm tofu,454 g
-36,no-frills,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-37,no-frills,garam_masala,find,,,,,Garam masala,60 g jar
-38,no-frills,rice_basmati,find,,,,,Basmati rice,2000 g
-39,no-frills,sirloin,find,,,,,top sirloin steak,600 g
-40,no-frills,ground_beef,find,,,,,lean ground beef,454 g
-41,no-frills,green_beans,find,,,,,Green beans,454 g
-42,no-frills,panko,find,,,,,Panko breadcrumbs,230 g
-43,no-frills,shrimp,find,,,,,raw peeled shrimp,340 g
-44,no-frills,parsley,find,,,,,Flat-leaf parsley,1 bunch
-45,no-frills,turmeric,find,,,,,Ground turmeric,60 g jar
-46,no-frills,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
-47,no-frills,mushroom,find,,,,,White mushrooms,227 g
-48,no-frills,peas,find,,,,,frozen green peas,750 g
-49,no-frills,ground_pork,find,,,,,Lean ground pork,454 g
-50,no-frills,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-51,no-frills,onion_red,find,,,,,Red onion,1 piece
-52,no-frills,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
+33,no-frills,brown_sugar,refresh,20169394_EA,Lantic Natural Dark Brown Sugar,https://www.nofrills.ca/en/natural-dark-brown-sugar/p/20169394_EA,2026-12-07,Brown sugar,1000 g
+33,no-frills,brown_sugar,refresh,20087098_EA,Rogers Demerara Brown Sugar,https://www.nofrills.ca/en/demerara-brown-sugar/p/20087098_EA,2026-12-07,Brown sugar,1000 g
+33,no-frills,brown_sugar,refresh,21403215_EA,Sugrain 100 % Natural Brown Cane Sugar,https://www.nofrills.ca/en/100-natural-brown-cane-sugar/p/21403215_EA,2026-12-07,Brown sugar,1000 g
+34,no-frills,cornstarch,refresh,20006692_EA,Fleischmanns Gluten-Free Corn Starch,https://www.nofrills.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-07,Cornstarch,454 g
+34,no-frills,cornstarch,refresh,21020366_EA,No Name 100% Pure Corn Starch,https://www.nofrills.ca/en/100-pure-corn-starch/p/21020366_EA,2026-12-07,Cornstarch,454 g
+34,no-frills,cornstarch,refresh,21047841_EA,Rooster Corn Starch,https://www.nofrills.ca/en/corn-starch/p/21047841_EA,2026-12-07,Cornstarch,454 g
+35,no-frills,tofu_firm,refresh,21474765_EA,Rooster Extra Firm Tofu,https://www.nofrills.ca/en/extra-firm-tofu/p/21474765_EA,2026-12-07,Firm tofu,454 g
+35,no-frills,tofu_firm,refresh,21474719_EA,Rooster Firm Tofu,https://www.nofrills.ca/en/firm-tofu/p/21474719_EA,2026-12-07,Firm tofu,454 g
+35,no-frills,tofu_firm,refresh,20022239_EA,"Sunrise Tofu, Medium Firm",https://www.nofrills.ca/en/tofu-medium-firm/p/20022239_EA,2026-12-07,Firm tofu,454 g
+36,no-frills,crushed_tomatoes,refresh,20601345_EA,No Name Crushed Tomatoes,https://www.nofrills.ca/en/crushed-tomatoes/p/20601345_EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+36,no-frills,crushed_tomatoes,refresh,20314629005_EA,Unico Crushed Tomatoes,https://www.nofrills.ca/en/crushed-tomatoes/p/20314629005_EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+36,no-frills,crushed_tomatoes,refresh,21024447_EA,Unico Crushed Tomatoes. No Salt Added,https://www.nofrills.ca/en/crushed-tomatoes-no-salt-added/p/21024447_EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+37,no-frills,garam_masala,refresh,20688280_EA,MDH Garam Masala,https://www.nofrills.ca/en/garam-masala/p/20688280_EA,2026-12-07,Garam masala,60 g jar
+37,no-frills,garam_masala,refresh,21117315_EA,President's Choice Garam Masala Blend,https://www.nofrills.ca/en/garam-masala-blend/p/21117315_EA,2026-12-07,Garam masala,60 g jar
+37,no-frills,garam_masala,refresh,20617719_EA,Suraj Garam Masala,https://www.nofrills.ca/en/garam-masala/p/20617719_EA,2026-12-07,Garam masala,60 g jar
+38,no-frills,rice_basmati,refresh,21035718_EA,Dainty Basmati Rice,https://www.nofrills.ca/en/basmati-rice/p/21035718_EA,2026-12-07,Basmati rice,2000 g
+38,no-frills,rice_basmati,refresh,20065191_EA,Tilda Pure Basmati Rice,https://www.nofrills.ca/en/pure-basmati-rice/p/20065191_EA,2026-12-07,Basmati rice,2000 g
+38,no-frills,rice_basmati,refresh,20013920_EA,Tilda Pure Basmati Rice,https://www.nofrills.ca/en/pure-basmati-rice/p/20013920_EA,2026-12-07,Basmati rice,2000 g
+39,no-frills,sirloin,refresh,21752187_EA,AAA Top Sirloin Beef Steak,https://www.nofrills.ca/en/aaa-top-sirloin-beef-steak/p/21752187_EA,2026-12-07,top sirloin steak,600 g
+39,no-frills,sirloin,refresh,20107821_KG,Beef Top Sirloin Steak,https://www.nofrills.ca/en/beef-top-sirloin-steak/p/20107821_KG,2026-12-07,top sirloin steak,600 g
+39,no-frills,sirloin,refresh,21717417_EA,New Zealand Beef Sirloin Tip Steak,https://www.nofrills.ca/en/new-zealand-beef-sirloin-tip-steak/p/21717417_EA,2026-12-07,top sirloin steak,600 g
+40,no-frills,ground_beef,refresh,21757012_EA,Lean Ground Beef,https://www.nofrills.ca/en/lean-ground-beef/p/21757012_EA,2026-12-07,lean ground beef,454 g
+40,no-frills,ground_beef,refresh,21218152_EA,President's Choice Free From Lean Ground Beef,https://www.nofrills.ca/en/free-from-lean-ground-beef/p/21218152_EA,2026-12-07,lean ground beef,454 g
+41,no-frills,green_beans,refresh,20142683001_KG,Green Beans,https://www.nofrills.ca/en/green-beans/p/20142683001_KG,2026-12-07,Green beans,454 g
+41,no-frills,green_beans,refresh,20528803_EA,President's Choice Green Beans,https://www.nofrills.ca/en/green-beans/p/20528803_EA,2026-12-07,Green beans,454 g
+42,no-frills,panko,refresh,20069696_EA,Kikkoman Panko Bread Crumbs,https://www.nofrills.ca/en/panko-bread-crumbs/p/20069696_EA,2026-12-07,Panko breadcrumbs,230 g
+42,no-frills,panko,refresh,20742025_EA,Kikkoman Whole Wheat Panko Bread Crumbs,https://www.nofrills.ca/en/whole-wheat-panko-bread-crumbs/p/20742025_EA,2026-12-07,Panko breadcrumbs,230 g
+43,no-frills,shrimp,refresh,20789931_EA,President's Choice Peeled Raw Pacific White Shrimp,https://www.nofrills.ca/en/peeled-raw-pacific-white-shrimp/p/20789931_EA,2026-12-07,raw peeled shrimp,340 g
+43,no-frills,shrimp,refresh,21043887_EA,Seaquest Pacific White Shrimp,https://www.nofrills.ca/en/pacific-white-shrimp/p/21043887_EA,2026-12-07,raw peeled shrimp,340 g
+44,no-frills,parsley,refresh,20139141001_EA,Italian Parsley,https://www.nofrills.ca/en/italian-parsley/p/20139141001_EA,2026-12-07,Flat-leaf parsley,1 bunch
+45,no-frills,turmeric,refresh,21117360_EA,President's Choice Ground Turmeric,https://www.nofrills.ca/en/ground-turmeric/p/21117360_EA,2026-12-07,Ground turmeric,60 g jar
+45,no-frills,turmeric,refresh,20617737_EA,Suraj Ground Turmeric,https://www.nofrills.ca/en/ground-turmeric/p/20617737_EA,2026-12-07,Ground turmeric,60 g jar
+46,no-frills,greek_yogurt,refresh,21518484_EA,President's Choice 0% M.F. Plain Greek Yogurt,https://www.nofrills.ca/en/0-m-f-plain-greek-yogurt/p/21518484_EA,2026-12-07,Plain Greek yogurt,750 g
+46,no-frills,greek_yogurt,refresh,21518407_EA,President's Choice Plain Greek Yogurt 2% M.F,https://www.nofrills.ca/en/plain-greek-yogurt-2-m-f/p/21518407_EA,2026-12-07,Plain Greek yogurt,750 g
+46,no-frills,greek_yogurt,refresh,21518093_EA,President's Choice Plain Greek Yogurt 5%,https://www.nofrills.ca/en/plain-greek-yogurt-5/p/21518093_EA,2026-12-07,Plain Greek yogurt,750 g
+47,no-frills,mushroom,refresh,20738571_EA,President's Choice Whole White Mushrooms,https://www.nofrills.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-07,White mushrooms,227 g
+47,no-frills,mushroom,refresh,20743502_EA,President's Choice Whole White Mushrooms,https://www.nofrills.ca/en/whole-white-mushrooms/p/20743502_EA,2026-12-07,White mushrooms,227 g
+48,no-frills,peas,refresh,21022277_EA,"Green Giant Peas Tender Young, Sweetlets",https://www.nofrills.ca/en/peas-tender-young-sweetlets/p/21022277_EA,2026-12-07,frozen green peas,750 g
+48,no-frills,peas,refresh,20312260_EA,No Name Assorted Sizes Green Peas,https://www.nofrills.ca/en/assorted-sizes-green-peas/p/20312260_EA,2026-12-07,frozen green peas,750 g
+49,no-frills,ground_pork,refresh,20731853_EA,Butcher's Choice Medium Ground Pork,https://www.nofrills.ca/en/medium-ground-pork/p/20731853_EA,2026-12-07,Lean ground pork,454 g
+49,no-frills,ground_pork,refresh,21705787_EA,Lean Ground Pork,https://www.nofrills.ca/en/lean-ground-pork/p/21705787_EA,2026-12-07,Lean ground pork,454 g
+49,no-frills,ground_pork,refresh,20883220_EA,President's Choice Free From Lean Ground Pork,https://www.nofrills.ca/en/free-from-lean-ground-pork/p/20883220_EA,2026-12-07,Lean ground pork,454 g
+50,no-frills,coconut_milk,refresh,20063864_EA,Aroy D Canned Coconut Milk,https://www.nofrills.ca/en/canned-coconut-milk/p/20063864_EA,2026-12-07,Coconut milk,"1 can, 400 ml"
+50,no-frills,coconut_milk,refresh,20047774_EA,Grace Coconut Milk,https://www.nofrills.ca/en/coconut-milk/p/20047774_EA,2026-12-07,Coconut milk,"1 can, 400 ml"
+50,no-frills,coconut_milk,refresh,21378707_EA,Rooster Coconut Milk,https://www.nofrills.ca/en/coconut-milk/p/21378707_EA,2026-12-07,Coconut milk,"1 can, 400 ml"
+51,no-frills,onion_red,refresh,20811362001_EA,"Farmer's Market Red Onions, 3 lb Bag",https://www.nofrills.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-07,Red onion,1 piece
+51,no-frills,onion_red,refresh,20134101001_KG,Red Onion,https://www.nofrills.ca/en/red-onion/p/20134101001_KG,2026-12-07,Red onion,1 piece
+52,no-frills,chickpeas,refresh,21214570_EA,Tamam Chickpeas,https://www.nofrills.ca/en/chickpeas/p/21214570_EA,2026-12-07,Chickpeas,"1 can, 540 ml"
 53,no-frills,chili_flakes,find,,,,,Red chili flakes,40 g jar
-54,no-frills,mirin,find,,,,,Mirin,300 ml
-55,no-frills,oregano,find,,,,,Dried oregano,20 g jar
-56,no-frills,paprika,find,,,,,Paprika,60 g jar
-57,no-frills,mint,find,,,,,Fresh mint,1 bunch
-58,no-frills,potato_baby,find,,,,,Baby potatoes,1360 g
-59,no-frills,spinach,find,,,,,Baby spinach,312 g
-60,no-frills,coriander,find,,,,,Ground coriander,60 g jar
-61,no-frills,white_fish,find,,,,,basa fillets,400 g
+54,no-frills,mirin,refresh,21503878_EA,Mizkan Sweet Cooking Seasoning (Mirin),https://www.nofrills.ca/en/sweet-cooking-seasoning-mirin/p/21503878_EA,2026-12-07,Mirin,300 ml
+55,no-frills,oregano,refresh,20154461_EA,Club House Leaves Oregano,https://www.nofrills.ca/en/leaves-oregano/p/20154461_EA,2026-12-07,Dried oregano,20 g jar
+55,no-frills,oregano,refresh,20619627_EA,No Name Oregano Leaves,https://www.nofrills.ca/en/oregano-leaves/p/20619627_EA,2026-12-07,Dried oregano,20 g jar
+55,no-frills,oregano,refresh,21184838_EA,President's Choice Oregano,https://www.nofrills.ca/en/oregano/p/21184838_EA,2026-12-07,Dried oregano,20 g jar
+56,no-frills,paprika,refresh,20618072_EA,No Name Paprika,https://www.nofrills.ca/en/paprika/p/20618072_EA,2026-12-07,Paprika,60 g jar
+56,no-frills,paprika,refresh,21117318_EA,President's Choice Paprika,https://www.nofrills.ca/en/paprika/p/21117318_EA,2026-12-07,Paprika,60 g jar
+56,no-frills,paprika,refresh,20617712_EA,Suraj Paprika,https://www.nofrills.ca/en/paprika/p/20617712_EA,2026-12-07,Paprika,60 g jar
+57,no-frills,mint,refresh,20139326001_EA,"Mint, Fresh",https://www.nofrills.ca/en/mint-fresh/p/20139326001_EA,2026-12-07,Fresh mint,1 bunch
+58,no-frills,potato_baby,refresh,21037948001_EA,President's Choice Ruby & Golden Little Gems Potatoes,https://www.nofrills.ca/en/ruby-golden-little-gems-potatoes/p/21037948001_EA,2026-12-07,Baby potatoes,1360 g
+58,no-frills,potato_baby,refresh,21247300001_EA,President's Choice Yellow Mini Potatoes,https://www.nofrills.ca/en/yellow-mini-potatoes/p/21247300001_EA,2026-12-07,Baby potatoes,1360 g
+59,no-frills,spinach,refresh,21203746_EA,President's Choice Baby Spinach,https://www.nofrills.ca/en/baby-spinach/p/21203746_EA,2026-12-07,Baby spinach,312 g
+59,no-frills,spinach,refresh,21204386_EA,President's Choice Baby Spinach,https://www.nofrills.ca/en/baby-spinach/p/21204386_EA,2026-12-07,Baby spinach,312 g
+60,no-frills,coriander,refresh,21117321_EA,President's Choice Ground Coriander,https://www.nofrills.ca/en/ground-coriander/p/21117321_EA,2026-12-07,Ground coriander,60 g jar
+60,no-frills,coriander,refresh,20618679_EA,Suraj Ground Coriander,https://www.nofrills.ca/en/ground-coriander/p/20618679_EA,2026-12-07,Ground coriander,60 g jar
+60,no-frills,coriander,refresh,20617715_EA,Suraj Ground Coriander,https://www.nofrills.ca/en/ground-coriander/p/20617715_EA,2026-12-07,Ground coriander,60 g jar
+61,no-frills,white_fish,refresh,21473748_EA,Basa Fillets,https://www.nofrills.ca/en/basa-fillets/p/21473748_EA,2026-12-07,basa fillets,400 g
+61,no-frills,white_fish,refresh,21432307_EA,Premier Basa Fillets,https://www.nofrills.ca/en/basa-fillets/p/21432307_EA,2026-12-07,basa fillets,400 g
 62,no-frills,beef_stock,find,,,,,Beef stock,900 ml
-63,no-frills,bok_choy,find,,,,,Baby bok choy,454 g
-64,no-frills,corn_tortilla,find,,,,,Corn tortillas,30 pieces
-65,no-frills,lettuce,find,,,,,Romaine lettuce,1 head
+63,no-frills,bok_choy,refresh,20082279001_KG,Baby Bok Choy,https://www.nofrills.ca/en/baby-bok-choy/p/20082279001_KG,2026-12-07,Baby bok choy,454 g
+63,no-frills,bok_choy,refresh,20099639001_KG,Baby Bok Choy Jr,https://www.nofrills.ca/en/baby-bok-choy-jr/p/20099639001_KG,2026-12-07,Baby bok choy,454 g
+63,no-frills,bok_choy,refresh,20032454001_KG,Shanghai Bok Choy,https://www.nofrills.ca/en/shanghai-bok-choy/p/20032454001_KG,2026-12-07,Baby bok choy,454 g
+64,no-frills,corn_tortilla,refresh,21364779_EA,President's Choice Corn Tortillas,https://www.nofrills.ca/en/corn-tortillas/p/21364779_EA,2026-12-07,Corn tortillas,30 pieces
+65,no-frills,lettuce,refresh,20065036001_EA,Romaine Lettuce,https://www.nofrills.ca/en/romaine-lettuce/p/20065036001_EA,2026-12-07,Romaine lettuce,1 head
 66,no-frills,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
-67,no-frills,broccoli,find,,,,,Broccoli,1 head
-68,no-frills,cheddar,find,,,,,Old cheddar,400 g
-69,no-frills,eggplant,find,,,,,Eggplant,500 g
-70,no-frills,pork_chop,find,,,,,boneless pork loin chops,700 g
-71,no-frills,tomato_paste,find,,,,,Tomato paste,156 ml
-72,no-frills,corn,find,,,,,frozen corn kernels,750 g
-73,no-frills,gochujang,find,,,,,Gochujang,500 g
-74,no-frills,oyster_sauce,find,,,,,Oyster sauce,255 ml
-75,no-frills,peanuts,find,,,,,Roasted unsalted peanuts,400 g
-76,no-frills,ketchup,find,,,,,Ketchup,750 ml
-77,no-frills,milk,find,,,,,2% milk 2 L,2000 ml
-78,no-frills,ground_chicken,find,,,,,Lean ground chicken,454 g
-79,no-frills,mayo,find,,,,,Mayonnaise,890 ml
-80,no-frills,pita,find,,,,,Pita bread,6 pieces
-81,no-frills,celery,find,,,,,Celery,1 bunch
-82,no-frills,jalapeno,find,,,,,Jalapeño,1 piece
-83,no-frills,naan,find,,,,,Naan,4 pieces
-84,no-frills,stewing_beef,find,,,,,stewing beef,700 g
-85,no-frills,thyme,find,,,,,Dried thyme,20 g jar
+67,no-frills,broccoli,refresh,20145621001_EA,Broccoli,https://www.nofrills.ca/en/broccoli/p/20145621001_EA,2026-12-07,Broccoli,1 head
+67,no-frills,broccoli,refresh,20026161001_KG,Broccoli Crowns (By Weight),https://www.nofrills.ca/en/broccoli-crowns-by-weight/p/20026161001_KG,2026-12-07,Broccoli,1 head
+68,no-frills,cheddar,refresh,21346757_EA,Armstrong Old Cheddar Cheese,https://www.nofrills.ca/en/old-cheddar-cheese/p/21346757_EA,2026-12-07,Old cheddar,400 g
+68,no-frills,cheddar,refresh,21289751_EA,No Name Old Cheddar Cheese,https://www.nofrills.ca/en/old-cheddar-cheese/p/21289751_EA,2026-12-07,Old cheddar,400 g
+68,no-frills,cheddar,refresh,21289689_EA,President's Choice Extra Old White Cheddar,https://www.nofrills.ca/en/extra-old-white-cheddar/p/21289689_EA,2026-12-07,Old cheddar,400 g
+69,no-frills,eggplant,refresh,20055882001_KG,Indian Eggplant,https://www.nofrills.ca/en/indian-eggplant/p/20055882001_KG,2026-12-07,Eggplant,500 g
+69,no-frills,eggplant,refresh,20159013001_KG,Long Eggplants,https://www.nofrills.ca/en/long-eggplants/p/20159013001_KG,2026-12-07,Eggplant,500 g
+69,no-frills,eggplant,refresh,20155709001_KG,Purple Eggplants,https://www.nofrills.ca/en/purple-eggplants/p/20155709001_KG,2026-12-07,Eggplant,500 g
+70,no-frills,pork_chop,refresh,21610168_KG,Pork Boneless Combo ChopCentre Rib,https://www.nofrills.ca/en/pork-boneless-combo-chop-centre-rib/p/21610168_KG,2026-12-07,boneless pork loin chops,700 g
+71,no-frills,tomato_paste,refresh,20934088_EA,Mutti Tomato Paste,https://www.nofrills.ca/en/tomato-paste/p/20934088_EA,2026-12-07,Tomato paste,156 ml
+71,no-frills,tomato_paste,refresh,20118094_EA,No Name Pure Tomato Paste,https://www.nofrills.ca/en/pure-tomato-paste/p/20118094_EA,2026-12-07,Tomato paste,156 ml
+71,no-frills,tomato_paste,refresh,20000527_EA,Unico Tomato Paste,https://www.nofrills.ca/en/tomato-paste/p/20000527_EA,2026-12-07,Tomato paste,156 ml
+72,no-frills,corn,refresh,20306375_EA,No Name Whole Kernel Corn,https://www.nofrills.ca/en/whole-kernel-corn/p/20306375_EA,2026-12-07,frozen corn kernels,750 g
+72,no-frills,corn,refresh,20302676_EA,President's Choice Peaches & Cream Corn,https://www.nofrills.ca/en/peaches-cream-corn/p/20302676_EA,2026-12-07,frozen corn kernels,750 g
+73,no-frills,gochujang,refresh,21453162_EA,O Food Gochujang (Korea Chili Sauce),https://www.nofrills.ca/en/gochujang-korea-chili-sauce/p/21453162_EA,2026-12-07,Gochujang,500 g
+74,no-frills,oyster_sauce,refresh,21700723_EA,Blue Dragon Oyster Sauce,https://www.nofrills.ca/en/oyster-sauce/p/21700723_EA,2026-12-07,Oyster sauce,255 ml
+74,no-frills,oyster_sauce,refresh,20139600_EA,Lee Kum Kee Panda Brand Oyster Sauce,https://www.nofrills.ca/en/panda-brand-oyster-sauce/p/20139600_EA,2026-12-07,Oyster sauce,255 ml
+75,no-frills,peanuts,refresh,21519588_EA,Farmer's Market Unsalted Roasted Peanuts,https://www.nofrills.ca/en/unsalted-roasted-peanuts/p/21519588_EA,2026-12-07,Roasted unsalted peanuts,400 g
+75,no-frills,peanuts,refresh,20996039_EA,"No Name Naturally Imperfect Roasted Peanuts, No Salt",https://www.nofrills.ca/en/naturally-imperfect-roasted-peanuts-no-salt/p/20996039_EA,2026-12-07,Roasted unsalted peanuts,400 g
+75,no-frills,peanuts,refresh,20057990002_EA,President's Choice Unsalted Peanuts,https://www.nofrills.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-07,Roasted unsalted peanuts,400 g
+76,no-frills,ketchup,refresh,20115102001_EA,Heinz Tomato Ketchup,https://www.nofrills.ca/en/tomato-ketchup/p/20115102001_EA,2026-12-07,Ketchup,750 ml
+76,no-frills,ketchup,refresh,20069080_EA,Heinz Tomato Ketchup,https://www.nofrills.ca/en/tomato-ketchup/p/20069080_EA,2026-12-07,Ketchup,750 ml
+76,no-frills,ketchup,refresh,20102426_EA,No Name Tomato Ketchup,https://www.nofrills.ca/en/tomato-ketchup/p/20102426_EA,2026-12-07,Ketchup,750 ml
+77,no-frills,milk,refresh,20963512_EA,2% Regular Milk,https://www.nofrills.ca/en/2-regular-milk/p/20963512_EA,2026-12-07,2% milk 2 L,2000 ml
+77,no-frills,milk,refresh,20962518_EA,2% Regular Milk,https://www.nofrills.ca/en/2-regular-milk/p/20962518_EA,2026-12-07,2% milk 2 L,2000 ml
+77,no-frills,milk,refresh,21424991_EA,PūrFiltre Milk 2% Partly Skimmed,https://www.nofrills.ca/en/p-rfiltre-milk-2-partly-skimmed/p/21424991_EA,2026-12-07,2% milk 2 L,2000 ml
+78,no-frills,ground_chicken,refresh,21100091_EA,Ground Chicken,https://www.nofrills.ca/en/ground-chicken/p/21100091_EA,2026-12-07,Lean ground chicken,454 g
+78,no-frills,ground_chicken,refresh,21551582_EA,Ground Chicken,https://www.nofrills.ca/en/ground-chicken/p/21551582_EA,2026-12-07,Lean ground chicken,454 g
+78,no-frills,ground_chicken,refresh,21022780_EA,Lean Ground Chicken,https://www.nofrills.ca/en/lean-ground-chicken/p/21022780_EA,2026-12-07,Lean ground chicken,454 g
+79,no-frills,mayo,refresh,20627614002_EA,Mayonnaise,https://www.nofrills.ca/en/mayonnaise/p/20627614002_EA,2026-12-07,Mayonnaise,890 ml
+79,no-frills,mayo,refresh,20769626_EA,Mayonnaise,https://www.nofrills.ca/en/mayonnaise/p/20769626_EA,2026-12-07,Mayonnaise,890 ml
+79,no-frills,mayo,refresh,20618579001_EA,Mayonnaise Real,https://www.nofrills.ca/en/mayonnaise-real/p/20618579001_EA,2026-12-07,Mayonnaise,890 ml
+80,no-frills,pita,refresh,20132183_EA,White Pita Breads,https://www.nofrills.ca/en/white-pita-breads/p/20132183_EA,2026-12-07,Pita bread,6 pieces
+81,no-frills,celery,refresh,20163119001_EA,Celery Stalks,https://www.nofrills.ca/en/celery-stalks/p/20163119001_EA,2026-12-07,Celery,1 bunch
+82,no-frills,jalapeno,refresh,21454762001_EA,Jalapeno Hot Peppers,https://www.nofrills.ca/en/jalapeno-hot-peppers/p/21454762001_EA,2026-12-07,Jalapeño,1 piece
+82,no-frills,jalapeno,refresh,20088387001_KG,Jalapeno Peppers,https://www.nofrills.ca/en/jalapeno-peppers/p/20088387001_KG,2026-12-07,Jalapeño,1 piece
+83,no-frills,naan,refresh,20342261_EA,Original Naan Flatbreads,https://www.nofrills.ca/en/original-naan-flatbreads/p/20342261_EA,2026-12-07,Naan,4 pieces
+83,no-frills,naan,refresh,21051353_EA,Original Naan Flatbreads,https://www.nofrills.ca/en/original-naan-flatbreads/p/21051353_EA,2026-12-07,Naan,4 pieces
+83,no-frills,naan,refresh,20321754_EA,Traditional Naan Flatbreads,https://www.nofrills.ca/en/traditional-naan-flatbreads/p/20321754_EA,2026-12-07,Naan,4 pieces
+84,no-frills,stewing_beef,refresh,21395711_EA,Halal Boneless Stewing Beef,https://www.nofrills.ca/en/halal-boneless-stewing-beef/p/21395711_EA,2026-12-07,stewing beef,700 g
+84,no-frills,stewing_beef,refresh,20106117_KG,"Stew Beef, Boneless",https://www.nofrills.ca/en/stew-beef-boneless/p/20106117_KG,2026-12-07,stewing beef,700 g
+85,no-frills,thyme,refresh,20618039_EA,Ground Thyme,https://www.nofrills.ca/en/ground-thyme/p/20618039_EA,2026-12-07,Dried thyme,20 g jar
+85,no-frills,thyme,refresh,20132840_EA,Thyme Leaves,https://www.nofrills.ca/en/thyme-leaves/p/20132840_EA,2026-12-07,Dried thyme,20 g jar
+85,no-frills,thyme,refresh,21117359_EA,Thyme Leaves,https://www.nofrills.ca/en/thyme-leaves/p/21117359_EA,2026-12-07,Dried thyme,20 g jar
 86,no-frills,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
-87,no-frills,zucchini,find,,,,,Zucchini,1 piece
-88,no-frills,bean_sprouts,find,,,,,mung bean sprouts,340 g
-89,no-frills,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-90,no-frills,lemongrass,find,,,,,Lemongrass,3 stalks
+87,no-frills,zucchini,refresh,21294808001_EA,Naturally Imperfect Zucchini,https://www.nofrills.ca/en/naturally-imperfect-zucchini/p/21294808001_EA,2026-12-07,Zucchini,1 piece
+87,no-frills,zucchini,refresh,20426596001_KG,Zucchini,https://www.nofrills.ca/en/zucchini/p/20426596001_KG,2026-12-07,Zucchini,1 piece
+88,no-frills,bean_sprouts,refresh,20951751001_EA,Bean Sprouts,https://www.nofrills.ca/en/bean-sprouts/p/20951751001_EA,2026-12-07,mung bean sprouts,340 g
+89,no-frills,black_beans,refresh,20325921005_EA,Black Beans,https://www.nofrills.ca/en/black-beans/p/20325921005_EA,2026-12-07,Black beans,"1 can, 540 ml"
+89,no-frills,black_beans,refresh,20313447006_EA,Black Beans,https://www.nofrills.ca/en/black-beans/p/20313447006_EA,2026-12-07,Black beans,"1 can, 540 ml"
+89,no-frills,black_beans,refresh,20305136001_EA,Black Beans,https://www.nofrills.ca/en/black-beans/p/20305136001_EA,2026-12-07,Black beans,"1 can, 540 ml"
+90,no-frills,lemongrass,refresh,20562078_EA,Lemongrass,https://www.nofrills.ca/en/lemongrass/p/20562078_EA,2026-12-07,Lemongrass,3 stalks
 91,no-frills,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
-92,no-frills,thai_basil,find,,,,,Thai basil,1 bunch
-93,no-frills,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
+92,no-frills,thai_basil,refresh,21185313_EA,Thai Basil,https://www.nofrills.ca/en/thai-basil/p/21185313_EA,2026-12-07,Thai basil,1 bunch
+93,no-frills,wholegrain_bread,refresh,21666817_EA,12 Grain Bread,https://www.nofrills.ca/en/12-grain-bread/p/21666817_EA,2026-12-07,whole grain bread loaf,1 loaf (about 675 g)
+93,no-frills,wholegrain_bread,refresh,21178642_EA,14 Grain Bread,https://www.nofrills.ca/en/14-grain-bread/p/21178642_EA,2026-12-07,whole grain bread loaf,1 loaf (about 675 g)
+93,no-frills,wholegrain_bread,refresh,21100055_EA,Bread Whole Grain Gluten Free,https://www.nofrills.ca/en/bread-whole-grain-gluten-free/p/21100055_EA,2026-12-07,whole grain bread loaf,1 loaf (about 675 g)
 94,no-frills,dashi,find,,,,,Dashi powder,50 g
-95,no-frills,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
-96,no-frills,mozzarella,find,,,,,Shredded mozzarella,320 g
-97,no-frills,sesame_seeds,find,,,,,Sesame seeds,100 g
-98,no-frills,avocado,find,,,,,Avocado,1 piece
-99,no-frills,chili_powder,find,,,,,Chili powder,60 g jar
-100,no-frills,cumin_seed,find,,,,,Cumin seeds,60 g jar
-101,no-frills,daikon,find,,,,,daikon white radish,1000 g
+95,no-frills,diced_tomatoes,refresh,20314629001_EA,Diced Tomatoes,https://www.nofrills.ca/en/diced-tomatoes/p/20314629001_EA,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+95,no-frills,diced_tomatoes,refresh,20600787_EA,Diced Tomatoes,https://www.nofrills.ca/en/diced-tomatoes/p/20600787_EA,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+95,no-frills,diced_tomatoes,refresh,20034188_EA,Diced Tomatoes,https://www.nofrills.ca/en/diced-tomatoes/p/20034188_EA,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+96,no-frills,mozzarella,refresh,21286208_EA,Pizza Mozzarella Shredded Cheese,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21286208_EA,2026-12-07,Shredded mozzarella,320 g
+96,no-frills,mozzarella,refresh,21060201_EA,Pizza Mozzarella Shredded Cheese,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21060201_EA,2026-12-07,Shredded mozzarella,320 g
+96,no-frills,mozzarella,refresh,21082491_EA,Shredded Mozzarella,https://www.nofrills.ca/en/shredded-mozzarella/p/21082491_EA,2026-12-07,Shredded mozzarella,320 g
+97,no-frills,sesame_seeds,refresh,20739491_EA,Roasted Black Sesame Seed,https://www.nofrills.ca/en/roasted-black-sesame-see/p/20739491_EA,2026-12-07,Sesame seeds,100 g
+97,no-frills,sesame_seeds,refresh,20739488_EA,Roasted Sesame Seed,https://www.nofrills.ca/en/roasted-sesame-seed/p/20739488_EA,2026-12-07,Sesame seeds,100 g
+98,no-frills,avocado,refresh,21097012001_EA,Avocado,https://www.nofrills.ca/en/avocado/p/21097012001_EA,2026-12-07,Avocado,1 piece
+98,no-frills,avocado,refresh,21699907001_EA,Naturally Imperfect Avocados,https://www.nofrills.ca/en/naturally-imperfect-avocados/p/21699907001_EA,2026-12-07,Avocado,1 piece
+99,no-frills,chili_powder,refresh,20156265_EA,Chili Powder,https://www.nofrills.ca/en/chili-powder/p/20156265_EA,2026-12-07,Chili powder,60 g jar
+99,no-frills,chili_powder,refresh,20618363_EA,Chili Powder,https://www.nofrills.ca/en/chili-powder/p/20618363_EA,2026-12-07,Chili powder,60 g jar
+99,no-frills,chili_powder,refresh,20019917_EA,Chili Powder Seasoning,https://www.nofrills.ca/en/chili-powder-seasoning/p/20019917_EA,2026-12-07,Chili powder,60 g jar
+100,no-frills,cumin_seed,refresh,20618061_EA,"Cumin Seeds, Jeera",https://www.nofrills.ca/en/cumin-seeds-jeera/p/20618061_EA,2026-12-07,Cumin seeds,60 g jar
+101,no-frills,daikon,refresh,20082109001_KG,LoBok (Daikon Radish),https://www.nofrills.ca/en/lobok-daikon-radish/p/20082109001_KG,2026-12-07,daikon white radish,1000 g
 102,no-frills,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
-103,no-frills,ground_turkey,find,,,,,Lean ground turkey,454 g
-104,no-frills,honey,find,,,,,Liquid honey,357 ml
-105,no-frills,smoked_paprika,find,,,,,Smoked paprika,60 g jar
+103,no-frills,ground_turkey,refresh,21740597_EA,Raw Lean Ground Turkey,https://www.nofrills.ca/en/raw-lean-ground-turkey/p/21740597_EA,2026-12-07,Lean ground turkey,454 g
+104,no-frills,honey,refresh,20129324_EA,100% Canadian Pure Liquid Honey,https://www.nofrills.ca/en/100-canadian-pure-liquid-honey/p/20129324_EA,2026-12-07,Liquid honey,357 ml
+104,no-frills,honey,refresh,20033683_EA,100% Canadian Pure Liquid Honey,https://www.nofrills.ca/en/100-canadian-pure-liquid-honey/p/20033683_EA,2026-12-07,Liquid honey,357 ml
+104,no-frills,honey,refresh,20724504_EA,Liquid Beehive Honey,https://www.nofrills.ca/en/liquid-beehive-honey/p/20724504_EA,2026-12-07,Liquid honey,357 ml
+105,no-frills,smoked_paprika,refresh,21117319_EA,Smoked Paprika,https://www.nofrills.ca/en/smoked-paprika/p/21117319_EA,2026-12-07,Smoked paprika,60 g jar
+105,no-frills,smoked_paprika,refresh,21038714_EA,Smoked Paprika,https://www.nofrills.ca/en/smoked-paprika/p/21038714_EA,2026-12-07,Smoked paprika,60 g jar
 106,no-frills,sub_roll,find,,,,,Crusty sub rolls,4 pieces
-107,no-frills,sweet_potato,find,,,,,Sweet potatoes,1000 g
-108,no-frills,parmesan,find,,,,,Parmesan,200 g
-109,no-frills,salmon,find,,,,,salmon fillets,450 g
-110,no-frills,vermicelli,find,,,,,Rice vermicelli,400 g
-111,no-frills,white_vinegar,find,,,,,White vinegar,1000 ml
-112,no-frills,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
-113,no-frills,kabocha,find,,,,,kabocha squash,1000 g
-114,no-frills,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
-115,no-frills,salsa,find,,,,,Salsa,650 ml
-116,no-frills,cherry_tomato,find,,,,,Cherry tomatoes,340 g
-117,no-frills,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
-118,no-frills,dijon,find,,,,,Dijon mustard,250 ml
-119,no-frills,spaghetti,find,,,,,Spaghetti,900 g
-120,no-frills,worcestershire,find,,,,,Worcestershire sauce,296 ml
-121,no-frills,brown_lentils,find,,,,,Dry brown lentils,900 g
-122,no-frills,couscous,find,,,,,Couscous,500 g
-123,no-frills,feta,find,,,,,Feta,200 g
-124,no-frills,penne,find,,,,,Penne,900 g
-125,no-frills,rice_noodle,find,,,,,Flat rice noodles,400 g
+107,no-frills,sweet_potato,refresh,20169868001_KG,Caribbean Sweet Potatoes,https://www.nofrills.ca/en/caribbean-sweet-potatoes/p/20169868001_KG,2026-12-07,Sweet potatoes,1000 g
+107,no-frills,sweet_potato,refresh,20127708001_KG,Sweet Potato,https://www.nofrills.ca/en/sweet-potato/p/20127708001_KG,2026-12-07,Sweet potatoes,1000 g
+108,no-frills,parmesan,refresh,21528135_EA,Grated Parmesan Cheese,https://www.nofrills.ca/en/grated-parmesan-cheese/p/21528135_EA,2026-12-07,Parmesan,200 g
+108,no-frills,parmesan,refresh,21203933_EA,Parmesan Shredded Cheese,https://www.nofrills.ca/en/parmesan-shredded-cheese/p/21203933_EA,2026-12-07,Parmesan,200 g
+108,no-frills,parmesan,refresh,21081222_EA,"Shredded Parmesan Cheese, Very Fine Shred",https://www.nofrills.ca/en/shredded-parmesan-cheese-very-fine-shred/p/21081222_EA,2026-12-07,Parmesan,200 g
+109,no-frills,salmon,refresh,21634491_EA,Atlantic Salmon Fillet,https://www.nofrills.ca/en/atlantic-salmon-fillet/p/21634491_EA,2026-12-07,salmon fillets,450 g
+109,no-frills,salmon,refresh,21314740_EA,Pink Salmon Fillets,https://www.nofrills.ca/en/pink-salmon-fillets/p/21314740_EA,2026-12-07,salmon fillets,450 g
+110,no-frills,vermicelli,refresh,20659463_EA,Rice Vermicelli Noodles,https://www.nofrills.ca/en/rice-vermicelli-noodles/p/20659463_EA,2026-12-07,Rice vermicelli,400 g
+111,no-frills,white_vinegar,refresh,20060473_EA,Pure White Vinegar,https://www.nofrills.ca/en/pure-white-vinegar/p/20060473_EA,2026-12-07,White vinegar,1000 ml
+111,no-frills,white_vinegar,refresh,20102756_EA,Pure White Vinegar Club Size,https://www.nofrills.ca/en/pure-white-vinegar-club-size/p/20102756_EA,2026-12-07,White vinegar,1000 ml
+112,no-frills,apple_cider_vinegar,refresh,20051787_EA,Apple Cider Vinegar,https://www.nofrills.ca/en/apple-cider-vinegar/p/20051787_EA,2026-12-07,Apple cider vinegar,500 ml
+112,no-frills,apple_cider_vinegar,refresh,21466969_EA,Apple Cider Vinegar,https://www.nofrills.ca/en/apple-cider-vinegar/p/21466969_EA,2026-12-07,Apple cider vinegar,500 ml
+112,no-frills,apple_cider_vinegar,refresh,20029975_EA,Apple Cider Vinegar 1 L,https://www.nofrills.ca/en/apple-cider-vinegar-1-l/p/20029975_EA,2026-12-07,Apple cider vinegar,500 ml
+113,no-frills,kabocha,refresh,20326319001_KG,Kabocha Squash,https://www.nofrills.ca/en/kabocha-squash/p/20326319001_KG,2026-12-07,kabocha squash,1000 g
+114,no-frills,pineapple,refresh,20136767003_EA,Pineapple Chunks in Pineapple Juice,https://www.nofrills.ca/en/pineapple-chunks-in-pineapple-juice/p/20136767003_EA,2026-12-07,Pineapple chunks,"1 can, 398 ml"
+115,no-frills,salsa,refresh,20305182001_EA,"Old El Paso Thick n' Chunky Salsa, Medium",https://www.nofrills.ca/en/thick-n-chunky-salsa-medium/p/20305182001_EA,2026-12-07,Salsa,650 ml
+115,no-frills,salsa,refresh,20309646001_EA,President's Choice Medium Salsa,https://www.nofrills.ca/en/medium-salsa/p/20309646001_EA,2026-12-07,Salsa,650 ml
+115,no-frills,salsa,refresh,20309646003_EA,President's Choice Mild Salsa,https://www.nofrills.ca/en/mild-salsa/p/20309646003_EA,2026-12-07,Salsa,650 ml
+116,no-frills,cherry_tomato,refresh,21634164001_EA,President's Choice Axiany Cherry Tomatoes,https://www.nofrills.ca/en/axiany-cherry-tomatoes/p/21634164001_EA,2026-12-07,Cherry tomatoes,340 g
+116,no-frills,cherry_tomato,refresh,21720721001_EA,President's Choice Cherry Tomatoes Mixiany,https://www.nofrills.ca/en/cherry-tomatoes-mixiany/p/21720721001_EA,2026-12-07,Cherry tomatoes,340 g
+117,no-frills,chicken_thigh_bone,refresh,20633115_EA,"Maple Leaf Bone-in Chicken Thighs, Raised on Canadian Farms",https://www.nofrills.ca/en/bone-in-chicken-thighs-raised-on-canadian-farms/p/20633115_EA,2026-12-07,bone-in chicken thighs,1500 g
+117,no-frills,chicken_thigh_bone,refresh,21606983_EA,President's Choice Bone in Chicken Thighs,https://www.nofrills.ca/en/bone-in-chicken-thighs/p/21606983_EA,2026-12-07,bone-in chicken thighs,1500 g
+118,no-frills,dijon,refresh,20032602001_EA,Maille Dijon Originale Mustard,https://www.nofrills.ca/en/dijon-originale-mustard/p/20032602001_EA,2026-12-07,Dijon mustard,250 ml
+118,no-frills,dijon,refresh,20050452001_EA,President's Choice Old Fashioned Dijon Mustard,https://www.nofrills.ca/en/old-fashioned-dijon-mustard/p/20050452001_EA,2026-12-07,Dijon mustard,250 ml
+119,no-frills,spaghetti,refresh,20296241001_EA,Italpasta Spaghetti Pasta,https://www.nofrills.ca/en/spaghetti-pasta/p/20296241001_EA,2026-12-07,Spaghetti,900 g
+119,no-frills,spaghetti,refresh,20315613002_EA,No Name Spaghetti,https://www.nofrills.ca/en/spaghetti/p/20315613002_EA,2026-12-07,Spaghetti,900 g
+119,no-frills,spaghetti,refresh,21001944_EA,President's Choice Spaghetti Pasta,https://www.nofrills.ca/en/spaghetti-pasta/p/21001944_EA,2026-12-07,Spaghetti,900 g
+120,no-frills,worcestershire,refresh,20063633_EA,Lea & Perrins Worchestershire Sauce,https://www.nofrills.ca/en/worchestershire-sauce/p/20063633_EA,2026-12-07,Worcestershire sauce,296 ml
+120,no-frills,worcestershire,refresh,21396647_EA,No Name Worcestershire Sauce,https://www.nofrills.ca/en/worcestershire-sauce/p/21396647_EA,2026-12-07,Worcestershire sauce,296 ml
+121,no-frills,brown_lentils,refresh,20307015_EA,Clic Brown Lentils,https://www.nofrills.ca/en/brown-lentils/p/20307015_EA,2026-12-07,Dry brown lentils,900 g
+122,no-frills,couscous,refresh,20326517002_EA,"Casbah Couscous, Original",https://www.nofrills.ca/en/couscous-original/p/20326517002_EA,2026-12-07,Couscous,500 g
+122,no-frills,couscous,refresh,20147076001_EA,President's Choice Couscous,https://www.nofrills.ca/en/couscous/p/20147076001_EA,2026-12-07,Couscous,500 g
+122,no-frills,couscous,refresh,21077072_EA,President's Choice Couscous,https://www.nofrills.ca/en/couscous/p/21077072_EA,2026-12-07,Couscous,500 g
+123,no-frills,feta,refresh,20573975_EA,Saputo Feta Cheese,https://www.nofrills.ca/en/feta-cheese/p/20573975_EA,2026-12-07,Feta,200 g
+123,no-frills,feta,refresh,20573976_EA,Saputo Light Feta Cheese,https://www.nofrills.ca/en/light-feta-cheese/p/20573976_EA,2026-12-07,Feta,200 g
+123,no-frills,feta,refresh,21618723_EA,Tre Stelle Traditional Feta Cheese,https://www.nofrills.ca/en/traditional-feta-cheese/p/21618723_EA,2026-12-07,Feta,200 g
+124,no-frills,penne,refresh,20296241004_EA,"Italpasta Pasta, Penne Rigate",https://www.nofrills.ca/en/pasta-penne-rigate/p/20296241004_EA,2026-12-07,Penne,900 g
+124,no-frills,penne,refresh,20321193004_EA,No Name Penne Rigate Pasta,https://www.nofrills.ca/en/penne-rigate-pasta/p/20321193004_EA,2026-12-07,Penne,900 g
+125,no-frills,rice_noodle,refresh,21435140_EA,Blue Dragon Pad Thai Rice Noodles,https://www.nofrills.ca/en/pad-thai-rice-noodles/p/21435140_EA,2026-12-07,Flat rice noodles,400 g
+125,no-frills,rice_noodle,refresh,21347079_EA,Rooster Thin Rice Noodles,https://www.nofrills.ca/en/thin-rice-noodles/p/21347079_EA,2026-12-07,Flat rice noodles,400 g
 126,no-frills,tamarind,find,,,,,Tamarind concentrate,200 ml
-127,no-frills,wheat_noodle,find,,,,,Dry wheat noodles,400 g
-128,no-frills,basil,find,,,,,Fresh basil,1 bunch
-129,no-frills,bay_leaf,find,,,,,Bay leaves,20 pieces
-130,no-frills,heavy_cream,find,,,,,Whipping cream,473 ml
-131,no-frills,tofu_medium,find,,,,,Medium tofu,454 g
-132,no-frills,dill,find,,,,,Fresh dill,1 bunch
+127,no-frills,wheat_noodle,refresh,21681295_EA,Blue Dragon Wheat Noodles Ramen Noodles,https://www.nofrills.ca/en/wheat-noodles-ramen-noodles/p/21681295_EA,2026-12-07,Dry wheat noodles,400 g
+128,no-frills,basil,refresh,21184798_EA,President's Choice Basil,https://www.nofrills.ca/en/basil/p/21184798_EA,2026-12-07,Fresh basil,1 bunch
+129,no-frills,bay_leaf,refresh,20617953_EA,No Name Bay Leaves,https://www.nofrills.ca/en/bay-leaves/p/20617953_EA,2026-12-07,Bay leaves,20 pieces
+129,no-frills,bay_leaf,refresh,20751053_EA,Suraj Bay Leaves,https://www.nofrills.ca/en/bay-leaves/p/20751053_EA,2026-12-07,Bay leaves,20 pieces
+130,no-frills,heavy_cream,refresh,21443541_EA,Dairyland 33% Whipping Cream,https://www.nofrills.ca/en/33-whipping-cream/p/21443541_EA,2026-12-07,Whipping cream,473 ml
+130,no-frills,heavy_cream,refresh,20962887_EA,Dairyland 33% Whipping Cream,https://www.nofrills.ca/en/33-whipping-cream/p/20962887_EA,2026-12-07,Whipping cream,473 ml
+131,no-frills,tofu_medium,refresh,20022239_EA,"Sunrise Tofu, Medium Firm",https://www.nofrills.ca/en/tofu-medium-firm/p/20022239_EA,2026-12-07,Medium tofu,454 g
+132,no-frills,dill,refresh,20185183001_EA,"Fresh Dill, Baby",https://www.nofrills.ca/en/fresh-dill-baby/p/20185183001_EA,2026-12-07,Fresh dill,1 bunch
+132,no-frills,dill,refresh,21184812_EA,President's Choice Dill,https://www.nofrills.ca/en/dill/p/21184812_EA,2026-12-07,Fresh dill,1 bunch
 133,no-frills,miso,find,,,,,White miso,400 g
-134,no-frills,peanut_butter,find,,,,,Natural peanut butter,500 g
+134,no-frills,peanut_butter,refresh,20311582003_EA,Kraft Only Peanuts All Natural Crunchy Peanut Butter,https://www.nofrills.ca/en/only-peanuts-all-natural-crunchy-peanut-butter/p/20311582003_EA,2026-12-07,Natural peanut butter,500 g
+134,no-frills,peanut_butter,refresh,20311582001_EA,Kraft Only Peanuts All Natural Smooth Peanut Butter,https://www.nofrills.ca/en/only-peanuts-all-natural-smooth-peanut-butter/p/20311582001_EA,2026-12-07,Natural peanut butter,500 g
 135,no-frills,queso_fresco,find,,,,,Queso fresco,300 g
-136,no-frills,sour_cream,find,,,,,Sour cream,500 ml
+136,no-frills,sour_cream,refresh,20040329_EA,Foremost Sour Cream,https://www.nofrills.ca/en/sour-cream/p/20040329_EA,2026-12-07,Sour cream,500 ml
+136,no-frills,sour_cream,refresh,20299657_EA,No Name Sour Cream,https://www.nofrills.ca/en/sour-cream/p/20299657_EA,2026-12-07,Sour cream,500 ml
 137,no-frills,white_pepper,find,,,,,Ground white pepper,40 g jar
-138,no-frills,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
-139,no-frills,cinnamon,find,,,,,Ground cinnamon,60 g jar
+138,no-frills,canned_tuna,refresh,20573583_EA,"Clover Leaf Flaked Light Tuna, Skip Jack In Water",https://www.nofrills.ca/en/flaked-light-tuna-skip-jack-in-water/p/20573583_EA,2026-12-07,Canned light tuna,"1 can, 170 g"
+138,no-frills,canned_tuna,refresh,20521648_EA,No Name Flaked Light Tuna Packed in Water,https://www.nofrills.ca/en/flaked-light-tuna-packed-in-water/p/20521648_EA,2026-12-07,Canned light tuna,"1 can, 170 g"
+139,no-frills,cinnamon,refresh,20033636_EA,Club House Ground Cinnamon,https://www.nofrills.ca/en/ground-cinnamon/p/20033636_EA,2026-12-07,Ground cinnamon,60 g jar
+139,no-frills,cinnamon,refresh,21117298_EA,President's Choice Ground Cinnamon,https://www.nofrills.ca/en/ground-cinnamon/p/21117298_EA,2026-12-07,Ground cinnamon,60 g jar
 140,no-frills,dark_soy,find,,,,,Dark soy sauce,500 ml
-141,no-frills,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
-142,no-frills,flour_tortilla,find,,,,,Flour tortillas,10 pieces
+141,no-frills,dumpling_wrapper,refresh,21362079_EA,Wing's Dumpling Wrappers,https://www.nofrills.ca/en/dumpling-wrappers/p/21362079_EA,2026-12-07,Dumpling wrappers,40 pieces
+142,no-frills,flour_tortilla,refresh,20119200_EA,President's Choice Large Flour Tortillas,https://www.nofrills.ca/en/large-flour-tortillas/p/20119200_EA,2026-12-07,Flour tortillas,10 pieces
+142,no-frills,flour_tortilla,refresh,20300456_EA,President's Choice Medium Flour Tortillas,https://www.nofrills.ca/en/medium-flour-tortillas/p/20300456_EA,2026-12-07,Flour tortillas,10 pieces
 143,no-frills,kimchi,find,,,,,Napa cabbage kimchi,500 g
-144,no-frills,nori,find,,,,,Nori sheets,10 pieces
-145,no-frills,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
-146,no-frills,poblano,find,,,,,Poblano peppers,1 piece
+144,no-frills,nori,refresh,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,https://www.nofrills.ca/en/sushi-nori-roasted-seaweed-sheets/p/20703060_EA,2026-12-07,Nori sheets,10 pieces
+145,no-frills,pinto_beans,refresh,20907711_EA,Unico Pinto Beans,https://www.nofrills.ca/en/pinto-beans/p/20907711_EA,2026-12-07,Canned pinto beans,"1 can, 540 ml"
+146,no-frills,poblano,refresh,21454747001_EA,President's Choice Poblano Hot Peppers,https://www.nofrills.ca/en/poblano-hot-peppers/p/21454747001_EA,2026-12-07,Poblano peppers,1 piece
 147,no-frills,star_anise,find,,,,,Star anise,20 pieces
-148,no-frills,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-149,no-frills,udon,find,,,,,frozen udon noodles,1000 g
-150,no-frills,apple,find,,,,,Apples,1 piece
-151,no-frills,cashews,find,,,,,Unsalted cashews,200 g
-152,no-frills,curry_powder,find,,,,,Curry powder,100 g
+148,no-frills,texmex_cheese,refresh,21286240_EA,Armstrong Tex Mex Shredded Cheese,https://www.nofrills.ca/en/tex-mex-shredded-cheese/p/21286240_EA,2026-12-07,Shredded Tex-Mex cheese,320 g
+148,no-frills,texmex_cheese,refresh,21060207_EA,President's Choice Tex Mex Shredded Cheese Blend,https://www.nofrills.ca/en/tex-mex-shredded-cheese-blend/p/21060207_EA,2026-12-07,Shredded Tex-Mex cheese,320 g
+149,no-frills,udon,refresh,20570578_EA,Heiwa Sanuki-Style Udon,https://www.nofrills.ca/en/sanuki-style-udon/p/20570578_EA,2026-12-07,frozen udon noodles,1000 g
+149,no-frills,udon,refresh,20354811_EA,President's Choice Udon Noodles,https://www.nofrills.ca/en/udon-noodles/p/20354811_EA,2026-12-07,frozen udon noodles,1000 g
+150,no-frills,apple,refresh,20132621001_KG,Honeycrisp Apples,https://www.nofrills.ca/en/honeycrisp-apples/p/20132621001_KG,2026-12-07,Apples,1 piece
+150,no-frills,apple,refresh,20083526001_KG,Royal Gala Apples,https://www.nofrills.ca/en/royal-gala-apples/p/20083526001_KG,2026-12-07,Apples,1 piece
+151,no-frills,cashews,refresh,20314862001_EA,"Dan D Pak Cashews, Unsalted",https://www.nofrills.ca/en/cashews-unsalted/p/20314862001_EA,2026-12-07,Unsalted cashews,200 g
+151,no-frills,cashews,refresh,20807973_EA,"T&T Cashews, Unsalted",https://www.nofrills.ca/en/cashews-unsalted/p/20807973_EA,2026-12-07,Unsalted cashews,200 g
+152,no-frills,curry_powder,refresh,20618772_EA,No Name Curry Powder,https://www.nofrills.ca/en/curry-powder/p/20618772_EA,2026-12-07,Curry powder,100 g
+152,no-frills,curry_powder,refresh,20617944_EA,Suraj Madras Curry Powder (Mild),https://www.nofrills.ca/en/madras-curry-powder-mild/p/20617944_EA,2026-12-07,Curry powder,100 g
 153,no-frills,curry_roux,find,,,,,Japanese curry roux,220 g
-154,no-frills,edamame,find,,,,,Frozen shelled edamame,400 g
-155,no-frills,maple_syrup,find,,,,,Maple syrup,375 ml
-156,no-frills,red_lentils,find,,,,,Red lentils,900 g
-157,no-frills,black_olives,find,,,,,Pitted black olives,200 g
-158,no-frills,burger_bun,find,,,,,Burger buns,8 pieces
-159,no-frills,capers,find,,,,,Capers,100 g
+154,no-frills,edamame,refresh,20308556_EA,Edamame,https://www.nofrills.ca/en/edamame/p/20308556_EA,2026-12-07,Frozen shelled edamame,400 g
+154,no-frills,edamame,refresh,21479539_EA,Frozen Edamame,https://www.nofrills.ca/en/frozen-edamame/p/21479539_EA,2026-12-07,Frozen shelled edamame,400 g
+155,no-frills,maple_syrup,refresh,20049221_EA,100% Pure Maple Syrup (Amber),https://www.nofrills.ca/en/100-pure-maple-syrup-amber/p/20049221_EA,2026-12-07,Maple syrup,375 ml
+156,no-frills,red_lentils,refresh,20306651_EA,Red Lentils,https://www.nofrills.ca/en/red-lentils/p/20306651_EA,2026-12-07,Red lentils,900 g
+156,no-frills,red_lentils,refresh,20629496_EA,Red Split Lentils,https://www.nofrills.ca/en/red-split-lentils/p/20629496_EA,2026-12-07,Red lentils,900 g
+156,no-frills,red_lentils,refresh,20558862_EA,Red Split Lentils,https://www.nofrills.ca/en/red-split-lentils/p/20558862_EA,2026-12-07,Red lentils,900 g
+157,no-frills,black_olives,refresh,21238082_EA,Black Olives,https://www.nofrills.ca/en/black-olives/p/21238082_EA,2026-12-07,Pitted black olives,200 g
+158,no-frills,burger_bun,refresh,21022316_EA,Ballpark Classics Hamburger Buns 8pk,https://www.nofrills.ca/en/ballpark-classics-hamburger-buns-8pk/p/21022316_EA,2026-12-07,Burger buns,8 pieces
+158,no-frills,burger_bun,refresh,20371958_EA,Burger Buns Gigantico,https://www.nofrills.ca/en/burger-buns-gigantico/p/20371958_EA,2026-12-07,Burger buns,8 pieces
+158,no-frills,burger_bun,refresh,21509645_EA,Hamburger Buns,https://www.nofrills.ca/en/hamburger-buns/p/21509645_EA,2026-12-07,Burger buns,8 pieces
+159,no-frills,capers,refresh,20144248_EA,Capers,https://www.nofrills.ca/en/capers/p/20144248_EA,2026-12-07,Capers,100 g
+159,no-frills,capers,refresh,21667996_EA,Capers,https://www.nofrills.ca/en/capers/p/21667996_EA,2026-12-07,Capers,100 g
 160,no-frills,cauliflower,find,,,,,Cauliflower,1 head
-161,no-frills,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
-162,no-frills,italian_seasoning,find,,,,,Italian seasoning,20 g jar
-163,no-frills,macaroni,find,,,,,Elbow macaroni,900 g
-164,no-frills,paneer,find,,,,,Paneer,350 g
-165,no-frills,red_curry_paste,find,,,,,Thai red curry paste,114 g
-166,no-frills,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
+161,no-frills,cinnamon_stick,refresh,20617739_EA,Cinnamon Sticks,https://www.nofrills.ca/en/cinnamon-sticks/p/20617739_EA,2026-12-07,Cinnamon sticks,10 pieces
+161,no-frills,cinnamon_stick,refresh,20617830_EA,"Cinnamon Sticks, Dalchini",https://www.nofrills.ca/en/cinnamon-sticks-dalchini/p/20617830_EA,2026-12-07,Cinnamon sticks,10 pieces
+162,no-frills,italian_seasoning,refresh,20078306_EA,Italian-Style Seasoning,https://www.nofrills.ca/en/italian-style-seasoning/p/20078306_EA,2026-12-07,Italian seasoning,20 g jar
+163,no-frills,macaroni,refresh,20315613003_EA,Elbow Macaroni,https://www.nofrills.ca/en/elbow-macaroni/p/20315613003_EA,2026-12-07,Elbow macaroni,900 g
+163,no-frills,macaroni,refresh,20054575_EA,Elbow Macaroni Club Size,https://www.nofrills.ca/en/elbow-macaroni-club-size/p/20054575_EA,2026-12-07,Elbow macaroni,900 g
+164,no-frills,paneer,refresh,20283164_EA,Malai Paneer 20% M.F.,https://www.nofrills.ca/en/malai-paneer-20-m-f/p/20283164_EA,2026-12-07,Paneer,350 g
+164,no-frills,paneer,refresh,21286158_EA,Paneer,https://www.nofrills.ca/en/paneer/p/21286158_EA,2026-12-07,Paneer,350 g
+164,no-frills,paneer,refresh,21664545_EA,Paneer,https://www.nofrills.ca/en/paneer/p/21664545_EA,2026-12-07,Paneer,350 g
+165,no-frills,red_curry_paste,refresh,20712986_EA,Thai Red Curry Paste,https://www.nofrills.ca/en/thai-red-curry-paste/p/20712986_EA,2026-12-07,Thai red curry paste,114 g
+166,no-frills,red_wine_vinegar,refresh,20114879001_EA,Red Wine Vinegar,https://www.nofrills.ca/en/red-wine-vinegar/p/20114879001_EA,2026-12-07,Red wine vinegar,500 ml
+166,no-frills,red_wine_vinegar,refresh,20010471_EA,Red Wine Vinegar,https://www.nofrills.ca/en/red-wine-vinegar/p/20010471_EA,2026-12-07,Red wine vinegar,500 ml
+166,no-frills,red_wine_vinegar,refresh,20934822_EA,Red Wine Vinegar,https://www.nofrills.ca/en/red-wine-vinegar/p/20934822_EA,2026-12-07,Red wine vinegar,500 ml
 167,no-frills,sesame_paste,find,,,,,Chinese sesame paste,200 g
-168,no-frills,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
+168,no-frills,chipotle_adobo,refresh,20318080_EA,Chipotle Peppers in Adobo Sauce,https://www.nofrills.ca/en/chipotle-peppers-in-adobo-sauce/p/20318080_EA,2026-12-07,Chipotle peppers in adobo,200 g
 169,no-frills,ditalini,find,,,,,Ditalini,900 g
-170,no-frills,italian_sausage,find,,,,,mild italian sausage,500 g
-171,no-frills,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
+170,no-frills,italian_sausage,refresh,21724040_EA,Mild Italian Pork Sausage,https://www.nofrills.ca/en/mild-italian-pork-sausage/p/21724040_EA,2026-12-07,mild italian sausage,500 g
+170,no-frills,italian_sausage,refresh,21584342_EA,Mild Italian Pork Sausages,https://www.nofrills.ca/en/mild-italian-pork-sausages/p/21584342_EA,2026-12-07,mild italian sausage,500 g
+171,no-frills,kidney_beans,refresh,20554593_EA,Dark Red Kidney Beans,https://www.nofrills.ca/en/dark-red-kidney-beans/p/20554593_EA,2026-12-07,Kidney beans,"1 can, 540 ml"
+171,no-frills,kidney_beans,refresh,20007312_EA,Dark Red Kidney Beans,https://www.nofrills.ca/en/dark-red-kidney-beans/p/20007312_EA,2026-12-07,Kidney beans,"1 can, 540 ml"
+171,no-frills,kidney_beans,refresh,20313447001_EA,Red Kidney Beans,https://www.nofrills.ca/en/red-kidney-beans/p/20313447001_EA,2026-12-07,Kidney beans,"1 can, 540 ml"
 172,no-frills,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
-173,no-frills,orzo,find,,,,,Orzo,900 g
-174,no-frills,polenta,find,,,,,Cornmeal,500 g
-175,no-frills,rice_flour,find,,,,,Rice flour,400 g
-176,no-frills,ricotta,find,,,,,Ricotta,475 g
-177,no-frills,sage,find,,,,,Fresh sage,20 pieces
+173,no-frills,orzo,refresh,20311358004_EA,Orzo,https://www.nofrills.ca/en/orzo/p/20311358004_EA,2026-12-07,Orzo,900 g
+173,no-frills,orzo,refresh,20792919001_EA,"Pasta, Orzo",https://www.nofrills.ca/en/pasta-orzo/p/20792919001_EA,2026-12-07,Orzo,900 g
+174,no-frills,polenta,refresh,20105105_EA,Cornmeal,https://www.nofrills.ca/en/cornmeal/p/20105105_EA,2026-12-07,Cornmeal,500 g
+175,no-frills,rice_flour,refresh,21412794_EA,Glutinous Rice Flour,https://www.nofrills.ca/en/glutinous-rice-flour/p/21412794_EA,2026-12-07,Rice flour,400 g
+175,no-frills,rice_flour,refresh,21412730_EA,White Rice Flour,https://www.nofrills.ca/en/white-rice-flour/p/21412730_EA,2026-12-07,Rice flour,400 g
+176,no-frills,ricotta,refresh,20093652_EA,Ricotta,https://www.nofrills.ca/en/ricotta/p/20093652_EA,2026-12-07,Ricotta,475 g
+176,no-frills,ricotta,refresh,20573931_EA,Ricotta,https://www.nofrills.ca/en/ricotta/p/20573931_EA,2026-12-07,Ricotta,475 g
+176,no-frills,ricotta,refresh,20529457_EA,"Ricotta, Light",https://www.nofrills.ca/en/ricotta-light/p/20529457_EA,2026-12-07,Ricotta,475 g
+177,no-frills,sage,refresh,21184860_EA,Sage,https://www.nofrills.ca/en/sage/p/21184860_EA,2026-12-07,Fresh sage,20 pieces
 178,no-frills,annatto_oil,find,,,,,Annatto oil,250 ml
-179,no-frills,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
+179,no-frills,chow_mein_noodle,refresh,20167867_EA,Chow Mein Noodles,https://www.nofrills.ca/en/chow-mein-noodles/p/20167867_EA,2026-12-07,Steamed chow mein noodles,400 g
+179,no-frills,chow_mein_noodle,refresh,21528206_EA,Chow Mein Noodles,https://www.nofrills.ca/en/chow-mein-noodles/p/21528206_EA,2026-12-07,Steamed chow mein noodles,400 g
 180,no-frills,doenjang,find,,,,,doenjang korean soybean paste,500 g
-181,no-frills,egg_noodle,find,,,,,Dry egg noodles,400 g
+181,no-frills,egg_noodle,refresh,20322635_EA,Extra Broad Egg Noodles,https://www.nofrills.ca/en/extra-broad-egg-noodles/p/20322635_EA,2026-12-07,Dry egg noodles,400 g
+181,no-frills,egg_noodle,refresh,21434982_EA,Medium Egg Noodles,https://www.nofrills.ca/en/medium-egg-noodles/p/21434982_EA,2026-12-07,Dry egg noodles,400 g
+181,no-frills,egg_noodle,refresh,21347114_EA,Thin Egg Noodles,https://www.nofrills.ca/en/thin-egg-noodles/p/21347114_EA,2026-12-07,Dry egg noodles,400 g
 182,no-frills,guajillo,find,,,,,Dried guajillo chiles,8 pieces
 183,no-frills,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
-184,no-frills,napa_cabbage,find,,,,,napa cabbage,1000 g
-185,no-frills,okra,find,,,,,Okra,400 g
-186,no-frills,orange,find,,,,,navel oranges,1 piece
+184,no-frills,napa_cabbage,refresh,20015025001_KG,Chinese Napa Cabbage,https://www.nofrills.ca/en/chinese-napa-cabbage/p/20015025001_KG,2026-12-07,napa cabbage,1000 g
+185,no-frills,okra,refresh,20091263001_KG,Okra,https://www.nofrills.ca/en/okra/p/20091263001_KG,2026-12-07,Okra,400 g
+186,no-frills,orange,refresh,21649536001_EA,Naturally Imperfect Oranges,https://www.nofrills.ca/en/naturally-imperfect-oranges/p/21649536001_EA,2026-12-07,navel oranges,1 piece
+186,no-frills,orange,refresh,20426078001_KG,Navel Orange,https://www.nofrills.ca/en/navel-orange/p/20426078001_KG,2026-12-07,navel oranges,1 piece
+186,no-frills,orange,refresh,20162945001_EA,"Oranges, 3 lb Bag",https://www.nofrills.ca/en/oranges-3-lb-bag/p/20162945001_EA,2026-12-07,navel oranges,1 piece
 187,no-frills,rice_cakes,find,,,,,Korean rice cakes,600 g
 188,no-frills,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-189,no-frills,rosemary,find,,,,,Dried rosemary,20 g jar
+189,no-frills,rosemary,refresh,20617972_EA,Rosemary Leaves,https://www.nofrills.ca/en/rosemary-leaves/p/20617972_EA,2026-12-07,Dried rosemary,20 g jar
+189,no-frills,rosemary,refresh,21117352_EA,Rosemary Leaves,https://www.nofrills.ca/en/rosemary-leaves/p/21117352_EA,2026-12-07,Dried rosemary,20 g jar
 190,no-frills,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
-191,no-frills,soba,find,,,,,Dry soba noodles,300 g
+191,no-frills,soba,refresh,20692707_EA,Buckwheat Soba Noodles,https://www.nofrills.ca/en/buckwheat-soba-noodles/p/20692707_EA,2026-12-07,Dry soba noodles,300 g
 192,no-frills,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
-193,no-frills,tostadas,find,,,,,Corn tostadas,12 pieces
+193,no-frills,tostadas,refresh,21117787_EA,Corn Tostadas Original Flavor With Sea Salt,https://www.nofrills.ca/en/corn-tostadas-original-flavor-with-sea-salt/p/21117787_EA,2026-12-07,Corn tostadas,12 pieces
 194,no-frills,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
-195,no-frills,bulgur,find,,,,,Bulgur,500 g
+195,no-frills,bulgur,refresh,20755441_EA,Bulgur and Quinoa Blend,https://www.nofrills.ca/en/bulgur-and-quinoa-blend/p/20755441_EA,2026-12-07,Bulgur,500 g
 196,no-frills,chickpea_flour,find,,,,,Chickpea flour,900 g
 197,no-frills,chili_bean_paste,find,,,,,Chili bean paste,200 g
 198,no-frills,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
-199,no-frills,evaporated_milk,find,,,,,Evaporated milk,354 ml
+199,no-frills,evaporated_milk,refresh,21040510_EA,Evaporated Milk,https://www.nofrills.ca/en/evaporated-milk/p/21040510_EA,2026-12-07,Evaporated milk,354 ml
+199,no-frills,evaporated_milk,refresh,20896887_EA,Evaporated Milk,https://www.nofrills.ca/en/evaporated-milk/p/20896887_EA,2026-12-07,Evaporated milk,354 ml
+199,no-frills,evaporated_milk,refresh,21040543_EA,Evaporated Partly Skimmed Milk,https://www.nofrills.ca/en/evaporated-partly-skimmed-milk/p/21040543_EA,2026-12-07,Evaporated milk,354 ml
 200,no-frills,fermented_black_beans,find,,,,,Fermented black beans,200 g
 201,no-frills,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
-202,no-frills,linguine,find,,,,,Linguine,900 g
+202,no-frills,linguine,refresh,21405030_EA,Linguine Pasta,https://www.nofrills.ca/en/linguine-pasta/p/21405030_EA,2026-12-07,Linguine,900 g
+202,no-frills,linguine,refresh,21521170_EA,Linguine Pasta,https://www.nofrills.ca/en/linguine-pasta/p/21521170_EA,2026-12-07,Linguine,900 g
+202,no-frills,linguine,refresh,20773706001_EA,"Pasta, Tradizionale Linguine Macaroni Products",https://www.nofrills.ca/en/pasta-tradizionale-linguine-macaroni-products/p/20773706001_EA,2026-12-07,Linguine,900 g
 203,no-frills,mackerel,find,,,,,Mackerel fillets,500 g
 204,no-frills,moong_dal,find,,,,,Split yellow mung beans,900 g
 205,no-frills,pancetta,find,,,,,Diced pancetta,150 g
 206,no-frills,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
-207,no-frills,sriracha,find,,,,,Sriracha,435 ml
+207,no-frills,sriracha,refresh,20840752_EA,Sriracha Hot Chili Sauce,https://www.nofrills.ca/en/sriracha-hot-chili-sauce/p/20840752_EA,2026-12-07,Sriracha,435 ml
 208,no-frills,aburaage,find,,,,,Fried tofu pouches,200 g
-209,no-frills,bacon,find,,,,,Bacon,375 g
-210,no-frills,baking_powder,find,,,,,Baking powder,225 g
+209,no-frills,bacon,refresh,21738792_EA,Bacon,https://www.nofrills.ca/en/bacon/p/21738792_EA,2026-12-07,Bacon,375 g
+209,no-frills,bacon,refresh,21750394_EA,Mild Sugar Cured Bacon,https://www.nofrills.ca/en/mild-sugar-cured-bacon/p/21750394_EA,2026-12-07,Bacon,375 g
+209,no-frills,bacon,refresh,20732366_EA,Original Natural Bacon,https://www.nofrills.ca/en/original-natural-bacon/p/20732366_EA,2026-12-07,Bacon,375 g
+210,no-frills,baking_powder,refresh,20163323_EA,Baking Powder,https://www.nofrills.ca/en/baking-powder/p/20163323_EA,2026-12-07,Baking powder,225 g
+210,no-frills,baking_powder,refresh,20124984_EA,Baking Powder,https://www.nofrills.ca/en/baking-powder/p/20124984_EA,2026-12-07,Baking powder,225 g
 211,no-frills,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-212,no-frills,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
-213,no-frills,chayote,find,,,,,Chayote,1 piece
-214,no-frills,cheese_curds,find,,,,,Fresh cheese curds,300 g
+212,no-frills,canned_salmon,refresh,20347285_EA,Pink Salmon,https://www.nofrills.ca/en/pink-salmon/p/20347285_EA,2026-12-07,Canned pink salmon,"1 can, 213 g"
+212,no-frills,canned_salmon,refresh,21618585_EA,Pink Salmon Wild Pacific,https://www.nofrills.ca/en/pink-salmon-wild-pacific/p/21618585_EA,2026-12-07,Canned pink salmon,"1 can, 213 g"
+212,no-frills,canned_salmon,refresh,21178602_EA,Pink Salmon Wild Pacific,https://www.nofrills.ca/en/pink-salmon-wild-pacific/p/21178602_EA,2026-12-07,Canned pink salmon,"1 can, 213 g"
+213,no-frills,chayote,refresh,20167837001_EA,Chayote Squash,https://www.nofrills.ca/en/chayote-squash/p/20167837001_EA,2026-12-07,Chayote,1 piece
+214,no-frills,cheese_curds,refresh,20788393_EA,Squeak'rs White Cheese Curds,https://www.nofrills.ca/en/squeak-rs-white-cheese-curds/p/20788393_EA,2026-12-07,Fresh cheese curds,300 g
 215,no-frills,danmuji,find,,,,,Pickled yellow radish,350 g
 216,no-frills,galangal,find,,,,,Fresh galangal,100 g
 217,no-frills,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
 218,no-frills,green_curry_paste,find,,,,,Thai green curry paste,114 g
 219,no-frills,green_papaya,find,,,,,Green papaya,800 g
-220,no-frills,ham_steak,find,,,,,Smoked ham steak,500 g
+220,no-frills,ham_steak,refresh,21769703_EA,Hickory Smoked Boneless Ham Steak,https://www.nofrills.ca/en/hickory-smoked-boneless-ham-steak/p/21769703_EA,2026-12-07,Smoked ham steak,500 g
 221,no-frills,massaman_paste,find,,,,,Massaman curry paste,114 g
-222,no-frills,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
-223,no-frills,mung_beans,find,,,,,Whole mung beans,900 g
-224,no-frills,mustard_seed,find,,,,,Mustard seeds,100 g jar
+222,no-frills,mexican_chorizo,refresh,21584374_EA,Chorizo Pork Sausages,https://www.nofrills.ca/en/chorizo-pork-sausages/p/21584374_EA,2026-12-07,Raw Mexican chorizo,450 g
+223,no-frills,mung_beans,refresh,20558867_EA,Whole Mung Beans,https://www.nofrills.ca/en/whole-mung-beans/p/20558867_EA,2026-12-07,Whole mung beans,900 g
+224,no-frills,mustard_seed,refresh,20083791_EA,Mustard Seed,https://www.nofrills.ca/en/mustard-seed/p/20083791_EA,2026-12-07,Mustard seeds,100 g jar
 225,no-frills,panang_paste,find,,,,,Panang curry paste,114 g
-226,no-frills,pie_pastry,find,,,,,frozen pie shells,400 g
-227,no-frills,plantain,find,,,,,Plantains,1 piece
-228,no-frills,radish,find,,,,,radishes,250 g
-229,no-frills,raisins,find,,,,,Raisins,350 g
-230,no-frills,smoked_turkey,find,,,,,Smoked turkey,350 g
-231,no-frills,snow_peas,find,,,,,Snow peas,200 g
-232,no-frills,split_peas,find,,,,,Green split peas,900 g
+226,no-frills,pie_pastry,refresh,20671251_EA,Deep Dish Pie Shells,https://www.nofrills.ca/en/deep-dish-pie-shells/p/20671251_EA,2026-12-07,frozen pie shells,400 g
+227,no-frills,plantain,refresh,20111926001_KG,"Plantains, Single",https://www.nofrills.ca/en/plantains-single/p/20111926001_KG,2026-12-07,Plantains,1 piece
+228,no-frills,radish,refresh,20175513001_EA,Radish,https://www.nofrills.ca/en/radish/p/20175513001_EA,2026-12-07,radishes,250 g
+228,no-frills,radish,refresh,20032320001_EA,Radishes,https://www.nofrills.ca/en/radishes/p/20032320001_EA,2026-12-07,radishes,250 g
+229,no-frills,raisins,refresh,20647009_EA,No Name Sultana Raisins,https://www.nofrills.ca/en/sultana-raisins/p/20647009_EA,2026-12-07,Raisins,350 g
+229,no-frills,raisins,refresh,20647401_EA,No Name Thompson Seedless Raisins,https://www.nofrills.ca/en/thompson-seedless-raisins/p/20647401_EA,2026-12-07,Raisins,350 g
+229,no-frills,raisins,refresh,20648048_EA,No Name Thompson Seedless Raisins,https://www.nofrills.ca/en/thompson-seedless-raisins/p/20648048_EA,2026-12-07,Raisins,350 g
+230,no-frills,smoked_turkey,refresh,21570617_EA,Shahir Halal Smoked Turkey Breast Mild,https://www.nofrills.ca/en/halal-smoked-turkey-breast-mild/p/21570617_EA,2026-12-07,Smoked turkey,350 g
+230,no-frills,smoked_turkey,refresh,21542596_EA,Solmaz Halal Turkey Breast Smoked Oven Roasted,https://www.nofrills.ca/en/halal-turkey-breast-smoked-oven-roasted/p/21542596_EA,2026-12-07,Smoked turkey,350 g
+230,no-frills,smoked_turkey,refresh,21633217_EA,Solmaz Smoked Montreal Style Turkey Breast,https://www.nofrills.ca/en/smoked-montreal-style-turkey-breast/p/21633217_EA,2026-12-07,Smoked turkey,350 g
+231,no-frills,snow_peas,refresh,21023553001_EA,Snow Peas,https://www.nofrills.ca/en/snow-peas/p/21023553001_EA,2026-12-07,Snow peas,200 g
+232,no-frills,split_peas,refresh,20629219_EA,PC Blue Menu Green Split Peas,https://www.nofrills.ca/en/green-split-peas/p/20629219_EA,2026-12-07,Green split peas,900 g
 233,no-frills,sumac,find,,,,,Ground sumac,40 g jar
 234,no-frills,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
 235,no-frills,anchovy,find,,,,,Anchovy fillets in oil,50 g
-236,no-frills,barley,find,,,,,Pearl barley,900 g
-237,no-frills,basil_pesto,find,,,,,Basil pesto,190 g
-238,no-frills,bitter_melon,find,,,,,Bitter melon,450 g
-239,no-frills,chicken_wings,find,,,,,Split chicken wings,1000 g
-240,no-frills,chili_oil,find,,,,,Chili crisp oil,200 ml
-241,no-frills,coconut_water,find,,,,,Coconut water,1000 ml
-242,no-frills,dried_apricots,find,,,,,Dried apricots,200 g
-243,no-frills,dried_seaweed,find,,,,,Dried seaweed,50 g
+236,no-frills,barley,refresh,20630492_EA,PC Blue Menu Pearl Barley,https://www.nofrills.ca/en/pearl-barley/p/20630492_EA,2026-12-07,Pearl barley,900 g
+236,no-frills,barley,refresh,20629209_EA,PC Blue Menu Pot Barley,https://www.nofrills.ca/en/pot-barley/p/20629209_EA,2026-12-07,Pearl barley,900 g
+237,no-frills,basil_pesto,refresh,20629220_EA,PC Splendido Basil Pesto,https://www.nofrills.ca/en/basil-pesto/p/20629220_EA,2026-12-07,Basil pesto,190 g
+238,no-frills,bitter_melon,refresh,20101393001_KG,Chinese Bitter Melons,https://www.nofrills.ca/en/chinese-bitter-melons/p/20101393001_KG,2026-12-07,Bitter melon,450 g
+239,no-frills,chicken_wings,refresh,21601658_EA,President's Choice Split Chicken Wings,https://www.nofrills.ca/en/split-chicken-wings/p/21601658_EA,2026-12-07,Split chicken wings,1000 g
+239,no-frills,chicken_wings,refresh,20761916_KG,"Split Chicken Wings, Club Pack",https://www.nofrills.ca/en/split-chicken-wings-club-pack/p/20761916_KG,2026-12-07,Split chicken wings,1000 g
+239,no-frills,chicken_wings,refresh,21670164_EA,Sufra Halal Chicken Wings Split,https://www.nofrills.ca/en/halal-chicken-wings-split/p/21670164_EA,2026-12-07,Split chicken wings,1000 g
+240,no-frills,chili_oil,refresh,21367021_EA,Lee Kum Kee Chiu Chow Style Chili Crisp Oil,https://www.nofrills.ca/en/chiu-chow-style-chili-crisp-oil/p/21367021_EA,2026-12-07,Chili crisp oil,200 ml
+241,no-frills,coconut_water,refresh,21034634_EA,Foco 100% Pure Coconut Water,https://www.nofrills.ca/en/100-pure-coconut-water/p/21034634_EA,2026-12-07,Coconut water,1000 ml
+241,no-frills,coconut_water,refresh,21176899_EA,Kosa 1 Coconut Water,https://www.nofrills.ca/en/1-coconut-water/p/21176899_EA,2026-12-07,Coconut water,1000 ml
+241,no-frills,coconut_water,refresh,20570506_EA,UFC 100% Coconut Water,https://www.nofrills.ca/en/100-coconut-water/p/20570506_EA,2026-12-07,Coconut water,1000 ml
+242,no-frills,dried_apricots,refresh,20037690_EA,Dried Turkish Apricots,https://www.nofrills.ca/en/dried-turkish-apricots/p/20037690_EA,2026-12-07,Dried apricots,200 g
+242,no-frills,dried_apricots,refresh,20647402_EA,No Name Dried Apricots,https://www.nofrills.ca/en/dried-apricots/p/20647402_EA,2026-12-07,Dried apricots,200 g
+243,no-frills,dried_seaweed,refresh,20805038_EA,T&T Korean Roasted Seaweed Laver,https://www.nofrills.ca/en/korean-roasted-seaweed-laver/p/20805038_EA,2026-12-07,Dried seaweed,50 g
+243,no-frills,dried_seaweed,refresh,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,https://www.nofrills.ca/en/sushi-nori-roasted-seaweed-sheets/p/20703060_EA,2026-12-07,Dried seaweed,50 g
 244,no-frills,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
 245,no-frills,filo,find,,,,,Plain filo pastry sheets,454 g
 246,no-frills,fish_cake,find,,,,,Korean fish cakes,300 g
 247,no-frills,five_spice,find,,,,,Chinese five-spice powder,100 g jar
-248,no-frills,hoisin,find,,,,,Hoisin sauce,350 ml
+248,no-frills,hoisin,refresh,20045048_EA,Lee Kum Kee Hoisin Squeeze Sauce,https://www.nofrills.ca/en/hoisin-squeeze-sauce/p/20045048_EA,2026-12-07,Hoisin sauce,350 ml
+248,no-frills,hoisin,refresh,20308726006_EA,VH Hoisin Stir-Fry Sauce,https://www.nofrills.ca/en/hoisin-stir-fry-sauce/p/20308726006_EA,2026-12-07,Hoisin sauce,350 ml
 249,no-frills,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-250,no-frills,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
+250,no-frills,lasagna_noodles,refresh,20313491001_EA,Italpasta Oven Ready Lasagne,https://www.nofrills.ca/en/oven-ready-lasagne/p/20313491001_EA,2026-12-07,Oven-ready lasagna noodles,375 g
+250,no-frills,lasagna_noodles,refresh,20093190_EA,No Name Lasagna Pasta Sheets,https://www.nofrills.ca/en/lasagna-pasta-sheets/p/20093190_EA,2026-12-07,Oven-ready lasagna noodles,375 g
+250,no-frills,lasagna_noodles,refresh,20323261_EA,No Name Oven-ready Lasagna Pasta,https://www.nofrills.ca/en/oven-ready-lasagna-pasta/p/20323261_EA,2026-12-07,Oven-ready lasagna noodles,375 g
 251,no-frills,liver_spread,find,,,,,Liver spread,85 g
-252,no-frills,mango,find,,,,,Mangoes,1 piece
+252,no-frills,mango,refresh,20059635001_EA,Mango,https://www.nofrills.ca/en/mango/p/20059635001_EA,2026-12-07,Mangoes,1 piece
+252,no-frills,mango,refresh,20121509001_EA,National Ataulfo Mango,https://www.nofrills.ca/en/ataulfo-mango/p/20121509001_EA,2026-12-07,Mangoes,1 piece
+252,no-frills,mango,refresh,21624837001_EA,No Name Naturally Imperfect Mangoes,https://www.nofrills.ca/en/naturally-imperfect-mangoes/p/21624837001_EA,2026-12-07,Mangoes,1 piece
 253,no-frills,mole_paste,find,,,,,Prepared mole paste,235 g
 254,no-frills,nopales,find,,,,,Cleaned cactus paddles,400 g
 255,no-frills,pork_belly,find,,,,,Boneless pork belly,700 g
-256,no-frills,prosciutto,find,,,,,Prosciutto,100 g
-257,no-frills,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
+256,no-frills,prosciutto,refresh,21706090_EA,Marcangelo Prosciutto,https://www.nofrills.ca/en/prosciutto/p/21706090_EA,2026-12-07,Prosciutto,100 g
+256,no-frills,prosciutto,refresh,21049131_EA,PC Splendido Prosciutto,https://www.nofrills.ca/en/prosciutto/p/21049131_EA,2026-12-07,Prosciutto,100 g
+256,no-frills,prosciutto,refresh,20581660_EA,San Daniele Prosciutto,https://www.nofrills.ca/en/prosciutto/p/20581660_EA,2026-12-07,Prosciutto,100 g
+257,no-frills,rice_wine,refresh,21636866_EA,T&T Shaoxing Cooking Wine,https://www.nofrills.ca/en/shaoxing-cooking-wine/p/21636866_EA,2026-12-07,Shaoxing cooking wine,500 ml
 258,no-frills,ricotta_salata,find,,,,,Ricotta salata,200 g
 259,no-frills,soya_chunks,find,,,,,Dry soy protein chunks,200 g
-260,no-frills,steak_spice,find,,,,,Montreal steak spice,100 g
+260,no-frills,steak_spice,refresh,20130301_EA,Club House La Grille Montreal Steak Spice Seasoning,https://www.nofrills.ca/en/la-grille-montreal-steak-spice-seasoning/p/20130301_EA,2026-12-07,Montreal steak spice,100 g
+260,no-frills,steak_spice,refresh,20957513_EA,Club House La Grille Spicy Montreal Steak Spice,https://www.nofrills.ca/en/la-grille-spicy-montreal-steak-spice/p/20957513_EA,2026-12-07,Montreal steak spice,100 g
 261,no-frills,watercress,find,,,,,Watercress,200 g
 262,no-frills,wild_rice_blend,find,,,,,Wild rice blend,450 g
 263,no-frills,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
@@ -1051,268 +1257,457 @@ priority,bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buy
 261,pricesmart,watercress,find,,,,,Watercress,200 g
 262,pricesmart,wild_rice_blend,find,,,,,Wild rice blend,450 g
 263,pricesmart,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
-1,safeway,canola_oil,find,,,,,Canola oil,1890 ml
-2,safeway,garlic,find,,,,,garlic bulbs,3 bulbs
-3,safeway,salt,find,,,,,Salt,1000 g jar
-4,safeway,onion,find,,,,,yellow onions,1360 g
-5,safeway,soy_sauce,find,,,,,Soy sauce,500 ml
-6,safeway,rice_jasmine,find,,,,,Jasmine rice,2000 g
+1,safeway,canola_oil,refresh,470171EA,Compliments Canola Oil 100% Pure 1.42 L,https://voila.ca/products/compliments-canola-oil-100-pure-1-42-l/470171EA,2026-12-07,Canola oil,1890 ml
+1,safeway,canola_oil,refresh,135163EA,Compliments Canola Oil 100% Pure 946 ml,https://voila.ca/products/compliments-canola-oil-100-pure-946-ml/135163EA,2026-12-07,Canola oil,1890 ml
+1,safeway,canola_oil,refresh,242653EA,Compliments Canola Oil Pure 3 L,https://voila.ca/products/compliments-canola-oil-pure-3-l/242653EA,2026-12-07,Canola oil,1890 ml
+2,safeway,garlic,refresh,204609EA,Fresh Whole Garlic 5 Pack,https://voila.ca/products/fresh-whole-garlic-5-pack/204609EA,2026-12-07,garlic bulbs,3 bulbs
+2,safeway,garlic,refresh,343747EA,Garlic 1 Count,https://voila.ca/products/garlic-1-count/343747EA,2026-12-07,garlic bulbs,3 bulbs
+2,safeway,garlic,refresh,600191EA,Garlic 115 g,https://voila.ca/products/garlic-115-g/600191EA,2026-12-07,garlic bulbs,3 bulbs
+3,safeway,salt,refresh,289736EA,Krinos Athena Sea Salt Iodized 750 g,https://voila.ca/products/krinos-athena-sea-salt-iodized-750-g/289736EA,2026-12-07,Salt,1000 g jar
+3,safeway,salt,refresh,95955EA,Windsor Table Salt Dial Shaker 350 g,https://voila.ca/products/windsor-table-salt-dial-shaker-350-g/95955EA,2026-12-07,Salt,1000 g jar
+3,safeway,salt,refresh,637515EA,Windsor Table Salt Iodized 1 kg,https://voila.ca/products/windsor-table-salt-iodized-1-kg/637515EA,2026-12-07,Salt,1000 g jar
+4,safeway,onion,refresh,615526EA,Compliments Onions Yellow 1.36 kg,https://voila.ca/products/compliments-onions-yellow-1-36-kg/615526EA,2026-12-07,yellow onions,1360 g
+4,safeway,onion,refresh,615484EA,Compliments Onions Yellow 2.27 kg,https://voila.ca/products/compliments-onions-yellow-2-27-kg/615484EA,2026-12-07,yellow onions,1360 g
+5,safeway,soy_sauce,refresh,358304EA,Kikkoman Soy Sauce 296 ml,https://voila.ca/products/kikkoman-soy-sauce-296-ml/358304EA,2026-12-07,Soy sauce,500 ml
+5,safeway,soy_sauce,refresh,30505EA,Kikkoman Soy Sauce 591 ml,https://voila.ca/products/kikkoman-soy-sauce-591-ml/30505EA,2026-12-07,Soy sauce,500 ml
+5,safeway,soy_sauce,refresh,669564EA,Silver Swan Soy Sauce 1 L,https://voila.ca/products/silver-swan-soy-sauce-1-l/669564EA,2026-12-07,Soy sauce,500 ml
+6,safeway,rice_jasmine,refresh,959860EA,Compliments Rice Jasmine 900 g,https://voila.ca/products/compliments-rice-jasmine-900-g/959860EA,2026-12-07,Jasmine rice,2000 g
+6,safeway,rice_jasmine,refresh,939858EA,Dainty Rice Jasmine 1.6 kg,https://voila.ca/products/dainty-rice-jasmine-1-6-kg/939858EA,2026-12-07,Jasmine rice,2000 g
+6,safeway,rice_jasmine,refresh,429123EA,Eight Treasures Rice Thai Jasmine 2 kg,https://voila.ca/products/eight-treasures-rice-thai-jasmine-2-kg/429123EA,2026-12-07,Jasmine rice,2000 g
 7,safeway,ginger,find,,,,,Fresh ginger,100 g
-8,safeway,carrot,find,,,,,Carrots,907 g
-9,safeway,green_onion,find,,,,,Green onions,1 bunch
-10,safeway,olive_oil,find,,,,,Olive oil,1000 ml
-11,safeway,eggs,find,,,,,large eggs dozen,12 large eggs
-12,safeway,sugar,find,,,,,White sugar,2000 g
-13,safeway,black_pepper,find,,,,,Black pepper,100 g jar
-14,safeway,lime,find,,,,,Limes,1 piece
-15,safeway,rice_short,find,,,,,Short-grain rice,2000 g
-16,safeway,lemon,find,,,,,Lemons,1 piece
-17,safeway,fish_sauce,find,,,,,Fish sauce,700 ml
+8,safeway,carrot,refresh,618244EA,Compliments Carrots 1.36 kg,https://voila.ca/products/compliments-carrots-1-36-kg/618244EA,2026-12-07,Carrots,907 g
+8,safeway,carrot,refresh,588862EA,Nantes Carrots 454 g,https://voila.ca/products/nantes-carrots-454-g/588862EA,2026-12-07,Carrots,907 g
+9,safeway,green_onion,refresh,8046EA,Green Onions 1 Count,https://voila.ca/products/green-onions-1-count/8046EA,2026-12-07,Green onions,1 bunch
+10,safeway,olive_oil,refresh,586269EA,Compliments Olive Oil Extra Virgin 1 L,https://voila.ca/products/compliments-olive-oil-extra-virgin-1-l/586269EA,2026-12-07,Olive oil,1000 ml
+10,safeway,olive_oil,refresh,850782EA,Compliments Olive Oil Extra Virgin Pure Rich Taste 500 ml,https://voila.ca/products/compliments-olive-oil-extra-virgin-pure-rich-taste-500-ml/850782EA,2026-12-07,Olive oil,1000 ml
+10,safeway,olive_oil,refresh,655682EA,Panache Olive Oil Extra Virgin 500 ml,https://voila.ca/products/panache-olive-oil-extra-virgin-500-ml/655682EA,2026-12-07,Olive oil,1000 ml
+11,safeway,eggs,refresh,437781EA,Compliments Brown Eggs Large Carton 12 Count,https://voila.ca/products/compliments-brown-eggs-large-carton-12-count/437781EA,2026-12-07,large eggs dozen,12 large eggs
+11,safeway,eggs,refresh,437783EA,Compliments White Eggs Large 12 Count,https://voila.ca/products/compliments-white-eggs-large-12-count/437783EA,2026-12-07,large eggs dozen,12 large eggs
+11,safeway,eggs,refresh,150352EA,Gold Egg Omega 3 White Eggs Large 12 Count,https://voila.ca/products/gold-egg-omega-3-white-eggs-large-12-count/150352EA,2026-12-07,large eggs dozen,12 large eggs
+12,safeway,sugar,refresh,507423EA,Lantic Granulated White Sugar 2 kg,https://voila.ca/products/lantic-granulated-white-sugar-2-kg/507423EA,2026-12-07,White sugar,2000 g
+12,safeway,sugar,refresh,506205EA,Rogers Fine Granulated Sugar White 1 kg,https://voila.ca/products/rogers-fine-granulated-sugar-white-1-kg/506205EA,2026-12-07,White sugar,2000 g
+12,safeway,sugar,refresh,508600EA,Rogers Fine Granulated Sugar White 2 kg,https://voila.ca/products/rogers-fine-granulated-sugar-white-2-kg/508600EA,2026-12-07,White sugar,2000 g
+13,safeway,black_pepper,refresh,10738EA,Chalo! Ground Black Pepper 400 g,https://voila.ca/products/chalo-ground-black-pepper-400-g/10738EA,2026-12-07,Black pepper,100 g jar
+13,safeway,black_pepper,refresh,446141EA,Compliments Black Pepper Whole 120 g,https://voila.ca/products/compliments-black-pepper-whole-120-g/446141EA,2026-12-07,Black pepper,100 g jar
+13,safeway,black_pepper,refresh,449757EA,Compliments Spice Ground Black Pepper 145 g,https://voila.ca/products/compliments-spice-ground-black-pepper-145-g/449757EA,2026-12-07,Black pepper,100 g jar
+14,safeway,lime,refresh,7687EA,Lime 1 Count,https://voila.ca/products/lime-1-count/7687EA,2026-12-07,Limes,1 piece
+14,safeway,lime,refresh,145471EA,Limes 454 g,https://voila.ca/products/limes-454-g/145471EA,2026-12-07,Limes,1 piece
+15,safeway,rice_short,refresh,333833EA,Lundberg Family Farms Gluten-Free Rice Brown Short Grain 907 g,https://voila.ca/products/lundberg-family-farms-gluten-free-rice-brown-short-grain-907-g/333833EA,2026-12-07,Short-grain rice,2000 g
+16,safeway,lemon,refresh,995401EA,Compliments Lemons Bag 907 g,https://voila.ca/products/compliments-lemons-bag-907-g/995401EA,2026-12-07,Lemons,1 piece
+16,safeway,lemon,refresh,7685EA,Lemon Large 1 Count,https://voila.ca/products/lemon-large-1-count/7685EA,2026-12-07,Lemons,1 piece
+17,safeway,fish_sauce,refresh,1354738EA,Blue Dragon Fish Sauce 150 ml,https://voila.ca/products/blue-dragon-fish-sauce-150-ml/1354738EA,2026-12-07,Fish sauce,700 ml
+17,safeway,fish_sauce,refresh,1300566EA,Kim Phat Fish Sauce 298 ml,https://voila.ca/products/kim-phat-fish-sauce-298-ml/1300566EA,2026-12-07,Fish sauce,700 ml
+17,safeway,fish_sauce,refresh,334765EA,Squid Brand Fish Sauce 725 ml,https://voila.ca/products/squid-brand-fish-sauce-725-ml/334765EA,2026-12-07,Fish sauce,700 ml
 18,safeway,tomato,find,,,,,roma tomatoes,6 roma tomatoes
-19,safeway,chicken_thigh,find,,,,,boneless skinless chicken thighs,1200 g
-20,safeway,cucumber,find,,,,,English cucumber,1 piece
-21,safeway,cumin,find,,,,,Ground cumin,60 g jar
-22,safeway,bell_pepper,find,,,,,Bell peppers,3 pieces
+19,safeway,chicken_thigh,refresh,933507KG,Compliments Boneless Skinless Chicken Thighs,https://voila.ca/products/compliments-boneless-skinless-chicken-thighs/933507KG,2026-12-07,boneless skinless chicken thighs,1200 g
+19,safeway,chicken_thigh,refresh,340818KG,Compliments Chicken Thighs Boneless Skinless,https://voila.ca/products/compliments-chicken-thighs-boneless-skinless/340818KG,2026-12-07,boneless skinless chicken thighs,1200 g
+19,safeway,chicken_thigh,refresh,340842KG,Compliments Chicken Thighs Boneless Skinless Value Pack,https://voila.ca/products/compliments-chicken-thighs-boneless-skinless-value-pack/340842KG,2026-12-07,boneless skinless chicken thighs,1200 g
+20,safeway,cucumber,refresh,8280EA,English Cucumber Seedless 1 Count,https://voila.ca/products/english-cucumber-seedless-1-count/8280EA,2026-12-07,English cucumber,1 piece
+20,safeway,cucumber,refresh,956165EA,Golden Eden Long Non-GMO Pesticide Free English Cucumber,https://voila.ca/products/golden-eden-long-non-gmo-pesticide-free-english-cucumber/956165EA,2026-12-07,English cucumber,1 piece
+21,safeway,cumin,refresh,10805EA,Chalo! Ground Cumin 400 g,https://voila.ca/products/chalo-ground-cumin-400-g/10805EA,2026-12-07,Ground cumin,60 g jar
+21,safeway,cumin,refresh,503745EA,Compliments Spice Ground Cumin 97 g,https://voila.ca/products/compliments-spice-ground-cumin-97-g/503745EA,2026-12-07,Ground cumin,60 g jar
+21,safeway,cumin,refresh,681671EA,McCormick Gourmet Spice Ground Cumin 32 g,https://voila.ca/products/mccormick-gourmet-spice-ground-cumin-32-g/681671EA,2026-12-07,Ground cumin,60 g jar
+22,safeway,bell_pepper,refresh,145154EA,Bell Peppers Assorted 908 g,https://voila.ca/products/bell-peppers-assorted-908-g/145154EA,2026-12-07,Bell peppers,3 pieces
+22,safeway,bell_pepper,refresh,138958EA,Compliments Sweet Bell Peppers 3 Pack,https://voila.ca/products/compliments-sweet-bell-peppers-3-pack/138958EA,2026-12-07,Bell peppers,3 pieces
 23,safeway,chicken_stock,find,,,,,Chicken stock,900 ml
-24,safeway,potato_russet,find,,,,,russet potatoes,2270 g
-25,safeway,chicken_breast,find,,,,,boneless skinless chicken breast,1000 g
+24,safeway,potato_russet,refresh,631089EA,Compliments Baking Russet Potatoes 2.27 kg,https://voila.ca/products/compliments-baking-russet-potatoes-2-27-kg/631089EA,2026-12-07,russet potatoes,2270 g
+24,safeway,potato_russet,refresh,594150EA,Russet Potato 4.54 kg,https://voila.ca/products/russet-potato-4-54-kg/594150EA,2026-12-07,russet potatoes,2270 g
+25,safeway,chicken_breast,refresh,933556KG,Compliments Chicken Breast Air Chilled Boneless Skinless Value Size,https://voila.ca/products/compliments-chicken-breast-air-chilled-boneless-skinless-value-size/933556KG,2026-12-07,boneless skinless chicken breast,1000 g
+25,safeway,chicken_breast,refresh,340841KG,Compliments Chicken Breasts Boneless Skinless Value Size,https://voila.ca/products/compliments-chicken-breasts-boneless-skinless-value-size/340841KG,2026-12-07,boneless skinless chicken breast,1000 g
+25,safeway,chicken_breast,refresh,433464KG,Compliments Naturally Simple Chicken Breasts Boneless Skinless 2 Count,https://voila.ca/products/compliments-naturally-simple-chicken-breasts-boneless-skinless-2-count/433464KG,2026-12-07,boneless skinless chicken breast,1000 g
 26,safeway,green_cabbage,find,,,,,Green cabbage,1000 g
-27,safeway,butter,find,,,,,Butter,454 g
-28,safeway,cilantro,find,,,,,Cilantro,1 bunch
-29,safeway,rice_vinegar,find,,,,,Rice vinegar,355 ml
-30,safeway,flour,find,,,,,All-purpose flour,2500 g
-31,safeway,sesame_oil,find,,,,,Toasted sesame oil,250 ml
+27,safeway,butter,refresh,206849EA,Compliments Butter Salted 454 g,https://voila.ca/products/compliments-butter-salted-454-g/206849EA,2026-12-07,Butter,454 g
+27,safeway,butter,refresh,440853EA,Compliments Salted Butter 454 g,https://voila.ca/products/compliments-salted-butter-454-g/440853EA,2026-12-07,Butter,454 g
+27,safeway,butter,refresh,573805EA,Lactantia Butter Salted 125 g,https://voila.ca/products/lactantia-butter-salted-125-g/573805EA,2026-12-07,Butter,454 g
+28,safeway,cilantro,refresh,8434EA,Cilantro Coriander 1 Bunch,https://voila.ca/products/cilantro-coriander-1-bunch/8434EA,2026-12-07,Cilantro,1 bunch
+28,safeway,cilantro,refresh,130327EA,Compliments Cilantro 20 g,https://voila.ca/products/compliments-cilantro-20-g/130327EA,2026-12-07,Cilantro,1 bunch
+29,safeway,rice_vinegar,refresh,279834EA,Kikkoman Rice Vinegar 296 ml,https://voila.ca/products/kikkoman-rice-vinegar-296-ml/279834EA,2026-12-07,Rice vinegar,355 ml
+29,safeway,rice_vinegar,refresh,502891EA,Marukan Rice Vinegar Sodium & Sugar Free 355 ml,https://voila.ca/products/marukan-rice-vinegar-sodium-sugar-free-355-ml/502891EA,2026-12-07,Rice vinegar,355 ml
+29,safeway,rice_vinegar,refresh,862204EA,Nakano Rice Vinegar Natural 355 ml,https://voila.ca/products/nakano-rice-vinegar-natural-355-ml/862204EA,2026-12-07,Rice vinegar,355 ml
+30,safeway,flour,refresh,935240EA,Compliments All Purpose Flour 2.5 kg,https://voila.ca/products/compliments-all-purpose-flour-2-5-kg/935240EA,2026-12-07,All-purpose flour,2500 g
+30,safeway,flour,refresh,96540EA,Robin Hood All Purpose Flour Original 1 kg,https://voila.ca/products/robin-hood-all-purpose-flour-original-1-kg/96540EA,2026-12-07,All-purpose flour,2500 g
+30,safeway,flour,refresh,96510EA,Robin Hood Flour All Purpose Original 2.5 kg,https://voila.ca/products/robin-hood-flour-all-purpose-original-2-5-kg/96510EA,2026-12-07,All-purpose flour,2500 g
+31,safeway,sesame_oil,refresh,521204EA,Kadoya Roasted Sesame Oil 163 ml,https://voila.ca/products/kadoya-roasted-sesame-oil-163-ml/521204EA,2026-12-07,Toasted sesame oil,250 ml
+31,safeway,sesame_oil,refresh,496275EA,La Tourangelle Toasted Sesame Oil 250 ml,https://voila.ca/products/la-tourangelle-toasted-sesame-oil-250-ml/496275EA,2026-12-07,Toasted sesame oil,250 ml
+31,safeway,sesame_oil,refresh,785976EA,LIV99 Toasted Sesame Oil 250 ml,https://voila.ca/products/liv99-toasted-sesame-oil-250-ml/785976EA,2026-12-07,Toasted sesame oil,250 ml
 32,safeway,veg_stock,find,,,,,Vegetable stock,900 ml
-33,safeway,brown_sugar,find,,,,,Brown sugar,1000 g
-34,safeway,cornstarch,find,,,,,Cornstarch,454 g
-35,safeway,tofu_firm,find,,,,,Firm tofu,454 g
-36,safeway,crushed_tomatoes,find,,,,,Crushed tomatoes,"1 can, 796 ml"
-37,safeway,garam_masala,find,,,,,Garam masala,60 g jar
-38,safeway,rice_basmati,find,,,,,Basmati rice,2000 g
-39,safeway,sirloin,find,,,,,top sirloin steak,600 g
-40,safeway,ground_beef,find,,,,,lean ground beef,454 g
-41,safeway,green_beans,find,,,,,Green beans,454 g
-42,safeway,panko,find,,,,,Panko breadcrumbs,230 g
-43,safeway,shrimp,find,,,,,raw peeled shrimp,340 g
-44,safeway,parsley,find,,,,,Flat-leaf parsley,1 bunch
-45,safeway,turmeric,find,,,,,Ground turmeric,60 g jar
-46,safeway,greek_yogurt,find,,,,,Plain Greek yogurt,750 g
+33,safeway,brown_sugar,refresh,399899EA,Lantic Natural Brown Sugar Old Fashioned 1 kg,https://voila.ca/products/lantic-natural-brown-sugar-old-fashioned-1-kg/399899EA,2026-12-07,Brown sugar,1000 g
+33,safeway,brown_sugar,refresh,399964EA,Lantic Rogers Brown Sugar Demerara Natural 1 kg,https://voila.ca/products/lantic-rogers-brown-sugar-demerara-natural-1-kg/399964EA,2026-12-07,Brown sugar,1000 g
+33,safeway,brown_sugar,refresh,824414EA,Rogers Best Brown Sugar Natural 1 kg,https://voila.ca/products/rogers-best-brown-sugar-natural-1-kg/824414EA,2026-12-07,Brown sugar,1000 g
+34,safeway,cornstarch,refresh,680948EA,Compliments Corn Starch 450 g,https://voila.ca/products/compliments-corn-starch-450-g/680948EA,2026-12-07,Cornstarch,454 g
+34,safeway,cornstarch,refresh,216261EA,Fleischmann's Gluten-Free Canada Corn Starch 454 g,https://voila.ca/products/fleischmann-s-gluten-free-canada-corn-starch-454-g/216261EA,2026-12-07,Cornstarch,454 g
+35,safeway,tofu_firm,refresh,36348EA,Sunrise Tofu Extra Firm 350 g,https://voila.ca/products/sunrise-tofu-extra-firm-350-g/36348EA,2026-12-07,Firm tofu,454 g
+35,safeway,tofu_firm,refresh,849357EA,Sunrise Tofu Firm 500 g,https://voila.ca/products/sunrise-tofu-firm-500-g/849357EA,2026-12-07,Firm tofu,454 g
+35,safeway,tofu_firm,refresh,36313EA,Sunrise Tofu Medium Firm 454 g,https://voila.ca/products/sunrise-tofu-medium-firm-454-g/36313EA,2026-12-07,Firm tofu,454 g
+36,safeway,crushed_tomatoes,refresh,449164EA,Compliments Canned Crushed Tomatoes 796 ml,https://voila.ca/products/compliments-canned-crushed-tomatoes-796-ml/449164EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+36,safeway,crushed_tomatoes,refresh,513454EA,Scarpone's Canned Crushed Tomatoes 796 ml,https://voila.ca/products/scarpone-s-canned-crushed-tomatoes-796-ml/513454EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+36,safeway,crushed_tomatoes,refresh,915600EA,Unico Crushed Tomatoes 796 ml,https://voila.ca/products/unico-crushed-tomatoes-796-ml/915600EA,2026-12-07,Crushed tomatoes,"1 can, 796 ml"
+37,safeway,garam_masala,refresh,688770EA,Compliments Seasoning Garam Masala 86 g,https://voila.ca/products/compliments-seasoning-garam-masala-86-g/688770EA,2026-12-07,Garam masala,60 g jar
+37,safeway,garam_masala,refresh,681694EA,McCormick Gourmet Garam Masala 35 g,https://voila.ca/products/mccormick-gourmet-garam-masala-35-g/681694EA,2026-12-07,Garam masala,60 g jar
+37,safeway,garam_masala,refresh,212133EA,MDH Garam Masala 100 g,https://voila.ca/products/mdh-garam-masala-100-g/212133EA,2026-12-07,Garam masala,60 g jar
+38,safeway,rice_basmati,refresh,19770EA,Chalo Rice Basmati 1.81 kg,https://voila.ca/products/chalo-rice-basmati-1-81-kg/19770EA,2026-12-07,Basmati rice,2000 g
+38,safeway,rice_basmati,refresh,959855EA,Compliments Rice Basmati 900 g,https://voila.ca/products/compliments-rice-basmati-900-g/959855EA,2026-12-07,Basmati rice,2000 g
+38,safeway,rice_basmati,refresh,939857EA,Dainty Rice Basmati 1.6 kg,https://voila.ca/products/dainty-rice-basmati-1-6-kg/939857EA,2026-12-07,Basmati rice,2000 g
+39,safeway,sirloin,refresh,sterling-silver-top-sirloin-steak-value-pack,Sterling Silver Top Sirloin Steak Value Pack,https://www.safeway.ca/products/sterling-silver-top-sirloin-steak-value-pack,2026-12-07,top sirloin steak,600 g
+40,safeway,ground_beef,refresh,ground-beef-lean-value-pack-,Ground Beef Lean Value Pack,https://www.safeway.ca/products/ground-beef-lean-value-pack-,2026-12-07,lean ground beef,454 g
+40,safeway,ground_beef,refresh,market-trim-fresh-lean-ground-beef,Market Trim Fresh Lean Ground Beef,https://www.safeway.ca/products/market-trim-fresh-lean-ground-beef,2026-12-07,lean ground beef,454 g
+41,safeway,green_beans,refresh,green-beans,Green Beans,https://www.safeway.ca/products/green-beans,2026-12-07,Green beans,454 g
+41,safeway,green_beans,refresh,mann-s-green-beans-340-g,Mann's Green Beans 340 g,https://www.safeway.ca/products/mann-s-green-beans-340-g,2026-12-07,Green beans,454 g
+42,safeway,panko,refresh,kikkoman-bread-crumbs-panko-453-g,Kikkoman Bread Crumbs Panko 453 g,https://www.safeway.ca/products/kikkoman-bread-crumbs-panko-453-g,2026-12-07,Panko breadcrumbs,230 g
+42,safeway,panko,refresh,kikkoman-panko-bread-crumbs-whole-wheat-227-g,Kikkoman Panko Bread Crumbs Whole Wheat 227 g,https://www.safeway.ca/products/kikkoman-panko-bread-crumbs-whole-wheat-227-g,2026-12-07,Panko breadcrumbs,230 g
+42,safeway,panko,refresh,martelli-bread-crumbs-plain-panko-227-g,Martelli Bread Crumbs Plain Panko 227 g,https://www.safeway.ca/products/martelli-bread-crumbs-plain-panko-227-g,2026-12-07,Panko breadcrumbs,230 g
+43,safeway,shrimp,refresh,compliments-frozen-pacific-white-shrimp-raw-peeled-deveined-340-g,Compliments Frozen Pacific White Shrimp Raw Peeled Deveined 340 g,https://www.safeway.ca/products/compliments-frozen-pacific-white-shrimp-raw-peeled-deveined-340-g,2026-12-07,raw peeled shrimp,340 g
+44,safeway,parsley,refresh,italian-parsley-1-bunch,Italian Parsley 1 Bunch,https://www.safeway.ca/products/italian-parsley-1-bunch,2026-12-07,Flat-leaf parsley,1 bunch
+44,safeway,parsley,refresh,parsley-regular-1-bunch,Parsley Regular 1 Bunch,https://www.safeway.ca/products/parsley-regular-1-bunch,2026-12-07,Flat-leaf parsley,1 bunch
+45,safeway,turmeric,refresh,club-house-turmeric-ground-102-g,Club House Turmeric ground 102 g,https://www.safeway.ca/products/club-house-turmeric-ground-102-g,2026-12-07,Ground turmeric,60 g jar
+45,safeway,turmeric,refresh,compliments-spice-ground-turmeric-98-g,Compliments Spice Ground Turmeric 98 g,https://www.safeway.ca/products/compliments-spice-ground-turmeric-98-g,2026-12-07,Ground turmeric,60 g jar
+46,safeway,greek_yogurt,refresh,oikos-fat-free-0--greek-yogurt-high-protein-plain-650-g,Oikos Fat-Free 0% Greek Yogurt High Protein Plain 650 g,https://www.safeway.ca/products/oikos-fat-free-0--greek-yogurt-high-protein-plain-650-g,2026-12-07,Plain Greek yogurt,750 g
+46,safeway,greek_yogurt,refresh,oikos-fat-free-0--greek-yogurt-plain-750-g,Oikos Fat-Free 0% Greek Yogurt Plain 750 g,https://www.safeway.ca/products/oikos-fat-free-0--greek-yogurt-plain-750-g,2026-12-07,Plain Greek yogurt,750 g
+46,safeway,greek_yogurt,refresh,oikos-lactose-free-0--greek-yogurt-plain-750-g,Oikos Lactose-Free 0% Greek Yogurt Plain 750 g,https://www.safeway.ca/products/oikos-lactose-free-0--greek-yogurt-plain-750-g,2026-12-07,Plain Greek yogurt,750 g
 47,safeway,mushroom,find,,,,,White mushrooms,227 g
-48,safeway,peas,find,,,,,frozen green peas,750 g
-49,safeway,ground_pork,find,,,,,Lean ground pork,454 g
-50,safeway,coconut_milk,find,,,,,Coconut milk,"1 can, 400 ml"
-51,safeway,onion_red,find,,,,,Red onion,1 piece
-52,safeway,chickpeas,find,,,,,Chickpeas,"1 can, 540 ml"
+48,safeway,peas,refresh,best-buy-frozen-green-peas-2-kg,Best Buy Frozen Green Peas 2 kg,https://www.safeway.ca/products/best-buy-frozen-green-peas-2-kg,2026-12-07,frozen green peas,750 g
+49,safeway,ground_pork,refresh,compliments-pork-ground-lean-454-g,Compliments Pork Ground Lean 454 g,https://www.safeway.ca/products/compliments-pork-ground-lean-454-g,2026-12-07,Lean ground pork,454 g
+50,safeway,coconut_milk,refresh,aroy-d-canned-coconut-milk-400-ml,Aroy-D Canned Coconut Milk 400 ml,https://www.safeway.ca/products/aroy-d-canned-coconut-milk-400-ml,2026-12-07,Coconut milk,"1 can, 400 ml"
+50,safeway,coconut_milk,refresh,kim-phat-coconut-milk-18--400-ml,Kim Phat Coconut Milk 18% 400 ml,https://www.safeway.ca/products/kim-phat-coconut-milk-18--400-ml,2026-12-07,Coconut milk,"1 can, 400 ml"
+50,safeway,coconut_milk,refresh,thai-kitchen-gluten-free-coconut-milk-400-ml,Thai Kitchen Gluten-Free Coconut Milk 400 ml,https://www.safeway.ca/products/thai-kitchen-gluten-free-coconut-milk-400-ml,2026-12-07,Coconut milk,"1 can, 400 ml"
+51,safeway,onion_red,refresh,red-onion-1-count,Red Onion 1 Count,https://www.safeway.ca/products/red-onion-1-count,2026-12-07,Red onion,1 piece
+52,safeway,chickpeas,refresh,compliments-balance-canned-chick-peas-no-salt-added-540-ml,Compliments Balance Canned Chick Peas No Salt Added 540 ml,https://www.safeway.ca/products/compliments-balance-canned-chick-peas-no-salt-added-540-ml,2026-12-07,Chickpeas,"1 can, 540 ml"
+52,safeway,chickpeas,refresh,compliments-canned-chick-peas-540-ml,Compliments Canned Chick Peas 540 ml,https://www.safeway.ca/products/compliments-canned-chick-peas-540-ml,2026-12-07,Chickpeas,"1 can, 540 ml"
+52,safeway,chickpeas,refresh,unico-chickpeas-no-salt-added-540-ml,Unico Chickpeas No Salt Added 540 ml,https://www.safeway.ca/products/unico-chickpeas-no-salt-added-540-ml,2026-12-07,Chickpeas,"1 can, 540 ml"
 53,safeway,chili_flakes,find,,,,,Red chili flakes,40 g jar
-54,safeway,mirin,find,,,,,Mirin,300 ml
-55,safeway,oregano,find,,,,,Dried oregano,20 g jar
-56,safeway,paprika,find,,,,,Paprika,60 g jar
+54,safeway,mirin,refresh,kikkoman-koteri-mirin-cooking-seasoning-296-ml,Kikkoman Koteri Mirin Cooking Seasoning 296 ml,https://www.safeway.ca/products/kikkoman-koteri-mirin-cooking-seasoning-296-ml,2026-12-07,Mirin,300 ml
+55,safeway,oregano,refresh,club-house-oregano-leaves-33-g,Club House Oregano Leaves 33 g,https://www.safeway.ca/products/club-house-oregano-leaves-33-g,2026-12-07,Dried oregano,20 g jar
+55,safeway,oregano,refresh,compliments-spices-oregano-leaves-32-g,Compliments Spices Oregano Leaves 32 g,https://www.safeway.ca/products/compliments-spices-oregano-leaves-32-g,2026-12-07,Dried oregano,20 g jar
+55,safeway,oregano,refresh,mccormick-gourmet-oregano-leaves-11-g,McCormick Gourmet Oregano Leaves 11 g,https://www.safeway.ca/products/mccormick-gourmet-oregano-leaves-11-g,2026-12-07,Dried oregano,20 g jar
+56,safeway,paprika,refresh,club-house-paprika-119-g,Club House Paprika 119 g,https://www.safeway.ca/products/club-house-paprika-119-g,2026-12-07,Paprika,60 g jar
+56,safeway,paprika,refresh,mccormick-gourmet-paprika-35-g,McCormick Gourmet Paprika 35 g,https://www.safeway.ca/products/mccormick-gourmet-paprika-35-g,2026-12-07,Paprika,60 g jar
+56,safeway,paprika,refresh,mccormick-gourmet-paprika-smoked-40-g,McCormick Gourmet Paprika Smoked 40 g,https://www.safeway.ca/products/mccormick-gourmet-paprika-smoked-40-g,2026-12-07,Paprika,60 g jar
 57,safeway,mint,find,,,,,Fresh mint,1 bunch
-58,safeway,potato_baby,find,,,,,Baby potatoes,1360 g
-59,safeway,spinach,find,,,,,Baby spinach,312 g
-60,safeway,coriander,find,,,,,Ground coriander,60 g jar
-61,safeway,white_fish,find,,,,,basa fillets,400 g
+58,safeway,potato_baby,refresh,the-little-potato-company-fresh-potatoes-little-trios-680-g,The Little Potato Company Fresh Potatoes Little Trios 680 g,https://www.safeway.ca/products/the-little-potato-company-fresh-potatoes-little-trios-680-g,2026-12-07,Baby potatoes,1360 g
+59,safeway,spinach,refresh,compliments-baby-spinach-142-g,Compliments Baby Spinach 142 g,https://www.safeway.ca/products/compliments-baby-spinach-142-g,2026-12-07,Baby spinach,312 g
+59,safeway,spinach,refresh,compliments-baby-spinach-312-g,Compliments Baby Spinach 312 g,https://www.safeway.ca/products/compliments-baby-spinach-312-g,2026-12-07,Baby spinach,312 g
+60,safeway,coriander,refresh,compliments-spice-ground-coriander-45-g,Compliments Spice Ground Coriander 45 g,https://www.safeway.ca/products/compliments-spice-ground-coriander-45-g,2026-12-07,Ground coriander,60 g jar
+60,safeway,coriander,refresh,mccormick-gourmet-coriander-ground-roasted-31-g,McCormick Gourmet Coriander Ground Roasted 31 g,https://www.safeway.ca/products/mccormick-gourmet-coriander-ground-roasted-31-g,2026-12-07,Ground coriander,60 g jar
+60,safeway,coriander,refresh,mccormick-gourmet-spice-ground-coriander-seed-28-g,McCormick Gourmet Spice Ground Coriander Seed 28 g,https://www.safeway.ca/products/mccormick-gourmet-spice-ground-coriander-seed-28-g,2026-12-07,Ground coriander,60 g jar
+61,safeway,white_fish,refresh,aqua-star-frozen-basa-fillets-908-g,Aqua Star Frozen Basa Fillets 908 g,https://www.safeway.ca/products/aqua-star-frozen-basa-fillets-908-g,2026-12-07,basa fillets,400 g
+61,safeway,white_fish,refresh,compliments-naturally-simple-basa-fillets-400-g-(frozen),Compliments Naturally Simple Basa Fillets 400 g (frozen),https://www.safeway.ca/products/compliments-naturally-simple-basa-fillets-400-g-(frozen),2026-12-07,basa fillets,400 g
 62,safeway,beef_stock,find,,,,,Beef stock,900 ml
-63,safeway,bok_choy,find,,,,,Baby bok choy,454 g
-64,safeway,corn_tortilla,find,,,,,Corn tortillas,30 pieces
-65,safeway,lettuce,find,,,,,Romaine lettuce,1 head
-66,safeway,pork_shoulder,find,,,,,boneless pork shoulder,1000 g
-67,safeway,broccoli,find,,,,,Broccoli,1 head
-68,safeway,cheddar,find,,,,,Old cheddar,400 g
-69,safeway,eggplant,find,,,,,Eggplant,500 g
-70,safeway,pork_chop,find,,,,,boneless pork loin chops,700 g
-71,safeway,tomato_paste,find,,,,,Tomato paste,156 ml
-72,safeway,corn,find,,,,,frozen corn kernels,750 g
+63,safeway,bok_choy,refresh,baby-bok-choy,Baby Bok Choy,https://www.safeway.ca/products/baby-bok-choy,2026-12-07,Baby bok choy,454 g
+64,safeway,corn_tortilla,refresh,grimm-s-fine-foods-corn-tortilla-wrap-295-g,Grimm's Fine Foods Corn Tortilla Wrap 295 g,https://www.safeway.ca/products/grimm-s-fine-foods-corn-tortilla-wrap-295-g,2026-12-07,Corn tortillas,30 pieces
+64,safeway,corn_tortilla,refresh,tia-rosa-tortillas-yellow-corn-320-g,Tia Rosa Tortillas Yellow Corn 320 g,https://www.safeway.ca/products/tia-rosa-tortillas-yellow-corn-320-g,2026-12-07,Corn tortillas,30 pieces
+65,safeway,lettuce,refresh,romaine-lettuce-1-bunch,Romaine Lettuce 1 Bunch,https://www.safeway.ca/products/romaine-lettuce-1-bunch,2026-12-07,Romaine lettuce,1 head
+65,safeway,lettuce,refresh,romaine-lettuce-hearts-3-count,Romaine Lettuce Hearts 3 Count,https://www.safeway.ca/products/romaine-lettuce-hearts-3-count,2026-12-07,Romaine lettuce,1 head
+66,safeway,pork_shoulder,refresh,nagano--boneless-pork-shoulder-butt,Nagano Boneless Pork Shoulder Butt,https://www.safeway.ca/products/nagano--boneless-pork-shoulder-butt,2026-12-07,boneless pork shoulder,1000 g
+67,safeway,broccoli,refresh,broccoli-1-count,Broccoli 1 Count,https://www.safeway.ca/products/broccoli-1-count,2026-12-07,Broccoli,1 head
+68,safeway,cheddar,refresh,armstrong-cheese-yellow-old-cheddar-210-g,Armstrong Cheese Yellow Old Cheddar 210 g,https://www.safeway.ca/products/armstrong-cheese-yellow-old-cheddar-210-g,2026-12-07,Old cheddar,400 g
+68,safeway,cheddar,refresh,compliments-block-cheese-extra-old-cheddar-white-400-g,Compliments Block Cheese Extra Old Cheddar White 400 g,https://www.safeway.ca/products/compliments-block-cheese-extra-old-cheddar-white-400-g,2026-12-07,Old cheddar,400 g
+68,safeway,cheddar,refresh,compliments-cheese-light-old-cheddar-block-400-g,Compliments Cheese Light Old Cheddar Block 400 g,https://www.safeway.ca/products/compliments-cheese-light-old-cheddar-block-400-g,2026-12-07,Old cheddar,400 g
+69,safeway,eggplant,refresh,chinese-eggplant-1-count,Chinese Eggplant 1 Count,https://www.safeway.ca/products/chinese-eggplant-1-count,2026-12-07,Eggplant,500 g
+69,safeway,eggplant,refresh,eggplant-1-count,Eggplant 1 Count,https://www.safeway.ca/products/eggplant-1-count,2026-12-07,Eggplant,500 g
+70,safeway,pork_chop,refresh,pork-loin-sirloin-chops-boneless-value-size,Pork Loin Sirloin Chops Boneless Value Size,https://www.safeway.ca/products/pork-loin-sirloin-chops-boneless-value-size,2026-12-07,boneless pork loin chops,700 g
+71,safeway,tomato_paste,refresh,compliments-canned-tomato-paste-156-ml,Compliments Canned Tomato Paste 156 ml,https://www.safeway.ca/products/compliments-canned-tomato-paste-156-ml,2026-12-07,Tomato paste,156 ml
+71,safeway,tomato_paste,refresh,compliments-canned-tomato-paste-369-ml,Compliments Canned Tomato Paste 369 ml,https://www.safeway.ca/products/compliments-canned-tomato-paste-369-ml,2026-12-07,Tomato paste,156 ml
+71,safeway,tomato_paste,refresh,hunt-s-tomato-paste-156-ml,Hunt's Tomato Paste 156 ml,https://www.safeway.ca/products/hunt-s-tomato-paste-156-ml,2026-12-07,Tomato paste,156 ml
+72,safeway,corn,refresh,best-buy-frozen-whole-kernel-corn-750-g,Best Buy Frozen Whole Kernel Corn 750 g,https://www.safeway.ca/products/best-buy-frozen-whole-kernel-corn-750-g,2026-12-07,frozen corn kernels,750 g
+72,safeway,corn,refresh,green-giant-frozen-whole-kernel-corn-750-g,Green Giant Frozen Whole Kernel Corn 750 g,https://www.safeway.ca/products/green-giant-frozen-whole-kernel-corn-750-g,2026-12-07,frozen corn kernels,750 g
 73,safeway,gochujang,find,,,,,Gochujang,500 g
-74,safeway,oyster_sauce,find,,,,,Oyster sauce,255 ml
-75,safeway,peanuts,find,,,,,Roasted unsalted peanuts,400 g
-76,safeway,ketchup,find,,,,,Ketchup,750 ml
-77,safeway,milk,find,,,,,2% milk 2 L,2000 ml
-78,safeway,ground_chicken,find,,,,,Lean ground chicken,454 g
-79,safeway,mayo,find,,,,,Mayonnaise,890 ml
-80,safeway,pita,find,,,,,Pita bread,6 pieces
-81,safeway,celery,find,,,,,Celery,1 bunch
+74,safeway,oyster_sauce,refresh,golden-dragon-sauce-oyster-455-ml,Golden Dragon Sauce Oyster 455 ml,https://www.safeway.ca/products/golden-dragon-sauce-oyster-455-ml,2026-12-07,Oyster sauce,255 ml
+74,safeway,oyster_sauce,refresh,lee-kum-kee-oyster-sauce-510-g,Lee Kum Kee Oyster Sauce 510 g,https://www.safeway.ca/products/lee-kum-kee-oyster-sauce-510-g,2026-12-07,Oyster sauce,255 ml
+74,safeway,oyster_sauce,refresh,lee-kum-kee-squeeze-bottle-panda-oyster-sauce-580-g,Lee Kum Kee Squeeze Bottle Panda Oyster Sauce 580 g,https://www.safeway.ca/products/lee-kum-kee-squeeze-bottle-panda-oyster-sauce-580-g,2026-12-07,Oyster sauce,255 ml
+75,safeway,peanuts,refresh,compliments-peanuts-roasted-unsalted-500-g,Compliments Peanuts Roasted Unsalted 500 g,https://www.safeway.ca/products/compliments-peanuts-roasted-unsalted-500-g,2026-12-07,Roasted unsalted peanuts,400 g
+75,safeway,peanuts,refresh,compliments-peanuts-unsalted-blanched-1-kg,Compliments Peanuts Unsalted Blanched 1 kg,https://www.safeway.ca/products/compliments-peanuts-unsalted-blanched-1-kg,2026-12-07,Roasted unsalted peanuts,400 g
+75,safeway,peanuts,refresh,planters-dry-roasted-in-shell-peanuts-unsalted-2-kg,Planters Dry Roasted In-Shell Peanuts Unsalted 2 kg,https://www.safeway.ca/products/planters-dry-roasted-in-shell-peanuts-unsalted-2-kg,2026-12-07,Roasted unsalted peanuts,400 g
+76,safeway,ketchup,refresh,compliments-tomato-ketchup-375-ml,Compliments Tomato Ketchup 375 ml,https://www.safeway.ca/products/compliments-tomato-ketchup-375-ml,2026-12-07,Ketchup,750 ml
+76,safeway,ketchup,refresh,compliments-tomato-ketchup-750-ml,Compliments Tomato Ketchup 750 ml,https://www.safeway.ca/products/compliments-tomato-ketchup-750-ml,2026-12-07,Ketchup,750 ml
+77,safeway,milk,refresh,lucerne-2--milk-jug--2-l,Lucerne 2% Milk Jug 2 L,https://www.safeway.ca/products/lucerne-2--milk-jug--2-l,2026-12-07,2% milk 2 L,2000 ml
+77,safeway,milk,refresh,lucerne-2--partly-skimmed-milk--2-l,Lucerne 2% Partly Skimmed Milk 2 L,https://www.safeway.ca/products/lucerne-2--partly-skimmed-milk--2-l,2026-12-07,2% milk 2 L,2000 ml
+77,safeway,milk,refresh,natrel-2--milk-partly-skimmed-2-l,Natrel 2% Milk Partly Skimmed 2 L,https://www.safeway.ca/products/natrel-2--milk-partly-skimmed-2-l,2026-12-07,2% milk 2 L,2000 ml
+78,safeway,ground_chicken,refresh,compliments-extra-lean-ground-chicken-breast-450-g,Compliments Extra Lean Ground Chicken Breast 450 g,https://www.safeway.ca/products/compliments-extra-lean-ground-chicken-breast-450-g,2026-12-07,Lean ground chicken,454 g
+79,safeway,mayo,refresh,compliments-mayonnaise-made-with-whole-eggs-890-ml,Compliments Mayonnaise Made With Whole Eggs 890 ml,https://www.safeway.ca/products/compliments-mayonnaise-made-with-whole-eggs-890-ml,2026-12-07,Mayonnaise,890 ml
+79,safeway,mayo,refresh,hellmann-s-gluten-free-mayonnaise-real-1.42-l,Hellmann's Gluten-Free Mayonnaise Real 1.42 L,https://www.safeway.ca/products/hellmann-s-gluten-free-mayonnaise-real-1.42-l,2026-12-07,Mayonnaise,890 ml
+79,safeway,mayo,refresh,kraft-mayonnaise-890-ml,Kraft Mayonnaise 890 ml,https://www.safeway.ca/products/kraft-mayonnaise-890-ml,2026-12-07,Mayonnaise,890 ml
+80,safeway,pita,refresh,thin-style-pita-bread-white-6-ea,Thin Style Pita Bread White 6 EA,https://www.safeway.ca/products/thin-style-pita-bread-white-6-ea,2026-12-07,Pita bread,6 pieces
+81,safeway,celery,refresh,celery-1-bunch-,Celery 1 Bunch,https://www.safeway.ca/products/celery-1-bunch-,2026-12-07,Celery,1 bunch
+81,safeway,celery,refresh,celery-cello-1-bunch-,Celery Cello 1 Bunch,https://www.safeway.ca/products/celery-cello-1-bunch-,2026-12-07,Celery,1 bunch
 82,safeway,jalapeno,find,,,,,Jalapeño,1 piece
-83,safeway,naan,find,,,,,Naan,4 pieces
+83,safeway,naan,refresh,chalo!-naan-5-x-100-g,Chalo! Naan 5 x 100 g,https://www.safeway.ca/products/chalo!-naan-5-x-100-g,2026-12-07,Naan,4 pieces
+83,safeway,naan,refresh,santosh-gold-naan-plain-6-pack-600-g,Santosh Gold Naan Plain 6 Pack 600 g,https://www.safeway.ca/products/santosh-gold-naan-plain-6-pack-600-g,2026-12-07,Naan,4 pieces
 84,safeway,stewing_beef,find,,,,,stewing beef,700 g
 85,safeway,thyme,find,,,,,Dried thyme,20 g jar
 86,safeway,white_beans,find,,,,,Cannellini beans,"1 can, 540 ml"
 87,safeway,zucchini,find,,,,,Zucchini,1 piece
-88,safeway,bean_sprouts,find,,,,,mung bean sprouts,340 g
-89,safeway,black_beans,find,,,,,Black beans,"1 can, 540 ml"
-90,safeway,lemongrass,find,,,,,Lemongrass,3 stalks
+88,safeway,bean_sprouts,refresh,bean-sprouts-227-g,Bean Sprouts 227 g,https://www.safeway.ca/products/bean-sprouts-227-g,2026-12-07,mung bean sprouts,340 g
+88,safeway,bean_sprouts,refresh,vh-gluten-free-canned-bean-sprouts-796-ml,VH Gluten Free Canned Bean Sprouts 796 ml,https://www.safeway.ca/products/vh-gluten-free-canned-bean-sprouts-796-ml,2026-12-07,mung bean sprouts,340 g
+89,safeway,black_beans,refresh,compliments-black-beans-540-ml,Compliments Black Beans 540 ml,https://www.safeway.ca/products/compliments-black-beans-540-ml,2026-12-07,Black beans,"1 can, 540 ml"
+89,safeway,black_beans,refresh,compliments-no-salt-added-canned-black-beans-540-ml,Compliments No Salt Added Canned Black Beans 540 ml,https://www.safeway.ca/products/compliments-no-salt-added-canned-black-beans-540-ml,2026-12-07,Black beans,"1 can, 540 ml"
+89,safeway,black_beans,refresh,primo-black-beans-540-ml,Primo Black Beans 540 ml,https://www.safeway.ca/products/primo-black-beans-540-ml,2026-12-07,Black beans,"1 can, 540 ml"
+90,safeway,lemongrass,refresh,simply-fresh-lemongrass-150-g,Simply Fresh Lemongrass 150 g,https://www.safeway.ca/products/simply-fresh-lemongrass-150-g,2026-12-07,Lemongrass,3 stalks
 91,safeway,shiitake,find,,,,,Fresh shiitake mushrooms,200 g
 92,safeway,thai_basil,find,,,,,Thai basil,1 bunch
-93,safeway,wholegrain_bread,find,,,,,whole grain bread loaf,1 loaf (about 675 g)
+93,safeway,wholegrain_bread,refresh,dempster%E2%80%99s-bread-100--whole-wheat-675-g,Dempster's Bread 100% Whole Wheat 675 g,https://www.safeway.ca/products/dempster%E2%80%99s-bread-100--whole-wheat-675-g,2026-12-07,whole grain bread loaf,1 loaf (about 675 g)
+93,safeway,wholegrain_bread,refresh,weight-watchers-bread-loaf-100--whole-wheat-450-g,Weight Watchers Bread Loaf 100% Whole Wheat 450 g,https://www.safeway.ca/products/weight-watchers-bread-loaf-100--whole-wheat-450-g,2026-12-07,whole grain bread loaf,1 loaf (about 675 g)
 94,safeway,dashi,find,,,,,Dashi powder,50 g
-95,safeway,diced_tomatoes,find,,,,,Diced tomatoes,"1 can, 796 ml"
-96,safeway,mozzarella,find,,,,,Shredded mozzarella,320 g
-97,safeway,sesame_seeds,find,,,,,Sesame seeds,100 g
-98,safeway,avocado,find,,,,,Avocado,1 piece
-99,safeway,chili_powder,find,,,,,Chili powder,60 g jar
+95,safeway,diced_tomatoes,refresh,aylmer-diced-tomatoes-540-ml,Aylmer Diced Tomatoes 540 ml,https://www.safeway.ca/products/aylmer-diced-tomatoes-540-ml,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+95,safeway,diced_tomatoes,refresh,compliments-canned-diced-tomatoes-796-ml,Compliments Canned Diced Tomatoes 796 ml,https://www.safeway.ca/products/compliments-canned-diced-tomatoes-796-ml,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+95,safeway,diced_tomatoes,refresh,unico-diced-tomatoes-796-ml,Unico Diced Tomatoes 796 ml,https://www.safeway.ca/products/unico-diced-tomatoes-796-ml,2026-12-07,Diced tomatoes,"1 can, 796 ml"
+96,safeway,mozzarella,refresh,compliments-shredded-cheese-pizza-mozzarella-620-g,Compliments Shredded Cheese Pizza Mozzarella 620 g,https://www.safeway.ca/products/compliments-shredded-cheese-pizza-mozzarella-620-g,2026-12-07,Shredded mozzarella,320 g
+96,safeway,mozzarella,refresh,cracker-barrel-shredded-cheese-mozzarella-320-g,Cracker Barrel Shredded Cheese Mozzarella 320 g,https://www.safeway.ca/products/cracker-barrel-shredded-cheese-mozzarella-320-g,2026-12-07,Shredded mozzarella,320 g
+96,safeway,mozzarella,refresh,cracker-barrel-shredded-cheese-mozzarella-590-g,Cracker Barrel Shredded Cheese Mozzarella 590 g,https://www.safeway.ca/products/cracker-barrel-shredded-cheese-mozzarella-590-g,2026-12-07,Shredded mozzarella,320 g
+97,safeway,sesame_seeds,refresh,compliments-sesame-seeds-145-g,Compliments Sesame Seeds 145 g,https://www.safeway.ca/products/compliments-sesame-seeds-145-g,2026-12-07,Sesame seeds,100 g
+97,safeway,sesame_seeds,refresh,teja--sesame-seeds-washed-white-100-g,Teja Sesame Seeds Washed White 100 g,https://www.safeway.ca/products/teja--sesame-seeds-washed-white-100-g,2026-12-07,Sesame seeds,100 g
+98,safeway,avocado,refresh,avocado-hass-large-1-count,Avocado Hass Large 1 Count,https://www.safeway.ca/products/avocado-hass-large-1-count,2026-12-07,Avocado,1 piece
+98,safeway,avocado,refresh,hass-avocados-5-count-(ripe-in-3-5-days),Hass Avocados 5 Count (Ripe in 3-5 days),https://www.safeway.ca/products/hass-avocados-5-count-(ripe-in-3-5-days),2026-12-07,Avocado,1 piece
+98,safeway,avocado,refresh,large-avocado-1-count,Large Avocado 1 Count,https://www.safeway.ca/products/large-avocado-1-count,2026-12-07,Avocado,1 piece
+99,safeway,chili_powder,refresh,club-house-chili-powder-138-g,Club House Chili Powder 138 g,https://www.safeway.ca/products/club-house-chili-powder-138-g,2026-12-07,Chili powder,60 g jar
+99,safeway,chili_powder,refresh,compliments-spice-chili-powder-155-g,Compliments Spice Chili Powder 155 g,https://www.safeway.ca/products/compliments-spice-chili-powder-155-g,2026-12-07,Chili powder,60 g jar
+99,safeway,chili_powder,refresh,mccormick-gourmet-chili-powder-40-g,McCormick Gourmet Chili Powder 40 g,https://www.safeway.ca/products/mccormick-gourmet-chili-powder-40-g,2026-12-07,Chili powder,60 g jar
 100,safeway,cumin_seed,find,,,,,Cumin seeds,60 g jar
 101,safeway,daikon,find,,,,,daikon white radish,1000 g
 102,safeway,glass_noodles,find,,,,,Sweet potato glass noodles,340 g
-103,safeway,ground_turkey,find,,,,,Lean ground turkey,454 g
-104,safeway,honey,find,,,,,Liquid honey,357 ml
-105,safeway,smoked_paprika,find,,,,,Smoked paprika,60 g jar
+103,safeway,ground_turkey,refresh,compliments-ground-turkey-extra-lean-450-g,Compliments Ground Turkey Extra Lean 450 g,https://www.safeway.ca/products/compliments-ground-turkey-extra-lean-450-g,2026-12-07,Lean ground turkey,454 g
+104,safeway,honey,refresh,beemaid-unpasturized-liquid-honey-500-g,BeeMaid Unpasturized Liquid Honey 500 g,https://www.safeway.ca/products/beemaid-unpasturized-liquid-honey-500-g,2026-12-07,Liquid honey,357 ml
+104,safeway,honey,refresh,compliments-pasteurized-white-liquid-honey-bear-375-g,Compliments Pasteurized White Liquid Honey Bear 375 g,https://www.safeway.ca/products/compliments-pasteurized-white-liquid-honey-bear-375-g,2026-12-07,Liquid honey,357 ml
+104,safeway,honey,refresh,compliments-pure-natural-liquid-honey-500-g,Compliments Pure Natural Liquid Honey 500 g,https://www.safeway.ca/products/compliments-pure-natural-liquid-honey-500-g,2026-12-07,Liquid honey,357 ml
+105,safeway,smoked_paprika,refresh,mccormick-gourmet-paprika-smoked-40-g,McCormick Gourmet Paprika Smoked 40 g,https://www.safeway.ca/products/mccormick-gourmet-paprika-smoked-40-g,2026-12-07,Smoked paprika,60 g jar
 106,safeway,sub_roll,find,,,,,Crusty sub rolls,4 pieces
 107,safeway,sweet_potato,find,,,,,Sweet potatoes,1000 g
-108,safeway,parmesan,find,,,,,Parmesan,200 g
-109,safeway,salmon,find,,,,,salmon fillets,450 g
-110,safeway,vermicelli,find,,,,,Rice vermicelli,400 g
-111,safeway,white_vinegar,find,,,,,White vinegar,1000 ml
-112,safeway,apple_cider_vinegar,find,,,,,Apple cider vinegar,500 ml
+108,safeway,parmesan,refresh,compliments-shredded-cheese-parmesan-226-g,Compliments Shredded Cheese Parmesan 226 g,https://www.safeway.ca/products/compliments-shredded-cheese-parmesan-226-g,2026-12-07,Parmesan,200 g
+108,safeway,parmesan,refresh,cracker-barrel-signature-parmesan-shredded-cheese-250-g,Cracker Barrel Signature Parmesan Shredded Cheese 250 g,https://www.safeway.ca/products/cracker-barrel-signature-parmesan-shredded-cheese-250-g,2026-12-07,Parmesan,200 g
+108,safeway,parmesan,refresh,kraft-cheese-parmesan-100--125-g,Kraft Cheese Parmesan 100% 125 g,https://www.safeway.ca/products/kraft-cheese-parmesan-100--125-g,2026-12-07,Parmesan,200 g
+109,safeway,salmon,refresh,true-north-fresh-salmon-fillets-skin-pack-908-g,True North Fresh Salmon Fillets Skin Pack 908 g,https://www.safeway.ca/products/true-north-fresh-salmon-fillets-skin-pack-908-g,2026-12-07,salmon fillets,450 g
+110,safeway,vermicelli,refresh,haiku-rice-vermicelli-227-g,Haiku Rice Vermicelli 227 g,https://www.safeway.ca/products/haiku-rice-vermicelli-227-g,2026-12-07,Rice vermicelli,400 g
+110,safeway,vermicelli,refresh,kim-phat-gluten-free-rice-vermicelli-standard-noodles-400-g,Kim Phat Gluten-Free Rice Vermicelli Standard Noodles 400 g,https://www.safeway.ca/products/kim-phat-gluten-free-rice-vermicelli-standard-noodles-400-g,2026-12-07,Rice vermicelli,400 g
+111,safeway,white_vinegar,refresh,allen-s-white-vinegar-4-l,Allen's White Vinegar 4 L,https://www.safeway.ca/products/allen-s-white-vinegar-4-l,2026-12-07,White vinegar,1000 ml
+111,safeway,white_vinegar,refresh,compliments-white-vinegar-1-l,Compliments White Vinegar 1 L,https://www.safeway.ca/products/compliments-white-vinegar-1-l,2026-12-07,White vinegar,1000 ml
+111,safeway,white_vinegar,refresh,compliments-white-vinegar-4-l,Compliments White Vinegar 4 L,https://www.safeway.ca/products/compliments-white-vinegar-4-l,2026-12-07,White vinegar,1000 ml
+112,safeway,apple_cider_vinegar,refresh,compliments-apple-cider-vinegar-500-ml,Compliments Apple Cider Vinegar 500 ml,https://www.safeway.ca/products/compliments-apple-cider-vinegar-500-ml,2026-12-07,Apple cider vinegar,500 ml
+112,safeway,apple_cider_vinegar,refresh,compliments-vinegar-apple-cider-1-l,Compliments Vinegar Apple Cider 1 L,https://www.safeway.ca/products/compliments-vinegar-apple-cider-1-l,2026-12-07,Apple cider vinegar,500 ml
 113,safeway,kabocha,find,,,,,kabocha squash,1000 g
-114,safeway,pineapple,find,,,,,Pineapple chunks,"1 can, 398 ml"
-115,safeway,salsa,find,,,,,Salsa,650 ml
-116,safeway,cherry_tomato,find,,,,,Cherry tomatoes,340 g
+114,safeway,pineapple,refresh,dole-pineapple-chunks-packed-in-pineapple-juice-398-ml,Dole Pineapple Chunks Packed In Pineapple Juice 398 ml,https://www.safeway.ca/products/dole-pineapple-chunks-packed-in-pineapple-juice-398-ml,2026-12-07,Pineapple chunks,"1 can, 398 ml"
+115,safeway,salsa,refresh,compliments-salsa-mild-chunky-650-ml,Compliments Salsa Mild Chunky 650 ml,https://www.safeway.ca/products/compliments-salsa-mild-chunky-650-ml,2026-12-07,Salsa,650 ml
+115,safeway,salsa,refresh,pace-thick-and-chunky-salsa-hot-642-ml,Pace Thick And Chunky Salsa Hot 642 ml,https://www.safeway.ca/products/pace-thick-and-chunky-salsa-hot-642-ml,2026-12-07,Salsa,650 ml
+115,safeway,salsa,refresh,tostitos-salsa-mild-418-ml,Tostitos Salsa Mild 418 ml,https://www.safeway.ca/products/tostitos-salsa-mild-418-ml,2026-12-07,Salsa,650 ml
+116,safeway,cherry_tomato,refresh,mutti-canned-cherry-tomatoes-398-ml,Mutti Canned Cherry Tomatoes 398 ml,https://www.safeway.ca/products/mutti-canned-cherry-tomatoes-398-ml,2026-12-07,Cherry tomatoes,340 g
+116,safeway,cherry_tomato,refresh,nature-fresh-farms-dramas-cherry-tomatoes-red-on-the-vine-340-g,Nature Fresh Farms Dramas Cherry Tomatoes Red On The Vine 340 g,https://www.safeway.ca/products/nature-fresh-farms-dramas-cherry-tomatoes-red-on-the-vine-340-g,2026-12-07,Cherry tomatoes,340 g
 117,safeway,chicken_thigh_bone,find,,,,,bone-in chicken thighs,1500 g
-118,safeway,dijon,find,,,,,Dijon mustard,250 ml
-119,safeway,spaghetti,find,,,,,Spaghetti,900 g
-120,safeway,worcestershire,find,,,,,Worcestershire sauce,296 ml
+118,safeway,dijon,refresh,compliments-prepared-dijon-mustard-original-325-ml,Compliments Prepared Dijon Mustard Original 325 ml,https://www.safeway.ca/products/compliments-prepared-dijon-mustard-original-325-ml,2026-12-07,Dijon mustard,250 ml
+118,safeway,dijon,refresh,french-s-mustard-dijon-325-ml,French's Mustard Dijon 325 ml,https://www.safeway.ca/products/french-s-mustard-dijon-325-ml,2026-12-07,Dijon mustard,250 ml
+118,safeway,dijon,refresh,heinz-dijon-mustard-265-ml,Heinz Dijon Mustard 265 ml,https://www.safeway.ca/products/heinz-dijon-mustard-265-ml,2026-12-07,Dijon mustard,250 ml
+119,safeway,spaghetti,refresh,catelli-pasta-spaghetti-454-g,Catelli Pasta Spaghetti 454 g,https://www.safeway.ca/products/catelli-pasta-spaghetti-454-g,2026-12-07,Spaghetti,900 g
+119,safeway,spaghetti,refresh,compliments-pasta-spaghetti-value-size-900-g,Compliments Pasta Spaghetti Value Size 900 g,https://www.safeway.ca/products/compliments-pasta-spaghetti-value-size-900-g,2026-12-07,Spaghetti,900 g
+119,safeway,spaghetti,refresh,panache-pasta-spaghetti-500-g,Panache Pasta Spaghetti 500 g,https://www.safeway.ca/products/panache-pasta-spaghetti-500-g,2026-12-07,Spaghetti,900 g
+120,safeway,worcestershire,refresh,french-s-worcestershire-sauce-295-ml,French's Worcestershire Sauce 295 ml,https://www.safeway.ca/products/french-s-worcestershire-sauce-295-ml,2026-12-07,Worcestershire sauce,296 ml
+120,safeway,worcestershire,refresh,lea---perrins-worcestershire-sauce-142-ml,Lea & Perrins Worcestershire Sauce 142 ml,https://www.safeway.ca/products/lea---perrins-worcestershire-sauce-142-ml,2026-12-07,Worcestershire sauce,296 ml
+120,safeway,worcestershire,refresh,lea---perrins-worcestershire-sauce-284-ml,Lea & Perrins Worcestershire Sauce 284 ml,https://www.safeway.ca/products/lea---perrins-worcestershire-sauce-284-ml,2026-12-07,Worcestershire sauce,296 ml
 121,safeway,brown_lentils,find,,,,,Dry brown lentils,900 g
-122,safeway,couscous,find,,,,,Couscous,500 g
-123,safeway,feta,find,,,,,Feta,200 g
-124,safeway,penne,find,,,,,Penne,900 g
-125,safeway,rice_noodle,find,,,,,Flat rice noodles,400 g
+122,safeway,couscous,refresh,compliments-low-fat-couscous-original-340-g,Compliments Low Fat Couscous Original 340 g,https://www.safeway.ca/products/compliments-low-fat-couscous-original-340-g,2026-12-07,Couscous,500 g
+122,safeway,couscous,refresh,osem-couscous-toasted-250-g,Osem Couscous Toasted 250 g,https://www.safeway.ca/products/osem-couscous-toasted-250-g,2026-12-07,Couscous,500 g
+122,safeway,couscous,refresh,tipiak-couscous-500-g,Tipiak Couscous 500 g,https://www.safeway.ca/products/tipiak-couscous-500-g,2026-12-07,Couscous,500 g
+123,safeway,feta,refresh,compliments-cheese-feta-400-g,Compliments Cheese Feta 400 g,https://www.safeway.ca/products/compliments-cheese-feta-400-g,2026-12-07,Feta,200 g
+123,safeway,feta,refresh,cracker-barrel-signature-crumbled-feta-cheese-180-g,Cracker Barrel Signature Crumbled Feta Cheese 180 g,https://www.safeway.ca/products/cracker-barrel-signature-crumbled-feta-cheese-180-g,2026-12-07,Feta,200 g
+123,safeway,feta,refresh,tre-stelle-cheese-feta-traditional-200-g,Tre Stelle Cheese Feta Traditional 200 g,https://www.safeway.ca/products/tre-stelle-cheese-feta-traditional-200-g,2026-12-07,Feta,200 g
+124,safeway,penne,refresh,barilla-pasta-penne-rigate-410-g,Barilla Pasta Penne Rigate 410 g,https://www.safeway.ca/products/barilla-pasta-penne-rigate-410-g,2026-12-07,Penne,900 g
+124,safeway,penne,refresh,catelli-pasta-penne-rigate-454-g,Catelli Pasta Penne Rigate 454 g,https://www.safeway.ca/products/catelli-pasta-penne-rigate-454-g,2026-12-07,Penne,900 g
+124,safeway,penne,refresh,italpasta-pasta-penne-rigate-900-g,Italpasta Pasta Penne Rigate 900 g,https://www.safeway.ca/products/italpasta-pasta-penne-rigate-900-g,2026-12-07,Penne,900 g
+125,safeway,rice_noodle,refresh,blue-dragon-rice-noodles-pad-thai-300-g,Blue Dragon Rice Noodles Pad Thai 300 g,https://www.safeway.ca/products/blue-dragon-rice-noodles-pad-thai-300-g,2026-12-07,Flat rice noodles,400 g
+125,safeway,rice_noodle,refresh,eight-treasures-rice-stick-noodles-medium-454-g,Eight Treasures Rice Stick Noodles Medium 454 g,https://www.safeway.ca/products/eight-treasures-rice-stick-noodles-medium-454-g,2026-12-07,Flat rice noodles,400 g
+125,safeway,rice_noodle,refresh,kim-phat-gluten-free-rice-vermicelli-standard-noodles-400-g,Kim Phat Gluten-Free Rice Vermicelli Standard Noodles 400 g,https://www.safeway.ca/products/kim-phat-gluten-free-rice-vermicelli-standard-noodles-400-g,2026-12-07,Flat rice noodles,400 g
 126,safeway,tamarind,find,,,,,Tamarind concentrate,200 ml
 127,safeway,wheat_noodle,find,,,,,Dry wheat noodles,400 g
 128,safeway,basil,find,,,,,Fresh basil,1 bunch
-129,safeway,bay_leaf,find,,,,,Bay leaves,20 pieces
-130,safeway,heavy_cream,find,,,,,Whipping cream,473 ml
-131,safeway,tofu_medium,find,,,,,Medium tofu,454 g
+129,safeway,bay_leaf,refresh,club-house-bay-leaves-13-g,Club House Bay Leaves 13 g,https://www.safeway.ca/products/club-house-bay-leaves-13-g,2026-12-07,Bay leaves,20 pieces
+129,safeway,bay_leaf,refresh,compliments-spices-bay-leaves-22-g,Compliments Spices Bay Leaves 22 g,https://www.safeway.ca/products/compliments-spices-bay-leaves-22-g,2026-12-07,Bay leaves,20 pieces
+130,safeway,heavy_cream,refresh,lucerne-33--whipping-cream-1-l,Lucerne 33% Whipping Cream 1 L,https://www.safeway.ca/products/lucerne-33--whipping-cream-1-l,2026-12-07,Whipping cream,473 ml
+130,safeway,heavy_cream,refresh,lucerne-33--whipping-cream-237-ml,Lucerne 33% Whipping Cream 237 ml,https://www.safeway.ca/products/lucerne-33--whipping-cream-237-ml,2026-12-07,Whipping cream,473 ml
+130,safeway,heavy_cream,refresh,lucerne-33--whipping-cream-473-ml,Lucerne 33% Whipping Cream 473 ml,https://www.safeway.ca/products/lucerne-33--whipping-cream-473-ml,2026-12-07,Whipping cream,473 ml
+131,safeway,tofu_medium,refresh,sunrise-tofu-medium-firm-454-g,Sunrise Tofu Medium Firm 454 g,https://www.safeway.ca/products/sunrise-tofu-medium-firm-454-g,2026-12-07,Medium tofu,454 g
 132,safeway,dill,find,,,,,Fresh dill,1 bunch
 133,safeway,miso,find,,,,,White miso,400 g
-134,safeway,peanut_butter,find,,,,,Natural peanut butter,500 g
+134,safeway,peanut_butter,refresh,adams-peanut-butter-crunchy-1-kg,Adams Peanut Butter Crunchy 1 kg,https://www.safeway.ca/products/adams-peanut-butter-crunchy-1-kg,2026-12-07,Natural peanut butter,500 g
+134,safeway,peanut_butter,refresh,compliments-naturally-simple-100--natural-smooth-peanut-butter-1-kg,Compliments Naturally Simple 100% Natural Smooth Peanut Butter 1 kg,https://www.safeway.ca/products/compliments-naturally-simple-100--natural-smooth-peanut-butter-1-kg,2026-12-07,Natural peanut butter,500 g
+134,safeway,peanut_butter,refresh,kraft-peanut-butter-only-peanuts-all-natural-smooth-750-g,Kraft Peanut Butter Only Peanuts All Natural Smooth 750 g,https://www.safeway.ca/products/kraft-peanut-butter-only-peanuts-all-natural-smooth-750-g,2026-12-07,Natural peanut butter,500 g
 135,safeway,queso_fresco,find,,,,,Queso fresco,300 g
-136,safeway,sour_cream,find,,,,,Sour cream,500 ml
-137,safeway,white_pepper,find,,,,,Ground white pepper,40 g jar
-138,safeway,canned_tuna,find,,,,,Canned light tuna,"1 can, 170 g"
-139,safeway,cinnamon,find,,,,,Ground cinnamon,60 g jar
+136,safeway,sour_cream,refresh,compliments-14--sour-cream-500-ml,Compliments 14% Sour Cream 500 ml,https://www.safeway.ca/products/compliments-14--sour-cream-500-ml,2026-12-07,Sour cream,500 ml
+136,safeway,sour_cream,refresh,dairyland-18--sour-cream-450-ml,Dairyland 18% Sour Cream 450 ml,https://www.safeway.ca/products/dairyland-18--sour-cream-450-ml,2026-12-07,Sour cream,500 ml
+136,safeway,sour_cream,refresh,dairyland-5--sour-cream-light-500-ml,Dairyland 5% Sour Cream Light 500 ml,https://www.safeway.ca/products/dairyland-5--sour-cream-light-500-ml,2026-12-07,Sour cream,500 ml
+137,safeway,white_pepper,refresh,mccormick-gourmet-white-pepper-ground-32-g,McCormick Gourmet White Pepper Ground 32 g,https://www.safeway.ca/products/mccormick-gourmet-white-pepper-ground-32-g,2026-12-07,Ground white pepper,40 g jar
+138,safeway,canned_tuna,refresh,clover-leaf-canned-chunk-light-tuna-skipjack-in-water-170-g,Clover Leaf Canned Chunk Light Tuna Skipjack In Water 170 g,https://www.safeway.ca/products/clover-leaf-canned-chunk-light-tuna-skipjack-in-water-170-g,2026-12-07,Canned light tuna,"1 can, 170 g"
+138,safeway,canned_tuna,refresh,clover-leaf-canned-flaked-light-tuna-skipjack-in-water-170-g,Clover Leaf Canned Flaked Light Tuna Skipjack In Water 170 g,https://www.safeway.ca/products/clover-leaf-canned-flaked-light-tuna-skipjack-in-water-170-g,2026-12-07,Canned light tuna,"1 can, 170 g"
+138,safeway,canned_tuna,refresh,compliments-chunk-light-tuna-skipjack-in-water-170-g,Compliments Chunk Light Tuna Skipjack In Water 170 g,https://www.safeway.ca/products/compliments-chunk-light-tuna-skipjack-in-water-170-g,2026-12-07,Canned light tuna,"1 can, 170 g"
+139,safeway,cinnamon,refresh,club-house-ground-cinnamon-125-g,Club House Ground Cinnamon 125 g,https://www.safeway.ca/products/club-house-ground-cinnamon-125-g,2026-12-07,Ground cinnamon,60 g jar
+139,safeway,cinnamon,refresh,club-house-ground-cinnamon-32g,Club House Ground Cinnamon 32g,https://www.safeway.ca/products/club-house-ground-cinnamon-32g,2026-12-07,Ground cinnamon,60 g jar
+139,safeway,cinnamon,refresh,compliments-spice-ground-cinnamon-145-g,Compliments Spice Ground Cinnamon 145 g,https://www.safeway.ca/products/compliments-spice-ground-cinnamon-145-g,2026-12-07,Ground cinnamon,60 g jar
 140,safeway,dark_soy,find,,,,,Dark soy sauce,500 ml
 141,safeway,dumpling_wrapper,find,,,,,Dumpling wrappers,40 pieces
-142,safeway,flour_tortilla,find,,,,,Flour tortillas,10 pieces
+142,safeway,flour_tortilla,refresh,grimm-s-fine-foods-tortillas-flour-and-corn-10-inch-600-g,Grimm's Fine Foods Tortillas Flour And Corn 10-Inch 600 g,https://www.safeway.ca/products/grimm-s-fine-foods-tortillas-flour-and-corn-10-inch-600-g,2026-12-07,Flour tortillas,10 pieces
+142,safeway,flour_tortilla,refresh,tia-rosa-tortillas-white-flour-275-g,Tia Rosa Tortillas White Flour 275 g,https://www.safeway.ca/products/tia-rosa-tortillas-white-flour-275-g,2026-12-07,Flour tortillas,10 pieces
+142,safeway,flour_tortilla,refresh,tia-rosa-white-flour-tortillas-large--384-g,Tia Rosa White Flour Tortillas Large 384 g,https://www.safeway.ca/products/tia-rosa-white-flour-tortillas-large--384-g,2026-12-07,Flour tortillas,10 pieces
 143,safeway,kimchi,find,,,,,Napa cabbage kimchi,500 g
-144,safeway,nori,find,,,,,Nori sheets,10 pieces
-145,safeway,pinto_beans,find,,,,,Canned pinto beans,"1 can, 540 ml"
+144,safeway,nori,refresh,blue-dragon-sushi-nori-sheets-22-g,Blue Dragon Sushi Nori Sheets 22 g,https://www.safeway.ca/products/blue-dragon-sushi-nori-sheets-22-g,2026-12-07,Nori sheets,10 pieces
+145,safeway,pinto_beans,refresh,compliments-beans-pinto-540-ml,Compliments Beans Pinto 540 ml,https://www.safeway.ca/products/compliments-beans-pinto-540-ml,2026-12-07,Canned pinto beans,"1 can, 540 ml"
+145,safeway,pinto_beans,refresh,heinz-canned-beans-chili-style-pinto---red-kidney-beans-398-ml,Heinz Canned Beans Chili Style Pinto & Red Kidney Beans 398 ml,https://www.safeway.ca/products/heinz-canned-beans-chili-style-pinto---red-kidney-beans-398-ml,2026-12-07,Canned pinto beans,"1 can, 540 ml"
+145,safeway,pinto_beans,refresh,unico-pinto-beans-540-ml,Unico Pinto Beans 540 ml,https://www.safeway.ca/products/unico-pinto-beans-540-ml,2026-12-07,Canned pinto beans,"1 can, 540 ml"
 146,safeway,poblano,find,,,,,Poblano peppers,1 piece
-147,safeway,star_anise,find,,,,,Star anise,20 pieces
-148,safeway,texmex_cheese,find,,,,,Shredded Tex-Mex cheese,320 g
-149,safeway,udon,find,,,,,frozen udon noodles,1000 g
-150,safeway,apple,find,,,,,Apples,1 piece
-151,safeway,cashews,find,,,,,Unsalted cashews,200 g
-152,safeway,curry_powder,find,,,,,Curry powder,100 g
+147,safeway,star_anise,refresh,teja-star-anise-seed-50-g,Teja Star Anise Seed 50 g,https://www.safeway.ca/products/teja-star-anise-seed-50-g,2026-12-07,Star anise,20 pieces
+148,safeway,texmex_cheese,refresh,compliments-shredded-cheese-tex-mex-blend-320-g,Compliments Shredded Cheese Tex Mex Blend 320 g,https://www.safeway.ca/products/compliments-shredded-cheese-tex-mex-blend-320-g,2026-12-07,Shredded Tex-Mex cheese,320 g
+148,safeway,texmex_cheese,refresh,compliments--tex-mex-shredded-cheese-blend-620-g,Compliments Tex Mex Shredded Cheese Blend 620 g,https://www.safeway.ca/products/compliments--tex-mex-shredded-cheese-blend-620-g,2026-12-07,Shredded Tex-Mex cheese,320 g
+148,safeway,texmex_cheese,refresh,cracker-barrel-shredded-cheese-tex-mex-320-g,Cracker Barrel Shredded Cheese Tex Mex 320 g,https://www.safeway.ca/products/cracker-barrel-shredded-cheese-tex-mex-320-g,2026-12-07,Shredded Tex-Mex cheese,320 g
+149,safeway,udon,refresh,jfc-udon-frozen-noodles-japanese-style-1.25-kg,JFC Udon Frozen Noodles Japanese Style 1.25 kg,https://www.safeway.ca/products/jfc-udon-frozen-noodles-japanese-style-1.25-kg,2026-12-07,frozen udon noodles,1000 g
+150,safeway,apple,refresh,compliments-ambrosia-apples-1.36-kg,Compliments Ambrosia Apples 1.36 kg,https://www.safeway.ca/products/compliments-ambrosia-apples-1.36-kg,2026-12-07,Apples,1 piece
+150,safeway,apple,refresh,compliments-apples-gala-1.36-kg,Compliments Apples Gala 1.36 kg,https://www.safeway.ca/products/compliments-apples-gala-1.36-kg,2026-12-07,Apples,1 piece
+150,safeway,apple,refresh,compliments-apples-mcintosh-1.36-kg,Compliments Apples McIntosh 1.36 kg,https://www.safeway.ca/products/compliments-apples-mcintosh-1.36-kg,2026-12-07,Apples,1 piece
+151,safeway,cashews,refresh,compliments-cashews-roasted-and-unsalted-200-g,Compliments Cashews Roasted And Unsalted 200 g,https://www.safeway.ca/products/compliments-cashews-roasted-and-unsalted-200-g,2026-12-07,Unsalted cashews,200 g
+151,safeway,cashews,refresh,compliments-roasted-cashews-unsalted-275-g,Compliments Roasted Cashews Unsalted 275 g,https://www.safeway.ca/products/compliments-roasted-cashews-unsalted-275-g,2026-12-07,Unsalted cashews,200 g
+151,safeway,cashews,refresh,dan-d-pak-cashews-unsalted-454-g,Dan D Pak Cashews Unsalted 454 g,https://www.safeway.ca/products/dan-d-pak-cashews-unsalted-454-g,2026-12-07,Unsalted cashews,200 g
+152,safeway,curry_powder,refresh,club-house-curry-powder-110-g,Club House Curry Powder 110 g,https://www.safeway.ca/products/club-house-curry-powder-110-g,2026-12-07,Curry powder,100 g
+152,safeway,curry_powder,refresh,compliments-spice-curry-powder-130-g,Compliments Spice Curry Powder 130 g,https://www.safeway.ca/products/compliments-spice-curry-powder-130-g,2026-12-07,Curry powder,100 g
 153,safeway,curry_roux,find,,,,,Japanese curry roux,220 g
-154,safeway,edamame,find,,,,,Frozen shelled edamame,400 g
-155,safeway,maple_syrup,find,,,,,Maple syrup,375 ml
-156,safeway,red_lentils,find,,,,,Red lentils,900 g
-157,safeway,black_olives,find,,,,,Pitted black olives,200 g
-158,safeway,burger_bun,find,,,,,Burger buns,8 pieces
-159,safeway,capers,find,,,,,Capers,100 g
-160,safeway,cauliflower,find,,,,,Cauliflower,1 head
-161,safeway,cinnamon_stick,find,,,,,Cinnamon sticks,10 pieces
-162,safeway,italian_seasoning,find,,,,,Italian seasoning,20 g jar
-163,safeway,macaroni,find,,,,,Elbow macaroni,900 g
-164,safeway,paneer,find,,,,,Paneer,350 g
-165,safeway,red_curry_paste,find,,,,,Thai red curry paste,114 g
-166,safeway,red_wine_vinegar,find,,,,,Red wine vinegar,500 ml
+154,safeway,edamame,refresh,compliments-frozen-edamame-500-g,Compliments Frozen Edamame 500 g,https://www.safeway.ca/products/compliments-frozen-edamame-500-g,2026-12-07,Frozen shelled edamame,400 g
+155,safeway,maple_syrup,refresh,panache-maple-syrup-100--pure-375-ml,Panache Maple Syrup 100% Pure 375 ml,https://www.safeway.ca/products/panache-maple-syrup-100--pure-375-ml,2026-12-07,Maple syrup,375 ml
+155,safeway,maple_syrup,refresh,panache-maple-syrup-amber-rich-1-l,Panache Maple Syrup Amber Rich 1 L,https://www.safeway.ca/products/panache-maple-syrup-amber-rich-1-l,2026-12-07,Maple syrup,375 ml
+155,safeway,maple_syrup,refresh,panache-maple-syrup-amber-rich-500-ml,Panache Maple Syrup Amber Rich 500 ml,https://www.safeway.ca/products/panache-maple-syrup-amber-rich-500-ml,2026-12-07,Maple syrup,375 ml
+156,safeway,red_lentils,refresh,compliments-lentils-red-450-g,Compliments Lentils Red 450 g,https://www.safeway.ca/products/compliments-lentils-red-450-g,2026-12-07,Red lentils,900 g
+157,safeway,black_olives,refresh,compliments-black-olives-medium-pitted-ripe-398-ml,Compliments Black Olives Medium Pitted Ripe 398 ml,https://www.safeway.ca/products/compliments-black-olives-medium-pitted-ripe-398-ml,2026-12-07,Pitted black olives,200 g
+158,safeway,burger_bun,refresh,dempsters-signature-burger-buns-classic-8-pack-616-g,Dempster's Signature Burger Buns Classic 8 Pack 616 g,https://www.safeway.ca/products/dempsters-signature-burger-buns-classic-8-pack-616-g,2026-12-07,Burger buns,8 pieces
+158,safeway,burger_bun,refresh,dempsters-signature-the-gold-burger-buns-8-pack,Dempster's Signature The Gold Burger Buns 8 Pack,https://www.safeway.ca/products/dempsters-signature-the-gold-burger-buns-8-pack,2026-12-07,Burger buns,8 pieces
+159,safeway,capers,refresh,panache-capers-in-brine-130-ml,Panache Capers In Brine 130 ml,https://www.safeway.ca/products/panache-capers-in-brine-130-ml,2026-12-07,Capers,100 g
+160,safeway,cauliflower,refresh,cauliflower-1-count,Cauliflower 1 Count,https://www.safeway.ca/products/cauliflower-1-count,2026-12-07,Cauliflower,1 head
+161,safeway,cinnamon_stick,refresh,compliments-cinnamon-sticks-105-g,Compliments Cinnamon Sticks 105 g,https://www.safeway.ca/products/compliments-cinnamon-sticks-105-g,2026-12-07,Cinnamon sticks,10 pieces
+161,safeway,cinnamon_stick,refresh,teja-cinnamon-sticks-100-g,Teja Cinnamon Sticks 100 g,https://www.safeway.ca/products/teja-cinnamon-sticks-100-g,2026-12-07,Cinnamon sticks,10 pieces
+162,safeway,italian_seasoning,refresh,club-house-italian-seasoning-45-g,Club House Italian Seasoning 45 g,https://www.safeway.ca/products/club-house-italian-seasoning-45-g,2026-12-07,Italian seasoning,20 g jar
+162,safeway,italian_seasoning,refresh,mccormick-gourmet-italian-seasoning-13-g,McCormick Gourmet Italian Seasoning 13 g,https://www.safeway.ca/products/mccormick-gourmet-italian-seasoning-13-g,2026-12-07,Italian seasoning,20 g jar
+163,safeway,macaroni,refresh,compliments-pasta-elbow-macaroni-2.27-kg,Compliments Pasta Elbow Macaroni 2.27 kg,https://www.safeway.ca/products/compliments-pasta-elbow-macaroni-2.27-kg,2026-12-07,Elbow macaroni,900 g
+163,safeway,macaroni,refresh,italpasta-pasta-macaroni-elbows-900-g,Italpasta Pasta Macaroni Elbows 900 g,https://www.safeway.ca/products/italpasta-pasta-macaroni-elbows-900-g,2026-12-07,Elbow macaroni,900 g
+164,safeway,paneer,refresh,chalo-soft-cheese-unripened-paneer-300-g,Chalo! Soft Cheese Unripened Paneer 300 g,https://www.safeway.ca/products/chalo-soft-cheese-unripened-paneer-300-g,2026-12-07,Paneer,350 g
+164,safeway,paneer,refresh,tre-stelle-paneer-cheese-300-g,Tre Stelle Paneer Cheese 300 g,https://www.safeway.ca/products/tre-stelle-paneer-cheese-300-g,2026-12-07,Paneer,350 g
+165,safeway,red_curry_paste,refresh,blue-dragon-curry-paste-thai-red-270-ml,Blue Dragon Curry Paste Thai Red 270 ml,https://www.safeway.ca/products/blue-dragon-curry-paste-thai-red-270-ml,2026-12-07,Thai red curry paste,114 g
+165,safeway,red_curry_paste,refresh,thai-kitchen-curry-paste-red-112-g,Thai Kitchen Curry Paste Red 112 g,https://www.safeway.ca/products/thai-kitchen-curry-paste-red-112-g,2026-12-07,Thai red curry paste,114 g
+166,safeway,red_wine_vinegar,refresh,compliments-vinegar-red-wine-500-ml,Compliments Vinegar Red Wine 500 ml,https://www.safeway.ca/products/compliments-vinegar-red-wine-500-ml,2026-12-07,Red wine vinegar,500 ml
 167,safeway,sesame_paste,find,,,,,Chinese sesame paste,200 g
-168,safeway,chipotle_adobo,find,,,,,Chipotle peppers in adobo,200 g
+168,safeway,chipotle_adobo,refresh,la-costena-chipotle-peppers-in-adobo-sauce-186-ml,La Costeña Chipotle Peppers In Adobo Sauce 186 ml,https://www.safeway.ca/products/la-costena-chipotle-peppers-in-adobo-sauce-186-ml,2026-12-07,Chipotle peppers in adobo,200 g
 169,safeway,ditalini,find,,,,,Ditalini,900 g
 170,safeway,italian_sausage,find,,,,,mild italian sausage,500 g
-171,safeway,kidney_beans,find,,,,,Kidney beans,"1 can, 540 ml"
+171,safeway,kidney_beans,refresh,compliments-dark-red-kidney-beans-in-water-540-ml,Compliments Dark Red Kidney Beans In Water 540 ml,https://www.safeway.ca/products/compliments-dark-red-kidney-beans-in-water-540-ml,2026-12-07,Kidney beans,"1 can, 540 ml"
+171,safeway,kidney_beans,refresh,compliments-red-kidney-beans-900-g,Compliments Red Kidney Beans 900 g,https://www.safeway.ca/products/compliments-red-kidney-beans-900-g,2026-12-07,Kidney beans,"1 can, 540 ml"
+171,safeway,kidney_beans,refresh,compliments-white-kidney-beans-540-ml,Compliments White Kidney Beans 540 ml,https://www.safeway.ca/products/compliments-white-kidney-beans-540-ml,2026-12-07,Kidney beans,"1 can, 540 ml"
 172,safeway,lumpia_wrapper,find,,,,,Lumpia wrappers,25 pieces
-173,safeway,orzo,find,,,,,Orzo,900 g
-174,safeway,polenta,find,,,,,Cornmeal,500 g
-175,safeway,rice_flour,find,,,,,Rice flour,400 g
-176,safeway,ricotta,find,,,,,Ricotta,475 g
+173,safeway,orzo,refresh,barilla-pasta-orzo-340-g,Barilla Pasta Orzo 340 g,https://www.safeway.ca/products/barilla-pasta-orzo-340-g,2026-12-07,Orzo,900 g
+174,safeway,polenta,refresh,bobs-red-mill-cornmeal-medium-680-g,Bob's Red Mill Cornmeal Medium 680 g,https://www.safeway.ca/products/bobs-red-mill-cornmeal-medium-680-g,2026-12-07,Cornmeal,500 g
+175,safeway,rice_flour,refresh,bobs-red-mill-gluten-free-flour-white-rice-680-g,Bob's Red Mill Gluten-Free Flour White Rice 680 g,https://www.safeway.ca/products/bobs-red-mill-gluten-free-flour-white-rice-680-g,2026-12-07,Rice flour,400 g
+176,safeway,ricotta,refresh,tre-stelle-cheese-ricotta-extra-smooth-475-g,Tre Stelle Cheese Ricotta Extra Smooth 475 g,https://www.safeway.ca/products/tre-stelle-cheese-ricotta-extra-smooth-475-g,2026-12-07,Ricotta,475 g
+176,safeway,ricotta,refresh,tre-stelle-ricotta-cheese-traditional-475-g,Tre Stelle Ricotta Cheese Traditional 475 g,https://www.safeway.ca/products/tre-stelle-ricotta-cheese-traditional-475-g,2026-12-07,Ricotta,475 g
+176,safeway,ricotta,refresh,trestelle-lactose-free-cheese-ricotta-400-g,TreStelle Lactose-Free Cheese Ricotta 400 g,https://www.safeway.ca/products/trestelle-lactose-free-cheese-ricotta-400-g,2026-12-07,Ricotta,475 g
 177,safeway,sage,find,,,,,Fresh sage,20 pieces
 178,safeway,annatto_oil,find,,,,,Annatto oil,250 ml
-179,safeway,chow_mein_noodle,find,,,,,Steamed chow mein noodles,400 g
+179,safeway,chow_mein_noodle,refresh,mandarin-chowmein-noodles-steam-fresh-454-g,Mandarin Chowmein Noodles Steam Fresh 454 g,https://www.safeway.ca/products/mandarin-chowmein-noodles-steam-fresh-454-g,2026-12-07,Steamed chow mein noodles,400 g
+179,safeway,chow_mein_noodle,refresh,young-young-trading-chow-mein-noodles-3-minute-454-g,Young & Young Trading Chow Mein Noodles 3 Minute 454 g,https://www.safeway.ca/products/young-young-trading-chow-mein-noodles-3-minute-454-g,2026-12-07,Steamed chow mein noodles,400 g
 180,safeway,doenjang,find,,,,,doenjang korean soybean paste,500 g
-181,safeway,egg_noodle,find,,,,,Dry egg noodles,400 g
+181,safeway,egg_noodle,refresh,blue-dragon-medium-egg-noodles-300-g,Blue Dragon Medium Egg Noodles 300 g,https://www.safeway.ca/products/blue-dragon-medium-egg-noodles-300-g,2026-12-07,Dry egg noodles,400 g
+181,safeway,egg_noodle,refresh,panache-egg-noodles-extra-broad-375-g,Panache Egg Noodles Extra Broad 375 g,https://www.safeway.ca/products/panache-egg-noodles-extra-broad-375-g,2026-12-07,Dry egg noodles,400 g
+181,safeway,egg_noodle,refresh,panache-egg-noodles-fine-375-g,Panache Egg Noodles Fine 375 g,https://www.safeway.ca/products/panache-egg-noodles-fine-375-g,2026-12-07,Dry egg noodles,400 g
 182,safeway,guajillo,find,,,,,Dried guajillo chiles,8 pieces
 183,safeway,makrut_lime_leaf,find,,,,,Makrut lime leaves,10 pieces
-184,safeway,napa_cabbage,find,,,,,napa cabbage,1000 g
-185,safeway,okra,find,,,,,Okra,400 g
-186,safeway,orange,find,,,,,navel oranges,1 piece
+184,safeway,napa_cabbage,refresh,napa-cabbage-1-count,Napa Cabbage 1 Count,https://www.safeway.ca/products/napa-cabbage-1-count,2026-12-07,napa cabbage,1000 g
+185,safeway,okra,refresh,okra-230-g,Okra 230 g,https://www.safeway.ca/products/okra-230-g,2026-12-07,Okra,400 g
+186,safeway,orange,refresh,cara-cara-red-navel-orange-1-count,Cara Cara Red Navel Orange 1 Count,https://www.safeway.ca/products/cara-cara-red-navel-orange-1-count,2026-12-07,navel oranges,1 piece
+186,safeway,orange,refresh,navel-oranges-large-1-count,Navel Oranges Large 1 Count,https://www.safeway.ca/products/navel-oranges-large-1-count,2026-12-07,navel oranges,1 piece
 187,safeway,rice_cakes,find,,,,,Korean rice cakes,600 g
 188,safeway,rice_paper,find,,,,,Rice paper wrappers,30 pieces
-189,safeway,rosemary,find,,,,,Dried rosemary,20 g jar
+189,safeway,rosemary,refresh,compliments-spice-rosemary-leaves-47-g,Compliments Spice Rosemary Leaves 47 g,https://www.safeway.ca/products/compliments-spice-rosemary-leaves-47-g,2026-12-07,Dried rosemary,20 g jar
+189,safeway,rosemary,refresh,mccormick-gourmet-rosemary-leaves-14-g,McCormick Gourmet Rosemary Leaves 14 g,https://www.safeway.ca/products/mccormick-gourmet-rosemary-leaves-14-g,2026-12-07,Dried rosemary,20 g jar
 190,safeway,shrimp_paste,find,,,,,Fermented shrimp paste,200 g
 191,safeway,soba,find,,,,,Dry soba noodles,300 g
 192,safeway,tonkatsu_sauce,find,,,,,Tonkatsu sauce,300 ml
-193,safeway,tostadas,find,,,,,Corn tostadas,12 pieces
+193,safeway,tostadas,refresh,charras-corn-tostadas-original-350-g,Charras Corn Tostadas Original 350 g,https://www.safeway.ca/products/charras-corn-tostadas-original-350-g,2026-12-07,Corn tostadas,12 pieces
 194,safeway,wide_rice_noodle,find,,,,,Fresh wide rice noodles,500 g
 195,safeway,bulgur,find,,,,,Bulgur,500 g
-196,safeway,chickpea_flour,find,,,,,Chickpea flour,900 g
+196,safeway,chickpea_flour,refresh,good-eats-gluten-free-chick-pea-flour-500-g,Good Eats Gluten-Free Chick Pea Flour 500 g,https://www.safeway.ca/products/good-eats-gluten-free-chick-pea-flour-500-g,2026-12-07,Chickpea flour,900 g
 197,safeway,chili_bean_paste,find,,,,,Chili bean paste,200 g
 198,safeway,enchilada_sauce,find,,,,,Red enchilada sauce,540 ml
-199,safeway,evaporated_milk,find,,,,,Evaporated milk,354 ml
+199,safeway,evaporated_milk,refresh,compliments-evaporated-milk-354-ml,Compliments Evaporated Milk 354 ml,https://www.safeway.ca/products/compliments-evaporated-milk-354-ml,2026-12-07,Evaporated milk,354 ml
+199,safeway,evaporated_milk,refresh,nestlé-carnation-evaporated-milk-2--partly-skimmed-354-ml,Nestlé Carnation Evaporated Milk 2% Partly Skimmed 354 ml,https://www.safeway.ca/products/nestl%C3%A9-carnation-evaporated-milk-2--partly-skimmed-354-ml,2026-12-07,Evaporated milk,354 ml
+199,safeway,evaporated_milk,refresh,nestle-carnation-evaporated-milk-354-ml,Nestlé Carnation Evaporated Milk 354 ml,https://www.safeway.ca/products/nestle-carnation-evaporated-milk-354-ml,2026-12-07,Evaporated milk,354 ml
 200,safeway,fermented_black_beans,find,,,,,Fermented black beans,200 g
 201,safeway,hominy,find,,,,,Canned hominy,"1 can, 540 ml"
-202,safeway,linguine,find,,,,,Linguine,900 g
+202,safeway,linguine,refresh,barilla-pasta-linguine-410g,Barilla Pasta Linguine 410g,https://www.safeway.ca/products/barilla-pasta-linguine-410g,2026-12-07,Linguine,900 g
+202,safeway,linguine,refresh,compliments-linguine-nests-pasta-350-g,Compliments Linguine Nests Pasta 350 g,https://www.safeway.ca/products/compliments-linguine-nests-pasta-350-g,2026-12-07,Linguine,900 g
+202,safeway,linguine,refresh,panache-pasta-linguine-500-g,Panache Pasta Linguine 500 g,https://www.safeway.ca/products/panache-pasta-linguine-500-g,2026-12-07,Linguine,900 g
 203,safeway,mackerel,find,,,,,Mackerel fillets,500 g
 204,safeway,moong_dal,find,,,,,Split yellow mung beans,900 g
 205,safeway,pancetta,find,,,,,Diced pancetta,150 g
 206,safeway,sinigang_mix,find,,,,,Sinigang tamarind soup mix,40 g
-207,safeway,sriracha,find,,,,,Sriracha,435 ml
+207,safeway,sriracha,refresh,huy-fong-hot-chili-sauce-sriracha-714-ml,Huy Fong Hot Chili Sauce Sriracha 714 ml,https://www.safeway.ca/products/huy-fong-hot-chili-sauce-sriracha-714-ml,2026-12-07,Sriracha,435 ml
 208,safeway,aburaage,find,,,,,Fried tofu pouches,200 g
-209,safeway,bacon,find,,,,,Bacon,375 g
+209,safeway,bacon,refresh,compliments-bacon-naturally-smoked-375-g,Compliments Bacon Naturally Smoked 375 g,https://www.safeway.ca/products/compliments-bacon-naturally-smoked-375-g,2026-12-07,Bacon,375 g
+209,safeway,bacon,refresh,mitchell-s-heritage-bacon-thick-sliced-1-kg,Mitchell's Heritage Bacon Thick Sliced 1 kg,https://www.safeway.ca/products/mitchell-s-heritage-bacon-thick-sliced-1-kg,2026-12-07,Bacon,375 g
 210,safeway,baking_powder,find,,,,,Baking powder,225 g
 211,safeway,bamboo_shoot,find,,,,,Sliced bamboo shoots,227 g
-212,safeway,canned_salmon,find,,,,,Canned pink salmon,"1 can, 213 g"
+212,safeway,canned_salmon,refresh,clover-leaf-canned-pink-salmon-wild-pacific-low-sodium-213-g,Clover Leaf Canned Pink Salmon Wild Pacific Low Sodium 213 g,https://www.safeway.ca/products/clover-leaf-canned-pink-salmon-wild-pacific-low-sodium-213-g,2026-12-07,Canned pink salmon,"1 can, 213 g"
+212,safeway,canned_salmon,refresh,raincoast-trading-wild-pink-salmon-traditional-160-g,Raincoast Trading Wild Pink Salmon Traditional 160 g,https://www.safeway.ca/products/raincoast-trading-wild-pink-salmon-traditional-160-g,2026-12-07,Canned pink salmon,"1 can, 213 g"
 213,safeway,chayote,find,,,,,Chayote,1 piece
-214,safeway,cheese_curds,find,,,,,Fresh cheese curds,300 g
+214,safeway,cheese_curds,refresh,armstrong-snacking-cheese-curds-nibblers-original-200-g,Armstrong Snacking Cheese Curds Nibblers Original 200 g,https://www.safeway.ca/products/armstrong-snacking-cheese-curds-nibblers-original-200-g,2026-12-07,Fresh cheese curds,300 g
+214,safeway,cheese_curds,refresh,bothwell-cheese-white-squeak-rs-cheese-curds-450-g,Bothwell Cheese white squeak'rs Cheese Curds 450 g,https://www.safeway.ca/products/bothwell-cheese-white-squeak-rs-cheese-curds-450-g,2026-12-07,Fresh cheese curds,300 g
 215,safeway,danmuji,find,,,,,Pickled yellow radish,350 g
 216,safeway,galangal,find,,,,,Fresh galangal,100 g
-217,safeway,gnocchi,find,,,,,Shelf-stable potato gnocchi,500 g
-218,safeway,green_curry_paste,find,,,,,Thai green curry paste,114 g
+217,safeway,gnocchi,refresh,martelli-pasta-potato-gnocchi-1-kg,Martelli Pasta Potato Gnocchi 1 kg,https://www.safeway.ca/products/martelli-pasta-potato-gnocchi-1-kg,2026-12-07,Shelf-stable potato gnocchi,500 g
+218,safeway,green_curry_paste,refresh,blue-dragon-curry-paste-thai-green-270-ml,Blue Dragon Curry Paste Thai Green 270 ml,https://www.safeway.ca/products/blue-dragon-curry-paste-thai-green-270-ml,2026-12-07,Thai green curry paste,114 g
+218,safeway,green_curry_paste,refresh,thai-kitchen-curry-paste-green-112-g,Thai Kitchen Curry Paste Green 112 g,https://www.safeway.ca/products/thai-kitchen-curry-paste-green-112-g,2026-12-07,Thai green curry paste,114 g
 219,safeway,green_papaya,find,,,,,Green papaya,800 g
 220,safeway,ham_steak,find,,,,,Smoked ham steak,500 g
 221,safeway,massaman_paste,find,,,,,Massaman curry paste,114 g
-222,safeway,mexican_chorizo,find,,,,,Raw Mexican chorizo,450 g
+222,safeway,mexican_chorizo,refresh,self-serve-sausage-chorizo-125-g,Self Serve Sausage Chorizo 125 G,https://www.safeway.ca/products/self-serve-sausage-chorizo-125-g,2026-12-07,Raw Mexican chorizo,450 g
+222,safeway,mexican_chorizo,refresh,service-case-sausage-chorizo-125-g,Service Case Sausage Chorizo 125 G,https://www.safeway.ca/products/service-case-sausage-chorizo-125-g,2026-12-07,Raw Mexican chorizo,450 g
 223,safeway,mung_beans,find,,,,,Whole mung beans,900 g
 224,safeway,mustard_seed,find,,,,,Mustard seeds,100 g jar
 225,safeway,panang_paste,find,,,,,Panang curry paste,114 g
-226,safeway,pie_pastry,find,,,,,frozen pie shells,400 g
+226,safeway,pie_pastry,refresh,tenderflake-deep-dish-pie-shells-9-inch-350-g-(frozen),Tenderflake Deep Dish Pie Shells 9-Inch 350 g (frozen),https://www.safeway.ca/products/tenderflake-deep-dish-pie-shells-9-inch-350-g-%28frozen%29,2026-12-07,frozen pie shells,400 g
+226,safeway,pie_pastry,refresh,tenderflake-pie-shells-9-inch-320-g-(frozen),Tenderflake Pie Shells 9 Inch 320 g (frozen),https://www.safeway.ca/products/tenderflake-pie-shells-9-inch-320-g-%28frozen%29,2026-12-07,frozen pie shells,400 g
 227,safeway,plantain,find,,,,,Plantains,1 piece
-228,safeway,radish,find,,,,,radishes,250 g
-229,safeway,raisins,find,,,,,Raisins,350 g
-230,safeway,smoked_turkey,find,,,,,Smoked turkey,350 g
-231,safeway,snow_peas,find,,,,,Snow peas,200 g
-232,safeway,split_peas,find,,,,,Green split peas,900 g
+228,safeway,radish,refresh,radish-red-454-g,Radish Red 454 g,https://www.safeway.ca/products/radish-red-454-g,2026-12-07,radishes,250 g
+228,safeway,radish,refresh,red-radish-1-bunch,Red Radish 1 Bunch,https://www.safeway.ca/products/red-radish-1-bunch,2026-12-07,radishes,250 g
+229,safeway,raisins,refresh,compliments-thompson-raisins-750-g,Compliments Thompson Raisins 750 g,https://www.safeway.ca/products/compliments-thompson-raisins-750-g,2026-12-07,Raisins,350 g
+229,safeway,raisins,refresh,compliments-thompson-raisins-seedless-375-g,Compliments Thompson Raisins Seedless 375 g,https://www.safeway.ca/products/compliments-thompson-raisins-seedless-375-g,2026-12-07,Raisins,350 g
+229,safeway,raisins,refresh,sun-maid-raisins-mixed-jumbo-200-g,Sun-Maid Raisins Mixed Jumbo 200 g,https://www.safeway.ca/products/sun-maid-raisins-mixed-jumbo-200-g,2026-12-07,Raisins,350 g
+230,safeway,smoked_turkey,refresh,main-street-deli-turkey-breast-smoked-200-g,Main Street Deli Turkey Breast Smoked 200 g,https://www.safeway.ca/products/main-street-deli-turkey-breast-smoked-200-g,2026-12-07,Smoked turkey,350 g
+231,safeway,snow_peas,refresh,mann-s-snow-peas-170-g,Mann's Snow Peas 170 g,https://www.safeway.ca/products/mann-s-snow-peas-170-g,2026-12-07,Snow peas,200 g
+232,safeway,split_peas,refresh,compliments-split-peas-green-450-g,Compliments Split Peas Green 450 g,https://www.safeway.ca/products/compliments-split-peas-green-450-g,2026-12-07,Green split peas,900 g
 233,safeway,sumac,find,,,,,Ground sumac,40 g jar
 234,safeway,vermicelli_wheat,find,,,,,Thin wheat vermicelli,400 g
-235,safeway,anchovy,find,,,,,Anchovy fillets in oil,50 g
-236,safeway,barley,find,,,,,Pearl barley,900 g
-237,safeway,basil_pesto,find,,,,,Basil pesto,190 g
+235,safeway,anchovy,refresh,aurora-anchovy-fillets-in-olive-oil-50-g,Aurora Anchovy Fillets in Olive Oil 50 g,https://www.safeway.ca/products/aurora-anchovy-fillets-in-olive-oil-50-g,2026-12-07,Anchovy fillets in oil,50 g
+236,safeway,barley,refresh,compliments-pearl-barley-450-g,Compliments Pearl Barley 450 g,https://www.safeway.ca/products/compliments-pearl-barley-450-g,2026-12-07,Pearl barley,900 g
+237,safeway,basil_pesto,refresh,classico-pesto-basil-218-ml,Classico Pesto Basil 218 ml,https://www.safeway.ca/products/classico-pesto-basil-218-ml,2026-12-07,Basil pesto,190 g
 238,safeway,bitter_melon,find,,,,,Bitter melon,450 g
-239,safeway,chicken_wings,find,,,,,Split chicken wings,1000 g
+239,safeway,chicken_wings,refresh,compliments-raised-without-antibiotics-chicken-wings-split-,Compliments Raised Without Antibiotics Chicken Wings Split,https://www.safeway.ca/products/compliments-raised-without-antibiotics-chicken-wings-split-,2026-12-07,Split chicken wings,1000 g
 240,safeway,chili_oil,find,,,,,Chili crisp oil,200 ml
-241,safeway,coconut_water,find,,,,,Coconut water,1000 ml
-242,safeway,dried_apricots,find,,,,,Dried apricots,200 g
-243,safeway,dried_seaweed,find,,,,,Dried seaweed,50 g
+241,safeway,coconut_water,refresh,foco-100--coconut-water-1-l,Foco 100% Coconut Water 1 L,https://www.safeway.ca/products/foco-100--coconut-water-1-l,2026-12-07,Coconut water,1000 ml
+242,safeway,dried_apricots,refresh,compliments-dried-apricots-250-g,Compliments Dried Apricots 250 g,https://www.safeway.ca/products/compliments-dried-apricots-250-g,2026-12-07,Dried apricots,200 g
+242,safeway,dried_apricots,refresh,h-h-healthy---happy-golden-apricots-454-g,H&H Healthy & Happy Golden Apricots 454 g,https://www.safeway.ca/products/h-h-healthy---happy-golden-apricots-454-g,2026-12-07,Dried apricots,200 g
+243,safeway,dried_seaweed,refresh,nico-nico-foods-sushi-seaweed-25-g,Nico Nico Foods Sushi Seaweed 25 g,https://www.safeway.ca/products/nico-nico-foods-sushi-seaweed-25-g,2026-12-07,Dried seaweed,50 g
 244,safeway,fava_beans,find,,,,,Canned fava beans,"1 can, 540 ml"
 245,safeway,filo,find,,,,,Plain filo pastry sheets,454 g
 246,safeway,fish_cake,find,,,,,Korean fish cakes,300 g
 247,safeway,five_spice,find,,,,,Chinese five-spice powder,100 g jar
-248,safeway,hoisin,find,,,,,Hoisin sauce,350 ml
-249,safeway,jumbo_shells,find,,,,,Jumbo pasta shells,340 g
-250,safeway,lasagna_noodles,find,,,,,Oven-ready lasagna noodles,375 g
+248,safeway,hoisin,refresh,golden-dragon-hoisin-sauce-455-ml,Golden Dragon Hoisin Sauce 455 ml,https://www.safeway.ca/products/golden-dragon-hoisin-sauce-455-ml,2026-12-07,Hoisin sauce,350 ml
+248,safeway,hoisin,refresh,kikkoman-gluten-free-hoisin-sauce-287-ml,Kikkoman Gluten-Free Hoisin Sauce 287 ml,https://www.safeway.ca/products/kikkoman-gluten-free-hoisin-sauce-287-ml,2026-12-07,Hoisin sauce,350 ml
+248,safeway,hoisin,refresh,little-saigon-hoisin-sauce-375-ml,Little Saigon Hoisin Sauce 375 ml,https://www.safeway.ca/products/little-saigon-hoisin-sauce-375-ml,2026-12-07,Hoisin sauce,350 ml
+249,safeway,jumbo_shells,refresh,barilla-pasta-jumbo-shells-340-g,Barilla Pasta Jumbo Shells 340 g,https://www.safeway.ca/products/barilla-pasta-jumbo-shells-340-g,2026-12-07,Jumbo pasta shells,340 g
+250,safeway,lasagna_noodles,refresh,catelli-express-pasta-lasagna-oven-ready-375-g,Catelli Express Pasta Lasagna Oven Ready 375 g,https://www.safeway.ca/products/catelli-express-pasta-lasagna-oven-ready-375-g,2026-12-07,Oven-ready lasagna noodles,375 g
+250,safeway,lasagna_noodles,refresh,compliments-lasagna-oven-ready-375-g,Compliments Lasagna Oven Ready 375 g,https://www.safeway.ca/products/compliments-lasagna-oven-ready-375-g,2026-12-07,Oven-ready lasagna noodles,375 g
 251,safeway,liver_spread,find,,,,,Liver spread,85 g
-252,safeway,mango,find,,,,,Mangoes,1 piece
+252,safeway,mango,refresh,small-red-mangoes-count-1,Small Red Mangoes Count 1,https://www.safeway.ca/products/small-red-mangoes-count-1,2026-12-07,Mangoes,1 piece
 253,safeway,mole_paste,find,,,,,Prepared mole paste,235 g
 254,safeway,nopales,find,,,,,Cleaned cactus paddles,400 g
-255,safeway,pork_belly,find,,,,,Boneless pork belly,700 g
-256,safeway,prosciutto,find,,,,,Prosciutto,100 g
+255,safeway,pork_belly,refresh,pork-belly-portion-boneless-skinless-,Pork Belly Portion Boneless Skinless,https://www.safeway.ca/products/pork-belly-portion-boneless-skinless-,2026-12-07,Boneless pork belly,700 g
+256,safeway,prosciutto,refresh,marcangelo-deli-meat-prosciutto-85-g,Marcangelo Deli Meat Prosciutto 85 g,https://www.safeway.ca/products/marcangelo-deli-meat-prosciutto-85-g,2026-12-07,Prosciutto,100 g
+256,safeway,prosciutto,refresh,panache-prosciutto-100-g,Panache Prosciutto 100 g,https://www.safeway.ca/products/panache-prosciutto-100-g,2026-12-07,Prosciutto,100 g
 257,safeway,rice_wine,find,,,,,Shaoxing cooking wine,500 ml
 258,safeway,ricotta_salata,find,,,,,Ricotta salata,200 g
 259,safeway,soya_chunks,find,,,,,Dry soy protein chunks,200 g
 260,safeway,steak_spice,find,,,,,Montreal steak spice,100 g
 261,safeway,watercress,find,,,,,Watercress,200 g
-262,safeway,wild_rice_blend,find,,,,,Wild rice blend,450 g
+262,safeway,wild_rice_blend,refresh,floating-leaf-rice-wild-blend-400-g,Floating Leaf Rice Wild Blend 400 g,https://www.safeway.ca/products/floating-leaf-rice-wild-blend-400-g,2026-12-07,Wild rice blend,450 g
+262,safeway,wild_rice_blend,refresh,lundberg-family-farms-rice-wild-blend-454-g,Lundberg Family Farms Rice Wild Blend 454 g,https://www.safeway.ca/products/lundberg-family-farms-rice-wild-blend-454-g,2026-12-07,Wild rice blend,450 g
+262,safeway,wild_rice_blend,refresh,nuworld-gluten-free-wholesome-wild-rice-blend-907-g,Nuworld Gluten-Free Wholesome Wild Rice Blend 907 g,https://www.safeway.ca/products/nuworld-gluten-free-wholesome-wild-rice-blend-907-g,2026-12-07,Wild rice blend,450 g
 263,safeway,yellow_curry_paste,find,,,,,Thai yellow curry paste,114 g
 1,save-on,canola_oil,refresh,00761720985199,"Mazola - Canola Oil, 2.84 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/mazola-canola-oil-id-00761720985199,2026-12-03,Canola oil,1890 ml
 1,save-on,canola_oil,refresh,00062639354862,"Western Family - Pure Canola Oil, 1.42 Litre",https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639354862,2026-12-03,Canola oil,1890 ml

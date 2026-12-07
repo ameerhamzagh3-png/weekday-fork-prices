@@ -1,16 +1,17 @@
 # Price import report
 
-Built 2026-12-07 08:10 UTC.
+Built 2026-12-07 18:55 UTC.
 
-- Rows in Muse files: **1338**: 1245 passed, 2 flagged, 91 rejected
-- Published prices in history: **1246**
-- Ingredients with no published price yet (Muse or Statistics Canada): **35** of 263
+- Rows in Muse files: **2276**: 2007 passed, 6 flagged, 263 rejected
+- Published prices in history: **2008**
+- Ingredients with no published price yet (Muse or Statistics Canada): **32** of 263
 
 ## Approved automatically
 
 Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.
 
-None this run.
+- `2026-12-07-no-frills.csv`
+- `2026-12-07-safeway.csv`
 
 ## Waiting for your approval
 
@@ -33,6 +34,10 @@ Unusual but possibly genuine prices. Check the product page, then approve the ro
 | Row | Ingredient | Product | Why |
 |---|---|---|---|
 | 2026-12-03-save-on.csv:140 | white_beans | San Remo - Oils Cannellini Beans, 398 Millilitre | $5.41 is more than 3x away from the BC average $1.80 |
+| 2026-12-07-safeway.csv:99 | sirloin | Sterling Silver Top Sirloin Steak | $92.96 is more than 3x away from the BC average $15.83 |
+| 2026-12-07-safeway.csv:100 | sirloin | Top Sirloin Steak | $91.70 is more than 3x away from the BC average $15.83 |
+| 2026-12-07-safeway.csv:102 | ground_beef | Ground Beef Lean | $25.68 is more than 3x away from the BC average $8.40 |
+| 2026-12-07-safeway.csv:152 | lettuce | Mann's Better Romaine Lettuce 198 g | $25.12 is more than 4x away from the BC average $3.64 |
 
 ## Rejected rows
 
@@ -131,9 +136,181 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-04-walmart.csv:273 | tofu_medium | Sunrise Soya Foods Sunrise Medium Firm Tofu | can't compare "1 each" with 454 g |
 | 2026-12-04-walmart.csv:276 | turmeric | Great Value Ground Turmeric | can't compare "1 each" with 60 g jar |
 | 2026-12-04-walmart.csv:278 | udon | Heiwa Frozen Sanuki Style Udon, Net Weight (250 g x 5) | price and size don't match the unit price shown (55.0 ¢/100g) |
+| 2026-12-07-no-frills.csv:32 | black_pepper | No Name Ground Black Pepper | not available |
+| 2026-12-07-no-frills.csv:37 | rice_short | President's Choice Sticky Rice | name lacks "short" |
+| 2026-12-07-no-frills.csv:38 | rice_short | Unico Rice Superfino Arborio | name lacks "short" |
+| 2026-12-07-no-frills.csv:41 | lemon | No Name Naturally Imperfect Lemons, 4 lb Bag | size 1.85 kg is too far from 1 piece |
+| 2026-12-07-no-frills.csv:54 | bell_pepper | Red Peppers | name lacks "bell" |
+| 2026-12-07-no-frills.csv:55 | bell_pepper | Sweet Green Peppers | name lacks "bell" |
+| 2026-12-07-no-frills.csv:56 | bell_pepper | Red Field Peppers, 4-Pack | name lacks "bell" |
+| 2026-12-07-no-frills.csv:57 | chicken_stock | No Name Chicken Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:58 | chicken_stock | Campbell's Ready to Use Chicken Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:59 | chicken_stock | PC Blue Menu Blue Menu Chicken Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:78 | veg_stock | No Name Vegetable Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:79 | veg_stock | Campbell's Ready to Use Vegetable Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:80 | veg_stock | Campbell's No Salt Added Vegetable Broth | name lacks "stock" |
+| 2026-12-07-no-frills.csv:102 | ground_beef | Butcher's Choice Lean Ground Beef | not available |
+| 2026-12-07-no-frills.csv:106 | green_beans | Green Beans | not available |
+| 2026-12-07-no-frills.csv:112 | shrimp | Marina Raw Wild Shrimp, Easy Peel | not available |
+| 2026-12-07-no-frills.csv:115 | turmeric | Suraj Turmeric Ground | not available |
+| 2026-12-07-no-frills.csv:121 | mushroom | No Name Naturally Imperfect White Mushrooms | not available |
+| 2026-12-07-no-frills.csv:133 | onion_red | Farmer's Market Red Onions, 10 lb Bag | size 4.54 kg is too far from 1 piece |
+| 2026-12-07-no-frills.csv:134 | chickpeas | No Name Chickpeas | not available |
+| 2026-12-07-no-frills.csv:135 | chickpeas | President's Choice Blue Menu Chickpeas | not available |
+| 2026-12-07-no-frills.csv:147 | potato_baby | President's Choice Mixed Little Gems | name lacks "potatoes" |
+| 2026-12-07-no-frills.csv:155 | white_fish | Basa Fillets | not available |
+| 2026-12-07-no-frills.csv:156 | beef_stock | Knorr Instant Stock Mix for a great flavour Beef in a practical packaging | size 175 g is too far from 900 ml |
+| 2026-12-07-no-frills.csv:161 | lettuce | Romaine Heart, 3 Pack | name lacks "lettuce" |
+| 2026-12-07-no-frills.csv:172 | pork_chop | Pork Loin, Boneless | not available |
+| 2026-12-07-no-frills.csv:203 | stewing_beef | Free From Boneless Stewing Beef | not available |
+| 2026-12-07-no-frills.csv:211 | zucchini | Yellow Zucchini | not available |
+| 2026-12-07-no-frills.csv:218 | thai_basil | Vietnamese Basil | not available |
+| 2026-12-07-no-frills.csv:230 | sesame_seeds | Sesame Seeds | not available |
+| 2026-12-07-no-frills.csv:232 | avocado | Avocado Bag | price and size don't match the unit price shown ($4.99/1ea) |
+| 2026-12-07-no-frills.csv:239 | daikon | Green Radish | not available |
+| 2026-12-07-no-frills.csv:247 | sweet_potato | Sweet Potatoes, 5 lb bag | not available |
+| 2026-12-07-no-frills.csv:254 | salmon | Coho Salmon Fillets | not available |
+| 2026-12-07-no-frills.csv:256 | vermicelli | Kongmoon Rice Stick Vermicelli | not available |
+| 2026-12-07-no-frills.csv:257 | vermicelli | Rice Vermicelli | not available |
+| 2026-12-07-no-frills.csv:324 | edamame | Frozen Edamame Club Size | not available |
+| 2026-12-07-no-frills.csv:336 | cauliflower | Cauliflower | not available |
+| 2026-12-07-no-frills.csv:340 | italian_seasoning | Italian Gluten-Free One Step Seas | name lacks "seasoning" |
+| 2026-12-07-no-frills.csv:353 | italian_sausage | Free From Mild Italian Pork Sausages | not available |
+| 2026-12-07-no-frills.csv:372 | napa_cabbage | Baby Napa (Sweet Napa) | not available |
+| 2026-12-07-no-frills.csv:373 | napa_cabbage | Baby Napa (Suey Choy) | not available |
+| 2026-12-07-no-frills.csv:375 | okra | Okra (1 pack) | not available |
+| 2026-12-07-no-frills.csv:379 | rice_paper | Rice Paper | name lacks "wrappers" |
+| 2026-12-07-no-frills.csv:385 | chickpea_flour | Besan | name lacks "chickpea" |
+| 2026-12-07-no-frills.csv:386 | enchilada_sauce | Red Enchilada Sause | name lacks "sauce" |
+| 2026-12-07-no-frills.csv:393 | moong_dal | Huskless Split Mung Beans | name lacks "yellow" |
+| 2026-12-07-no-frills.csv:406 | ham_steak | Premium Lean Hickory Smoked Ham Steak | not available |
+| 2026-12-07-no-frills.csv:411 | pie_pastry | Pie Shells, Original | not available |
+| 2026-12-07-no-frills.csv:422 | snow_peas | Snow Peas | not available |
+| 2026-12-07-no-frills.csv:424 | anchovy | Millionnaires Flat Fillets of Anchovies | name lacks "oil" |
+| 2026-12-07-no-frills.csv:440 | fava_beans | Tamam Faba Beans Foul Medamas | name lacks "fava" |
+| 2026-12-07-no-frills.csv:441 | fava_beans | Tamam Extra Large Faba Beans | name lacks "fava" |
+| 2026-12-07-no-frills.csv:442 | fava_beans | Tamam Faba Beans Foul Mudammas | not available |
+| 2026-12-07-no-frills.csv:443 | filo | President's Choice Phyllo Pastry | name lacks "filo" |
+| 2026-12-07-no-frills.csv:444 | filo | ALFA Medium Phyllo Pastry | name lacks "filo" |
+| 2026-12-07-no-frills.csv:453 | mole_paste | La Costena Mole | name lacks "paste" |
+| 2026-12-07-no-frills.csv:454 | pork_belly | Pork Belly Skinless Portions | name lacks "boneless" |
+| 2026-12-07-no-frills.csv:461 | watercress | Watercress | not available |
+| 2026-12-07-no-frills.csv:462 | wild_rice_blend | Dainty Long Grain & Wild Rice | name lacks "blend" |
+| 2026-12-07-safeway.csv:13 | onion | Yellow Onions Small 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:20 | ginger | Ginger Root | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:23 | carrot | Carrots Bulk 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:45 | tomato | Roma Tomato (Plum Tomato) 2 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:46 | tomato | Aylmer Plum Tomatoes 796 ml | can't compare "796 ml" with 6 roma tomatoes |
+| 2026-12-07-safeway.csv:57 | bell_pepper | Red Bell Peppers 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:58 | chicken_stock | Knorr Instant Stock Mix Chicken For A Great Flavour 150 g | size 150 g is too far from 900 ml |
+| 2026-12-07-safeway.csv:60 | potato_russet | Russet Potatoes 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:65 | green_cabbage | Green Cabbage 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:80 | veg_stock | Knorr Instant Stock Mix Vegetable 150 g | size 150 g is too far from 900 ml |
+| 2026-12-07-safeway.csv:110 | shrimp | Marina Del Rey Frozen Ecuador Shrimp Raw Peeled 10/20 Count 340 g | not available |
+| 2026-12-07-safeway.csv:111 | shrimp | Ultra Frozen Black Tiger Shrimp Raw Peeled Large 340 g | not available |
+| 2026-12-07-safeway.csv:120 | peas | Best Buy Frozen Green Peas 750 g | not available |
+| 2026-12-07-safeway.csv:121 | ground_pork | Lean Ground Pork | not available |
+| 2026-12-07-safeway.csv:127 | onion_red | Pearl Red Onions 284 g | not available |
+| 2026-12-07-safeway.csv:128 | onion_red | Red Onion | not available |
+| 2026-12-07-safeway.csv:155 | broccoli | Sweet Baby Broccoli 1 Bunch | not available |
+| 2026-12-07-safeway.csv:167 | corn | Best Buy Frozen Whole Kernel Corn 2 kg | not available |
+| 2026-12-07-safeway.csv:168 | gochujang | Panache Chili Sauce Gochujang 350 ml | not available |
+| 2026-12-07-safeway.csv:169 | gochujang | Kikkoman Takumi Teriyaki Sauce Gochujang Spicy Miso 472 ml | not available |
+| 2026-12-07-safeway.csv:170 | gochujang | Ajumma Republic Chili Sauce Gochujang 315 g | not available |
+| 2026-12-07-safeway.csv:187 | pita | Thin Style Pita Bread Whole Wheat 6 EA | not available |
+| 2026-12-07-safeway.csv:188 | pita | Byblos Pita Bread White 7-Inch 6 EA | not available |
+| 2026-12-07-safeway.csv:191 | jalapeno | Green Jalapeno Peppers 4 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:192 | jalapeno | Simply Fresh Jalapeno Peppers 225 g | not available |
+| 2026-12-07-safeway.csv:195 | stewing_beef | Stewing Beef Cubes | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:196 | stewing_beef | Beef Stewing Cubes Boneless Value Pack | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:197 | stewing_beef | Barakah Meadows Halal Stewing Beef Boneless 454 g | not available |
+| 2026-12-07-safeway.csv:198 | thyme | Club House Thyme Leaves 53 g | not available |
+| 2026-12-07-safeway.csv:199 | zucchini | Zucchini Squash 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:200 | zucchini | Zucchini Squash Yellow 1 Count | not available |
+| 2026-12-07-safeway.csv:209 | wholegrain_bread | Dempster's Bread Fibre With Whole Grains 600 g | not available |
+| 2026-12-07-safeway.csv:218 | sesame_seeds | McCormick Gourmet Sesame Seeds Black 44 g | not available |
+| 2026-12-07-safeway.csv:225 | daikon | Lo Bok Daikon Radish 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:231 | smoked_paprika | Club House Smoked Paprika 116 g | not available |
+| 2026-12-07-safeway.csv:232 | smoked_paprika | Triple Smoke Smoked Paprika 100 g | not available |
+| 2026-12-07-safeway.csv:233 | sweet_potato | Golden Sweet Potatoes | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:234 | sweet_potato | Orange Flesh Yams Sweet Potato | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:235 | sweet_potato | Berlo's Best Sweet Potatoes 2.27 kg | not available |
+| 2026-12-07-safeway.csv:239 | salmon | Fresh Atlantic Salmon Fillets | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:240 | salmon | Ocean Wise Previously Frozen Salmon Fillets Wild Sockeye | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:244 | vermicelli | Kim Phat Gluten-Free 10mm Rice Vermicelli 400 g | not available |
+| 2026-12-07-safeway.csv:250 | apple_cider_vinegar | Allen's Pure Apple Cider Vinegar 500 ml | not available |
+| 2026-12-07-safeway.csv:251 | kabocha | Kabocha Squash 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:252 | pineapple | Large Pineapple Chunks | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:253 | pineapple | Pineapple Chunks Small | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-07-safeway.csv:281 | wheat_noodle | Blue Dragon Wheat Noodles Ramen Noodles 6 Nests 300 g | not available |
+| 2026-12-07-safeway.csv:288 | dill | Dill 1 Bunch | not available |
+| 2026-12-07-safeway.csv:289 | dill | Pickling Dill Weed | not available |
+| 2026-12-07-safeway.csv:297 | white_pepper | Club House Pepper White Ground 34 g | not available |
+| 2026-12-07-safeway.csv:304 | dark_soy | Kim Phat Soy Sauce Dark 500 ml | not available |
+| 2026-12-07-safeway.csv:305 | dark_soy | Pearl River Bridge Soy Sauce Dark 500 ml | not available |
+| 2026-12-07-safeway.csv:306 | dumpling_wrapper | Hon's Dumpling Wrappers | not available |
+| 2026-12-07-safeway.csv:307 | dumpling_wrapper | Mian Noodle Dumpling Wrappers 450 g | not available |
+| 2026-12-07-safeway.csv:328 | curry_powder | Teja Curry Powder 100 g | not available |
+| 2026-12-07-safeway.csv:329 | edamame | Japan Foods Welpac Shelled Edamame 454 g (frozen) | not available |
+| 2026-12-07-safeway.csv:338 | burger_bun | ACE Bakery Gourmet Burger Buns Classic 296 g | not available |
+| 2026-12-07-safeway.csv:341 | cauliflower | Cauliflower Large 1 Count | not available |
+| 2026-12-07-safeway.csv:342 | cauliflower | Orange Cauliflower | not available |
+| 2026-12-07-safeway.csv:347 | italian_seasoning | McCormick Gourmet Italian Seasoning With Flax 23 g | not available |
+| 2026-12-07-safeway.csv:349 | macaroni | Pasta Fermentata Elbow Macaroni Sourdough Pasta 454 g | not available |
+| 2026-12-07-safeway.csv:353 | paneer | Tre Stelle Cheese Paneer 350 g | not available |
+| 2026-12-07-safeway.csv:357 | red_wine_vinegar | LIV99 Vinegar Red Wine 500 ml | not available |
+| 2026-12-07-safeway.csv:359 | ditalini | Barilla Pasta Ditali 410 g | not available |
+| 2026-12-07-safeway.csv:360 | italian_sausage | No MSG Mild Italian Sausage | not available |
+| 2026-12-07-safeway.csv:361 | italian_sausage | Mild Italian Style Turkey Sausage | not available |
+| 2026-12-07-safeway.csv:362 | italian_sausage | Self Serve Sausage Turkey Mild Italian Style 125 G | not available |
+| 2026-12-07-safeway.csv:367 | orzo | Panache Pasta Orzo 500 g | not available |
+| 2026-12-07-safeway.csv:369 | polenta | Grace Cornmeal 2 kg | not available |
+| 2026-12-07-safeway.csv:375 | chow_mein_noodle | Hon's Chow Mein Noodles 454 g | not available |
+| 2026-12-07-safeway.csv:377 | doenjang | CJ Soybean Paste 500 g | not available |
+| 2026-12-07-safeway.csv:383 | okra | Regular Okra 1 Bunch | not available |
+| 2026-12-07-safeway.csv:384 | okra | Okra Indian | not available |
+| 2026-12-07-safeway.csv:387 | orange | Orange Navel California 4.54 kg | not available |
+| 2026-12-07-safeway.csv:390 | rosemary | Club House Rosemary Leaves 40 g | not available |
+| 2026-12-07-safeway.csv:391 | soba | Blue Dragon Noodles Soba 250 g | not available |
+| 2026-12-07-safeway.csv:393 | tostadas | Charras Corn Tostadas Jalapeno 350 g | not available |
+| 2026-12-07-safeway.csv:394 | bulgur | Salem Premium Choice Yellow Fine Bulgur 908 g | not available |
+| 2026-12-07-safeway.csv:396 | enchilada_sauce | La Costeña Enchilada Sauce Red 420 ml | not available |
+| 2026-12-07-safeway.csv:403 | pancetta | Mastro Pancetta | not available |
+| 2026-12-07-safeway.csv:405 | sriracha | Lee Kum Kee Chili Sauce Sriracha 435 ml | not available |
+| 2026-12-07-safeway.csv:406 | sriracha | Huy Fong Sriracha Chili Sauce Hot 229 ml | not available |
+| 2026-12-07-safeway.csv:407 | bacon | Harvest Meats Naturally Smoked Bacon Thick Sliced 1 kg | not available |
+| 2026-12-07-safeway.csv:410 | baking_powder | Bob's Red Mill Double Acting Baking Powder 397 g | not available |
+| 2026-12-07-safeway.csv:411 | baking_powder | Magic Baking Powder 450 g | not available |
+| 2026-12-07-safeway.csv:412 | baking_powder | Compliments Baking Powder 450 g | not available |
+| 2026-12-07-safeway.csv:413 | bamboo_shoot | M'Lord Bamboo Shoots 199 ml | not available |
+| 2026-12-07-safeway.csv:415 | canned_salmon | Raincoast Trading Wild Pink Salmon Skinless Boneless 150 g | not available |
+| 2026-12-07-safeway.csv:417 | chayote | Chayote Squash 1 Count | not available |
+| 2026-12-07-safeway.csv:420 | cheese_curds | Paradise Island Cheese Curds 400 g | not available |
+| 2026-12-07-safeway.csv:424 | ham_steak | Compliments Ham Steak Hickory Smoked | not available |
+| 2026-12-07-safeway.csv:427 | mexican_chorizo | Spolumbo's Chorizo Sausage | not available |
+| 2026-12-07-safeway.csv:428 | mustard_seed | McCormick Gourmet Mustard Seed 57 g | not available |
+| 2026-12-07-safeway.csv:429 | mustard_seed | Club House Mustard Seed 165 g | not available |
+| 2026-12-07-safeway.csv:432 | pie_pastry | Compliments Deep Dish Pie Shells 9-Inch 340 g (frozen) | not available |
+| 2026-12-07-safeway.csv:433 | plantain | Plantain 1 Bunch | not available |
+| 2026-12-07-safeway.csv:436 | radish | Green Radish | not available |
+| 2026-12-07-safeway.csv:441 | smoked_turkey | Piller's Smoked Turkey Breast 125 g | not available |
+| 2026-12-07-safeway.csv:442 | smoked_turkey | Buddig Turkey Smoked 55 g | not available |
+| 2026-12-07-safeway.csv:448 | bitter_melon | Bitter Melon | not available |
+| 2026-12-07-safeway.csv:451 | coconut_water | Kosa Coconut Water 520 ml (can) | not available |
+| 2026-12-07-safeway.csv:452 | coconut_water | Vita Coco Coconut Water 1 L | not available |
+| 2026-12-07-safeway.csv:454 | dried_apricots | Compliments Apricots Dried Fruit 325 g | not available |
+| 2026-12-07-safeway.csv:457 | fava_beans | California Garden Fava Beans Plain 450 g | not available |
+| 2026-12-07-safeway.csv:462 | jumbo_shells | Lancia Pasta Jumbo Shells 340 g | not available |
+| 2026-12-07-safeway.csv:463 | lasagna_noodles | Barilla Pasta Oven-Ready Lasagne 255 g | not available |
+| 2026-12-07-safeway.csv:466 | liver_spread | Paris Pâté Liver Meat Spread 78 g | not available |
+| 2026-12-07-safeway.csv:468 | mango | Mangoes Red 3 Count | not available |
+| 2026-12-07-safeway.csv:469 | mango | Yellow Ataulfo Mangoes 1 Count | not available |
+| 2026-12-07-safeway.csv:471 | pork_belly | Pork Belly Boneless Skinless Portion Cryovac Value Size | not available |
+| 2026-12-07-safeway.csv:474 | prosciutto | Marcangelo Deli Prosciutto 175 g | not available |
+| 2026-12-07-safeway.csv:475 | steak_spice | Club House La Grille Montréal Steak Spice 188 g | name lacks "montreal" |
 
 ## No published price yet
 
 Approved Muse rows and Statistics Canada averages count; staged files do not.
 
-`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `chili_oil`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `pork_belly`, `mackerel`, `anchovy`, `beef_stock`, `chicken_stock`, `veg_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
+`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `mackerel`, `beef_stock`, `chicken_stock`, `veg_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
