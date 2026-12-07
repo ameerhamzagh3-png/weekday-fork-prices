@@ -1,10 +1,10 @@
 # Price import report
 
-Built 2026-12-07 18:55 UTC.
+Built 2026-12-07 18:59 UTC.
 
-- Rows in Muse files: **2276**: 2007 passed, 6 flagged, 263 rejected
-- Published prices in history: **2008**
-- Ingredients with no published price yet (Muse or Statistics Canada): **32** of 263
+- Rows in Muse files: **2276**: 2016 passed, 6 flagged, 254 rejected
+- Published prices in history: **2017**
+- Ingredients with no published price yet (Muse or Statistics Canada): **30** of 263
 
 ## Approved automatically
 
@@ -140,15 +140,6 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-07-no-frills.csv:37 | rice_short | President's Choice Sticky Rice | name lacks "short" |
 | 2026-12-07-no-frills.csv:38 | rice_short | Unico Rice Superfino Arborio | name lacks "short" |
 | 2026-12-07-no-frills.csv:41 | lemon | No Name Naturally Imperfect Lemons, 4 lb Bag | size 1.85 kg is too far from 1 piece |
-| 2026-12-07-no-frills.csv:54 | bell_pepper | Red Peppers | name lacks "bell" |
-| 2026-12-07-no-frills.csv:55 | bell_pepper | Sweet Green Peppers | name lacks "bell" |
-| 2026-12-07-no-frills.csv:56 | bell_pepper | Red Field Peppers, 4-Pack | name lacks "bell" |
-| 2026-12-07-no-frills.csv:57 | chicken_stock | No Name Chicken Broth | name lacks "stock" |
-| 2026-12-07-no-frills.csv:58 | chicken_stock | Campbell's Ready to Use Chicken Broth | name lacks "stock" |
-| 2026-12-07-no-frills.csv:59 | chicken_stock | PC Blue Menu Blue Menu Chicken Broth | name lacks "stock" |
-| 2026-12-07-no-frills.csv:78 | veg_stock | No Name Vegetable Broth | name lacks "stock" |
-| 2026-12-07-no-frills.csv:79 | veg_stock | Campbell's Ready to Use Vegetable Broth | name lacks "stock" |
-| 2026-12-07-no-frills.csv:80 | veg_stock | Campbell's No Salt Added Vegetable Broth | name lacks "stock" |
 | 2026-12-07-no-frills.csv:102 | ground_beef | Butcher's Choice Lean Ground Beef | not available |
 | 2026-12-07-no-frills.csv:106 | green_beans | Green Beans | not available |
 | 2026-12-07-no-frills.csv:112 | shrimp | Marina Raw Wild Shrimp, Easy Peel | not available |
@@ -313,4 +304,4 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 
 Approved Muse rows and Statistics Canada averages count; staged files do not.
 
-`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `mackerel`, `beef_stock`, `chicken_stock`, `veg_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
+`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `mackerel`, `beef_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`

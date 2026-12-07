@@ -574,8 +574,12 @@ priority,bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buy
 21,no-frills,cumin,refresh,20057991_EA,Club House Ground Cumin,https://www.nofrills.ca/en/ground-cumin/p/20057991_EA,2026-12-07,Ground cumin,60 g jar
 21,no-frills,cumin,refresh,20618033_EA,No Name Ground Cumin,https://www.nofrills.ca/en/ground-cumin/p/20618033_EA,2026-12-07,Ground cumin,60 g jar
 21,no-frills,cumin,refresh,20618031_EA,"Suraj Ground Cumin, Pisa Jeera",https://www.nofrills.ca/en/ground-cumin-pisa-jeera/p/20618031_EA,2026-12-07,Ground cumin,60 g jar
-22,no-frills,bell_pepper,find,,,,,Bell peppers,3 pieces
-23,no-frills,chicken_stock,find,,,,,Chicken stock,900 ml
+22,no-frills,bell_pepper,refresh,20013208001_EA,"Red Field Peppers, 4-Pack",https://www.nofrills.ca/en/red-field-peppers-4-pack/p/20013208001_EA,2026-12-07,Bell peppers,3 pieces
+22,no-frills,bell_pepper,refresh,20007535001_KG,Red Peppers,https://www.nofrills.ca/en/red-peppers/p/20007535001_KG,2026-12-07,Bell peppers,3 pieces
+22,no-frills,bell_pepper,refresh,20425893001_KG,Sweet Green Peppers,https://www.nofrills.ca/en/sweet-green-peppers/p/20425893001_KG,2026-12-07,Bell peppers,3 pieces
+23,no-frills,chicken_stock,refresh,20322348006_EA,Campbell's Ready to Use Chicken Broth,https://www.nofrills.ca/en/ready-to-use-chicken-broth/p/20322348006_EA,2026-12-07,Chicken stock,900 ml
+23,no-frills,chicken_stock,refresh,21189611_EA,No Name Chicken Broth,https://www.nofrills.ca/en/chicken-broth/p/21189611_EA,2026-12-07,Chicken stock,900 ml
+23,no-frills,chicken_stock,refresh,21189891_EA,PC Blue Menu Blue Menu Chicken Broth,https://www.nofrills.ca/en/blue-menu-chicken-broth/p/21189891_EA,2026-12-07,Chicken stock,900 ml
 24,no-frills,potato_russet,refresh,20025548001_KG,Baking Russet Potato,https://www.nofrills.ca/en/baking-russet-potato/p/20025548001_KG,2026-12-07,russet potatoes,2270 g
 24,no-frills,potato_russet,refresh,20601020001_EA,"Farmer's Market Russet Potatoes, 10 lb Bag",https://www.nofrills.ca/en/russet-potatoes-10-lb-bag/p/20601020001_EA,2026-12-07,russet potatoes,2270 g
 24,no-frills,potato_russet,refresh,20616206001_EA,"President's Choice Russet Potatoes, 5 lb Bag",https://www.nofrills.ca/en/russet-potatoes-5-lb-bag/p/20616206001_EA,2026-12-07,russet potatoes,2270 g
@@ -594,7 +598,9 @@ priority,bannerId,ingredientId,action,sku,productName,url,lastSeen,searchFor,buy
 31,no-frills,sesame_oil,refresh,20287680_EA,Foreway Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20287680_EA,2026-12-07,Toasted sesame oil,250 ml
 31,no-frills,sesame_oil,refresh,20165080_EA,Lee Kum Kee Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20165080_EA,2026-12-07,Toasted sesame oil,250 ml
 31,no-frills,sesame_oil,refresh,20187332_EA,President's Choice Pure Sesame Oil,https://www.nofrills.ca/en/pure-sesame-oil/p/20187332_EA,2026-12-07,Toasted sesame oil,250 ml
-32,no-frills,veg_stock,find,,,,,Vegetable stock,900 ml
+32,no-frills,veg_stock,refresh,20705902_EA,Campbell's No Salt Added Vegetable Broth,https://www.nofrills.ca/en/no-salt-added-vegetable-broth/p/20705902_EA,2026-12-07,Vegetable stock,900 ml
+32,no-frills,veg_stock,refresh,20322348005_EA,Campbell's Ready to Use Vegetable Broth,https://www.nofrills.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,2026-12-07,Vegetable stock,900 ml
+32,no-frills,veg_stock,refresh,21189609_EA,No Name Vegetable Broth,https://www.nofrills.ca/en/vegetable-broth/p/21189609_EA,2026-12-07,Vegetable stock,900 ml
 33,no-frills,brown_sugar,refresh,20169394_EA,Lantic Natural Dark Brown Sugar,https://www.nofrills.ca/en/natural-dark-brown-sugar/p/20169394_EA,2026-12-07,Brown sugar,1000 g
 33,no-frills,brown_sugar,refresh,20087098_EA,Rogers Demerara Brown Sugar,https://www.nofrills.ca/en/demerara-brown-sugar/p/20087098_EA,2026-12-07,Brown sugar,1000 g
 33,no-frills,brown_sugar,refresh,21403215_EA,Sugrain 100 % Natural Brown Cane Sugar,https://www.nofrills.ca/en/100-natural-brown-cane-sugar/p/21403215_EA,2026-12-07,Brown sugar,1000 g

@@ -196,8 +196,12 @@ no-frills,chicken_thigh,21669347_EA,Sufra Halal Chicken Thigh Boneless Skinless,
 no-frills,cucumber,20070132001_EA,English Cucumber,https://www.nofrills.ca/en/english-cucumber/p/20070132001_EA,English cucumber,1 piece
 no-frills,cucumber,20828461001_EA,Farmer's Market English Cucumber 3Ct,https://www.nofrills.ca/en/english-cucumber-3ct/p/20828461001_EA,English cucumber,1 piece
 no-frills,cucumber,21046471001_EA,No Name Naturally Imperfect English Cucumber 3lb Bag,https://www.nofrills.ca/en/naturally-imperfect-english-cucumber-3lb-bag/p/21046471001_EA,English cucumber,1 piece
-no-frills,bell_pepper,,,,Bell peppers,3 pieces
-no-frills,chicken_stock,,,,Chicken stock,900 ml
+no-frills,bell_pepper,20013208001_EA,"Red Field Peppers, 4-Pack",https://www.nofrills.ca/en/red-field-peppers-4-pack/p/20013208001_EA,Bell peppers,3 pieces
+no-frills,bell_pepper,20007535001_KG,Red Peppers,https://www.nofrills.ca/en/red-peppers/p/20007535001_KG,Bell peppers,3 pieces
+no-frills,bell_pepper,20425893001_KG,Sweet Green Peppers,https://www.nofrills.ca/en/sweet-green-peppers/p/20425893001_KG,Bell peppers,3 pieces
+no-frills,chicken_stock,20322348006_EA,Campbell's Ready to Use Chicken Broth,https://www.nofrills.ca/en/ready-to-use-chicken-broth/p/20322348006_EA,Chicken stock,900 ml
+no-frills,chicken_stock,21189611_EA,No Name Chicken Broth,https://www.nofrills.ca/en/chicken-broth/p/21189611_EA,Chicken stock,900 ml
+no-frills,chicken_stock,21189891_EA,PC Blue Menu Blue Menu Chicken Broth,https://www.nofrills.ca/en/blue-menu-chicken-broth/p/21189891_EA,Chicken stock,900 ml
 no-frills,potato_russet,20025548001_KG,Baking Russet Potato,https://www.nofrills.ca/en/baking-russet-potato/p/20025548001_KG,russet potatoes,2270 g
 no-frills,potato_russet,20601020001_EA,"Farmer's Market Russet Potatoes, 10 lb Bag",https://www.nofrills.ca/en/russet-potatoes-10-lb-bag/p/20601020001_EA,russet potatoes,2270 g
 no-frills,potato_russet,20616206001_EA,"President's Choice Russet Potatoes, 5 lb Bag",https://www.nofrills.ca/en/russet-potatoes-5-lb-bag/p/20616206001_EA,russet potatoes,2270 g
@@ -212,7 +216,9 @@ no-frills,cilantro,20091825001_EA,Cilantro,https://www.nofrills.ca/en/cilantro/p
 no-frills,flour,20013256_EA,No Name All-Purpose Flour,https://www.nofrills.ca/en/all-purpose-flour/p/20013256_EA,All-purpose flour,2500 g
 no-frills,flour,21030802_EA,No Name Unbleached All-Purpose Flour,https://www.nofrills.ca/en/unbleached-all-purpose-flour/p/21030802_EA,All-purpose flour,2500 g
 no-frills,flour,20039497001_EA,Robin Hood Original All Purpose Flour,https://www.nofrills.ca/en/original-all-purpose-flour/p/20039497001_EA,All-purpose flour,2500 g
-no-frills,veg_stock,,,,Vegetable stock,900 ml
+no-frills,veg_stock,20705902_EA,Campbell's No Salt Added Vegetable Broth,https://www.nofrills.ca/en/no-salt-added-vegetable-broth/p/20705902_EA,Vegetable stock,900 ml
+no-frills,veg_stock,20322348005_EA,Campbell's Ready to Use Vegetable Broth,https://www.nofrills.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,Vegetable stock,900 ml
+no-frills,veg_stock,21189609_EA,No Name Vegetable Broth,https://www.nofrills.ca/en/vegetable-broth/p/21189609_EA,Vegetable stock,900 ml
 no-frills,brown_sugar,20169394_EA,Lantic Natural Dark Brown Sugar,https://www.nofrills.ca/en/natural-dark-brown-sugar/p/20169394_EA,Brown sugar,1000 g
 no-frills,brown_sugar,20087098_EA,Rogers Demerara Brown Sugar,https://www.nofrills.ca/en/demerara-brown-sugar/p/20087098_EA,Brown sugar,1000 g
 no-frills,brown_sugar,21403215_EA,Sugrain 100 % Natural Brown Cane Sugar,https://www.nofrills.ca/en/100-natural-brown-cane-sugar/p/21403215_EA,Brown sugar,1000 g
