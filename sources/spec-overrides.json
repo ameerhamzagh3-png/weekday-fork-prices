@@ -597,6 +597,70 @@
     "sprout",
     "lobok"
    ]
+  },
+  "chicken_stock": {
+   "must": [
+    "chicken",
+    "stock|broth"
+   ],
+   "alsoNot": [
+    "bone broth",
+    "cubes",
+    "cube",
+    "concentrate"
+   ]
+  },
+  "veg_stock": {
+   "must": [
+    "vegetable",
+    "stock|broth"
+   ],
+   "alsoNot": [
+    "bone broth",
+    "cubes",
+    "cube",
+    "concentrate"
+   ]
+  },
+  "beef_stock": {
+   "must": [
+    "beef",
+    "stock|broth"
+   ],
+   "alsoNot": [
+    "bone broth",
+    "cubes",
+    "cube",
+    "concentrate"
+   ]
+  },
+  "bell_pepper": {
+   "must": [
+    "bell|sweet|red|green|yellow|orange",
+    "pepper"
+   ],
+   "alsoNot": [
+    "hot",
+    "chili",
+    "chile",
+    "jalapeno",
+    "jalapeño",
+    "habanero",
+    "poblano",
+    "cayenne",
+    "banana",
+    "shishito",
+    "black",
+    "white",
+    "ground",
+    "flakes",
+    "roasted",
+    "stuffed",
+    "jelly",
+    "corn",
+    "peppercorn",
+    "peppercorns"
+   ]
   }
  },
  "gramsEach": {
