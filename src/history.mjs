@@ -69,15 +69,19 @@ export function knownProducts(history) {
 }
 
 /** Muse's to-do list: for every chain and ingredient, refresh the known products or find new ones. */
-export function collectionQueue(spec, banners, known) {
+/** `usage`: recipes per ingredient; rows go most-used first per chain, numbered in `priority` (1 = most used). */
+export function collectionQueue(spec, banners, known, usage = {}) {
   const byKey = new Map();
   for (const k of known) (byKey.get(`${k.bannerId}|${k.ingredientId}`) ?? byKey.set(`${k.bannerId}|${k.ingredientId}`, []).get(`${k.bannerId}|${k.ingredientId}`)).push(k);
   const rows = [];
+  const ordered = [...spec].sort((x, y) => (usage[y.ingredientId] ?? 0) - (usage[x.ingredientId] ?? 0) || x.ingredientId.localeCompare(y.ingredientId));
+  const priority = new Map(ordered.map((s, i) => [s.ingredientId, i + 1]));
   for (const b of banners) {
-    for (const s of spec) {
+    for (const s of ordered) {
       const ks = byKey.get(`${b}|${s.ingredientId}`);
-      if (ks) for (const k of ks.slice(0, 3)) rows.push({ bannerId: b, ingredientId: s.ingredientId, action: 'refresh', sku: k.sku, productName: k.productName, url: k.url, lastSeen: k.lastSeen, searchFor: s.search, buyAbout: s.buy.text });
-      else rows.push({ bannerId: b, ingredientId: s.ingredientId, action: 'find', sku: '', productName: '', url: '', lastSeen: '', searchFor: s.search, buyAbout: s.buy.text });
+      const p = priority.get(s.ingredientId);
+      if (ks) for (const k of ks.slice(0, 3)) rows.push({ priority: p, bannerId: b, ingredientId: s.ingredientId, action: 'refresh', sku: k.sku, productName: k.productName, url: k.url, lastSeen: k.lastSeen, searchFor: s.search, buyAbout: s.buy.text });
+      else rows.push({ priority: p, bannerId: b, ingredientId: s.ingredientId, action: 'find', sku: '', productName: '', url: '', lastSeen: '', searchFor: s.search, buyAbout: s.buy.text });
     }
   }
   return rows;
@@ -104,5 +108,5 @@ export function dealsQueue(spec, banners, known, dealItems) {
 }
 export const DEALS_COLUMNS = ['bannerId', 'ingredientId', 'sku', 'productName', 'url', 'searchFor', 'buyAbout'];
 
-export const QUEUE_COLUMNS = ['bannerId', 'ingredientId', 'action', 'sku', 'productName', 'url', 'lastSeen', 'searchFor', 'buyAbout'];
+export const QUEUE_COLUMNS = ['priority', 'bannerId', 'ingredientId', 'action', 'sku', 'productName', 'url', 'lastSeen', 'searchFor', 'buyAbout'];
 export const KNOWN_COLUMNS = ['bannerId', 'ingredientId', 'sku', 'productName', 'listed', 'url', 'lastSeen'];

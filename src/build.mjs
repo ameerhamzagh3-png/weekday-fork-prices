@@ -159,9 +159,10 @@ async function main() {
   }
   const known = knownProducts(all);
   writeFileSync(new URL('../muse/known-products.csv', import.meta.url), toCsv(KNOWN_COLUMNS, known));
-  writeFileSync(new URL('../muse/queue.csv', import.meta.url), toCsv(QUEUE_COLUMNS, collectionQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known)));
   const dealsFile = new URL('../catalog/deal-items.json', import.meta.url);
-  const dealItems = existsSync(dealsFile) ? JSON.parse(readFileSync(dealsFile, 'utf8')).items : [];
+  const dealsJson = existsSync(dealsFile) ? JSON.parse(readFileSync(dealsFile, 'utf8')) : {};
+  const dealItems = dealsJson.items ?? [];
+  writeFileSync(new URL('../muse/queue.csv', import.meta.url), toCsv(QUEUE_COLUMNS, collectionQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealsJson.usage ?? {})));
   writeFileSync(new URL('../muse/deals-queue.csv', import.meta.url), toCsv(DEALS_COLUMNS, dealsQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealItems)));
   writeReport({ cat, rows, approvals, bcAvg, all, household });
   console.log(log.join('\n'));

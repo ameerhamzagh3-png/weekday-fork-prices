@@ -17,7 +17,8 @@ and checks your work, and the owner approves every file before anything is publi
 
 ## Your files
 
-- `queue.csv`: one row per chain (`bannerId`) and ingredient, with `action`:
+- `queue.csv`: one row per chain (`bannerId`) and ingredient, **most-used ingredients first** (`priority` 1 is the
+  most used). Work each chain from the top; if you can't finish a chain, the first 80 rows matter most. `action`:
   - `refresh`: a product was chosen before. Open its `url` (or search its `sku` / `productName`) and record it
     again. If it no longer exists or is out of stock, record that (`available` = no) and find a replacement as for
     `find`.
