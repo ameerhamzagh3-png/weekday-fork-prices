@@ -1,14 +1,20 @@
 # Price import report
 
-Built 2026-12-07 07:16 UTC.
+Built 2026-12-07 08:10 UTC.
 
 - Rows in Muse files: **1338**: 1245 passed, 2 flagged, 91 rejected
 - Published prices in history: **1246**
 - Ingredients with no published price yet (Muse or Statistics Canada): **35** of 263
 
+## Approved automatically
+
+Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.
+
+None this run.
+
 ## Waiting for your approval
 
-New Muse files are not published until you approve them. Add each file name on its own line in
+Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
 Nothing waiting.
