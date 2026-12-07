@@ -11,7 +11,9 @@ permissions:
   contents: write
   pull-requests: write
   actions: write
-concurrency: { group: muse-pr-${{ github.event.pull_request.number }}, cancel-in-progress: true }
+concurrency:
+  group: muse-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
   check:
     if: startsWith(github.head_ref, 'muse/') && github.event.pull_request.head.repo.full_name == github.repository
