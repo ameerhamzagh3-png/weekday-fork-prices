@@ -13,7 +13,7 @@ download button). They are rebuilt every day, so download fresh copies before ea
 
 You are collecting grocery shelf prices for the Weekday Fork app. Your only job is to **copy exactly what the
 retailer's website shows**. Never calculate, convert, round, estimate or guess. A separate program does all the maths
-and checks your work, and the owner approves every file before anything is published.
+and checks your work before anything is published.
 
 ## Your files
 
@@ -108,11 +108,18 @@ date,storeId,bannerId,ingredientId,sku,brand,productName,listedSize,listedUnit,m
 
 Put quotes around any value that contains a comma.
 
-## After uploading
+## Sending your file
 
-Upload the file to the GitHub repo `weekday-fork-prices`, folder `sources/muse/` (Add file → Upload files → Commit).
-Within a few minutes `reports/import.md` shows every row as passed, flagged or rejected, with reasons. Nothing is
-published until the owner adds the file name to `sources/approvals.txt`.
+Send each file as a **pull request** to the GitHub repo `weekday-fork-prices`:
+
+1. Create a new branch named `muse/` plus the file name without `.csv`, for example `muse/2026-12-02-superstore`.
+2. On that branch, add **only** the new file, at `sources/muse/2026-12-02-superstore.csv`. Never change, rename or
+   delete any other file, and never edit a file that is already there; send a new file instead.
+3. Open a pull request from that branch into `main`.
+
+The pull request is checked and merged automatically when it only adds a new price file. Within a few minutes
+`reports/import.md` shows every row as passed, flagged or rejected, with reasons. Normal files are published
+automatically; unusual rows or files wait for the owner.
 
 ## Thursday deals run (every week)
 
@@ -125,5 +132,5 @@ BC flyers change on Thursdays. Once a week, after the new flyers are up, do a sh
 3. Fill the row exactly as above, with `onSale` = yes, `promoPrice` the sale price, `regularPrice` the regular
    ("was") price, and `saleEnds` the last day of the sale if the page or flyer shows it (leave it empty otherwise;
    the program then assumes the sale lasts a week).
-4. Name the file like `2026-12-04-superstore-deals.csv` and upload it as usual. The owner approves it in
-   `sources/approvals.txt`, and the app plans around the deals until each one ends.
+4. Name the file like `2026-12-04-superstore-deals.csv` and send it as a pull request as usual. The app plans
+   around the deals until each one ends.

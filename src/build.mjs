@@ -10,6 +10,7 @@
 // live in history/observations.csv. A source that fails keeps its previous values, so one outage never wipes prices.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { DEALS_COLUMNS, KNOWN_COLUMNS, QUEUE_COLUMNS, appendHistory, collectionQueue, dealsQueue, fromHistory, knownProducts, lastPrices, readHistory, toCsv } from './history.mjs';
+import { autoApprove, readAutoConfig } from './auto.mjs';
 import { householdKey, householdObservations, readLatest } from './household.mjs';
 import { readManual } from './manual.mjs';
 import { isPublished, packPricePerKey, readApprovals, readMuse } from './muse.mjs';
@@ -140,6 +141,9 @@ async function main() {
   const history = readHistory();
   const rows = readMuse({ spec, stores: cat.stores, bcAvg, last: lastPrices(history) });
   const approvals = readApprovals(existsSync(APPROVALS) ? readFileSync(APPROVALS, 'utf8') : '');
+  const auto = autoApprove(rows, approvals, readAutoConfig());
+  for (const f of auto.approved) approvals.files.add(f);
+  log.push(`Auto-approved: ${auto.approved.size} files; held: ${auto.held.size}`);
   const published = rows.filter((r) => isPublished(r, approvals)).map((r) => r.obs);
   const { all, added } = appendHistory(history, published);
   const museObs = fromHistory(all);
@@ -164,13 +168,13 @@ async function main() {
   const dealItems = dealsJson.items ?? [];
   writeFileSync(new URL('../muse/queue.csv', import.meta.url), toCsv(QUEUE_COLUMNS, collectionQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealsJson.usage ?? {})));
   writeFileSync(new URL('../muse/deals-queue.csv', import.meta.url), toCsv(DEALS_COLUMNS, dealsQueue(spec, [...new Set(cat.stores.map((s) => s.bannerId))].sort(), known, dealItems)));
-  writeReport({ cat, rows, approvals, bcAvg, all, household });
+  writeReport({ cat, rows, approvals, bcAvg, all, household, auto });
   console.log(log.join('\n'));
   console.log(`Book: ${JSON.stringify(book.coverage)} of ${book.ingredientCount} ingredients`);
 }
 
 /** reports/import.md: what needs the owner (approvals, flags), what was rejected and why, and what is unpriced. */
-function writeReport({ cat, rows, approvals, bcAvg, all, household = [] }) {
+function writeReport({ cat, rows, approvals, bcAvg, all, household = [], auto = { approved: new Set(), held: new Map() } }) {
   const esc = (s) => String(s ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
   const by = (st) => rows.filter((r) => r.state === st);
   const waitingFiles = [...new Set(by('accepted').filter((r) => !approvals.files.has(r.file)).map((r) => r.file))];
@@ -183,8 +187,12 @@ function writeReport({ cat, rows, approvals, bcAvg, all, household = [] }) {
     `- Rows in Muse files: **${rows.length}**: ${by('accepted').length} passed, ${by('flagged').length} flagged, ${by('rejected').length} rejected`,
     `- Published prices in history: **${all.length}**`,
     `- Ingredients with no published price yet (Muse or Statistics Canada): **${missing.length}** of ${cat.ingredients.length}`, '',
+    '## Approved automatically', '',
+    'Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.', '',
+    auto.approved.size ? [...auto.approved].sort().map((f) => `- \`${f}\``).join('\n') : 'None this run.', '',
     '## Waiting for your approval', '',
-    'New Muse files are not published until you approve them. Add each file name on its own line in',
+    ...(auto.held.size ? ['Held back from automatic approval:', '', ...[...auto.held].sort().map(([f, why]) => `- \`${f}\`: ${why}`), ''] : []),
+    'Add each file name on its own line in',
     '`sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).', '',
     waitingFiles.length ? waitingFiles.map((f) => `- \`${f}\`: ${by('accepted').filter((r) => r.file === f).length} rows ready`).join('\n') : 'Nothing waiting.', '',
     '## Household prices waiting', '',

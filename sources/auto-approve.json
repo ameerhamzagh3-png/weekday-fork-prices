@@ -1,0 +1,8 @@
+{
+  "note": "Muse files that pass these checks are published without an approvals.txt line. Flagged rows always wait for the owner. Set enabled to false to go back to approving every file by hand.",
+  "enabled": true,
+  "minRows": 3,
+  "maxFlaggedShare": 0.2,
+  "maxRejectedShare": 0.5,
+  "maxDaysOld": 10
+}
