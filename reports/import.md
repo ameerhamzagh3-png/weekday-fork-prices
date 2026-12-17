@@ -1,6 +1,6 @@
 # Price import report
 
-Built 2026-12-16 20:17 UTC.
+Built 2026-12-17 17:13 UTC.
 
 - Rows in Muse files: **2276**: 2016 passed, 6 flagged, 254 rejected
 - Published prices in history: **2017**
@@ -10,15 +10,20 @@ Built 2026-12-16 20:17 UTC.
 
 Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.
 
-- `2026-12-07-no-frills.csv`
-- `2026-12-07-safeway.csv`
+None this run.
 
 ## Waiting for your approval
+
+Held back from automatic approval:
+
+- `2026-12-07-no-frills.csv`: a row is more than 10 days old
+- `2026-12-07-safeway.csv`: a row is more than 10 days old
 
 Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
-Nothing waiting.
+- `2026-12-07-no-frills.csv`: 410 rows ready
+- `2026-12-07-safeway.csv`: 361 rows ready
 
 ## Household prices waiting
 
