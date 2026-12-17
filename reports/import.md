@@ -1,16 +1,23 @@
 # Price import report
 
-Built 2026-12-17 17:13 UTC.
+Built 2026-12-17 22:39 UTC.
 
-- Rows in Muse files: **2276**: 2016 passed, 6 flagged, 254 rejected
-- Published prices in history: **2017**
-- Ingredients with no published price yet (Muse or Statistics Canada): **30** of 263
+- Rows in Muse files: **2516**: 2233 passed, 7 flagged, 276 rejected
+- Published prices in history: **2234**
+- Ingredients with no published price yet (Muse or Statistics Canada): **29** of 263
 
 ## Approved automatically
 
 Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.
 
-None this run.
+- `2026-12-17-freshco-deals.csv`
+- `2026-12-17-no-frills-deals.csv`
+- `2026-12-17-pricesmart-deals.csv`
+- `2026-12-17-safeway-deals.csv`
+- `2026-12-17-save-on-deals.csv`
+- `2026-12-17-superstore-deals.csv`
+- `2026-12-17-thrifty-deals.csv`
+- `2026-12-17-walmart-deals.csv`
 
 ## Waiting for your approval
 
@@ -43,6 +50,7 @@ Unusual but possibly genuine prices. Check the product page, then approve the ro
 | 2026-12-07-safeway.csv:100 | sirloin | Top Sirloin Steak | $91.70 is more than 3x away from the BC average $15.83 |
 | 2026-12-07-safeway.csv:102 | ground_beef | Ground Beef Lean | $25.68 is more than 3x away from the BC average $8.40 |
 | 2026-12-07-safeway.csv:152 | lettuce | Mann's Better Romaine Lettuce 198 g | $25.12 is more than 4x away from the BC average $3.64 |
+| 2026-12-17-save-on-deals.csv:14 | diced_tomatoes | Western Family - Diced Tomatoes In Juice, 796 Millilitre | $3.19 vs $1.06 last time |
 
 ## Rejected rows
 
@@ -304,9 +312,31 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-07-safeway.csv:471 | pork_belly | Pork Belly Boneless Skinless Portion Cryovac Value Size | not available |
 | 2026-12-07-safeway.csv:474 | prosciutto | Marcangelo Deli Prosciutto 175 g | not available |
 | 2026-12-07-safeway.csv:475 | steak_spice | Club House La Grille Montréal Steak Spice 188 g | name lacks "montreal" |
+| 2026-12-17-freshco-deals.csv:18 | green_beans | Green Beans | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-17-freshco-deals.csv:29 | broccoli | Broccoli Crowns | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-17-no-frills-deals.csv:3 | ginger | Ginger | on sale and no regular price given |
+| 2026-12-17-no-frills-deals.csv:14 | onion_red | Red Onion | on sale and no regular price given |
+| 2026-12-17-pricesmart-deals.csv:22 | potato_russet | Potatoes - Russet Bulk, 320 Gram | size 320 g is too far from 2270 g |
+| 2026-12-17-pricesmart-deals.csv:72 | avocado | Western Family - Avocado 4 Pack, 1 Each | multipack 4 contradicts "1 Each" in the name (multi-buy deals are not multipacks) |
+| 2026-12-17-safeway-deals.csv:15 | onion_red | Red Onion 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-17-safeway-deals.csv:31 | stewing_beef | Stewing Beef Cubes | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-17-safeway-deals.csv:32 | stewing_beef | Beef Stewing Cubes Boneless Value Pack | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-17-save-on-deals.csv:3 | canola_oil | Western Family - Pure Canola Oil | missing listedSize |
+| 2026-12-17-save-on-deals.csv:4 | butter | Western Family - Salted Creamery Butter | missing listedSize |
+| 2026-12-17-save-on-deals.csv:8 | peas | Green Peas | missing listedSize |
+| 2026-12-17-save-on-deals.csv:15 | mozzarella | Western Family - Pizza Mozzarella Shredded Cheese | missing listedSize |
+| 2026-12-17-save-on-deals.csv:16 | avocado | Avocados - Ripe, Fresh | missing listedSize |
+| 2026-12-17-superstore-deals.csv:7 | ginger | Ginger | on sale and no regular price given |
+| 2026-12-17-superstore-deals.csv:11 | green_cabbage | Cabbage, Green | on sale and no regular price given |
+| 2026-12-17-superstore-deals.csv:21 | broccoli | Broccoli Crowns (By Weight) | on sale and no regular price given |
+| 2026-12-17-superstore-deals.csv:23 | pork_chop | Boneless Centre Pork Chop, Club Pack | on sale and no regular price given |
+| 2026-12-17-superstore-deals.csv:36 | daikon | LoBok (Daikon Radish) | on sale and no regular price given |
+| 2026-12-17-superstore-deals.csv:39 | rice_short | Rice Superfino Arborio | name lacks "short" |
+| 2026-12-17-superstore-deals.csv:40 | rice_short | Sticky Rice | name lacks "short" |
+| 2026-12-17-superstore-deals.csv:45 | white_beans | White Kidney Beans | name lacks "cannellini" |
 
 ## No published price yet
 
 Approved Muse rows and Statistics Canada averages count; staged files do not.
 
-`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `mackerel`, `beef_stock`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
+`sub_roll`, `queso_fresco`, `ricotta_salata`, `lumpia_wrapper`, `filo`, `annatto_oil`, `hominy`, `chili_bean_paste`, `guajillo`, `soya_chunks`, `fermented_black_beans`, `shrimp_paste`, `aburaage`, `massaman_paste`, `panang_paste`, `danmuji`, `mole_paste`, `rice_paper`, `yellow_curry_paste`, `vermicelli_wheat`, `mackerel`, `nopales`, `galangal`, `green_papaya`, `makrut_lime_leaf`, `wide_rice_noodle`, `kimchi`, `five_spice`, `chili_flakes`
