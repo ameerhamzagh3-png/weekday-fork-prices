@@ -1,6 +1,6 @@
 # Price import report
 
-Built 2026-12-20 16:09 UTC.
+Built 2026-12-21 20:15 UTC.
 
 - Rows in Muse files: **2516**: 2233 passed, 7 flagged, 276 rejected
 - Published prices in history: **2234**
