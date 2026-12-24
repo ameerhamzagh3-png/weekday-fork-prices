@@ -1,37 +1,74 @@
 bannerId,ingredientId,sku,productName,listed,url,lastSeen
 freshco,avocado,,Hass Avocado 5 Count,5 each,https://www.freshco.com/?query=Avocado&tab=products,2026-12-17
-freshco,beef_stock,,Campbell's Beef Broth 900 ml,900 ml,https://www.freshco.com/?query=Beef%20stock&tab=products,2026-12-17
-freshco,bell_pepper,,Bell Peppers Mix 4 Pack,4 each,https://www.freshco.com/?query=Bell%20peppers&tab=products,2026-12-17
+freshco,avocado,,Hass Avocados 5 Count,5 each,https://www.freshco.com/?query=Avocado&tab=products,2026-12-24
+freshco,beef_stock,,Campbell's Beef Broth 900 ml,900 ml,https://www.freshco.com/?query=Beef%20stock&tab=products,2026-12-24
+freshco,beef_stock,,Campbell's Broth Beef 900 ml,900 ml,https://www.freshco.com/?query=Beef%20stock&tab=products,2026-12-24
+freshco,beef_stock,,Campbell's Concentrated Broth Beef 250 ml,250 ml,https://www.freshco.com/?query=Beef%20stock&tab=products,2026-12-24
+freshco,bell_pepper,,Bell Peppers Mix 4 Pack,4 each,https://www.freshco.com/?query=Bell%20peppers&tab=products,2026-12-24
+freshco,bell_pepper,,Compliments Sweet Bell Peppers 3 Pack,3 each,https://www.freshco.com/?query=Bell%20peppers&tab=products,2026-12-24
 freshco,black_beans,,Unico Black Beans 540 ml,540 ml,https://www.freshco.com/?query=Black%20beans&tab=products,2026-12-17
 freshco,brown_sugar,,Cool Runnings Demerara Brown Sugar 800 g,800 g,https://www.freshco.com/?query=Brown%20sugar&tab=products,2026-12-17
 freshco,brown_sugar,,Lantic Natural Brown Sugar Old Fashioned 1 kg,1 kg,https://www.freshco.com/?query=Brown%20sugar&tab=products,2026-12-17
-freshco,carrot,,Compliments Carrots 1.36 kg,1.36 kg,https://www.freshco.com/products/compliments-carrots-1.36-kg,2026-12-17
+freshco,brown_sugar,,Lantic Natural Old Fashioned Brown Sugar 1 kg,1 kg,https://www.freshco.com/?query=Brown%20sugar&tab=products,2026-12-24
+freshco,carrot,,Compliments Carrots 1.36 kg,1.36 kg,https://www.freshco.com/?query=Carrots&tab=products,2026-12-24
 freshco,cheddar,,Armstrong Yellow Cheese Old Cheddar 400 g,400 g,https://www.freshco.com/?query=Old%20cheddar&tab=products,2026-12-17
-freshco,chicken_stock,,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.freshco.com/?query=Chicken%20stock&tab=products,2026-12-17
+freshco,cheddar,,Armstrong Yellow Old Cheddar Cheese 400 g,400 g,https://www.freshco.com/?query=Old%20cheddar&tab=products,2026-12-24
+freshco,cheddar,,Bothwell Old Cheddar Cheese Value Size 540 g,540 g,https://www.freshco.com/?query=Old%20cheddar&tab=products,2026-12-24
+freshco,chicken_stock,,Campbell's Broth 30% Less Sodium Chicken 900 ml,900 ml,https://www.freshco.com/?query=Chicken%20stock&tab=products,2026-12-24
+freshco,chicken_stock,,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.freshco.com/?query=Chicken%20stock&tab=products,2026-12-24
+freshco,chicken_stock,,Campbell's Concentrated Broth Chicken 250 ml,250 ml,https://www.freshco.com/?query=Chicken%20stock&tab=products,2026-12-24
+freshco,chickpeas,,Dunya Harvest Canned Chickpeas 540 ml,540 ml,https://www.freshco.com/?query=Chickpeas&tab=products,2026-12-24
+freshco,chickpeas,,Dunya Harvest Canned Chickpeas 900 ml,900 ml,https://www.freshco.com/?query=Chickpeas&tab=products,2026-12-24
 freshco,chickpeas,,Dunya Harvest Gluten-Free Canned Chickpeas 540 ml,540 ml,https://www.freshco.com/?query=Chickpeas&tab=products,2026-12-17
+freshco,chickpeas,,Unico Canned Chickpeas No Salt Added 540 ml,540 ml,https://www.freshco.com/?query=Chickpeas&tab=products,2026-12-24
+freshco,corn,,Green Giant Peaches & Cream Corn Frozen Vegetables 750 g,750 g,https://www.freshco.com/?query=frozen%20corn%20kernels&tab=products,2026-12-24
 freshco,corn,,Green Giant Whole Kernel Corn 750 g,750 g,https://www.freshco.com/?query=frozen%20corn%20kernels&tab=products,2026-12-17
+freshco,corn_tortilla,,Grimm's Corn Tortilla Wrap 295 g,295 g,https://www.freshco.com/?query=Corn%20tortillas&tab=products,2026-12-24
 freshco,corn_tortilla,,Grimm's Corn Tortillas 295 g,295 g,https://www.freshco.com/?query=Corn%20tortillas&tab=products,2026-12-17
-freshco,corn_tortilla,,Tia Rosa Yellow Corn Tortillas 320 g,320 g,https://www.freshco.com/?query=Corn%20tortillas&tab=products,2026-12-17
+freshco,corn_tortilla,,Tia Rosa Yellow Corn Tortillas 320 g,320 g,https://www.freshco.com/?query=Corn%20tortillas&tab=products,2026-12-24
 freshco,cornstarch,,Fleischmann's Canada Corn Starch 454 g,454 g,https://www.freshco.com/?query=Cornstarch&tab=products,2026-12-17
-freshco,crushed_tomatoes,,Unico Crushed Tomatoes 796 ml,796 ml,https://www.freshco.com/?query=Crushed%20tomatoes&tab=products,2026-12-17
+freshco,cornstarch,,Fleischmann's Cornstarch 454 g,454 g,https://www.freshco.com/?query=Cornstarch&tab=products,2026-12-24
+freshco,crushed_tomatoes,,Unico Canned Crushed Tomato No Salt Added 796 ml,796 ml,https://www.freshco.com/?query=Crushed%20tomatoes&tab=products,2026-12-24
+freshco,crushed_tomatoes,,Unico Crushed Tomatoes 796 ml,796 ml,https://www.freshco.com/?query=Crushed%20tomatoes&tab=products,2026-12-24
 freshco,diced_tomatoes,,Benedetto Italian Diced Tomatoes 800 g,800 g,https://www.freshco.com/?query=Diced%20tomatoes&tab=products,2026-12-17
-freshco,diced_tomatoes,,Unico Diced Tomatoes 796 ml,796 ml,https://www.freshco.com/?query=Diced%20tomatoes&tab=products,2026-12-17
+freshco,diced_tomatoes,,Compliments Canned Diced Tomatoes 796 ml,796 ml,https://www.freshco.com/?query=Diced%20tomatoes&tab=products,2026-12-24
+freshco,diced_tomatoes,,Unico Diced Tomatoes 796 ml,796 ml,https://www.freshco.com/?query=Diced%20tomatoes&tab=products,2026-12-24
 freshco,flour,,Compliments All Purpose Flour 2.5 kg,2.5 kg,https://www.freshco.com/?query=All-purpose%20flour&tab=products,2026-12-17
+freshco,flour,,Compliments All-Purpose Flour 2.5 kg,2.5 kg,https://www.freshco.com/?query=All-purpose%20flour&tab=products,2026-12-24
+freshco,flour,,Compliments Unbleached All-Purpose Flour 2.5 kg,2.5 kg,https://www.freshco.com/?query=All-purpose%20flour&tab=products,2026-12-24
 freshco,flour,,Robin Hood All Purpose Flour Unbleached 2.5 kg,2.5 kg,https://www.freshco.com/?query=All-purpose%20flour&tab=products,2026-12-17
+freshco,flour,,Robin Hood Unbleached All-Purpose Flour 2.5 kg,2.5 kg,https://www.freshco.com/?query=All-purpose%20flour&tab=products,2026-12-24
 freshco,greek_yogurt,,Oikos 2% Greek Yogurt Plain 750 g,750 g,https://www.freshco.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-17
 freshco,greek_yogurt,,Oikos Fat-Free 0% Greek Yogurt Plain 750 g,750 g,https://www.freshco.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-17
-freshco,lemon,,Compliments Lemons Bag 907 g,907 g,https://www.freshco.com/?query=Lemons&tab=products,2026-12-17
+freshco,greek_yogurt,,Oikos Fat-Free Plain Greek Yogurt,750 g,https://www.freshco.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+freshco,greek_yogurt,,Oikos High Protein Plain Greek Yogurt,750 g,https://www.freshco.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+freshco,greek_yogurt,,Oikos Lactose-Free Plain Greek Yogurt,750 g,https://www.freshco.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+freshco,lemon,,Compliments Lemons Bag 907 g,907 g,https://www.freshco.com/?query=Lemons&tab=products,2026-12-24
 freshco,lettuce,,Romaine Lettuce Hearts 3 Count,3 each,https://www.freshco.com/?query=Romaine%20lettuce&tab=products,2026-12-17
 freshco,mozzarella,,Armstrong Shredded Cheese Pizza Mozzarella 320 g,320 g,https://www.freshco.com/?query=Shredded%20mozzarella&tab=products,2026-12-17
+freshco,naan,,Handi Kandahari Naan 780 g,780 g,https://www.freshco.com/?query=Naan&tab=products,2026-12-24
+freshco,naan,,Handi Plain Naan 1.28 kg,1.28 kg,https://www.freshco.com/?query=Naan&tab=products,2026-12-24
 freshco,naan,,Handi Plain Tandoori Naan 1.28 kg,1.28 kg,https://www.freshco.com/?query=Naan&tab=products,2026-12-17
+freshco,naan,,Panjimi Mini Naan Original 500 g,500 g,https://www.freshco.com/?query=Naan&tab=products,2026-12-24
+freshco,olive_oil,,Bertolli Extra Light Taste Olive Oil 1 L,1 l,https://www.freshco.com/?query=Olive%20oil&tab=products,2026-12-24
+freshco,olive_oil,,Bertolli Extra Virgin Olive Oil Rich Taste 1 L,1 l,https://www.freshco.com/?query=Olive%20oil&tab=products,2026-12-24
 freshco,olive_oil,,Bertolli Olive Oil Extra Light 1 L,1 l,https://www.freshco.com/?query=Olive%20oil&tab=products,2026-12-17
+freshco,olive_oil,,Gallo Extra Virgin Olive Oil 750 ml,750 ml,https://www.freshco.com/?query=Olive%20oil&tab=products,2026-12-24
 freshco,olive_oil,,Gallo Olive Oil Extra Light 1 L,1 l,https://www.freshco.com/?query=Olive%20oil&tab=products,2026-12-17
 freshco,olive_oil,,Gallo Olive Oil Extra Virgin 1 L,1 l,https://www.freshco.com/products/gallo-olive-oil-extra-virgin-1-l,2026-12-17
-freshco,onion,,Compliments Onions Yellow 1.36 kg,1.36 kg,https://www.freshco.com/products/compliments-onions-yellow-1.36-kg,2026-12-17
+freshco,onion,,Compliments Onions Yellow 1.36 kg,1.36 kg,https://www.freshco.com/?query=yellow%20onions&tab=products,2026-12-24
+freshco,peanuts,,Compliments Dry Roasted Peanuts 700 g,700 g,https://www.freshco.com/?query=Roasted%20unsalted%20peanuts&tab=products,2026-12-24
+freshco,peas,,Best Buy Frozen Green Peas 750 g,750 g,https://www.freshco.com/?query=frozen%20green%20peas&tab=products,2026-12-24
+freshco,peas,,Compliments Frozen Green Peas 750 g,750 g,https://www.freshco.com/?query=frozen%20green%20peas&tab=products,2026-12-24
+freshco,peas,,Green Giant Frozen Green Peas 750 g,750 g,https://www.freshco.com/?query=frozen%20green%20peas&tab=products,2026-12-24
 freshco,peas,,Handi Green Peas 1.75 kg,1.75 kg,https://www.freshco.com/?query=frozen%20green%20peas&tab=products,2026-12-17
-freshco,rice_basmati,,Kohinoor Basmati Rice Extra Fine 4.54 kg,4.54 kg,https://www.freshco.com/?query=Basmati%20rice&tab=products,2026-12-17
+freshco,rice_basmati,,Handi Extreme Basmati Rice Extra Long 4.5 kg,4.5 kg,https://www.freshco.com/?query=Basmati%20rice&tab=products,2026-12-24
+freshco,rice_basmati,,Kohinoor Basmati Rice Extra Fine 4.54 kg,4.54 kg,https://www.freshco.com/?query=Basmati%20rice&tab=products,2026-12-24
+freshco,shrimp,,Compliments Frozen Raw Peeled Shrimp 340 g,340 g,https://www.freshco.com/?query=raw%20peeled%20shrimp&tab=products,2026-12-24
 freshco,shrimp,,Compliments Raw Shrimp Peeled Deveined Tail On 340 g,340 g,https://www.freshco.com/?query=raw%20peeled%20shrimp&tab=products,2026-12-17
-freshco,spinach,,Compliments Baby Spinach 312 g,312 g,https://www.freshco.com/?query=Baby%20spinach&tab=products,2026-12-17
+freshco,spinach,,Compliments Baby Spinach 312 g,312 g,https://www.freshco.com/?query=Baby%20spinach&tab=products,2026-12-24
+freshco,sugar,,Teja Cane Sugar White 4.55 kg,4.55 kg,https://www.freshco.com/?query=White%20sugar&tab=products,2026-12-24
+freshco,tomato_paste,,Mutti Concentrated Tomato Paste 156 ml,156 ml,https://www.freshco.com/?query=Tomato%20paste&tab=products,2026-12-24
 freshco,tomato_paste,,Mutti Concentrated Tomato Paste 200 g,200 g,https://www.freshco.com/?query=Tomato%20paste&tab=products,2026-12-17
 freshco,veg_stock,,Campbell's Broth Vegetable 900 ml,900 ml,https://www.freshco.com/?query=Vegetable%20Broth&tab=products,2026-12-17
 freshco,wholegrain_bread,,Dempster's 100% Whole Wheat Bread 675 g,675 g,https://www.freshco.com/?query=whole%20grain%20bread%20loaf&tab=products,2026-12-17
@@ -54,8 +91,8 @@ no-frills,basil_pesto,20629220_EA,PC Splendido Basil Pesto,270 ml,https://www.no
 no-frills,bay_leaf,20617953_EA,No Name Bay Leaves,20 g,https://www.nofrills.ca/en/bay-leaves/p/20617953_EA,2026-12-07
 no-frills,bay_leaf,20751053_EA,Suraj Bay Leaves,25 g,https://www.nofrills.ca/en/bay-leaves/p/20751053_EA,2026-12-07
 no-frills,bean_sprouts,20951751001_EA,Bean Sprouts,340 g,https://www.nofrills.ca/en/bean-sprouts/p/20951751001_EA,2026-12-07
-no-frills,beef_stock,20322348003_EA,Ready to Use Beef Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-beef-broth/p/20322348003_EA,2026-12-17
-no-frills,beef_stock,20549362_EA,Ready to Use No Salt Added Beef Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-no-salt-added-beef-broth/p/20549362_EA,2026-12-17
+no-frills,beef_stock,20322348003_EA,Ready to Use Beef Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-beef-broth/p/20322348003_EA,2026-12-24
+no-frills,beef_stock,20549362_EA,Ready to Use No Salt Added Beef Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-no-salt-added-beef-broth/p/20549362_EA,2026-12-24
 no-frills,bell_pepper,20013208001_EA,"Red Field Peppers, 4-Pack",4 each,https://www.nofrills.ca/en/red-field-peppers-4-pack/p/20013208001_EA,2026-12-07
 no-frills,bell_pepper,20007535001_KG,Red Peppers,,https://www.nofrills.ca/en/red-peppers/p/20007535001_KG,2026-12-07
 no-frills,bell_pepper,20425893001_KG,Sweet Green Peppers,,https://www.nofrills.ca/en/sweet-green-peppers/p/20425893001_KG,2026-12-07
@@ -99,9 +136,9 @@ no-frills,cashews,20314862001_EA,"Dan D Pak Cashews, Unsalted",908 g,https://www
 no-frills,cashews,20807973_EA,"T&T Cashews, Unsalted",800 g,https://www.nofrills.ca/en/cashews-unsalted/p/20807973_EA,2026-12-07
 no-frills,celery,20163119001_EA,Celery Stalks,1 bunch,https://www.nofrills.ca/en/celery-stalks/p/20163119001_EA,2026-12-07
 no-frills,chayote,20167837001_EA,Chayote Squash,1 each,https://www.nofrills.ca/en/chayote-squash/p/20167837001_EA,2026-12-07
-no-frills,cheddar,21289689_EA,Extra Old White Cheddar,400 g,https://www.nofrills.ca/en/extra-old-white-cheddar/p/21289689_EA,2026-12-17
+no-frills,cheddar,21289689_EA,Extra Old White Cheddar,400 g,https://www.nofrills.ca/en/extra-old-white-cheddar/p/21289689_EA,2026-12-24
 no-frills,cheddar,21289751_EA,No Name Old Cheddar Cheese,400 g,https://www.nofrills.ca/en/old-cheddar-cheese/p/21289751_EA,2026-12-07
-no-frills,cheddar,21346757_EA,Old Cheddar Cheese,400 g,https://www.nofrills.ca/en/old-cheddar-cheese/p/21346757_EA,2026-12-17
+no-frills,cheddar,21346757_EA,Old Cheddar Cheese,400 g,https://www.nofrills.ca/en/old-cheddar-cheese/p/21346757_EA,2026-12-24
 no-frills,cheese_curds,20788393_EA,Squeak'rs White Cheese Curds,240 g,https://www.nofrills.ca/en/squeak-rs-white-cheese-curds/p/20788393_EA,2026-12-07
 no-frills,cherry_tomato,21634164001_EA,President's Choice Axiany Cherry Tomatoes,567 g,https://www.nofrills.ca/en/axiany-cherry-tomatoes/p/21634164001_EA,2026-12-07
 no-frills,cherry_tomato,21720721001_EA,President's Choice Cherry Tomatoes Mixiany,340 g,https://www.nofrills.ca/en/cherry-tomatoes-mixiany/p/21720721001_EA,2026-12-07
@@ -110,7 +147,7 @@ no-frills,chicken_breast,20568928_EA,"Maple Leaf Boneless Skinless Chicken Breas
 no-frills,chicken_breast,21606270_EA,PC Blue Menu Extra Lean Boneless Skinless Chicken Breasts,841 g,https://www.nofrills.ca/en/extra-lean-boneless-skinless-chicken-breasts/p/21606270_EA,2026-12-07
 no-frills,chicken_stock,21189611_EA,No Name Chicken Broth,900 ml,https://www.nofrills.ca/en/chicken-broth/p/21189611_EA,2026-12-07
 no-frills,chicken_stock,21189891_EA,PC Blue Menu Blue Menu Chicken Broth,900 ml,https://www.nofrills.ca/en/blue-menu-chicken-broth/p/21189891_EA,2026-12-07
-no-frills,chicken_stock,20322348006_EA,Ready to Use Chicken Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-chicken-broth/p/20322348006_EA,2026-12-17
+no-frills,chicken_stock,20322348006_EA,Ready to Use Chicken Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-chicken-broth/p/20322348006_EA,2026-12-24
 no-frills,chicken_thigh,20162170_KG,Chicken Thigh Boneless Skinless Club Pack,1.003 kg,https://www.nofrills.ca/en/chicken-thigh-boneless-skinless-club-pack/p/20162170_KG,2026-12-07
 no-frills,chicken_thigh,21606306_EA,PC Blue Menu Boneless Skinless Chicken Thighs,696 g,https://www.nofrills.ca/en/boneless-skinless-chicken-thighs/p/21606306_EA,2026-12-07
 no-frills,chicken_thigh,21669347_EA,Sufra Halal Chicken Thigh Boneless Skinless,736 g,https://www.nofrills.ca/en/halal-chicken-thigh-boneless-skinless/p/21669347_EA,2026-12-07
@@ -144,7 +181,7 @@ no-frills,coriander,20617715_EA,Suraj Ground Coriander,300 g,https://www.nofrill
 no-frills,corn,20306375_EA,No Name Whole Kernel Corn,750 g,https://www.nofrills.ca/en/whole-kernel-corn/p/20306375_EA,2026-12-07
 no-frills,corn,20302676_EA,President's Choice Peaches & Cream Corn,750 g,https://www.nofrills.ca/en/peaches-cream-corn/p/20302676_EA,2026-12-07
 no-frills,corn_tortilla,21364779_EA,President's Choice Corn Tortillas,200 g,https://www.nofrills.ca/en/corn-tortillas/p/21364779_EA,2026-12-07
-no-frills,cornstarch,20006692_EA,Gluten-Free Corn Starch,454 g,https://www.nofrills.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-17
+no-frills,cornstarch,20006692_EA,Gluten-Free Corn Starch,454 g,https://www.nofrills.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-24
 no-frills,cornstarch,21020366_EA,No Name 100% Pure Corn Starch,454 g,https://www.nofrills.ca/en/100-pure-corn-starch/p/21020366_EA,2026-12-07
 no-frills,cornstarch,21047841_EA,Rooster Corn Starch,454 g,https://www.nofrills.ca/en/corn-starch/p/21047841_EA,2026-12-07
 no-frills,couscous,20326517002_EA,"Casbah Couscous, Original",340 g,https://www.nofrills.ca/en/couscous-original/p/20326517002_EA,2026-12-07
@@ -165,7 +202,7 @@ no-frills,curry_powder,20617944_EA,Suraj Madras Curry Powder (Mild),400 g,https:
 no-frills,daikon,20082109001_KG,LoBok (Daikon Radish),,https://www.nofrills.ca/en/lobok-daikon-radish/p/20082109001_KG,2026-12-07
 no-frills,diced_tomatoes,20314629001_EA,Diced Tomatoes,796 ml,https://www.nofrills.ca/en/diced-tomatoes/p/20314629001_EA,2026-12-07
 no-frills,diced_tomatoes,20600787_EA,Diced Tomatoes,796 ml,https://www.nofrills.ca/en/diced-tomatoes/p/20600787_EA,2026-12-07
-no-frills,diced_tomatoes,20034188_EA,Diced Tomatoes,796 ml,https://www.nofrills.ca/en/diced-tomatoes/p/20034188_EA,2026-12-17
+no-frills,diced_tomatoes,20034188_EA,Diced Tomatoes,796 ml,https://www.nofrills.ca/en/diced-tomatoes/p/20034188_EA,2026-12-24
 no-frills,dijon,20032602001_EA,Maille Dijon Originale Mustard,500 ml,https://www.nofrills.ca/en/dijon-originale-mustard/p/20032602001_EA,2026-12-07
 no-frills,dijon,20050452001_EA,President's Choice Old Fashioned Dijon Mustard,325 ml,https://www.nofrills.ca/en/old-fashioned-dijon-mustard/p/20050452001_EA,2026-12-07
 no-frills,dill,20185183001_EA,"Fresh Dill, Baby",1 bunch,https://www.nofrills.ca/en/fresh-dill-baby/p/20185183001_EA,2026-12-07
@@ -269,8 +306,8 @@ no-frills,milk,20962518_EA,2% Regular Milk,4 l,https://www.nofrills.ca/en/2-regu
 no-frills,milk,21424991_EA,PūrFiltre Milk 2% Partly Skimmed,2 l,https://www.nofrills.ca/en/p-rfiltre-milk-2-partly-skimmed/p/21424991_EA,2026-12-07
 no-frills,mint,20139326001_EA,"Mint, Fresh",1 bunch,https://www.nofrills.ca/en/mint-fresh/p/20139326001_EA,2026-12-07
 no-frills,mirin,21503878_EA,Mizkan Sweet Cooking Seasoning (Mirin),355 ml,https://www.nofrills.ca/en/sweet-cooking-seasoning-mirin/p/21503878_EA,2026-12-07
-no-frills,mozzarella,21286208_EA,Pizza Mozzarella Shredded Cheese,320 g,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21286208_EA,2026-12-17
-no-frills,mozzarella,21060201_EA,Pizza Mozzarella Shredded Cheese,320 g,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21060201_EA,2026-12-17
+no-frills,mozzarella,21286208_EA,Pizza Mozzarella Shredded Cheese,320 g,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21286208_EA,2026-12-24
+no-frills,mozzarella,21060201_EA,Pizza Mozzarella Shredded Cheese,320 g,https://www.nofrills.ca/en/pizza-mozzarella-shredded-cheese/p/21060201_EA,2026-12-24
 no-frills,mozzarella,21082491_EA,Shredded Mozzarella,320 g,https://www.nofrills.ca/en/shredded-mozzarella/p/21082491_EA,2026-12-07
 no-frills,mung_beans,20558867_EA,Whole Mung Beans,1.8 kg,https://www.nofrills.ca/en/whole-mung-beans/p/20558867_EA,2026-12-07
 no-frills,mushroom,20738571_EA,President's Choice Whole White Mushrooms,454 g,https://www.nofrills.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-07
@@ -284,10 +321,10 @@ no-frills,nori,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,27 g,https://ww
 no-frills,okra,20091263001_KG,Okra,,https://www.nofrills.ca/en/okra/p/20091263001_KG,2026-12-07
 no-frills,olive_oil,20105368_EA,Gallo Extra Virgin Olive Oil,1 l,https://www.nofrills.ca/en/extra-virgin-olive-oil/p/20105368_EA,2026-12-07
 no-frills,olive_oil,20047715_EA,No Name 100% Extra Virgin Olive Oil,750 ml,https://www.nofrills.ca/en/100-extra-virgin-olive-oil/p/20047715_EA,2026-12-07
-no-frills,olive_oil,20156182001_EA,Rich Taste Extra Virgin Olive Oil,1 l,https://www.nofrills.ca/en/rich-taste-extra-virgin-olive-oil/p/20156182001_EA,2026-12-17
-no-frills,onion,20600991001_EA,"Farmer's Market Yellow Onions, 10 lb bag",4.54 kg,https://www.nofrills.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-07
+no-frills,olive_oil,20156182001_EA,Rich Taste Extra Virgin Olive Oil,1 l,https://www.nofrills.ca/en/rich-taste-extra-virgin-olive-oil/p/20156182001_EA,2026-12-24
+no-frills,onion,20600991001_EA,"Farmer's Market Yellow Onions, 10 lb bag",4.54 kg,https://www.nofrills.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-24
 no-frills,onion,20811994001_EA,"Yellow Onions, 3 lb Bag",1.36 kg,https://www.nofrills.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-17
-no-frills,onion_red,20811362001_EA,"Farmer's Market Red Onions, 3 lb Bag",1.36 kg,https://www.nofrills.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-07
+no-frills,onion_red,20811362001_EA,"Farmer's Market Red Onions, 3 lb Bag",1.36 kg,https://www.nofrills.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-24
 no-frills,onion_red,20134101001_KG,Red Onion,1 each,https://www.nofrills.ca/en/red-onion/p/20134101001_KG,2026-12-07
 no-frills,orange,21649536001_EA,Naturally Imperfect Oranges,1.81 kg,https://www.nofrills.ca/en/naturally-imperfect-oranges/p/21649536001_EA,2026-12-07
 no-frills,orange,20426078001_KG,Navel Orange,1 each,https://www.nofrills.ca/en/navel-orange/p/20426078001_KG,2026-12-07
@@ -315,7 +352,7 @@ no-frills,peanut_butter,20311582003_EA,Kraft Only Peanuts All Natural Crunchy Pe
 no-frills,peanut_butter,20311582001_EA,Kraft Only Peanuts All Natural Smooth Peanut Butter,750 g,https://www.nofrills.ca/en/only-peanuts-all-natural-smooth-peanut-butter/p/20311582001_EA,2026-12-07
 no-frills,peanuts,21519588_EA,Farmer's Market Unsalted Roasted Peanuts,400 g,https://www.nofrills.ca/en/unsalted-roasted-peanuts/p/21519588_EA,2026-12-07
 no-frills,peanuts,20996039_EA,"No Name Naturally Imperfect Roasted Peanuts, No Salt",907 g,https://www.nofrills.ca/en/naturally-imperfect-roasted-peanuts-no-salt/p/20996039_EA,2026-12-07
-no-frills,peanuts,20057990002_EA,Unsalted Peanuts,700 g,https://www.nofrills.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-17
+no-frills,peanuts,20057990002_EA,Unsalted Peanuts,700 g,https://www.nofrills.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-24
 no-frills,peas,21022277_EA,"Green Giant Peas Tender Young, Sweetlets",750 g,https://www.nofrills.ca/en/peas-tender-young-sweetlets/p/21022277_EA,2026-12-07
 no-frills,peas,20312260_EA,No Name Assorted Sizes Green Peas,750 g,https://www.nofrills.ca/en/assorted-sizes-green-peas/p/20312260_EA,2026-12-07
 no-frills,penne,20296241004_EA,"Italpasta Pasta, Penne Rigate",750 g,https://www.nofrills.ca/en/pasta-penne-rigate/p/20296241004_EA,2026-12-07
@@ -349,7 +386,7 @@ no-frills,red_wine_vinegar,20114879001_EA,Red Wine Vinegar,500 ml,https://www.no
 no-frills,red_wine_vinegar,20010471_EA,Red Wine Vinegar,500 ml,https://www.nofrills.ca/en/red-wine-vinegar/p/20010471_EA,2026-12-07
 no-frills,red_wine_vinegar,20934822_EA,Red Wine Vinegar,500 ml,https://www.nofrills.ca/en/red-wine-vinegar/p/20934822_EA,2026-12-07
 no-frills,rice_basmati,21035718_EA,Dainty Basmati Rice,900 g,https://www.nofrills.ca/en/basmati-rice/p/21035718_EA,2026-12-07
-no-frills,rice_basmati,20013920_EA,Pure Basmati Rice,1.81 kg,https://www.nofrills.ca/en/pure-basmati-rice/p/20013920_EA,2026-12-17
+no-frills,rice_basmati,20013920_EA,Pure Basmati Rice,1.81 kg,https://www.nofrills.ca/en/pure-basmati-rice/p/20013920_EA,2026-12-24
 no-frills,rice_basmati,20065191_EA,Tilda Pure Basmati Rice,907 g,https://www.nofrills.ca/en/pure-basmati-rice/p/20065191_EA,2026-12-07
 no-frills,rice_flour,21412794_EA,Glutinous Rice Flour,400 g,https://www.nofrills.ca/en/glutinous-rice-flour/p/21412794_EA,2026-12-07
 no-frills,rice_flour,21412730_EA,White Rice Flour,400 g,https://www.nofrills.ca/en/white-rice-flour/p/21412730_EA,2026-12-07
@@ -417,13 +454,13 @@ no-frills,thai_basil,21185313_EA,Thai Basil,28 g,https://www.nofrills.ca/en/thai
 no-frills,thyme,20618039_EA,Ground Thyme,80 g,https://www.nofrills.ca/en/ground-thyme/p/20618039_EA,2026-12-07
 no-frills,thyme,20132840_EA,Thyme Leaves,45 g,https://www.nofrills.ca/en/thyme-leaves/p/20132840_EA,2026-12-07
 no-frills,thyme,21117359_EA,Thyme Leaves,24 g,https://www.nofrills.ca/en/thyme-leaves/p/21117359_EA,2026-12-07
-no-frills,tofu_firm,21474765_EA,Rooster Extra Firm Tofu,454 g,https://www.nofrills.ca/en/extra-firm-tofu/p/21474765_EA,2026-12-07
-no-frills,tofu_firm,21474719_EA,Rooster Firm Tofu,454 g,https://www.nofrills.ca/en/firm-tofu/p/21474719_EA,2026-12-07
+no-frills,tofu_firm,21474765_EA,Rooster Extra Firm Tofu,454 g,https://www.nofrills.ca/en/extra-firm-tofu/p/21474765_EA,2026-12-24
+no-frills,tofu_firm,21474719_EA,Rooster Firm Tofu,454 g,https://www.nofrills.ca/en/firm-tofu/p/21474719_EA,2026-12-24
 no-frills,tofu_firm,20022239_EA,"Sunrise Tofu, Medium Firm",454 g,https://www.nofrills.ca/en/tofu-medium-firm/p/20022239_EA,2026-12-07
 no-frills,tofu_medium,20022239_EA,"Sunrise Tofu, Medium Firm",454 g,https://www.nofrills.ca/en/tofu-medium-firm/p/20022239_EA,2026-12-07
 no-frills,tomato,21720762001_EA,President's Choice Solerama San Marzano-Type Roma Tomatoes,454 g,https://www.nofrills.ca/en/solerama-san-marzano-type-roma-tomatoes/p/21720762001_EA,2026-12-07
 no-frills,tomato,20143381001_KG,Roma Tomatoes,,https://www.nofrills.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-07
-no-frills,tomato_paste,20934088_EA,Mutti Tomato Paste,156 ml,https://www.nofrills.ca/en/tomato-paste/p/20934088_EA,2026-12-07
+no-frills,tomato_paste,20934088_EA,Mutti Tomato Paste,156 ml,https://www.nofrills.ca/en/tomato-paste/p/20934088_EA,2026-12-24
 no-frills,tomato_paste,20118094_EA,No Name Pure Tomato Paste,156 ml,https://www.nofrills.ca/en/pure-tomato-paste/p/20118094_EA,2026-12-07
 no-frills,tomato_paste,20000527_EA,Unico Tomato Paste,156 ml,https://www.nofrills.ca/en/tomato-paste/p/20000527_EA,2026-12-07
 no-frills,tostadas,21117787_EA,Corn Tostadas Original Flavor With Sea Salt,350 g,https://www.nofrills.ca/en/corn-tostadas-original-flavor-with-sea-salt/p/21117787_EA,2026-12-07
@@ -432,8 +469,8 @@ no-frills,turmeric,20617737_EA,Suraj Ground Turmeric,400 g,https://www.nofrills.
 no-frills,udon,20570578_EA,Heiwa Sanuki-Style Udon,1.25 kg,https://www.nofrills.ca/en/sanuki-style-udon/p/20570578_EA,2026-12-07
 no-frills,udon,20354811_EA,President's Choice Udon Noodles,800 g,https://www.nofrills.ca/en/udon-noodles/p/20354811_EA,2026-12-07
 no-frills,veg_stock,21189609_EA,No Name Vegetable Broth,900 ml,https://www.nofrills.ca/en/vegetable-broth/p/21189609_EA,2026-12-07
-no-frills,veg_stock,20705902_EA,No Salt Added Vegetable Broth,900 ml,https://www.nofrills.ca/en/no-salt-added-vegetable-broth/p/20705902_EA,2026-12-17
-no-frills,veg_stock,20322348005_EA,Ready to Use Vegetable Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,2026-12-17
+no-frills,veg_stock,20705902_EA,No Salt Added Vegetable Broth,900 ml,https://www.nofrills.ca/en/no-salt-added-vegetable-broth/p/20705902_EA,2026-12-24
+no-frills,veg_stock,20322348005_EA,Ready to Use Vegetable Broth,900 ml,https://www.nofrills.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,2026-12-24
 no-frills,vermicelli,20659463_EA,Rice Vermicelli Noodles,225 g,https://www.nofrills.ca/en/rice-vermicelli-noodles/p/20659463_EA,2026-12-07
 no-frills,wheat_noodle,21681295_EA,Blue Dragon Wheat Noodles Ramen Noodles,300 g,https://www.nofrills.ca/en/wheat-noodles-ramen-noodles/p/21681295_EA,2026-12-07
 no-frills,white_fish,21473748_EA,Basa Fillets,908 g,https://www.nofrills.ca/en/basa-fillets/p/21473748_EA,2026-12-07
@@ -448,76 +485,144 @@ no-frills,worcestershire,21396647_EA,No Name Worcestershire Sauce,295 ml,https:/
 no-frills,zucchini,21294808001_EA,Naturally Imperfect Zucchini,1.02 kg,https://www.nofrills.ca/en/naturally-imperfect-zucchini/p/21294808001_EA,2026-12-07
 no-frills,zucchini,20426596001_KG,Zucchini,,https://www.nofrills.ca/en/zucchini/p/20426596001_KG,2026-12-07
 pricesmart,avocado,,"Avocado - Ripe, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Avocado,2026-12-17
+pricesmart,avocado,4046,"Avocados - Ripe, Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Avocado,2026-12-24
 pricesmart,beef_stock,,"Western Family - Beef Broth, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Beef+stock,2026-12-17
+pricesmart,beef_stock,00062639329600,"Western Family - Beef Broth, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Beef+stock,2026-12-24
+pricesmart,bell_pepper,4065,"Bell Peppers - Green Field Grown, Fresh, 240 Gram",240 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Bell+peppers,2026-12-24
 pricesmart,bell_pepper,,"Peppers - Bell Green, 240 Gram",240 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Bell+peppers,2026-12-17
 pricesmart,bell_pepper,,"Peppers - Bell Red, 226 Gram",226 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Bell+peppers,2026-12-17
 pricesmart,bell_pepper,,"Windset Farms - Bell Peppers Trio, 908 Gram",908 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Bell+peppers,2026-12-17
+pricesmart,bell_pepper,00066602200002,"Windset Farms - Bell Peppers, Sweet, Mixed Coloured, 908 Gram",908 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Bell+peppers,2026-12-24
+pricesmart,black_beans,00062639355821,"Western Family - Black Beans, 398 Millilitre",398 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Black+beans,2026-12-24
 pricesmart,bok_choy,,"Bok Choy - Baby, 1 Kilogram",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Baby+bok+choy,2026-12-17
+pricesmart,bok_choy,9147,"Bok Choy - Baby, Fresh, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Baby+bok+choy,2026-12-24
 pricesmart,broccoli,,"Broccoli - Crowns, 280 Gram",280 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Broccoli,2026-12-17
+pricesmart,broccoli,4548,"Broccoli - Crowns, Fresh, 280 Gram",280 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Broccoli,2026-12-24
 pricesmart,brown_sugar,,"Rogers - Dark Brown Sugar, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Brown+sugar,2026-12-17
 pricesmart,brown_sugar,,"Western Family - Demerara Brown Sugar, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Brown+sugar,2026-12-17
 pricesmart,butter,,"Western Family - Salted Butter, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Butter,2026-12-17
-pricesmart,canola_oil,00062639332532,"Western Family - Pure Canola Oil, 3 Litre",3 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/product/western-family-pure-canola-oil-id-00062639332532,2026-12-17
+pricesmart,butter,00062639328511,"Western Family - Salted Creamery Butter, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Butter,2026-12-24
+pricesmart,canola_oil,00062639332532,"Western Family - Pure Canola Oil, 3 Litre",3 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/product/western-family-pure-canola-oil-id-00062639332532,2026-12-24
 pricesmart,canola_oil,,"Western Family - Pure Canola Oil, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Canola+oil,2026-12-17
+pricesmart,canola_oil,00062639332556,"Western Family - Pure Canola Oil, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Canola+oil,2026-12-24
+pricesmart,carrot,4565,"Carrots - Nante Jumbo, Fresh, 400 Gram",400 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Carrots,2026-12-24
 pricesmart,cheddar,,"Western Family - Extra Old Cheddar Cheese, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Old+cheddar,2026-12-17
 pricesmart,cheddar,,"Western Family - Old Cheddar Cheese, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Old+cheddar,2026-12-17
 pricesmart,chicken_stock,,"Campbell's - Chicken Broth, 900 Millilitre",900 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Chicken+stock,2026-12-17
+pricesmart,chicken_stock,00063211121148,"Campbell's - Chicken Broth, 900 Millilitre",900 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Chicken+stock,2026-12-24
 pricesmart,chicken_stock,,"Western Family - Chicken Broth, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Chicken+stock,2026-12-17
+pricesmart,chicken_stock,00062639329587,"Western Family - Chicken Broth, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Chicken+stock,2026-12-24
+pricesmart,cilantro,4889,"Cilantro - Bunch, Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cilantro,2026-12-24
 pricesmart,cilantro,,"Cilantro - Fresh Bunch, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cilantro,2026-12-17
 pricesmart,corn,,"Green Giant - Sweet Corn Niblets, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=frozen+corn+kernels,2026-12-17
+pricesmart,corn,00190569423218,"Green Giant - Whole Kernel Corn - Niblets, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=frozen+corn+kernels,2026-12-24
 pricesmart,cornstarch,,"Fleischmann's - Canada Corn Starch, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cornstarch,2026-12-17
+pricesmart,cornstarch,00761720989951,"Fleischmann's - Canada Corn Starch, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cornstarch,2026-12-24
 pricesmart,cornstarch,,"Western Family - Corn Starch, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cornstarch,2026-12-17
+pricesmart,cornstarch,00062639174200,"Western Family - Corn Starch, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Cornstarch,2026-12-24
+pricesmart,crushed_tomatoes,00058807656104,"Aylmer - Canned Crushed Tomatoes, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Crushed+tomatoes,2026-12-24
 pricesmart,crushed_tomatoes,,"Aylmer - Crushed Tomatoes, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Crushed+tomatoes,2026-12-17
 pricesmart,crushed_tomatoes,,"Only Goodness - Crushed Tomatoes, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Crushed+tomatoes,2026-12-17
+pricesmart,crushed_tomatoes,00062639369552,"Only Goodness - Crushed Tomatoes, No Salt Added, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Crushed+tomatoes,2026-12-24
 pricesmart,daikon,,"Lo Bok - White Radish, Fresh, 1 Kilogram",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=daikon+white+radish,2026-12-17
+pricesmart,daikon,1141,"Lo Bok - White Radish, Fresh, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=daikon+white+radish,2026-12-24
 pricesmart,daikon,,"Radish - Daikon, Lo Bok, 645 Gram",645 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=daikon+white+radish,2026-12-17
+pricesmart,daikon,4598,"Radish - Daikon, Lo Bok, 645 Gram",645 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=daikon+white+radish,2026-12-24
+pricesmart,diced_tomatoes,00058807665618,"Aylmer - Canned Diced Tomatoes, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Diced+tomatoes,2026-12-24
 pricesmart,diced_tomatoes,,"Aylmer - Diced Tomatoes, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Diced+tomatoes,2026-12-17
 pricesmart,diced_tomatoes,,"Western Family - Diced Tomatoes in Juice, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Diced+tomatoes,2026-12-17
+pricesmart,diced_tomatoes,00062639177300,"Western Family - Diced Tomatoes In Juice, 796 Millilitre",796 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Diced+tomatoes,2026-12-24
+pricesmart,eggs,00062639394981,"Western Family - Large White Eggs Cello, 30 Each",30 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=large+eggs+dozen,2026-12-24
+pricesmart,flour,00062639193362,"Western Family - All Purpose Flour, Unbleached, 2.5 Kilogram",2.5 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=All-purpose+flour,2026-12-24
+pricesmart,flour,00062639304539,"Western Family - All Purpose Flour, Unbleached, 5 Kilogram",5 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=All-purpose+flour,2026-12-24
 pricesmart,flour,,"Western Family - Unbleached All Purpose Flour, 2.5 Kilogram",2.5 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=All-purpose+flour,2026-12-17
 pricesmart,flour,,"Western Family - Unbleached All Purpose Flour, 5 Kilogram",5 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=All-purpose+flour,2026-12-17
+pricesmart,garlic,00625195100030,"Garlic - Bulb, Mesh, 3 Each",3 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=garlic+bulbs,2026-12-24
+pricesmart,garlic,00627429000109,"Garlic - Fresh Mesh Bag, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=garlic+bulbs,2026-12-24
 pricesmart,garlic,,"Garlic - Fresh Mesh, 1 Kilogram",1 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=garlic+bulbs,2026-12-17
 pricesmart,garlic,,"Garlic - Fresh, 3 Each",3 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=garlic+bulbs,2026-12-17
 pricesmart,ginger,,"Ginger Root - Fresh, 1 Pound",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Fresh+ginger,2026-12-17
+pricesmart,ginger,4612,"Ginger Root - Fresh, 1 Pound",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Fresh+ginger,2026-12-24
+pricesmart,greek_yogurt,00056800202458,"Oikos - Greek Yogurt 0% M.F. - Plain, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Plain+Greek+yogurt,2026-12-24
+pricesmart,greek_yogurt,00056800202465,"Oikos - Greek Yogurt 2% M.F. - Plain, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Plain+Greek+yogurt,2026-12-24
 pricesmart,greek_yogurt,,"OIKOS - Plain Greek Yogurt 0%, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Plain+Greek+yogurt,2026-12-17
 pricesmart,greek_yogurt,,"OIKOS - Plain Greek Yogurt 2%, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Plain+Greek+yogurt,2026-12-17
 pricesmart,green_beans,,"Beans - Green Long, 350 Gram",350 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+beans,2026-12-17
 pricesmart,green_beans,,"Beans - Green Whole Fresh, 1 Pound",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+beans,2026-12-17
+pricesmart,green_beans,4527,"Beans - Green, Long, 350 Gram",350 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+beans,2026-12-24
+pricesmart,green_beans,4066,"Beans - Green, Whole, Fresh, 1 Pound",,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+beans,2026-12-24
+pricesmart,green_onion,00294810000002,"Green Onion - Chinese, Fresh, 346 Gram",346 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+onions,2026-12-24
 pricesmart,green_onion,,"Green Onions - Chinese, 346 Gram",346 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+onions,2026-12-17
+pricesmart,green_onion,4068,"Green Onions - Scallions, Bunch, Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+onions,2026-12-24
 pricesmart,green_onion,,"Green Onions - Scallions, Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Green+onions,2026-12-17
+pricesmart,ground_pork,00294540000006,"PriceSmart Foods - Ground Pork Regular, 400 Gram",400 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Lean+ground+pork,2026-12-24
 pricesmart,ketchup,,"Western Family - Tomato Ketchup, 1 Litre",1 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Ketchup,2026-12-17
+pricesmart,ketchup,00062639324773,"Western Family - Tomato Ketchup, 1 Litre",1 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Ketchup,2026-12-24
 pricesmart,ketchup,,"Western Family - Tomato Ketchup, 750 Millilitre",750 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Ketchup,2026-12-17
+pricesmart,ketchup,00062639314606,"Western Family - Tomato Ketchup, 750 Millilitre",750 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Ketchup,2026-12-24
 pricesmart,lemongrass,,"Gold Coin - Lemongrass, 150 Gram",150 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Lemongrass,2026-12-17
 pricesmart,lettuce,,"Lettuce - Romaine Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Romaine+lettuce,2026-12-17
+pricesmart,lettuce,4640,"Lettuce - Romaine, Fresh, 1 Each",1 each,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Romaine+lettuce,2026-12-24
 pricesmart,mayo,,"Hellmann's - Real Mayonnaise, 750 Millilitre",750 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-17
+pricesmart,mayo,00068400616207,"Hellmann's - Real Mayonnaise, 750 Millilitre",750 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-24
 pricesmart,mayo,,"Hellmann's - Real Mayonnaise, 890 Millilitre",890 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-17
+pricesmart,mayo,00068400662600,"Hellmann's - Real Mayonnaise, 890 Millilitre",890 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-24
 pricesmart,mayo,,"Western Family - Mayonnaise, 890 Millilitre",890 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-17
+pricesmart,mayo,00062639365318,"Western Family - Mayonnaise, 890 Millilitre",890 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Mayonnaise,2026-12-24
 pricesmart,mozzarella,,"Cracker Barrel - Mozzarella Shredded Cheese, 320 Gram",320 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Shredded+mozzarella,2026-12-17
 pricesmart,mozzarella,,"Western Family - Mozzarella Shredded Cheese, 320 Gram",320 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Shredded+mozzarella,2026-12-17
+pricesmart,mozzarella,00062639350758,"Western Family - Pizza Mozzarella Shredded Cheese, 320 Gram",320 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Shredded+mozzarella,2026-12-24
+pricesmart,naan,00062639428938,"Bake Shop - Naan Plain, 472 Gram",472 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Naan,2026-12-24
 pricesmart,naan,,"The Bake Shop - Plain Naan Bread, 472 Gram",472 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Naan,2026-12-17
 pricesmart,olive_oil,,"Western Family - Extra Virgin Olive Oil, 1 Litre",1 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Olive+oil,2026-12-17
+pricesmart,olive_oil,00062639205584,"Western Family - Extra Virgin Olive Oil, 1 Litre",1 l,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Olive+oil,2026-12-24
 pricesmart,olive_oil,,"Western Family - Extra Virgin Olive Oil, 500 Millilitre",500 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Olive+oil,2026-12-17
+pricesmart,olive_oil,00062639203085,"Western Family - Extra Virgin Olive Oil, 500 Millilitre",500 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Olive+oil,2026-12-24
+pricesmart,onion,52,"Onions - Yellow, Mesh Bagged, 3lb, 1 Each",3 lb,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=yellow+onions,2026-12-24
 pricesmart,onion,,"Onions Yellow - Mesh Bag, 3lb, 1 Each",3 lb,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=yellow+onions,2026-12-17
 pricesmart,panko,,"Kikkoman - Panko Japenese Style Bread Crumbs, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Panko+breadcrumbs,2026-12-17
+pricesmart,panko,00041390050039,"Kikkoman - Panko Japenese Style Bread Crumbs, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Panko+breadcrumbs,2026-12-24
 pricesmart,panko,,"Western Family - Panko Bread Crumbs, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Panko+breadcrumbs,2026-12-17
+pricesmart,panko,00062639354107,"Western Family - Panko Plain Bread Crumbs, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Panko+breadcrumbs,2026-12-24
 pricesmart,peanuts,,"Western Family - Roasted Unsalted Peanuts, 500 Gram",500 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Roasted+unsalted+peanuts,2026-12-17
+pricesmart,peanuts,00062639378523,"Western Family - Roasted Unsalted Peanuts, 500 Gram",500 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Roasted+unsalted+peanuts,2026-12-24
 pricesmart,peas,,"Green Giant - Summer Sweet Peas, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=frozen+green+peas,2026-12-17
+pricesmart,peas,00190569423263,"Green Giant - Summer Sweet Peas, 750 Gram",750 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=frozen+green+peas,2026-12-24
+pricesmart,potato_baby,00629307230011,"The Little Potato Co - Little Mini Red Potatoes, 454 Gram",454 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Baby+potatoes,2026-12-24
 pricesmart,rice_basmati,,"Sundar - Basmati Rice, 8 Pound",8 lb,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-17
+pricesmart,rice_basmati,00062639342456,"Sundar - Premium White Basmati Rice, 8 Pound",8 lb,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-24
 pricesmart,rice_basmati,,"Western Family - Basmati Rice, 2 Kilogram",2 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-17
 pricesmart,rice_basmati,,"Western Family - Basmati Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-17
+pricesmart,rice_basmati,00062639300104,"Western Family - White Basmati Rice, 2 Kilogram",2 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-24
+pricesmart,rice_basmati,00062639300098,"Western Family - White Basmati Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Basmati+rice,2026-12-24
 pricesmart,rice_jasmine,,"Western Family - Jasmine Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Jasmine+rice,2026-12-17
+pricesmart,rice_jasmine,00062639184582,"Western Family - Jasmine Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Jasmine+rice,2026-12-24
+pricesmart,rice_short,08881300729004,"Rakki - Kshhikar Short Grain Premium Sushi Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-24
 pricesmart,rice_short,,"Rakki - Short Grain Rice, 907 Gram",907 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-17
 pricesmart,rice_short,,"Shirakiku - Premium Short Grain Rice, 2 Kilogram",2 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-17
+pricesmart,rice_short,00074410012830,"Shirakiku - Premium Short Grain Rice, 2 Kilogram",2 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-24
 pricesmart,rice_short,,"Shirakiku - Premium Short Grain Rice, 6.81 Kilogram",6.81 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-17
+pricesmart,rice_short,00074410010775,"Shirakiku - Premium Short Grain Rice, 6.81 Kilogram",6.81 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Short-grain+rice,2026-12-24
 pricesmart,shiitake,,"Mushrooms - Shiitake Fresh, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Fresh+shiitake+mushrooms,2026-12-17
+pricesmart,shiitake,06957937480662,"Mushrooms - Shiitake Fresh, 227 Gram",227 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Fresh+shiitake+mushrooms,2026-12-24
 pricesmart,sugar,,"Rogers - Granulated White Sugar, 4 Kilogram",4 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=White+sugar,2026-12-17
+pricesmart,sugar,00063111103312,"Rogers - Granulated White Sugar, 4 Kilogram",4 kg,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=White+sugar,2026-12-24
 pricesmart,tofu_firm,,"Sunrise - Extra Firm Tofu, 350 Gram",350 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Firm+tofu,2026-12-17
+pricesmart,tofu_firm,00057864000080,"Sunrise - Tofu, Extra Firm, 350 Gram",350 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Firm+tofu,2026-12-24
 pricesmart,tomato_paste,,"Mutti - Tomato Paste, 156 Millilitre",156 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Tomato+paste,2026-12-17
+pricesmart,tomato_paste,00854693000904,"Mutti - Tomato Paste, 156 Millilitre",156 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Tomato+paste,2026-12-24
+pricesmart,tomato_paste,00710996009009,"NONNA PIA'S - Tomato Paste, 200 Gram",200 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Tomato+paste,2026-12-24
 pricesmart,tomato_paste,,"Nonna Pia's - Tomato Paste, 200 Millilitre",200 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Tomato+paste,2026-12-17
 pricesmart,veg_stock,,"Campbell's - Vegetable Broth, 900 Millilitre",900 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Vegetable+stock,2026-12-17
+pricesmart,veg_stock,00063211182460,"Campbell's - Vegetable Broth, 900 Millilitre",900 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Vegetable+stock,2026-12-24
+pricesmart,veg_stock,00062639354022,"Western Family - Vegetable Broth - Low Sodium, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Vegetable+stock,2026-12-24
 pricesmart,veg_stock,,"Western Family - Vegetable Broth, 946 Millilitre",946 ml,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Vegetable+stock,2026-12-17
+pricesmart,wholegrain_bread,00060885000519,"Country Harvest - Whole Grain & Protein Blend Bread, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=whole+grain+bread+loaf,2026-12-24
 pricesmart,wholegrain_bread,,"Country Harvest - Whole Grain & Protein Bread, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=whole+grain+bread+loaf,2026-12-17
+pricesmart,wholegrain_bread,00062639364250,"Western Family - 100% Whole Wheat Traditional Loaf, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=whole+grain+bread+loaf,2026-12-24
 pricesmart,wholegrain_bread,,"Western Family - Whole Wheat Bread, 600 Gram",600 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=whole+grain+bread+loaf,2026-12-17
 pricesmart,zucchini,,"Zucchini - Fresh, 400 Gram",400 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Zucchini,2026-12-17
+pricesmart,zucchini,4067,"Zucchini - Green Squash, Fresh, 400 Gram",400 g,https://www.pricesmartfoods.com/sm/pickup/rsid/2274/results?q=Zucchini,2026-12-24
 safeway,anchovy,aurora-anchovy-fillets-in-olive-oil-50-g,Aurora Anchovy Fillets in Olive Oil 50 g,50 g,https://www.safeway.ca/products/aurora-anchovy-fillets-in-olive-oil-50-g,2026-12-07
 safeway,apple,compliments-ambrosia-apples-1.36-kg,Compliments Ambrosia Apples 1.36 kg,1.36 kg,https://www.safeway.ca/products/compliments-ambrosia-apples-1.36-kg,2026-12-07
 safeway,apple,compliments-apples-gala-1.36-kg,Compliments Apples Gala 1.36 kg,1.36 kg,https://www.safeway.ca/products/compliments-apples-gala-1.36-kg,2026-12-07
@@ -526,6 +631,7 @@ safeway,apple_cider_vinegar,compliments-apple-cider-vinegar-500-ml,Compliments A
 safeway,apple_cider_vinegar,compliments-vinegar-apple-cider-1-l,Compliments Vinegar Apple Cider 1 L,1 l,https://www.safeway.ca/products/compliments-vinegar-apple-cider-1-l,2026-12-07
 safeway,avocado,avocado-hass-large-1-count,Avocado Hass Large 1 Count,1 each,https://www.safeway.ca/products/avocado-hass-large-1-count,2026-12-07
 safeway,avocado,hass-avocados-5-count-(ripe-in-3-5-days),Hass Avocados 5 Count (Ripe in 3-5 days),5 each,https://www.safeway.ca/products/hass-avocados-5-count-(ripe-in-3-5-days),2026-12-17
+safeway,avocado,,Hass Avocados 5 Count (Ripe in 3-5 days),5 each,https://www.safeway.ca/?query=Avocado&tab=products,2026-12-24
 safeway,avocado,large-avocado-1-count,Large Avocado 1 Count,1 each,https://www.safeway.ca/products/large-avocado-1-count,2026-12-07
 safeway,bacon,compliments-bacon-naturally-smoked-375-g,Compliments Bacon Naturally Smoked 375 g,375 g,https://www.safeway.ca/products/compliments-bacon-naturally-smoked-375-g,2026-12-07
 safeway,bacon,mitchell-s-heritage-bacon-thick-sliced-1-kg,Mitchell's Heritage Bacon Thick Sliced 1 kg,1 kg,https://www.safeway.ca/products/mitchell-s-heritage-bacon-thick-sliced-1-kg,2026-12-07
@@ -536,9 +642,13 @@ safeway,bay_leaf,compliments-spices-bay-leaves-22-g,Compliments Spices Bay Leave
 safeway,bean_sprouts,bean-sprouts-227-g,Bean Sprouts 227 g,227 g,https://www.safeway.ca/products/bean-sprouts-227-g,2026-12-07
 safeway,bean_sprouts,vh-gluten-free-canned-bean-sprouts-796-ml,VH Gluten Free Canned Bean Sprouts 796 ml,796 ml,https://www.safeway.ca/products/vh-gluten-free-canned-bean-sprouts-796-ml,2026-12-07
 safeway,beef_stock,campbell-s-beef-broth-900-ml,Campbell's Beef Broth 900 ml,900 ml,https://www.safeway.ca/products/campbell-s-beef-broth-900-ml,2026-12-17
+safeway,beef_stock,,Campbell's Beef Broth 900 ml,900 ml,https://www.safeway.ca/?query=Beef%20stock&tab=products,2026-12-24
+safeway,beef_stock,,Campbell's Concentrated Broth Beef 250 ml,250 ml,https://www.safeway.ca/?query=Beef%20stock&tab=products,2026-12-24
 safeway,bell_pepper,145154EA,Bell Peppers Assorted 908 g,908 g,https://voila.ca/products/bell-peppers-assorted-908-g/145154EA,2026-12-07
 safeway,bell_pepper,138958EA,Compliments Sweet Bell Peppers 3 Pack,3 each,https://voila.ca/products/compliments-sweet-bell-peppers-3-pack/138958EA,2026-12-07
+safeway,black_beans,,Compliments Balance Canned Black Beans No Salt Added 540 ml,540 ml,https://www.safeway.ca/?query=Black%20beans&tab=products,2026-12-24
 safeway,black_beans,compliments-black-beans-540-ml,Compliments Black Beans 540 ml,540 ml,https://www.safeway.ca/products/compliments-black-beans-540-ml,2026-12-17
+safeway,black_beans,,Compliments Canned Black Beans 540 ml,540 ml,https://www.safeway.ca/?query=Black%20beans&tab=products,2026-12-24
 safeway,black_beans,compliments-no-salt-added-canned-black-beans-540-ml,Compliments No Salt Added Canned Black Beans 540 ml,540 ml,https://www.safeway.ca/products/compliments-no-salt-added-canned-black-beans-540-ml,2026-12-17
 safeway,black_beans,primo-black-beans-540-ml,Primo Black Beans 540 ml,540 ml,https://www.safeway.ca/products/primo-black-beans-540-ml,2026-12-07
 safeway,black_olives,compliments-black-olives-medium-pitted-ripe-398-ml,Compliments Black Olives Medium Pitted Ripe 398 ml,398 ml,https://www.safeway.ca/products/compliments-black-olives-medium-pitted-ripe-398-ml,2026-12-07
@@ -555,6 +665,9 @@ safeway,burger_bun,dempsters-signature-the-gold-burger-buns-8-pack,Dempster's Si
 safeway,butter,206849EA,Compliments Butter Salted 454 g,454 g,https://voila.ca/products/compliments-butter-salted-454-g/206849EA,2026-12-07
 safeway,butter,440853EA,Compliments Salted Butter 454 g,454 g,https://voila.ca/products/compliments-salted-butter-454-g/440853EA,2026-12-07
 safeway,butter,573805EA,Lactantia Butter Salted 125 g,125 g,https://www.safeway.ca/products/lactantia-butter-salted-125-g,2026-12-17
+safeway,butter,,Lactantia Butter Salted 81% European Style 250 g,250 g,https://www.safeway.ca/?query=Butter&tab=products,2026-12-24
+safeway,butter,,Lactantia Butter Sticks Salted 454 g,454 g,https://www.safeway.ca/?query=Butter&tab=products,2026-12-24
+safeway,butter,,My Country Butter Sticks Unsalted 454 g,454 g,https://www.safeway.ca/?query=Butter&tab=products,2026-12-24
 safeway,canned_salmon,clover-leaf-canned-pink-salmon-wild-pacific-low-sodium-213-g,Clover Leaf Canned Pink Salmon Wild Pacific Low Sodium 213 g,213 g,https://www.safeway.ca/products/clover-leaf-canned-pink-salmon-wild-pacific-low-sodium-213-g,2026-12-07
 safeway,canned_salmon,raincoast-trading-wild-pink-salmon-traditional-160-g,Raincoast Trading Wild Pink Salmon Traditional 160 g,160 g,https://www.safeway.ca/products/raincoast-trading-wild-pink-salmon-traditional-160-g,2026-12-07
 safeway,canned_tuna,clover-leaf-canned-chunk-light-tuna-skipjack-in-water-170-g,Clover Leaf Canned Chunk Light Tuna Skipjack In Water 170 g,170 g,https://www.safeway.ca/products/clover-leaf-canned-chunk-light-tuna-skipjack-in-water-170-g,2026-12-07
@@ -565,16 +678,22 @@ safeway,canola_oil,135163EA,Compliments Canola Oil 100% Pure 946 ml,946 ml,https
 safeway,canola_oil,242653EA,Compliments Canola Oil Pure 3 L,3 l,https://voila.ca/products/compliments-canola-oil-pure-3-l/242653EA,2026-12-07
 safeway,capers,panache-capers-in-brine-130-ml,Panache Capers In Brine 130 ml,130 ml,https://www.safeway.ca/products/panache-capers-in-brine-130-ml,2026-12-07
 safeway,carrot,618244EA,Compliments Carrots 1.36 kg,1.36 kg,https://www.safeway.ca/products/compliments-carrots-1.36-kg,2026-12-17
+safeway,carrot,,Compliments Carrots 1.36 kg,1.36 kg,https://www.safeway.ca/?query=Carrots&tab=products,2026-12-24
 safeway,carrot,588862EA,Nantes Carrots 454 g,454 g,https://voila.ca/products/nantes-carrots-454-g/588862EA,2026-12-07
 safeway,cashews,compliments-cashews-roasted-and-unsalted-200-g,Compliments Cashews Roasted And Unsalted 200 g,200 g,https://www.safeway.ca/products/compliments-cashews-roasted-and-unsalted-200-g,2026-12-07
 safeway,cashews,compliments-roasted-cashews-unsalted-275-g,Compliments Roasted Cashews Unsalted 275 g,275 g,https://www.safeway.ca/products/compliments-roasted-cashews-unsalted-275-g,2026-12-07
 safeway,cashews,dan-d-pak-cashews-unsalted-454-g,Dan D Pak Cashews Unsalted 454 g,454 g,https://www.safeway.ca/products/dan-d-pak-cashews-unsalted-454-g,2026-12-07
 safeway,cauliflower,cauliflower-1-count,Cauliflower 1 Count,1 each,https://www.safeway.ca/products/cauliflower-1-count,2026-12-07
 safeway,celery,celery-1-bunch-,Celery 1 Bunch,1 bunch,https://www.safeway.ca/products/celery-1-bunch-,2026-12-17
+safeway,celery,,Celery 1 Bunch,1 each,https://www.safeway.ca/?query=Celery&tab=products,2026-12-24
 safeway,celery,celery-cello-1-bunch-,Celery Cello 1 Bunch,1 bunch,https://www.safeway.ca/products/celery-cello-1-bunch-,2026-12-17
+safeway,celery,,Celery Cello 1 Bunch,1 each,https://www.safeway.ca/?query=Celery&tab=products,2026-12-24
 safeway,cheddar,armstrong-cheese-yellow-old-cheddar-210-g,Armstrong Cheese Yellow Old Cheddar 210 g,210 g,https://www.safeway.ca/products/armstrong-cheese-yellow-old-cheddar-210-g,2026-12-07
 safeway,cheddar,compliments-block-cheese-extra-old-cheddar-white-400-g,Compliments Block Cheese Extra Old Cheddar White 400 g,400 g,https://www.safeway.ca/products/compliments-block-cheese-extra-old-cheddar-white-400-g,2026-12-07
 safeway,cheddar,compliments-cheese-light-old-cheddar-block-400-g,Compliments Cheese Light Old Cheddar Block 400 g,400 g,https://www.safeway.ca/products/compliments-cheese-light-old-cheddar-block-400-g,2026-12-07
+safeway,cheddar,,Cracker Barrel Cheese Old Cheddar 400 g,400 g,https://www.safeway.ca/?query=Old%20cheddar&tab=products,2026-12-24
+safeway,cheddar,,Cracker Barrel Cheese Old Cheddar 740 g,740 g,https://www.safeway.ca/?query=Old%20cheddar&tab=products,2026-12-24
+safeway,cheddar,,Cracker Barrel Shredded Cheese Old Cheddar 320 g,320 g,https://www.safeway.ca/?query=Old%20cheddar&tab=products,2026-12-24
 safeway,cheese_curds,armstrong-snacking-cheese-curds-nibblers-original-200-g,Armstrong Snacking Cheese Curds Nibblers Original 200 g,200 g,https://www.safeway.ca/products/armstrong-snacking-cheese-curds-nibblers-original-200-g,2026-12-07
 safeway,cheese_curds,bothwell-cheese-white-squeak-rs-cheese-curds-450-g,Bothwell Cheese white squeak'rs Cheese Curds 450 g,450 g,https://www.safeway.ca/products/bothwell-cheese-white-squeak-rs-cheese-curds-450-g,2026-12-07
 safeway,cherry_tomato,mutti-canned-cherry-tomatoes-398-ml,Mutti Canned Cherry Tomatoes 398 ml,398 ml,https://www.safeway.ca/products/mutti-canned-cherry-tomatoes-398-ml,2026-12-07
@@ -582,14 +701,19 @@ safeway,cherry_tomato,nature-fresh-farms-dramas-cherry-tomatoes-red-on-the-vine-
 safeway,chicken_breast,933556KG,Compliments Chicken Breast Air Chilled Boneless Skinless Value Size,1.6 kg,https://voila.ca/products/compliments-chicken-breast-air-chilled-boneless-skinless-value-size/933556KG,2026-12-07
 safeway,chicken_breast,340841KG,Compliments Chicken Breasts Boneless Skinless Value Size,0.85 kg,https://voila.ca/products/compliments-chicken-breasts-boneless-skinless-value-size/340841KG,2026-12-07
 safeway,chicken_breast,433464KG,Compliments Naturally Simple Chicken Breasts Boneless Skinless 2 Count,0.366 kg,https://voila.ca/products/compliments-naturally-simple-chicken-breasts-boneless-skinless-2-count/433464KG,2026-12-07
+safeway,chicken_stock,,Campbell's Broth 30% Less Sodium Chicken 900 ml,900 ml,https://www.safeway.ca/?query=Chicken%20stock&tab=products,2026-12-24
 safeway,chicken_stock,campbell-s-chicken-broth-ready-to-serve-900-ml,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.safeway.ca/products/campbell-s-chicken-broth-ready-to-serve-900-ml,2026-12-17
+safeway,chicken_stock,,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.safeway.ca/?query=Chicken%20stock&tab=products,2026-12-24
+safeway,chicken_stock,,Campbell's Concentrated Broth Chicken 250 ml,250 ml,https://www.safeway.ca/?query=Chicken%20stock&tab=products,2026-12-24
 safeway,chicken_thigh,933507KG,Compliments Boneless Skinless Chicken Thighs,1.59 kg,https://voila.ca/products/compliments-boneless-skinless-chicken-thighs/933507KG,2026-12-07
 safeway,chicken_thigh,340818KG,Compliments Chicken Thighs Boneless Skinless,0.57 kg,https://voila.ca/products/compliments-chicken-thighs-boneless-skinless/340818KG,2026-12-07
 safeway,chicken_thigh,340842KG,Compliments Chicken Thighs Boneless Skinless Value Pack,0.85 kg,https://voila.ca/products/compliments-chicken-thighs-boneless-skinless-value-pack/340842KG,2026-12-07
 safeway,chicken_wings,compliments-raised-without-antibiotics-chicken-wings-split-,Compliments Raised Without Antibiotics Chicken Wings Split,,https://www.safeway.ca/products/compliments-raised-without-antibiotics-chicken-wings-split-,2026-12-07
 safeway,chickpea_flour,good-eats-gluten-free-chick-pea-flour-500-g,Good Eats Gluten-Free Chick Pea Flour 500 g,500 g,https://www.safeway.ca/products/good-eats-gluten-free-chick-pea-flour-500-g,2026-12-07
 safeway,chickpeas,compliments-balance-canned-chick-peas-no-salt-added-540-ml,Compliments Balance Canned Chick Peas No Salt Added 540 ml,540 ml,https://www.safeway.ca/products/compliments-balance-canned-chick-peas-no-salt-added-540-ml,2026-12-17
+safeway,chickpeas,,Compliments Balance Canned Chick Peas No Salt Added 540 ml,540 ml,https://www.safeway.ca/?query=Chickpeas&tab=products,2026-12-24
 safeway,chickpeas,compliments-canned-chick-peas-540-ml,Compliments Canned Chick Peas 540 ml,540 ml,https://www.safeway.ca/products/compliments-canned-chick-peas-540-ml,2026-12-17
+safeway,chickpeas,,Compliments Canned Chick Peas 540 ml,540 ml,https://www.safeway.ca/?query=Chickpeas&tab=products,2026-12-24
 safeway,chickpeas,unico-chickpeas-no-salt-added-540-ml,Unico Chickpeas No Salt Added 540 ml,540 ml,https://www.safeway.ca/products/unico-chickpeas-no-salt-added-540-ml,2026-12-07
 safeway,chili_powder,club-house-chili-powder-138-g,Club House Chili Powder 138 g,138 g,https://www.safeway.ca/products/club-house-chili-powder-138-g,2026-12-07
 safeway,chili_powder,compliments-spice-chili-powder-155-g,Compliments Spice Chili Powder 155 g,155 g,https://www.safeway.ca/products/compliments-spice-chili-powder-155-g,2026-12-07
@@ -614,9 +738,11 @@ safeway,coriander,mccormick-gourmet-spice-ground-coriander-seed-28-g,McCormick G
 safeway,corn,best-buy-frozen-whole-kernel-corn-750-g,Best Buy Frozen Whole Kernel Corn 750 g,750 g,https://www.safeway.ca/products/best-buy-frozen-whole-kernel-corn-750-g,2026-12-07
 safeway,corn,green-giant-frozen-whole-kernel-corn-750-g,Green Giant Frozen Whole Kernel Corn 750 g,750 g,https://www.safeway.ca/products/green-giant-frozen-whole-kernel-corn-750-g,2026-12-07
 safeway,corn_tortilla,grimm-s-fine-foods-corn-tortilla-wrap-295-g,Grimm's Fine Foods Corn Tortilla Wrap 295 g,295 g,https://www.safeway.ca/products/grimm-s-fine-foods-corn-tortilla-wrap-295-g,2026-12-17
+safeway,corn_tortilla,,Grimm's Fine Foods Corn Tortilla Wrap 295 g,295 g,https://www.safeway.ca/?query=Corn%20tortillas&tab=products,2026-12-24
 safeway,corn_tortilla,tia-rosa-tortillas-yellow-corn-320-g,Tia Rosa Tortillas Yellow Corn 320 g,320 g,https://www.safeway.ca/products/tia-rosa-tortillas-yellow-corn-320-g,2026-12-07
 safeway,cornstarch,680948EA,Compliments Corn Starch 450 g,450 g,https://voila.ca/products/compliments-corn-starch-450-g/680948EA,2026-12-07
 safeway,cornstarch,216261EA,Fleischmann's Gluten-Free Canada Corn Starch 454 g,454 g,https://www.safeway.ca/products/fleischmann-s-gluten-free-canada-corn-starch-454-g,2026-12-17
+safeway,cornstarch,,Fleischmann's Gluten-Free Canada Corn Starch 454 g,454 g,https://www.safeway.ca/?query=Cornstarch&tab=products,2026-12-24
 safeway,couscous,compliments-low-fat-couscous-original-340-g,Compliments Low Fat Couscous Original 340 g,340 g,https://www.safeway.ca/products/compliments-low-fat-couscous-original-340-g,2026-12-07
 safeway,couscous,osem-couscous-toasted-250-g,Osem Couscous Toasted 250 g,250 g,https://www.safeway.ca/products/osem-couscous-toasted-250-g,2026-12-07
 safeway,couscous,tipiak-couscous-500-g,Tipiak Couscous 500 g,500 g,https://www.safeway.ca/products/tipiak-couscous-500-g,2026-12-07
@@ -659,7 +785,10 @@ safeway,fish_sauce,1300566EA,Kim Phat Fish Sauce 298 ml,298 ml,https://voila.ca/
 safeway,fish_sauce,334765EA,Squid Brand Fish Sauce 725 ml,725 ml,https://voila.ca/products/squid-brand-fish-sauce-725-ml/334765EA,2026-12-07
 safeway,flour,935240EA,Compliments All Purpose Flour 2.5 kg,2.5 kg,https://voila.ca/products/compliments-all-purpose-flour-2-5-kg/935240EA,2026-12-07
 safeway,flour,96540EA,Robin Hood All Purpose Flour Original 1 kg,1 kg,https://voila.ca/products/robin-hood-all-purpose-flour-original-1-kg/96540EA,2026-12-07
+safeway,flour,,Robin Hood All Purpose Flour Unbleached 2.5 kg,2.5 kg,https://www.safeway.ca/?query=All-purpose%20flour&tab=products,2026-12-24
+safeway,flour,,Robin Hood All Purpose Flour Unbleached Value Size 5 kg,5 kg,https://www.safeway.ca/?query=All-purpose%20flour&tab=products,2026-12-24
 safeway,flour,96510EA,Robin Hood Flour All Purpose Original 2.5 kg,2.5 kg,https://www.safeway.ca/products/robin-hood-flour-all-purpose-original-2.5-kg,2026-12-17
+safeway,flour,,Robin Hood Flour All Purpose Original 2.5 kg,2.5 kg,https://www.safeway.ca/?query=All-purpose%20flour&tab=products,2026-12-24
 safeway,flour_tortilla,grimm-s-fine-foods-tortillas-flour-and-corn-10-inch-600-g,Grimm's Fine Foods Tortillas Flour And Corn 10-Inch 600 g,600 g,https://www.safeway.ca/products/grimm-s-fine-foods-tortillas-flour-and-corn-10-inch-600-g,2026-12-07
 safeway,flour_tortilla,tia-rosa-tortillas-white-flour-275-g,Tia Rosa Tortillas White Flour 275 g,275 g,https://www.safeway.ca/products/tia-rosa-tortillas-white-flour-275-g,2026-12-07
 safeway,flour_tortilla,tia-rosa-white-flour-tortillas-large--384-g,Tia Rosa White Flour Tortillas Large 384 g,384 g,https://www.safeway.ca/products/tia-rosa-white-flour-tortillas-large--384-g,2026-12-07
@@ -672,6 +801,7 @@ safeway,garlic,600191EA,Garlic 115 g,115 g,https://voila.ca/products/garlic-115-
 safeway,gnocchi,martelli-pasta-potato-gnocchi-1-kg,Martelli Pasta Potato Gnocchi 1 kg,1000 g,https://www.safeway.ca/products/martelli-pasta-potato-gnocchi-1-kg,2026-12-07
 safeway,greek_yogurt,oikos-fat-free-0--greek-yogurt-high-protein-plain-650-g,Oikos Fat-Free 0% Greek Yogurt High Protein Plain 650 g,650 g,https://www.safeway.ca/products/oikos-fat-free-0--greek-yogurt-high-protein-plain-650-g,2026-12-07
 safeway,greek_yogurt,oikos-fat-free-0--greek-yogurt-plain-750-g,Oikos Fat-Free 0% Greek Yogurt Plain 750 g,750 g,https://www.safeway.ca/products/oikos-fat-free-0--greek-yogurt-plain-750-g,2026-12-07
+safeway,greek_yogurt,,Oikos Greek Yogurt 2% Plain 4 x 100 g,4 x 100 g,https://www.safeway.ca/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
 safeway,greek_yogurt,oikos-lactose-free-0--greek-yogurt-plain-750-g,Oikos Lactose-Free 0% Greek Yogurt Plain 750 g,750 g,https://www.safeway.ca/products/oikos-lactose-free-0--greek-yogurt-plain-750-g,2026-12-07
 safeway,green_beans,green-beans,Green Beans,0.45 kg,https://www.safeway.ca/products/green-beans,2026-12-07
 safeway,green_beans,mann-s-green-beans-340-g,Mann's Green Beans 340 g,340 g,https://www.safeway.ca/products/mann-s-green-beans-340-g,2026-12-07
@@ -697,6 +827,8 @@ safeway,italian_seasoning,mccormick-gourmet-italian-seasoning-13-g,McCormick Gou
 safeway,jumbo_shells,barilla-pasta-jumbo-shells-340-g,Barilla Pasta Jumbo Shells 340 g,340 g,https://www.safeway.ca/products/barilla-pasta-jumbo-shells-340-g,2026-12-07
 safeway,ketchup,compliments-tomato-ketchup-375-ml,Compliments Tomato Ketchup 375 ml,375 ml,https://www.safeway.ca/products/compliments-tomato-ketchup-375-ml,2026-12-07
 safeway,ketchup,compliments-tomato-ketchup-750-ml,Compliments Tomato Ketchup 750 ml,750 ml,https://www.safeway.ca/products/compliments-tomato-ketchup-750-ml,2026-12-07
+safeway,ketchup,,French's Tomato Ketchup Upside Down 750 ml,750 ml,https://www.safeway.ca/?query=Ketchup&tab=products,2026-12-24
+safeway,ketchup,,Heinz Tomato Ketchup 375 ml,375 ml,https://www.safeway.ca/?query=Ketchup&tab=products,2026-12-24
 safeway,kidney_beans,compliments-dark-red-kidney-beans-in-water-540-ml,Compliments Dark Red Kidney Beans In Water 540 ml,540 ml,https://www.safeway.ca/products/compliments-dark-red-kidney-beans-in-water-540-ml,2026-12-07
 safeway,kidney_beans,compliments-red-kidney-beans-900-g,Compliments Red Kidney Beans 900 g,900 g,https://www.safeway.ca/products/compliments-red-kidney-beans-900-g,2026-12-07
 safeway,kidney_beans,compliments-white-kidney-beans-540-ml,Compliments White Kidney Beans 540 ml,540 ml,https://www.safeway.ca/products/compliments-white-kidney-beans-540-ml,2026-12-07
@@ -728,8 +860,11 @@ safeway,milk,lucerne-2--partly-skimmed-milk--2-l,Lucerne 2% Partly Skimmed Milk 
 safeway,milk,natrel-2--milk-partly-skimmed-2-l,Natrel 2% Milk Partly Skimmed 2 L,2 l,https://www.safeway.ca/products/natrel-2--milk-partly-skimmed-2-l,2026-12-07
 safeway,mirin,kikkoman-koteri-mirin-cooking-seasoning-296-ml,Kikkoman Koteri Mirin Cooking Seasoning 296 ml,296 ml,https://www.safeway.ca/products/kikkoman-koteri-mirin-cooking-seasoning-296-ml,2026-12-07
 safeway,mozzarella,compliments-shredded-cheese-pizza-mozzarella-620-g,Compliments Shredded Cheese Pizza Mozzarella 620 g,620 g,https://www.safeway.ca/products/compliments-shredded-cheese-pizza-mozzarella-620-g,2026-12-17
+safeway,mozzarella,,Compliments Shredded Cheese Pizza Mozzarella 620 g,620 g,https://www.safeway.ca/?query=Shredded%20mozzarella&tab=products,2026-12-24
 safeway,mozzarella,cracker-barrel-shredded-cheese-mozzarella-320-g,Cracker Barrel Shredded Cheese Mozzarella 320 g,320 g,https://www.safeway.ca/products/cracker-barrel-shredded-cheese-mozzarella-320-g,2026-12-17
+safeway,mozzarella,,Cracker Barrel Shredded Cheese Mozzarella 320 g,320 g,https://www.safeway.ca/?query=Shredded%20mozzarella&tab=products,2026-12-24
 safeway,mozzarella,cracker-barrel-shredded-cheese-mozzarella-590-g,Cracker Barrel Shredded Cheese Mozzarella 590 g,590 g,https://www.safeway.ca/products/cracker-barrel-shredded-cheese-mozzarella-590-g,2026-12-17
+safeway,mozzarella,,Cracker Barrel Shredded Cheese Mozzarella 590 g,590 g,https://www.safeway.ca/?query=Shredded%20mozzarella&tab=products,2026-12-24
 safeway,naan,chalo!-naan-5-x-100-g,Chalo! Naan 5 x 100 g,5 x 100 g,https://www.safeway.ca/products/chalo!-naan-5-x-100-g,2026-12-07
 safeway,naan,santosh-gold-naan-plain-6-pack-600-g,Santosh Gold Naan Plain 6 Pack 600 g,6 x 100 g,https://www.safeway.ca/products/santosh-gold-naan-plain-6-pack-600-g,2026-12-07
 safeway,napa_cabbage,napa-cabbage-1-count,Napa Cabbage 1 Count,,https://www.safeway.ca/products/napa-cabbage-1-count,2026-12-07
@@ -737,8 +872,12 @@ safeway,nori,blue-dragon-sushi-nori-sheets-22-g,Blue Dragon Sushi Nori Sheets 22
 safeway,okra,okra-230-g,Okra 230 g,230 g,https://www.safeway.ca/products/okra-230-g,2026-12-07
 safeway,olive_oil,586269EA,Compliments Olive Oil Extra Virgin 1 L,1 l,https://voila.ca/products/compliments-olive-oil-extra-virgin-1-l/586269EA,2026-12-07
 safeway,olive_oil,850782EA,Compliments Olive Oil Extra Virgin Pure Rich Taste 500 ml,500 ml,https://voila.ca/products/compliments-olive-oil-extra-virgin-pure-rich-taste-500-ml/850782EA,2026-12-07
+safeway,olive_oil,,Filippo Berio Olive Oil Mild & Light 500 ml,500 ml,https://www.safeway.ca/?query=Olive%20oil&tab=products,2026-12-24
+safeway,olive_oil,,Gallo Olive Oil Extra Virgin 1 L,1 L,https://www.safeway.ca/?query=Olive%20oil&tab=products,2026-12-24
+safeway,olive_oil,,Panache Extra Virgin Olive Oil First Cold-Pressed 1 L,1 L,https://www.safeway.ca/?query=Olive%20oil&tab=products,2026-12-24
 safeway,olive_oil,655682EA,Panache Olive Oil Extra Virgin 500 ml,500 ml,https://voila.ca/products/panache-olive-oil-extra-virgin-500-ml/655682EA,2026-12-07
 safeway,onion,615526EA,Compliments Onions Yellow 1.36 kg,1.36 kg,https://www.safeway.ca/products/compliments-onions-yellow-1.36-kg,2026-12-17
+safeway,onion,,Compliments Onions Yellow 1.36 kg,1.36 kg,https://www.safeway.ca/?query=yellow%20onions&tab=products,2026-12-24
 safeway,onion,615484EA,Compliments Onions Yellow 2.27 kg,2.27 kg,https://voila.ca/products/compliments-onions-yellow-2-27-kg/615484EA,2026-12-07
 safeway,onion_red,red-onion-1-count,Red Onion 1 Count,0.35 kg,https://www.safeway.ca/products/red-onion-1-count,2026-12-07
 safeway,orange,cara-cara-red-navel-orange-1-count,Cara Cara Red Navel Orange 1 Count,,https://www.safeway.ca/products/cara-cara-red-navel-orange-1-count,2026-12-07
@@ -752,9 +891,12 @@ safeway,oyster_sauce,lee-kum-kee-oyster-sauce-510-g,Lee Kum Kee Oyster Sauce 510
 safeway,oyster_sauce,lee-kum-kee-squeeze-bottle-panda-oyster-sauce-580-g,Lee Kum Kee Squeeze Bottle Panda Oyster Sauce 580 g,580 g,https://www.safeway.ca/products/lee-kum-kee-squeeze-bottle-panda-oyster-sauce-580-g,2026-12-07
 safeway,paneer,chalo-soft-cheese-unripened-paneer-300-g,Chalo! Soft Cheese Unripened Paneer 300 g,300 g,https://www.safeway.ca/products/chalo-soft-cheese-unripened-paneer-300-g,2026-12-07
 safeway,paneer,tre-stelle-paneer-cheese-300-g,Tre Stelle Paneer Cheese 300 g,300 g,https://www.safeway.ca/products/tre-stelle-paneer-cheese-300-g,2026-12-07
+safeway,panko,,Kikkoman Bread Crumbs Panko 227 g,227 g,https://www.safeway.ca/?query=Panko%20breadcrumbs&tab=products,2026-12-24
 safeway,panko,kikkoman-bread-crumbs-panko-453-g,Kikkoman Bread Crumbs Panko 453 g,453 g,https://www.safeway.ca/products/kikkoman-bread-crumbs-panko-453-g,2026-12-17
+safeway,panko,,Kikkoman Bread Crumbs Panko 453 g,453 g,https://www.safeway.ca/?query=Panko%20breadcrumbs&tab=products,2026-12-24
 safeway,panko,kikkoman-panko-bread-crumbs-whole-wheat-227-g,Kikkoman Panko Bread Crumbs Whole Wheat 227 g,227 g,https://www.safeway.ca/products/kikkoman-panko-bread-crumbs-whole-wheat-227-g,2026-12-17
 safeway,panko,martelli-bread-crumbs-plain-panko-227-g,Martelli Bread Crumbs Plain Panko 227 g,227 g,https://www.safeway.ca/products/martelli-bread-crumbs-plain-panko-227-g,2026-12-17
+safeway,panko,,Martelli Bread Crumbs Plain Panko 227 g,227 g,https://www.safeway.ca/?query=Panko%20breadcrumbs&tab=products,2026-12-24
 safeway,paprika,club-house-paprika-119-g,Club House Paprika 119 g,119 g,https://www.safeway.ca/products/club-house-paprika-119-g,2026-12-07
 safeway,paprika,mccormick-gourmet-paprika-35-g,McCormick Gourmet Paprika 35 g,35 g,https://www.safeway.ca/products/mccormick-gourmet-paprika-35-g,2026-12-07
 safeway,paprika,mccormick-gourmet-paprika-smoked-40-g,McCormick Gourmet Paprika Smoked 40 g,40 g,https://www.safeway.ca/products/mccormick-gourmet-paprika-smoked-40-g,2026-12-07
@@ -786,6 +928,7 @@ safeway,pork_chop,pork-loin-sirloin-chops-boneless-value-size,Pork Loin Sirloin 
 safeway,pork_shoulder,nagano--boneless-pork-shoulder-butt,Nagano Boneless Pork Shoulder Butt,1 kg,https://www.safeway.ca/products/nagano--boneless-pork-shoulder-butt,2026-12-07
 safeway,potato_baby,the-little-potato-company-fresh-potatoes-little-trios-680-g,The Little Potato Company Fresh Potatoes Little Trios 680 g,680 g,https://www.safeway.ca/products/the-little-potato-company-fresh-potatoes-little-trios-680-g,2026-12-17
 safeway,potato_russet,631089EA,Compliments Baking Russet Potatoes 2.27 kg,2.27 kg,https://www.safeway.ca/products/compliments-baking-russet-potatoes-2.27-kg,2026-12-17
+safeway,potato_russet,,Compliments Baking Russet Potatoes 2.27 kg,2.27 kg,https://www.safeway.ca/?query=russet%20potatoes&tab=products,2026-12-24
 safeway,potato_russet,594150EA,Russet Potato 4.54 kg,4.54 kg,https://voila.ca/products/russet-potato-4-54-kg/594150EA,2026-12-07
 safeway,prosciutto,marcangelo-deli-meat-prosciutto-85-g,Marcangelo Deli Meat Prosciutto 85 g,85 g,https://www.safeway.ca/products/marcangelo-deli-meat-prosciutto-85-g,2026-12-07
 safeway,prosciutto,panache-prosciutto-100-g,Panache Prosciutto 100 g,100 g,https://www.safeway.ca/products/panache-prosciutto-100-g,2026-12-07
@@ -801,6 +944,8 @@ safeway,red_wine_vinegar,compliments-vinegar-red-wine-500-ml,Compliments Vinegar
 safeway,rice_basmati,19770EA,Chalo Rice Basmati 1.81 kg,1.81 kg,https://voila.ca/products/chalo-rice-basmati-1-81-kg/19770EA,2026-12-07
 safeway,rice_basmati,959855EA,Compliments Rice Basmati 900 g,900 g,https://voila.ca/products/compliments-rice-basmati-900-g/959855EA,2026-12-07
 safeway,rice_basmati,939857EA,Dainty Rice Basmati 1.6 kg,1.6 kg,https://voila.ca/products/dainty-rice-basmati-1-6-kg/939857EA,2026-12-07
+safeway,rice_basmati,,Gia Naturals Premium White Basmati Rice 907 g,907 g,https://www.safeway.ca/?query=Basmati%20rice&tab=products,2026-12-24
+safeway,rice_basmati,,SunRice Gluten-Free Basmati Rice 750 g,750 g,https://www.safeway.ca/?query=Basmati%20rice&tab=products,2026-12-24
 safeway,rice_flour,bobs-red-mill-gluten-free-flour-white-rice-680-g,Bob's Red Mill Gluten-Free Flour White Rice 680 g,680 g,https://www.safeway.ca/products/bobs-red-mill-gluten-free-flour-white-rice-680-g,2026-12-07
 safeway,rice_jasmine,959860EA,Compliments Rice Jasmine 900 g,900 g,https://voila.ca/products/compliments-rice-jasmine-900-g/959860EA,2026-12-07
 safeway,rice_jasmine,939858EA,Dainty Rice Jasmine 1.6 kg,1.6 kg,https://voila.ca/products/dainty-rice-jasmine-1-6-kg/939858EA,2026-12-07
@@ -844,6 +989,7 @@ safeway,spaghetti,catelli-pasta-spaghetti-454-g,Catelli Pasta Spaghetti 454 g,45
 safeway,spaghetti,compliments-pasta-spaghetti-value-size-900-g,Compliments Pasta Spaghetti Value Size 900 g,900 g,https://www.safeway.ca/products/compliments-pasta-spaghetti-value-size-900-g,2026-12-07
 safeway,spaghetti,panache-pasta-spaghetti-500-g,Panache Pasta Spaghetti 500 g,500 g,https://www.safeway.ca/products/panache-pasta-spaghetti-500-g,2026-12-07
 safeway,spinach,compliments-baby-spinach-142-g,Compliments Baby Spinach 142 g,142 g,https://www.safeway.ca/products/compliments-baby-spinach-142-g,2026-12-17
+safeway,spinach,,Compliments Baby Spinach 142 g,142 g,https://www.safeway.ca/?query=Baby%20spinach&tab=products,2026-12-24
 safeway,spinach,compliments-baby-spinach-312-g,Compliments Baby Spinach 312 g,312 g,https://www.safeway.ca/products/compliments-baby-spinach-312-g,2026-12-07
 safeway,split_peas,compliments-split-peas-green-450-g,Compliments Split Peas Green 450 g,450 g,https://www.safeway.ca/products/compliments-split-peas-green-450-g,2026-12-07
 safeway,sriracha,huy-fong-hot-chili-sauce-sriracha-714-ml,Huy Fong Hot Chili Sauce Sriracha 714 ml,714 ml,https://www.safeway.ca/products/huy-fong-hot-chili-sauce-sriracha-714-ml,2026-12-07
@@ -900,6 +1046,7 @@ save-on,basil,00062639359713,"Western Family - Fresh Sweet Basil, 84 Gram",84 g,
 save-on,basil_pesto,00057000336189,Pesto di Genova Basil,3 x 218 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/classico-pesto-di-genova-basil-id-00057000336189,2026-12-03
 save-on,bay_leaf,00062639359546,Bay Leaves,7 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-bay-leaves-id-00062639359546,2026-12-03
 save-on,bean_sprouts,00853487001271,"Zimmerman Farm - Bean Sprouts, 227 Gram",227 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/zimmerman-farm-bean-sprouts-id-00853487001271,2026-12-03
+save-on,beef_stock,00062639329600,"Western Family - Beef Broth, 946 Millilitre",946 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-beef-broth-id-00062639329600,2026-12-24
 save-on,black_beans,00062639371012,"Only Goodness - Black Beans No Salt Added, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-black-beans-no-salt-added-id-00062639371012,2026-12-03
 save-on,black_beans,00067800002528,"Unico - Black Beans, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-black-beans-id-00067800002528,2026-12-03
 save-on,black_beans,00062639288020,"Western Family - Black Beans, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-black-beans-id-00062639288020,2026-12-03
@@ -907,7 +1054,7 @@ save-on,black_olives,00062639365929,Pitted Large Ripe Black Olives,398 ml,https:
 save-on,black_olives,00062639365912,Pitted Medium Ripe Black Olives,398 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pitted-medium-ripe-black-olives-id-00062639365912,2026-12-03
 save-on,black_pepper,00062639355333,Ground Black Pepper,145 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-ground-black-pepper-id-00062639355333,2026-12-03
 save-on,bok_choy,4544,"Baby Bok Choy, Fresh, Bunch",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/yu-baby-bok-choy-fresh-bunch-id-4544,2026-12-03
-save-on,broccoli,4548,"Crowns, Fresh",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/broccoli-crowns-fresh-id-4548,2026-12-03
+save-on,broccoli,4548,"Broccoli - Crowns, Fresh, 280 Gram",280 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/broccoli-crowns-fresh-id-4548,2026-12-24
 save-on,brown_sugar,855,"Rogers - Best Brown Sugar, 100 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-best-brown-sugar-id-855,2026-12-03
 save-on,brown_sugar,00058891652310,"Rogers - Dark Brown Sugar, 1 Kilogram",2 x 1 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-dark-brown-sugar-1kg-id-00058891652310,2026-12-03
 save-on,brown_sugar,00063111125734,"Rogers - Demerara Brown Sugar, 1 Kilogram",1 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-demerara-brown-sugar-id-00063111125734,2026-12-03
@@ -917,7 +1064,7 @@ save-on,burger_bun,00068721620921,Signature Gold Burger Buns,8 each,https://www.
 save-on,burger_bun,00068721300151,Signature The Classic Burger Buns,8 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dempsters-signature-the-classic-burger-buns-id-00068721300151,2026-12-03
 save-on,butter,00068700045059,Creamery Salted Butter,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-creamery-salted-butter-id-00068700045059,2026-12-03
 save-on,butter,00068700045066,Creamery Unsalted Butter,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-creamery-unsalted-butter-id-00068700045066,2026-12-03
-save-on,butter,00062639328511,Salted Creamery Butter,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-salted-creamery-butter-id-00062639328511,2026-12-03
+save-on,butter,00062639328511,Western Family - Salted Creamery Butter,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-salted-creamery-butter-id-00062639328511,2026-12-24
 save-on,canned_salmon,00061362407005,"Clover Leaf - Wild Pacific Pink Salmon, 213 Gram",213 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/clover-leaf-wild-pacific-pink-salmon-id-00061362407005,2026-12-03
 save-on,canned_salmon,00063816063300,"Gold Seal - Wild Pink Salmon, 213 Gram",213 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-seal-wild-pink-salmon-id-00063816063300,2026-12-03
 save-on,canned_salmon,00062639177072,"Western Family - Wild Pacific Pink Salmon, 213 Gram",213 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-wild-pacific-pink-salmon-id-00062639177072,2026-12-03
@@ -925,21 +1072,22 @@ save-on,canned_tuna,00061362434308,"Clover Leaf - Flaked Light Tuna in Water, 17
 save-on,canned_tuna,00065302000134,"Ocean's - Flaked Light Tuna In Water, 170 Gram",170 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/oceans-flaked-light-tuna-in-water-id-00065302000134,2026-12-03
 save-on,canned_tuna,00062639298524,"Western Family - Flaked Light Tuna Skipjack In Water, 170 Gram",3 x 170 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-flaked-light-tuna-skipjack-in-water-id-00062639298524,2026-12-03
 save-on,canola_oil,00761720985199,"Mazola - Canola Oil, 2.84 Litre",2.84 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mazola-canola-oil-id-00761720985199,2026-12-03
-save-on,canola_oil,00062639354862,"Western Family - Pure Canola Oil, 1.42 Litre",1.42 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639354862,2026-12-17
-save-on,canola_oil,00062639332532,"Western Family - Pure Canola Oil, 3 Litre",3 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639332532,2026-12-03
+save-on,canola_oil,00062639332532,Western Family - Pure Canola Oil,3 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639332532,2026-12-24
+save-on,canola_oil,00062639354862,"Western Family - Pure Canola Oil, 1.42 Litre",1.42 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-canola-oil-id-00062639354862,2026-12-24
 save-on,capers,00073214004034,"Mezzetta - Non-Pariel Capers, 118 Millilitre",118 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mezzetta-nonpariel-capers-id-00073214004034,2026-12-03
 save-on,capers,00062639191382,"Western Family - Non-Pareilles Capers, 100 Millilitre",100 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-nonpareilles-capers-id-00062639191382,2026-12-03
-save-on,carrot,10,"Cello Bag, 3lb",3 lb,https://www.saveonfoods.com/sm/planning/rsid/2225/product/carrots-cello-bag-3lb-id-10,2026-12-03
+save-on,carrot,10,"Carrots - Cello Bag, 3lb, 3 Pound",3 lb,https://www.saveonfoods.com/sm/planning/rsid/2225/product/carrots-cello-bag-3lb-id-10,2026-12-24
 save-on,cashews,00062639379087,Roasted Unsalted Cashews,500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-unsalted-cashews-id-00062639379087,2026-12-03
 save-on,cauliflower,4079,"Fresh, Cello Wrapped",1 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/cauliflower-fresh-cello-wrapped-id-4079,2026-12-03
-save-on,celery,4070,"Bunch, Fresh",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/celery-bunch-fresh-id-4070,2026-12-03
+save-on,celery,4070,"Celery - Bunch, Fresh, 675 Gram",675 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/celery-bunch-fresh-id-4070,2026-12-24
 save-on,chayote,4761,Chayote,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/squash-chayote-id-4761,2026-12-03
 save-on,cheddar,00062639363604,Old Cheddar Block,600 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-old-cheddar-block-id-00062639363604,2026-12-03
 save-on,cheddar,00062639363833,Old Cheddar Cheese,400 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-old-cheddar-cheese-id-00062639363833,2026-12-03
 save-on,cherry_tomato,00062639376291,"Signature Red Cherry Tomatoes, on the Vine",340 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-red-cherry-tomatoes-on-the-vine-id-00062639376291,2026-12-03
 save-on,chicken_breast,00249763000005,Boneless Skinless Chicken Breast Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hallmark-boneless-skinless-chicken-breast-fresh-id-00249763000005,2026-12-03
-save-on,chicken_breast,00263229000002,Boneless Skinless Chicken Breast Warehouse Pack,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-boneless-skinless-chicken-breast-warehouse-pack-id-00263229000002,2026-12-03
 save-on,chicken_breast,00292614000006,Chicken Breast Boneless Skinless Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-breast-boneless-skinless-fresh-id-00292614000006,2026-12-03
+save-on,chicken_breast,00263229000002,"Save-On-Foods - Boneless Skinless Chicken Breast, Warehouse Pack, 1.25 Kilogram",1.25 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-boneless-skinless-chicken-breast-warehouse-pack-id-00263229000002,2026-12-24
+save-on,chicken_stock,00062639329587,"Western Family - Chicken Broth, 946 Millilitre",946 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chicken-broth-id-00062639329587,2026-12-24
 save-on,chicken_thigh,00268954000006,Boneless Skinless Chicken Thighs Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hallmark-boneless-skinless-chicken-thighs-fresh-id-00268954000006,2026-12-03
 save-on,chicken_thigh,00292624000003,Chicken Thighs Boneless and Skinless Value Pack,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-thighs-boneless-and-skinless-value-pack-id-00292624000003,2026-12-03
 save-on,chicken_thigh,00292628000009,Chicken Thighs Boneless Skinless Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-thighs-boneless-skinless-fresh-id-00292628000009,2026-12-03
@@ -948,6 +1096,7 @@ save-on,chicken_thigh_bone,00292622000005,Chicken Thighs Skin On Bone In Fresh,,
 save-on,chicken_thigh_bone,00293497000008,Raised Without Antibiotics - Chicken Thighs Skin On Bone In,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-raised-without-antibiotics-chicken-thighs-skin-on-bone-in-id-00293497000008,2026-12-03
 save-on,chicken_wings,00062639296476,Chicken Wings,3 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chicken-wings-id-00062639296476,2026-12-03
 save-on,chicken_wings,00292523000005,"Chicken Wings Split, Fresh Family Pack",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chicken-wings-split-fresh-family-pack-id-00292523000005,2026-12-03
+save-on,chickpeas,00778518007070,"Italissima - Chick Peas, 398 Millilitre",398 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-chick-peas-id-00778518007070,2026-12-24
 save-on,chili_powder,00062639355210,Chili Powder,155 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chili-powder-id-00062639355210,2026-12-03
 save-on,chow_mein_noodle,00062639186098,Chow Mein Noodles,397 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-chow-mein-noodles-id-00062639186098,2026-12-03
 save-on,cilantro,4889,"Bunch, Fresh",2 x 1 bunch,https://www.saveonfoods.com/sm/planning/rsid/2225/product/cilantro-bunch-fresh-id-4889,2026-12-03
@@ -958,21 +1107,22 @@ save-on,coconut_milk,00737628011506,"Thai Kitchen - Premium Coconut Milk - Unswe
 save-on,coconut_milk,00062639292973,"Western Family - Premium Coconut Milk, 400 Millilitre",400 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-premium-coconut-milk-id-00062639292973,2026-12-03
 save-on,coconut_water,00894467000082,"Kosa - Coconut Water, 1000 Millilitre",1000 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kosa-coconut-water-id-00894467000082,2026-12-03
 save-on,coconut_water,08850227021140,"Thai Coco - Coconut Water, 1 Litre",1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-coco-coconut-water-id-08850227021140,2026-12-03
-save-on,corn,00062639331726,Whole Kernel Corn,750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-whole-kernel-corn-id-00062639331726,2026-12-03
+save-on,corn,00062639331726,Western Family - Whole Kernel Corn,750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-whole-kernel-corn-id-00062639331726,2026-12-24
 save-on,corn_tortilla,00063400121355,50/50 Corn-Wheat Medium Tortillas,204 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/casa-mendosa-5050-cornwheat-medium-tortillas-id-00063400121355,2026-12-03
 save-on,corn_tortilla,00043354276165,Corn Tortillas Soft Taco Size,2 x 10 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mannys-corn-tortillas-soft-taco-size-id-00043354276165,2026-12-03
 save-on,corn_tortilla,00062639378554,Stone Ground Corn Tortillas,450 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-stone-ground-corn-tortillas-id-00062639378554,2026-12-03
+save-on,cornstarch,00062639174200,"Western Family - Corn Starch, 454 Gram",454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-corn-starch-id-00062639174200,2026-12-24
 save-on,couscous,00039978002587,"Bob's Red Mill - Golden Couscous, 680 Gram",680 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-golden-couscous-id-00039978002587,2026-12-03
 save-on,couscous,00072934692477,"Casbah - Couscous Original, 340 Gram",340 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/casbah-couscous-original-id-00072934692477,2026-12-03
 save-on,couscous,1018,"Couscous - Golden, Bulk, 100 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/couscous-golden-bulk-id-1018,2026-12-03
-save-on,crushed_tomatoes,00058807656104,"Aylmer - Canned Crushed Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-crushed-tomatoes-id-00058807656104,2026-12-03
+save-on,crushed_tomatoes,00058807656104,"Aylmer - Canned Crushed Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-crushed-tomatoes-id-00058807656104,2026-12-24
 save-on,crushed_tomatoes,00062639369552,"Only Goodness - Crushed Tomatoes, No Salt Added, 796 Millilitre",3 x 796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-crushed-tomatoes-no-salt-added-id-00062639369552,2026-12-03
 save-on,crushed_tomatoes,00067800002306,"Unico - Crushed Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-crushed-tomatoes-id-00067800002306,2026-12-03
 save-on,cucumber,4593,"Cucumber - Long English, 1 Each",1 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/cucumber-long-english-id-4593,2026-12-03
 save-on,cumin,00062639355241,Ground Cumin,97 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-ground-cumin-id-00062639355241,2026-12-03
 save-on,curry_powder,00062639355258,Curry Powder,130 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-curry-powder-id-00062639355258,2026-12-03
 save-on,daikon,4598,"Radish - Daikon, Lo Bok, 645 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/radish-daikon-lo-bok-id-4598,2026-12-03
-save-on,diced_tomatoes,00058807665618,"Aylmer - Canned Diced Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-diced-tomatoes-id-00058807665618,2026-12-03
+save-on,diced_tomatoes,00058807665618,"Aylmer - Canned Diced Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/aylmer-canned-diced-tomatoes-id-00058807665618,2026-12-24
 save-on,diced_tomatoes,00067800002351,"Unico - Diced Tomatoes, 796 Millilitre",796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-diced-tomatoes-id-00067800002351,2026-12-03
 save-on,diced_tomatoes,00062639177300,"Western Family - Diced Tomatoes In Juice, 796 Millilitre",3 x 796 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-diced-tomatoes-in-juice-id-00062639177300,2026-12-03
 save-on,dijon,00056200762279,"French's - Original Dijon Mustard, 325 Millilitre",325 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/frenchs-original-dijon-mustard-id-00056200762279,2026-12-03
@@ -1001,9 +1151,9 @@ save-on,feta,00059441185364,Feta Cheese,375 g,https://www.saveonfoods.com/sm/pla
 save-on,feta,00062639231378,Feta Cheese Tub,200 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-feta-cheese-tub-id-00062639231378,2026-12-03
 save-on,fish_sauce,00774310112103,"Marca Pina - Patis Fish Sauce, 1000 Millilitre",1000 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/marca-pina-patis-fish-sauce-id-00774310112103,2026-12-03
 save-on,fish_sauce,08850620888012,"Squid - Fish Sauce, 300 Millilitre",300 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/squid-fish-sauce-id-08850620888012,2026-12-03
-save-on,flour,00060179020216,"Rogers - All Purpose Flour, 2.5 Kilogram",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-all-purpose-flour-id-00060179020216,2026-12-17
-save-on,flour,00062639193362,"Western Family - All Purpose Flour, Unbleached",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-flour-unbleached-id-00062639193362,2026-12-17
-save-on,flour,00062639171261,"Western Family - All Purpose White Flour, 2.5 Kilogram",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-white-flour-id-00062639171261,2026-12-17
+save-on,flour,00060179020216,"Rogers - All Purpose Flour, 2.5 Kilogram",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-all-purpose-flour-id-00060179020216,2026-12-24
+save-on,flour,00062639193362,"Western Family - All Purpose Flour, Unbleached",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-flour-unbleached-id-00062639193362,2026-12-24
+save-on,flour,00062639171261,"Western Family - All Purpose White Flour, 2.5 Kilogram",2.5 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-all-purpose-white-flour-id-00062639171261,2026-12-24
 save-on,flour_tortilla,00043354007608,Flour Tortillas Soft Taco Size,2 x 10 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mannys-flour-tortillas-soft-taco-size-id-00043354007608,2026-12-03
 save-on,flour_tortilla,00062639359881,Mexican Flour Tortillas Large,334 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mexican-flour-tortillas-large-id-00062639359881,2026-12-03
 save-on,flour_tortilla,00062639359874,Mexican Flour Tortillas Medium,297 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mexican-flour-tortillas-medium-id-00062639359874,2026-12-03
@@ -1012,12 +1162,13 @@ save-on,garlic,00625195100030,"Garlic - Bulb, Mesh, 3 Each",3 each,https://www.s
 save-on,ginger,4612,"Ginger Root - Fresh, 1 Pound",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/ginger-root-fresh-id-4612,2026-12-03
 save-on,gnocchi,00062639382872,Signature Potato Gnocchi Pasta,2 x 500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-potato-gnocchi-pasta-id-00062639382872,2026-12-03
 save-on,gochujang,00041390014574,"Kikkoman - Takumi Teriyaki Gochujang, 472 Millilitre",472 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kikkoman-takumi-teriyaki-gochujang-id-00041390014574,2026-12-03
-save-on,greek_yogurt,00056800202465,Greek Yogurt 2% Plain,750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/oikos-greek-yogurt-2-plain-id-00056800202465,2026-12-03
-save-on,greek_yogurt,00062639381349,Plain Greek Yogurt 2%,750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-plain-greek-yogurt-2-id-00062639381349,2026-12-03
+save-on,greek_yogurt,00056800202465,"Oikos - Greek Yogurt 2% M.F. - Plain, 750 Gram",750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/oikos-greek-yogurt-2-plain-id-00056800202465,2026-12-24
+save-on,greek_yogurt,00062639381349,"Western Family - Plain Greek Yogurt 2%, 750 Gram",750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-plain-greek-yogurt-2-id-00062639381349,2026-12-24
 save-on,green_beans,4066,"Beans - Green, Whole, Fresh, 1 Pound",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/beans-green-whole-fresh-id-4066,2026-12-03
 save-on,green_cabbage,4069,"Cabbage - Green, Fresh, 1 Each",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/cabbage-green-fresh-id-4069,2026-12-03
 save-on,green_curry_paste,00737628004003,Green Curry Paste,112 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/thai-kitchen-green-curry-paste-id-00737628004003,2026-12-03
 save-on,green_curry_paste,00062639334888,Green Thai Curry Paste,240 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-thai-curry-paste-id-00062639334888,2026-12-03
+save-on,green_onion,4068,"Green Onions - Scallions, Bunch, Fresh, 1 Each",1 bunch,https://www.saveonfoods.com/sm/planning/rsid/2225/product/green-onions-scallions-bunch-fresh-id-4068,2026-12-24
 save-on,ground_beef,00062639374884,Lean Ground Beef,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-lean-ground-beef-id-00062639374884,2026-12-03
 save-on,ground_beef,00056364902603,Lean Ground Beef,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-lean-ground-beef-id-00056364902603,2026-12-03
 save-on,ground_chicken,00292249000006,Lean Ground Chicken Breast,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-lean-ground-chicken-breast-id-00292249000006,2026-12-03
@@ -1032,9 +1183,9 @@ save-on,italian_sausage,00077782195507,Mild Italian Sausages,500 g,https://www.s
 save-on,italian_seasoning,00062639355289,Italian Seasoning,71 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-italian-seasoning-id-00062639355289,2026-12-03
 save-on,jalapeno,4693,"Jalapeno Peppers - Hot Green, 25 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/jalapeno-peppers-hot-green-id-4693,2026-12-03
 save-on,kabocha,4769,"Squash - Buttercup ""Kabocha"", Fresh, 782.5 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/squash-buttercup-kabocha-fresh-id-4769,2026-12-03
-save-on,ketchup,00056200926459,"French's - Tomato Ketchup, 750 Millilitre",750 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/frenchs-tomato-ketchup-id-00056200926459,2026-12-03
+save-on,ketchup,00056200926459,"French's - Tomato Ketchup, 750 Millilitre",750 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/frenchs-tomato-ketchup-id-00056200926459,2026-12-24
 save-on,ketchup,00057000013165,"Heinz - Tomato Ketchup, 750 Millilitre",750 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/heinz-tomato-ketchup-id-00057000013165,2026-12-03
-save-on,ketchup,00062639314606,"Western Family - Tomato Ketchup, 750 Millilitre",750 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-tomato-ketchup-id-00062639314606,2026-12-03
+save-on,ketchup,00062639314606,"Western Family - Tomato Ketchup, 750 Millilitre",750 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-tomato-ketchup-id-00062639314606,2026-12-24
 save-on,kidney_beans,00062639371050,"Only Goodness - Red Kidney Beans No Salt Added, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-red-kidney-beans-no-salt-added-id-00062639371050,2026-12-03
 save-on,kidney_beans,00067800002467,"Unico - Red Kidney Beans, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/unico-red-kidney-beans-id-00067800002467,2026-12-03
 save-on,kidney_beans,00062639198756,"Western Family - Dark Red Kidney Beans, 540 Millilitre",540 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-dark-red-kidney-beans-id-00062639198756,2026-12-03
@@ -1042,6 +1193,7 @@ save-on,lasagna_noodles,00062639172633,Oven-Ready Lasagne Noodles,2 x 375 g,http
 save-on,lemongrass,00772365000796,"Gold Coin - Lemongrass, 150 Gram",150 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-coin-lemongrass-id-00772365000796,2026-12-03
 save-on,lemongrass,00062639359522,"Western Family - Fresh Lemongrass, 28 Gram",28 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-fresh-lemongrass-id-00062639359522,2026-12-03
 save-on,lettuce,4640,"Lettuce - Romaine, Fresh, 1 Each",1 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/lettuce-romaine-fresh-id-4640,2026-12-03
+save-on,lime,4048,"Limes - Fruit, Fresh, 1 Each",1 each,https://www.saveonfoods.com/sm/planning/rsid/2225/product/limes-fruit-fresh-id-4048,2026-12-24
 save-on,linguine,00064200115810,"Catelli - Classic Linguine Pasta, 900 Gram",2 x 900 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/catelli-classic-linguine-pasta-id-00064200115810,2026-12-03
 save-on,linguine,00062639172572,"Western Family - Pasta Linguine, 900 Gram",2 x 900 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pasta-linguine-id-00062639172572,2026-12-03
 save-on,linguine,00062639382377,"Western Family - Signature Linguine Pasta, 500 Gram",2 x 500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-signature-linguine-pasta-id-00062639382377,2026-12-03
@@ -1049,26 +1201,26 @@ save-on,liver_spread,00635168300831,"Palm - Liver Spread, 227 Gram",227 g,https:
 save-on,maple_syrup,00062639284565,"Western Family - 100% Pure Maple Syrup Grade A Dark, 375 Millilitre",375 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-pure-maple-syrup-grade-a-dark-id-00062639284565,2026-12-03
 save-on,maple_syrup,00062639200909,"Western Family - 100% Pure Maple Syrup, 375 Millilitre",375 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-pure-maple-syrup-id-00062639200909,2026-12-03
 save-on,maple_syrup,00062639363932,"Western Family - Pure Maple Syrup, 1 Litre",1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-maple-syrup-id-00062639363932,2026-12-03
-save-on,mayo,00068400662907,"Hellmann's - Real Mayonnaise, 1.42 Litre",1.42 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662907,2026-12-17
-save-on,mayo,00068400662600,"Hellmann's - Real Mayonnaise, 890 Millilitre",890 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662600,2026-12-17
-save-on,mayo,00062639365318,"Western Family - Mayonnaise, 890 Millilitre",890 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mayonnaise-id-00062639365318,2026-12-17
+save-on,mayo,00068400662907,"Hellmann's - Real Mayonnaise, 1.42 Litre",1.42 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662907,2026-12-24
+save-on,mayo,00068400662600,"Hellmann's - Real Mayonnaise, 890 Millilitre",890 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hellmanns-real-mayonnaise-id-00068400662600,2026-12-24
+save-on,mayo,00062639365318,"Western Family - Mayonnaise, 890 Millilitre",890 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mayonnaise-id-00062639365318,2026-12-24
 save-on,mexican_chorizo,00295757000001,Chorizo Sausage,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/saveonfoods-chorizo-sausage-id-00295757000001,2026-12-03
 save-on,milk,00068700115004,2% Regular Milk,2 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dairyland-2-regular-milk-id-00068700115004,2026-12-03
 save-on,milk,00628011256225,Partly Skimmed Milk 2% M.F.,2 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/a2-partly-skimmed-milk-2-mf-id-00628011256225,2026-12-03
 save-on,mint,4896,"Mint Leaves - Bunched, Fresh, 1 Each",1 bunch,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mint-leaves-bunched-fresh-id-4896,2026-12-03
-save-on,mozzarella,00062639350758,Pizza Mozzarella Shredded Cheese,320 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pizza-mozzarella-shredded-cheese-id-00062639350758,2026-12-03
+save-on,mozzarella,00062639350758,Western Family - Pizza Mozzarella Shredded Cheese,320 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-mozzarella-cheese-shredded-id-00062639350758,2026-12-24
 save-on,mushroom,4085,Mushrooms - White - Bulk Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mushrooms-white-bulk-fresh-id-4085,2026-12-03
 save-on,mustard_seed,998,"Mustard Seeds, Whole, Bulk",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/loose-spice-mustard-seeds-whole-bulk-id-998,2026-12-03
 save-on,naan,00876681007375,Authentic Flatbreads Original Naan 2 Pack,250 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/stonefire-authentic-flatbreads-original-naan-2-pack-id-00876681007375,2026-12-03
-save-on,naan,00062639428938,"Bake Shop - Naan Plain, 472 Gram",472 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bake-shop-naan-plain-id-00062639428938,2026-12-17
+save-on,naan,00062639428938,"Bake Shop - Naan Plain, 472 Gram",472 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bake-shop-naan-plain-id-00062639428938,2026-12-24
 save-on,naan,00062639368081,Naan Original,500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sundar-naan-original-id-00062639368081,2026-12-03
 save-on,okra,00700306905039,"Gold Coin - Okra, Fresh, 230 Gram",230 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/gold-coin-okra-fresh-id-00700306905039,2026-12-03
-save-on,olive_oil,00041736010123,"FILIPPO BERIO - Extra Virgin Olive Oil, 1 Litre",1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/filippo-berio-extra-virgin-olive-oil-id-00041736010123,2026-12-03
-save-on,olive_oil,00062639205584,"Western Family - Extra Virgin Olive Oil, 1 Litre",1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-extra-virgin-olive-oil-id-00062639205584,2026-12-03
-save-on,olive_oil,00062639185732,"Western Family - Pure Olive Oil, 1 Litre",1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-olive-oil-id-00062639185732,2026-12-03
+save-on,olive_oil,00041736010123,Filippo Berio - Extra Virgin Olive Oil,1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/filippo-berio-extra-virgin-olive-oil-id-00041736010123,2026-12-24
+save-on,olive_oil,00062639205584,Western Family - Extra Virgin Olive Oil,1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-extra-virgin-olive-oil-id-00062639205584,2026-12-24
+save-on,olive_oil,00062639185732,Western Family - Pure Olive Oil,1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-olive-oil-id-00062639185732,2026-12-24
 save-on,onion,4093,"Onions - Yellow, Large, 425 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-large-id-4093,2026-12-03
 save-on,onion,4665,"Onions - Yellow, Medium, 215 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-medium-id-4665,2026-12-03
-save-on,onion,52,"Onions - Yellow, Mesh Bagged, 3lb",3 lb,https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-mesh-bagged-3lb-id-52,2026-12-03
+save-on,onion,52,"Onions - Yellow, Mesh Bagged, 3lb, 1 Each",3 lb,https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-yellow-mesh-bagged-3lb-id-52,2026-12-24
 save-on,onion_red,4082,"Onions - Red, Unpeeled, 1 Each",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/onions-red-unpeeled-id-4082,2026-12-03
 save-on,orange,4012,"Oranges - Navel, Extra Large, 1 Each",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/oranges-navel-extra-large-id-4012,2026-12-03
 save-on,oregano,00062639355302,Oregano Leaves,32 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-oregano-leaves-id-00062639355302,2026-12-03
@@ -1080,8 +1232,8 @@ save-on,pancetta,00629002072398,Diced Original Cooked Pancetta,125 g,https://www
 save-on,pancetta,00289379000006,Imported Pancetta,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/deli-fresh-imported-pancetta-id-00289379000006,2026-12-03
 save-on,pancetta,00292828000007,Pancetta Fresh,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/mastro-pancetta-fresh-id-00292828000007,2026-12-03
 save-on,paneer,00059441185678,Paneer Cheese,300 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/tre-stelle-paneer-cheese-id-00059441185678,2026-12-03
-save-on,panko,00041390050039,Panko Japenese Style Bread Crumbs,227 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kikkoman-panko-japenese-style-bread-crumbs-id-00041390050039,2026-12-03
-save-on,panko,00062639354107,Panko Plain Bread Crumbs,227 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-panko-plain-bread-crumbs-id-00062639354107,2026-12-03
+save-on,panko,00041390050039,"Kikkoman - Panko Japenese Style Bread Crumbs, 227 Gram",227 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kikkoman-panko-japenese-style-bread-crumbs-id-00041390050039,2026-12-24
+save-on,panko,00062639354107,"Western Family - Panko Plain Bread Crumbs, 227 Gram",227 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-panko-plain-bread-crumbs-id-00062639354107,2026-12-24
 save-on,paprika,00062639355319,Paprika,145 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-paprika-id-00062639355319,2026-12-03
 save-on,parmesan,00068200479057,Grated Parmesan,250 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kraft-grated-parmesan-id-00068200479057,2026-12-03
 save-on,parmesan,00241226000003,Parmesan Cheese,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-parmesan-cheese-id-00241226000003,2026-12-03
@@ -1089,8 +1241,8 @@ save-on,parsley,4899,"Parsley - Fresh, Bunch, 1 Each",1 bunch,https://www.saveon
 save-on,peanut_butter,00068100084665,"Kraft - Only Peanuts All Natural Smooth Peanut Butter, 750 Gram",750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kraft-only-peanuts-all-natural-smooth-peanut-butter-id-00068100084665,2026-12-03
 save-on,peanut_butter,00062639362805,"Western Family - Natural Smooth Peanut Butter, 1 Kilogram",1 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-natural-smooth-peanut-butter-id-00062639362805,2026-12-03
 save-on,peanut_butter,00062639362799,"Western Family - Peanut Butter - Natural Smooth, 500 Gram",500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-peanut-butter-natural-smooth-id-00062639362799,2026-12-03
-save-on,peanuts,00062639378523,Roasted Unsalted Peanuts,500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-unsalted-peanuts-id-00062639378523,2026-12-03
-save-on,peas,00062639331719,Green Peas,750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-peas-id-00062639331719,2026-12-03
+save-on,peanuts,00062639378523,Western Family - Roasted Unsalted Peanuts,500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-roasted-unsalted-peanuts-id-00062639378523,2026-12-24
+save-on,peas,00062639331719,"Western Family - Green Peas, 750 Gram",750 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-green-peas-id-00062639331719,2026-12-24
 save-on,penne,00064200116220,"Classic, Penne Rigate Pasta",2 x 700 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/catelli-classic-penne-rigate-pasta-id-00064200116220,2026-12-03
 save-on,penne,00062639247652,Penne Rigate Pasta,2 x 900 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-penne-rigate-pasta-id-00062639247652,2026-12-03
 save-on,penne,00076808011159,Penne Rigate Pasta,410 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/barilla-penne-rigate-pasta-id-00076808011159,2026-12-03
@@ -1115,13 +1267,13 @@ save-on,red_curry_paste,00062639334895,Red Thai Curry Paste,240 ml,https://www.s
 save-on,red_lentils,00062639364076,Red Split Lentils,450 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-red-split-lentils-id-00062639364076,2026-12-03
 save-on,red_wine_vinegar,00778518052704,Aceto Di Vino Red Wine Vinegar,500 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-aceto-di-vino-red-wine-vinegar-id-00778518052704,2026-12-03
 save-on,red_wine_vinegar,00062639353742,Red Wine Vinegar,500 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-red-wine-vinegar-id-00062639353742,2026-12-03
-save-on,rice_basmati,00183837000181,"Gia Natural - Premium White Basmati Rice, 2 Kilogram",2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/gia-natural-premium-white-basmati-rice-id-00183837000181,2026-12-03
-save-on,rice_basmati,00062639300104,"Western Family - White Basmati Rice, 2 Kilogram",2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300104,2026-12-03
-save-on,rice_basmati,00062639300098,"Western Family - White Basmati Rice, 907 Gram",907 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300098,2026-12-03
+save-on,rice_basmati,00183837000181,Gia Natural - Premium White Basmati Rice,2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/gia-natural-premium-white-basmati-rice-id-00183837000181,2026-12-24
+save-on,rice_basmati,00062639300104,Western Family - White Basmati Rice,2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300104,2026-12-24
+save-on,rice_basmati,00062639300098,Western Family - White Basmati Rice,907 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-white-basmati-rice-id-00062639300098,2026-12-24
 save-on,rice_flour,00039978001986,"Bob's Red Mill - White Rice Flour - Gluten Free, 680 Gram",680 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bobs-red-mill-white-rice-flour-gluten-free-id-00039978001986,2026-12-03
 save-on,rice_jasmine,00061052406912,"Texana - Thai Jasmine Rice, 2 Kilogram",2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/texana-thai-jasmine-rice-id-00061052406912,2026-12-03
+save-on,rice_jasmine,00062639184582,Western Family - Jasmine Rice,907 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-jasmine-rice-id-00062639184582,2026-12-24
 save-on,rice_jasmine,00062639184605,"Western Family - Jasmine Rice, 1.81 Kilogram",1.81 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-jasmine-rice-id-00062639184605,2026-12-03
-save-on,rice_jasmine,00062639184582,"Western Family - Jasmine Rice, 907 Gram",907 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-jasmine-rice-id-00062639184582,2026-12-03
 save-on,rice_noodle,00062639351328,"YU Thai - Rice Stick Noodles, 250 Gram",250 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/yu-thai-rice-stick-noodles-id-00062639351328,2026-12-03
 save-on,rice_short,2988,"Short Grain Brown Rice, Original",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/lundberg-short-grain-brown-rice-original-id-2988,2026-12-03
 save-on,rice_vinegar,00070641000066,"Marukan - Rice Vinegar, 355 Millilitre",355 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/marukan-rice-vinegar-id-00070641000066,2026-12-03
@@ -1135,7 +1287,7 @@ save-on,sesame_oil,00062639375874,Pure Sesame Oil,300 ml,https://www.saveonfoods
 save-on,sesame_oil,00894467000365,Pure Sesame Oil,185 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/kosa-pure-sesame-oil-id-00894467000365,2026-12-03
 save-on,sesame_seeds,00062639355418,"Western Family - Sesame Seeds, 145 Gram",145 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-sesame-seeds-id-00062639355418,2026-12-03
 save-on,shiitake,00062639374501,"Only Goodness - Shiitake Mushrooms, 100 Gram",100 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/only-goodness-shiitake-mushrooms-id-00062639374501,2026-12-03
-save-on,shrimp,00062639366360,Raw Black Tiger Shrimp Medium Peeled Deveined Tail Off,340 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-raw-black-tiger-shrimp-medium-peeled-deveined-tail-off-id-00062639366360,2026-12-03
+save-on,shrimp,00062639366360,"Western Family - Raw Black Tiger Shrimp, Medium Peeled Deveined Tail Off",340 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-raw-black-tiger-shrimp-medium-peeled-deveined-tail-off-id-00062639366360,2026-12-24
 save-on,sirloin,00294726000004,Top Sirloin Steak AAA CDN,,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-canadian-top-sirloin-steak-aaa-cdn-id-00294726000004,2026-12-03
 save-on,smoked_paprika,00066200019860,Smoked Paprika,116 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-smoked-paprika-id-00066200019860,2026-12-03
 save-on,smoked_turkey,00063100438746,Natural Selections Hickory Smoked Turkey,125 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/maple-leaf-natural-selections-hickory-smoked-turkey-id-00063100438746,2026-12-03
@@ -1156,23 +1308,25 @@ save-on,stewing_beef,00279839000004,"Boneless Stewing Beef AAA, Family Pack",,ht
 save-on,sugar,00063111103411,Granulated White Sugar,2 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/rogers-granulated-white-sugar-id-00063111103411,2026-12-03
 save-on,sweet_potato,4091,"Potatoes - Sweet, Fresh, 1 Each",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/potatoes-sweet-fresh-id-4091,2026-12-03
 save-on,texmex_cheese,00062639350765,Tex Mex Shredded Cheese Blend,320 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-tex-mex-shredded-cheese-blend-id-00062639350765,2026-12-03
+save-on,thai_basil,00062639359645,"Western Family - Fresh Sweet Basil, 20 Gram",20 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-fresh-sweet-basil-id-00062639359645,2026-12-24
 save-on,thyme,00066200019938,Thyme Leaves,53 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-thyme-leaves-id-00066200019938,2026-12-03
 save-on,tofu_firm,00057864001445,Firm Tofu,500 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-firm-tofu-id-00057864001445,2026-12-03
-save-on,tofu_firm,00057864000080,"Tofu, Extra Firm",350 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-tofu-extra-firm-id-00057864000080,2026-12-03
+save-on,tofu_firm,00057864000080,"Sunrise - Tofu, Extra Firm, 350 Gram",350 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-tofu-extra-firm-id-00057864000080,2026-12-24
 save-on,tofu_medium,00777433001200,Fresh Medium Firm Tofu,680 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/superior-fresh-medium-firm-tofu-id-00777433001200,2026-12-03
 save-on,tofu_medium,00057864000011,Red Label Medium Firm Tofu,454 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/sunrise-red-label-medium-firm-tofu-id-00057864000011,2026-12-03
 save-on,tomato,4087,"Tomatoes - Roma, Fresh, 1 Each",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/tomatoes-roma-fresh-id-4087,2026-12-03
 save-on,tomato_paste,00058807388135,Tomato Paste,2 x 156 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/hunts-tomato-paste-id-00058807388135,2026-12-03
 save-on,turmeric,00066200019945,Ground Turmeric,102 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-ground-turmeric-id-00066200019945,2026-12-03
 save-on,udon,00062639384647,Sanuki Style Udon Noodles 5 Pack,1.25 kg,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-sanuki-style-udon-noodles-5-pack-id-00062639384647,2026-12-03
+save-on,veg_stock,00062639354022,"Western Family - Vegetable Broth - Low Sodium, 946 Millilitre",946 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-vegetable-broth-low-sodium-id-00062639354022,2026-12-24
 save-on,vermicelli,00064821122808,"Asian Family - Rice Vermicelli, 250 Gram",250 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/asian-family-rice-vermicelli-id-00064821122808,2026-12-03
-save-on,white_beans,00778518007063,"Italissima - Cannellini Beans White, 398 Millilitre",398 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-cannellini-beans-white-id-00778518007063,2026-12-17
+save-on,white_beans,00778518007063,"Italissima - Cannellini Beans White, 398 Millilitre",398 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/italissima-cannellini-beans-white-id-00778518007063,2026-12-24
 save-on,white_fish,00062639361792,Basa Fillets,680 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-basa-fillets-id-00062639361792,2026-12-03
 save-on,white_pepper,00066200000219,Ground White Pepper,65 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/club-house-ground-white-pepper-id-00066200000219,2026-12-03
 save-on,white_vinegar,00062639185916,Pure White Vinegar,1 l,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-pure-white-vinegar-id-00062639185916,2026-12-03
-save-on,wholegrain_bread,00056573000343,100% Whole Grain Multigrain Bread,600 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/country-harvest-100-whole-grain-multigrain-bread-id-00056573000343,2026-12-03
-save-on,wholegrain_bread,00062639364250,100% Whole Wheat Traditional Loaf,600 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-100-whole-wheat-traditional-loaf-id-00062639364250,2026-12-03
+save-on,wholegrain_bread,00056573000343,Country Harvest - 100% Whole Grain Multigrain Bread,600 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/dempsters-100-whole-wheat-bread-id-00056573000343,2026-12-24
 save-on,wholegrain_bread,00056573000206,Farmhouse Whole Wheat Bread Fresh,675 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/country-harvest-farmhouse-whole-wheat-bread-fresh-id-00056573000206,2026-12-03
+save-on,wholegrain_bread,00062639364250,Western Family - 100% Whole Wheat Traditional Loaf,600 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/bake-shop-bread-12-grain-id-00062639364250,2026-12-24
 save-on,wild_rice_blend,00628149278182,Wild Rice Blend,400 g,https://www.saveonfoods.com/sm/planning/rsid/2225/product/floating-leaf-wild-rice-blend-id-00628149278182,2026-12-03
 save-on,worcestershire,00062639341954,Worcestershire Sauce,284 ml,https://www.saveonfoods.com/sm/planning/rsid/2225/product/western-family-worcestershire-sauce-id-00062639341954,2026-12-03
 save-on,zucchini,4067,"Zucchini - Green Squash, Fresh, 400 Gram",,https://www.saveonfoods.com/sm/planning/rsid/2225/product/zucchini-green-squash-fresh-id-4067,2026-12-03
@@ -1197,7 +1351,7 @@ superstore,basil_pesto,20629220_EA,Splendido Basil Pesto,270 ml,https://www.real
 superstore,bay_leaf,20751053_EA,Bay Leaves,25 g,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20751053_EA,2026-12-02
 superstore,bay_leaf,20617953_EA,Bay Leaves,20 g,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20617953_EA,2026-12-02
 superstore,bay_leaf,20003932_EA,Bay Leaves,13 g,https://www.realcanadiansuperstore.ca/en/bay-leaves/p/20003932_EA,2026-12-02
-superstore,beef_stock,20322348003_EA,Ready to Use Beef Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-beef-broth/p/20322348003_EA,2026-12-17
+superstore,beef_stock,20322348003_EA,Ready to Use Beef Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-beef-broth/p/20322348003_EA,2026-12-24
 superstore,bell_pepper,20115233001_EA,Green Peppers 4-Pack,4 x 1 each,https://www.realcanadiansuperstore.ca/en/green-peppers-4-pack/p/20115233001_EA,2026-12-17
 superstore,black_beans,20313447006_EA,Black Beans,540 ml,https://www.realcanadiansuperstore.ca/en/black-beans/p/20313447006_EA,2026-12-17
 superstore,black_beans,20325921005_EA,Black Beans,540 ml,https://www.realcanadiansuperstore.ca/en/black-beans/p/20325921005_EA,2026-12-02
@@ -1208,7 +1362,7 @@ superstore,black_pepper,20145609_EA,Ground Black Pepper,115 g,https://www.realca
 superstore,bok_choy,20082279001_KG,Baby Bok Choy,,https://www.realcanadiansuperstore.ca/en/baby-bok-choy/p/20082279001_KG,2026-12-02
 superstore,bok_choy,20099639001_KG,Baby Bok Choy Jr,,https://www.realcanadiansuperstore.ca/en/baby-bok-choy-jr/p/20099639001_KG,2026-12-02
 superstore,bok_choy,20032454001_KG,Shanghai Bok Choy,,https://www.realcanadiansuperstore.ca/en/shanghai-bok-choy/p/20032454001_KG,2026-12-02
-superstore,broccoli,20145621001_EA,Broccoli,1 each,https://www.realcanadiansuperstore.ca/en/broccoli/p/20145621001_EA,2026-12-02
+superstore,broccoli,20145621001_EA,Broccoli,1 each,https://www.realcanadiansuperstore.ca/en/broccoli/p/20145621001_EA,2026-12-24
 superstore,broccoli,20026161001_KG,Broccoli Crowns,,https://www.realcanadiansuperstore.ca/en/broccoli-crowns/p/20026161001_KG,2026-12-02
 superstore,broccoli,20039812_EA,Broccoli Florets,340 g,https://www.realcanadiansuperstore.ca/en/broccoli-florets/p/20039812_EA,2026-12-02
 superstore,brown_lentils,20618026_EA,Brown Lentils,4.989 kg,https://www.realcanadiansuperstore.ca/en/brown-lentils/p/20618026_EA,2026-12-02
@@ -1234,7 +1388,7 @@ superstore,canned_tuna,20573583_EA,"Flaked Light Tuna, Skip Jack In Water",170 g
 superstore,canned_tuna,21005134_EA,Light Tuna Chunk in Water,170 g,https://www.realcanadiansuperstore.ca/en/light-tuna-chunk-in-water/p/21005134_EA,2026-12-02
 superstore,canola_oil,20028656_EA,100% Pure Canola Oil,3 l,https://www.realcanadiansuperstore.ca/en/100-pure-canola-oil/p/20028656_EA,2026-12-02
 superstore,canola_oil,21596308_EA,Canola Oil,3 l,https://www.realcanadiansuperstore.ca/en/canola-oil/p/21596308_EA,2026-12-02
-superstore,canola_oil,20092556_EA,Canola Oil,2.84 l,https://www.realcanadiansuperstore.ca/en/canola-oil/p/20092556_EA,2026-12-17
+superstore,canola_oil,20092556_EA,Canola Oil,2.84 l,https://www.realcanadiansuperstore.ca/en/canola-oil/p/20092556_EA,2026-12-24
 superstore,capers,20144248_EA,Capers,125 ml,https://www.realcanadiansuperstore.ca/en/capers/p/20144248_EA,2026-12-02
 superstore,capers,21667996_EA,Capers,96 ml,https://www.realcanadiansuperstore.ca/en/capers/p/21667996_EA,2026-12-02
 superstore,carrot,20626628001_EA,"Carrots, 2 lb bag",907 g,https://www.realcanadiansuperstore.ca/en/carrots/p/20626628001_EA,2026-12-02
@@ -1250,13 +1404,13 @@ superstore,celery,20163119001_EA,Celery Stalks,1 each,https://www.realcanadiansu
 superstore,chayote,20167837001_EA,Chayote Squash,1 each,https://www.realcanadiansuperstore.ca/en/chayote-squash/p/20167837001_EA,2026-12-02
 superstore,cheddar,21290257_EA,Old Cheddar Cheese,400 g,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/21290257_EA,2026-12-02
 superstore,cheddar,20975873_EA,Old Cheddar Cheese,700 g,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese/p/20975873_EA,2026-12-02
-superstore,cheddar,21208649_EA,Old Cheddar Cheese Bar,400 g,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese-bar/p/21208649_EA,2026-12-17
+superstore,cheddar,21208649_EA,Old Cheddar Cheese Bar,400 g,https://www.realcanadiansuperstore.ca/en/old-cheddar-cheese-bar/p/21208649_EA,2026-12-24
 superstore,cheese_curds,20788393_EA,Squeak'rs White Cheese Curds,240 g,https://www.realcanadiansuperstore.ca/en/squeak-rs-white-cheese-curds/p/20788393_EA,2026-12-02
 superstore,cherry_tomato,21634164001_EA,Cherry Tomatoes,567 g,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21634164001_EA,2026-12-02
 superstore,cherry_tomato,21720721001_EA,Cherry Tomatoes,340 g,https://www.realcanadiansuperstore.ca/en/cherry-tomatoes/p/21720721001_EA,2026-12-02
 superstore,chicken_breast,21668770_KG,Free From Boneless Skinless Chicken Breasts,,https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-breasts/p/21668770_KG,2026-12-02
 superstore,chicken_breast,21668470_KG,"Free From Chicken Breast, Boneless, Skinless",,https://www.realcanadiansuperstore.ca/en/free-from-chicken-breast-boneless-skinless/p/21668470_KG,2026-12-02
-superstore,chicken_stock,20322348002_EA,Ready to Use Chicken Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-chicken-broth/p/20322348002_EA,2026-12-17
+superstore,chicken_stock,20322348002_EA,Ready to Use Chicken Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-chicken-broth/p/20322348002_EA,2026-12-24
 superstore,chicken_thigh,21668586_KG,"Free From Boneless, Skinless Chicken Thighs",,https://www.realcanadiansuperstore.ca/en/free-from-boneless-skinless-chicken-thighs/p/21668586_KG,2026-12-02
 superstore,chicken_thigh,21669541_EA,Halal Boneless Skinless Chicken Thighs,640 g,https://www.realcanadiansuperstore.ca/en/halal-boneless-skinless-chicken-thighs/p/21669541_EA,2026-12-02
 superstore,chicken_thigh_bone,21337133_KG,Chicken Thighs Club Pack,,https://www.realcanadiansuperstore.ca/en/chicken-thighs-club-pack/p/21337133_KG,2026-12-02
@@ -1287,15 +1441,15 @@ superstore,coconut_water,20332922_EA,100% Pure Coconut Water,1 l,https://www.rea
 superstore,coriander,20618679_EA,Ground Coriander,100 g,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/20618679_EA,2026-12-02
 superstore,coriander,21117321_EA,Ground Coriander,36 g,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/21117321_EA,2026-12-02
 superstore,coriander,20617715_EA,Ground Coriander,300 g,https://www.realcanadiansuperstore.ca/en/ground-coriander/p/20617715_EA,2026-12-02
-superstore,corn,20302676_EA,Peaches & Cream Corn,750 g,https://www.realcanadiansuperstore.ca/en/peaches-cream-corn/p/20302676_EA,2026-12-17
-superstore,corn,21022270_EA,Peaches N Cream Corn,750 g,https://www.realcanadiansuperstore.ca/en/peaches-n-cream-corn/p/21022270_EA,2026-12-02
+superstore,corn,20302676_EA,Peaches & Cream Corn,750 g,https://www.realcanadiansuperstore.ca/en/peaches-cream-corn/p/20302676_EA,2026-12-24
+superstore,corn,21022270_EA,Peaches N Cream Corn,750 g,https://www.realcanadiansuperstore.ca/en/peaches-n-cream-corn/p/21022270_EA,2026-12-24
 superstore,corn,20306375_EA,Whole Kernel Corn,750 g,https://www.realcanadiansuperstore.ca/en/whole-kernel-corn/p/20306375_EA,2026-12-17
 superstore,corn_tortilla,21364779_EA,Corn Tortillas,200 g,https://www.realcanadiansuperstore.ca/en/corn-tortillas/p/21364779_EA,2026-12-02
 superstore,corn_tortilla,20870557_EA,Corn Tortillas,240 g,https://www.realcanadiansuperstore.ca/en/corn-tortillas/p/20870557_EA,2026-12-02
 superstore,corn_tortilla,21497563_EA,Corn Tortillas Soft Taco Size,255 g,https://www.realcanadiansuperstore.ca/en/corn-tortillas-soft-taco-size/p/21497563_EA,2026-12-02
 superstore,cornstarch,21020366_EA,100% Pure Corn Starch,454 g,https://www.realcanadiansuperstore.ca/en/100-pure-corn-starch/p/21020366_EA,2026-12-02
 superstore,cornstarch,20527833_EA,Corn Starch,1 kg,https://www.realcanadiansuperstore.ca/en/corn-starch/p/20527833_EA,2026-12-02
-superstore,cornstarch,20006692_EA,Gluten-Free Corn Starch,454 g,https://www.realcanadiansuperstore.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-17
+superstore,cornstarch,20006692_EA,Gluten-Free Corn Starch,454 g,https://www.realcanadiansuperstore.ca/en/gluten-free-corn-starch/p/20006692_EA,2026-12-24
 superstore,couscous,20147076001_EA,Couscous,340 g,https://www.realcanadiansuperstore.ca/en/couscous/p/20147076001_EA,2026-12-02
 superstore,couscous,21077072_EA,Couscous,1.8 kg,https://www.realcanadiansuperstore.ca/en/couscous/p/21077072_EA,2026-12-02
 superstore,couscous,20013708_EA,Couscous Medium,907 g,https://www.realcanadiansuperstore.ca/en/couscous-medium/p/20013708_EA,2026-12-02
@@ -1338,7 +1492,7 @@ superstore,egg_noodle,20313361002_EA,Medium Egg Noodles,340 g,https://www.realca
 superstore,eggplant,20055882001_KG,Indian Eggplant,,https://www.realcanadiansuperstore.ca/en/indian-eggplant/p/20055882001_KG,2026-12-02
 superstore,eggplant,20159013001_KG,Long Eggplants,,https://www.realcanadiansuperstore.ca/en/long-eggplants/p/20159013001_KG,2026-12-02
 superstore,eggplant,20155709001_KG,Purple Eggplants,,https://www.realcanadiansuperstore.ca/en/purple-eggplants/p/20155709001_KG,2026-12-02
-superstore,eggs,20813628001_EA,Free Run Brown Eggs Large,12 ea,https://www.realcanadiansuperstore.ca/en/free-run-brown-eggs-large/p/20813628001_EA,2026-12-02
+superstore,eggs,20813628001_EA,Free Run Brown Eggs Large,12 each,https://www.realcanadiansuperstore.ca/en/free-run-brown-eggs-large/p/20813628001_EA,2026-12-24
 superstore,eggs,20813936001_EA,Large Size Brown Eggs 12 Pack,12 ea,https://www.realcanadiansuperstore.ca/en/large-size-brown-eggs-12-pack/p/20813936001_EA,2026-12-02
 superstore,eggs,20812144001_EA,Large Size Eggs 12 Pack,12 ea,https://www.realcanadiansuperstore.ca/en/large-size-eggs-12-pack/p/20812144001_EA,2026-12-02
 superstore,enchilada_sauce,21563776_EA,Enchiladas Red Sauce,408 ml,https://www.realcanadiansuperstore.ca/en/enchiladas-red-sauce/p/21563776_EA,2026-12-02
@@ -1374,7 +1528,7 @@ superstore,gochujang,21453162_EA,O Food Gochujang (Korea Chili Sauce),215 g,http
 superstore,greek_yogurt,21518484_EA,0% M.F. Plain Greek Yogurt,750 g,https://www.realcanadiansuperstore.ca/en/0-m-f-plain-greek-yogurt/p/21518484_EA,2026-12-02
 superstore,greek_yogurt,20642273_EA,"Greek 0% Yogurt, Plain, High Protein",750 g,https://www.realcanadiansuperstore.ca/en/greek-0-yogurt-plain-high-protein/p/20642273_EA,2026-12-02
 superstore,greek_yogurt,21518400_EA,Plain Greek Yogurt Club Size 0% M.F.,1 kg,https://www.realcanadiansuperstore.ca/en/plain-greek-yogurt-club-size-0-m-f/p/21518400_EA,2026-12-17
-superstore,green_beans,20431124_EA,Extra Fine Whole Green Beans,500 g,https://www.realcanadiansuperstore.ca/en/extra-fine-whole-green-beans/p/20431124_EA,2026-12-17
+superstore,green_beans,20431124_EA,Extra Fine Whole Green Beans,500 g,https://www.realcanadiansuperstore.ca/en/extra-fine-whole-green-beans/p/20431124_EA,2026-12-24
 superstore,green_beans,20528803_EA,Green Beans,340 g,https://www.realcanadiansuperstore.ca/en/green-beans/p/20528803_EA,2026-12-02
 superstore,green_beans,20142683001_KG,Green Beans,,https://www.realcanadiansuperstore.ca/en/green-beans/p/20142683001_KG,2026-12-02
 superstore,green_cabbage,20793034001_KG,"Cabbage, Green",,https://www.realcanadiansuperstore.ca/en/cabbage-green/p/20793034001_KG,2026-12-02
@@ -1416,7 +1570,7 @@ superstore,kidney_beans,20313447001_EA,Red Kidney Beans,540 ml,https://www.realc
 superstore,lemon,20798811001_EA,"Lemons, 3 lb bag",1.36 kg,https://www.realcanadiansuperstore.ca/en/lemons-3-lb-bag/p/20798811001_EA,2026-12-17
 superstore,lemongrass,20562078_EA,Lemongrass,1 each,https://www.realcanadiansuperstore.ca/en/lemongrass/p/20562078_EA,2026-12-02
 superstore,lettuce,20065036001_EA,Romaine Lettuce,1 ea,https://www.realcanadiansuperstore.ca/en/romaine-lettuce/p/20065036001_EA,2026-12-02
-superstore,lime,20040489001_EA,Limes,1 each,https://www.realcanadiansuperstore.ca/en/limes/p/20040489001_EA,2026-12-17
+superstore,lime,20040489001_EA,Limes,1 each,https://www.realcanadiansuperstore.ca/en/limes/p/20040489001_EA,2026-12-24
 superstore,lime,21673921001_EA,Naturally Imperfect Limes,680 g,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-limes/p/21673921001_EA,2026-12-02
 superstore,linguine,20081342004_EA,Linguine,900 g,https://www.realcanadiansuperstore.ca/en/linguine/p/20081342004_EA,2026-12-02
 superstore,linguine,21405030_EA,Linguine Pasta,410 g,https://www.realcanadiansuperstore.ca/en/linguine-pasta/p/21405030_EA,2026-12-02
@@ -1447,7 +1601,7 @@ superstore,mung_beans,20558867_EA,Whole Mung Beans,1.8 kg,https://www.realcanadi
 superstore,mung_beans,20902476_EA,Whole Mung Beans,907 g,https://www.realcanadiansuperstore.ca/en/whole-mung-beans/p/20902476_EA,2026-12-02
 superstore,mushroom,20321225001_KG,White Mushrooms,,https://www.realcanadiansuperstore.ca/en/white-mushrooms/p/20321225001_KG,2026-12-02
 superstore,mushroom,20743502_EA,Whole White Mushrooms,200 g,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20743502_EA,2026-12-02
-superstore,mushroom,20738571_EA,Whole White Mushrooms,454 g,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-02
+superstore,mushroom,20738571_EA,Whole White Mushrooms,454 g,https://www.realcanadiansuperstore.ca/en/whole-white-mushrooms/p/20738571_EA,2026-12-24
 superstore,mustard_seed,20618035_EA,"Mustard Seeds, Yellow",100 g,https://www.realcanadiansuperstore.ca/en/mustard-seeds-yellow/p/20618035_EA,2026-12-02
 superstore,naan,21051353_EA,Original Naan Flatbreads,500 g,https://www.realcanadiansuperstore.ca/en/original-naan-flatbreads/p/21051353_EA,2026-12-02
 superstore,naan,21671462_EA,"Santosh Naan Plain, 5-Pack",500 g,https://www.realcanadiansuperstore.ca/en/santosh-naan-plain-5-pack/p/21671462_EA,2026-12-02
@@ -1456,11 +1610,11 @@ superstore,napa_cabbage,20015025001_KG,Chinese Napa Cabbage,,https://www.realcan
 superstore,nori,20703060_EA,T&T Sushi Nori Roasted Seaweed Sheets,27 g,https://www.realcanadiansuperstore.ca/en/sushi-nori-roasted-seaweed-sheets/p/20703060_EA,2026-12-02
 superstore,okra,20113382001_KG,Chinese Okra,,https://www.realcanadiansuperstore.ca/en/chinese-okra/p/20113382001_KG,2026-12-02
 superstore,okra,20091263001_KG,Okra,,https://www.realcanadiansuperstore.ca/en/okra/p/20091263001_KG,2026-12-02
-superstore,olive_oil,20047715_EA,100% Extra Virgin Olive Oil,750 ml,https://www.realcanadiansuperstore.ca/en/100-extra-virgin-olive-oil/p/20047715_EA,2026-12-02
+superstore,olive_oil,20047715_EA,100% Extra Virgin Olive Oil,750 ml,https://www.realcanadiansuperstore.ca/en/100-extra-virgin-olive-oil/p/20047715_EA,2026-12-24
 superstore,olive_oil,20105368_EA,Extra Virgin Olive Oil,1 l,https://www.realcanadiansuperstore.ca/en/extra-virgin-olive-oil/p/20105368_EA,2026-12-17
 superstore,olive_oil,20156182001_EA,Rich Taste Extra Virgin Olive Oil,1 l,https://www.realcanadiansuperstore.ca/en/rich-taste-extra-virgin-olive-oil/p/20156182001_EA,2026-12-02
 superstore,onion,20600991001_EA,"Yellow Onions, 10 lb bag",4.54 kg,https://www.realcanadiansuperstore.ca/en/yellow-onions-10-lb-bag/p/20600991001_EA,2026-12-17
-superstore,onion,20811994001_EA,"Yellow Onions, 3 lb Bag",1.36 kg,https://www.realcanadiansuperstore.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-02
+superstore,onion,20811994001_EA,"Yellow Onions, 3 lb Bag",1.36 kg,https://www.realcanadiansuperstore.ca/en/yellow-onions-3-lb-bag/p/20811994001_EA,2026-12-24
 superstore,onion_red,20134101001_KG,Red Onion,,https://www.realcanadiansuperstore.ca/en/red-onion/p/20134101001_KG,2026-12-02
 superstore,onion_red,20811362001_EA,"Red Onions, 3 lb Bag",1.36 kg,https://www.realcanadiansuperstore.ca/en/red-onions-3-lb-bag/p/20811362001_EA,2026-12-02
 superstore,orange,20853463001_EA,Navel Oranges,2.27 kg,https://www.realcanadiansuperstore.ca/en/navel-oranges/p/20853463001_EA,2026-12-02
@@ -1491,11 +1645,11 @@ superstore,peanut_butter,20057669001_EA,Just Peanuts Smooth Peanut Butter,750 g,
 superstore,peanut_butter,21024115_EA,Only Peanuts All Natural Peanut Butter with Sea Salt,750 g,https://www.realcanadiansuperstore.ca/en/only-peanuts-all-natural-peanut-butter-with-sea-salt/p/21024115_EA,2026-12-02
 superstore,peanut_butter,20311582001_EA,Only Peanuts All Natural Smooth Peanut Butter,750 g,https://www.realcanadiansuperstore.ca/en/only-peanuts-all-natural-smooth-peanut-butter/p/20311582001_EA,2026-12-02
 superstore,peanuts,20996039_EA,"Naturally Imperfect Roasted Peanuts, No Salt",907 g,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-roasted-peanuts-no-salt/p/20996039_EA,2026-12-02
-superstore,peanuts,20057990002_EA,Unsalted Peanuts,700 g,https://www.realcanadiansuperstore.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-17
+superstore,peanuts,20057990002_EA,Unsalted Peanuts,700 g,https://www.realcanadiansuperstore.ca/en/unsalted-peanuts/p/20057990002_EA,2026-12-24
 superstore,peanuts,21519588_EA,Unsalted Roasted Peanuts,400 g,https://www.realcanadiansuperstore.ca/en/unsalted-roasted-peanuts/p/21519588_EA,2026-12-02
 superstore,peas,20312260_EA,Assorted Sizes Green Peas,750 g,https://www.realcanadiansuperstore.ca/en/assorted-sizes-green-peas/p/20312260_EA,2026-12-17
 superstore,peas,20319825_EA,Frozen Green Peas Club Size,2 kg,https://www.realcanadiansuperstore.ca/en/frozen-green-peas-club-size/p/20319825_EA,2026-12-02
-superstore,peas,21022302_EA,Summer Sweet Peas,750 g,https://www.realcanadiansuperstore.ca/en/summer-sweet-peas/p/21022302_EA,2026-12-17
+superstore,peas,21022302_EA,Summer Sweet Peas,750 g,https://www.realcanadiansuperstore.ca/en/summer-sweet-peas/p/21022302_EA,2026-12-24
 superstore,penne,20081342013_EA,Penne Rigate,900 g,https://www.realcanadiansuperstore.ca/en/penne-rigate/p/20081342013_EA,2026-12-02
 superstore,penne,20315613006_EA,Penne Rigate Pasta,900 g,https://www.realcanadiansuperstore.ca/en/penne-rigate-pasta/p/20315613006_EA,2026-12-02
 superstore,penne,21550231_EA,Penne Rigate Pasta,410 g,https://www.realcanadiansuperstore.ca/en/penne-rigate-pasta/p/21550231_EA,2026-12-02
@@ -1633,8 +1787,8 @@ superstore,tofu_medium,20022239_EA,"Tofu, Medium Firm",454 g,https://www.realcan
 superstore,tomato,20143381001_KG,Roma Tomatoes,,https://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG,2026-12-02
 superstore,tomato,21720762001_EA,Solerama San Marzano-Type Roma Tomatoes,454 g,https://www.realcanadiansuperstore.ca/en/solerama-san-marzano-type-roma-tomatoes/p/21720762001_EA,2026-12-02
 superstore,tomato_paste,20118094_EA,Pure Tomato Paste,156 ml,https://www.realcanadiansuperstore.ca/en/pure-tomato-paste/p/20118094_EA,2026-12-02
-superstore,tomato_paste,20000527_EA,Tomato Paste,156 ml,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20000527_EA,2026-12-17
-superstore,tomato_paste,20934088_EA,Tomato Paste,156 ml,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20934088_EA,2026-12-17
+superstore,tomato_paste,20000527_EA,Tomato Paste,156 ml,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20000527_EA,2026-12-24
+superstore,tomato_paste,20934088_EA,Tomato Paste,156 ml,https://www.realcanadiansuperstore.ca/en/tomato-paste/p/20934088_EA,2026-12-24
 superstore,tonkatsu_sauce,21576312_EA,Bulldog Tonkatsu Sauce,500 ml,https://www.realcanadiansuperstore.ca/en/tonkatsu-sauce/p/21576312_EA,2026-12-02
 superstore,tostadas,21117787_EA,Corn Tostadas Original Flavor With Sea Salt,350 g,https://www.realcanadiansuperstore.ca/en/corn-tostadas-original-flavor-with-sea-salt/p/21117787_EA,2026-12-02
 superstore,turmeric,20617737_EA,Ground Turmeric,400 g,https://www.realcanadiansuperstore.ca/en/ground-turmeric/p/20617737_EA,2026-12-02
@@ -1642,7 +1796,7 @@ superstore,turmeric,21379309_EA,Ground Turmeric,32 g,https://www.realcanadiansup
 superstore,udon,20570578_EA,Sanuki-Style Udon,1.25 kg,https://www.realcanadiansuperstore.ca/en/sanuki-style-udon/p/20570578_EA,2026-12-02
 superstore,udon,20354811_EA,Udon Noodles,800 g,https://www.realcanadiansuperstore.ca/en/udon-noodles/p/20354811_EA,2026-12-02
 superstore,udon,20692709003_EA,Udon Noodles,363 g,https://www.realcanadiansuperstore.ca/en/udon-noodles/p/20692709003_EA,2026-12-02
-superstore,veg_stock,20322348005_EA,Ready to Use Vegetable Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,2026-12-17
+superstore,veg_stock,20322348005_EA,Ready to Use Vegetable Broth,900 ml,https://www.realcanadiansuperstore.ca/en/ready-to-use-vegetable-broth/p/20322348005_EA,2026-12-24
 superstore,vermicelli,20343466003_EA,Erwan Rice Vermicelli,454 g,https://www.realcanadiansuperstore.ca/en/rice-vermicelli/p/20343466003_EA,2026-12-02
 superstore,wheat_noodle,21681295_EA,Blue Dragon Wheat Noodles Ramen Noodles,300 g,https://www.realcanadiansuperstore.ca/en/wheat-noodles-ramen-noodles/p/21681295_EA,2026-12-02
 superstore,white_fish,20550877_EA,Basa Fillets,400 g,https://www.realcanadiansuperstore.ca/en/basa-fillets/p/20550877_EA,2026-12-02
@@ -1661,11 +1815,39 @@ superstore,worcestershire,20166922_EA,Worcestershire Sauce,568 ml,https://www.re
 superstore,worcestershire,20046603_EA,Worchestershire Sauce,142 ml,https://www.realcanadiansuperstore.ca/en/worchestershire-sauce/p/20046603_EA,2026-12-02
 superstore,zucchini,21294808001_EA,Naturally Imperfect Zucchini,1.02 kg,https://www.realcanadiansuperstore.ca/en/naturally-imperfect-zucchini/p/21294808001_EA,2026-12-02
 superstore,zucchini,20426596001_KG,Zucchini,,https://www.realcanadiansuperstore.ca/en/zucchini/p/20426596001_KG,2026-12-02
-thrifty,chicken_stock,,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.thriftyfoods.com/products/campbell-s-chicken-broth-ready-to-serve-900-ml,2026-12-17
-thrifty,eggs,,Burnbrae Farms Nestlaid Eggs Large 12 Count,1 dozen,https://www.thriftyfoods.com/products/burnbrae-farms-nestlaid-eggs-large-12-count,2026-12-17
-thrifty,flour,,Robin Hood All Purpose Flour Unbleached Value Size 5 kg,5 kg,https://www.thriftyfoods.com/?query=All-purpose%20flour&tab=products,2026-12-17
-thrifty,olive_oil,,Berio Filippo Olive Oil Extra Virgin 500 ml,500 ml,https://www.thriftyfoods.com/products/berio-filippo-olive-oil-extra-virgin-500-ml,2026-12-17
-thrifty,potato_russet,,Potatoes Russet 4.54 kg,4.54 kg,https://www.thriftyfoods.com/?query=russet%20potatoes&tab=products,2026-12-17
+thrifty,beef_stock,,Campbell's Beef Broth 900 ml,900 ml,https://www.thriftyfoods.com/?query=Beef%20stock&tab=products,2026-12-24
+thrifty,beef_stock,,Campbell's Concentrated Broth Beef 250 ml,250 ml,https://www.thriftyfoods.com/?query=Beef%20stock&tab=products,2026-12-24
+thrifty,black_beans,,Compliments Black Beans 540 ml,540 ml,https://www.thriftyfoods.com/?query=Black%20beans&tab=products,2026-12-24
+thrifty,black_beans,,Compliments No Salt Added Canned Black Beans 540 ml,540 ml,https://www.thriftyfoods.com/?query=Black%20beans&tab=products,2026-12-24
+thrifty,butter,,Lactantia Butter Sticks Salted 454 g,454 g,https://www.thriftyfoods.com/?query=Butter&tab=products,2026-12-24
+thrifty,butter,,Natrel Lactose-Free Butter Salted 250 g,250 g,https://www.thriftyfoods.com/?query=Butter&tab=products,2026-12-24
+thrifty,cheddar,,Cracker Barrel Cheese Old Cheddar 400 g,400 g,https://www.thriftyfoods.com/?query=Old%20cheddar&tab=products,2026-12-24
+thrifty,chicken_stock,,Campbell's Broth 30% Less Sodium Chicken 900 ml,900 ml,https://www.thriftyfoods.com/?query=Chicken%20stock&tab=products,2026-12-24
+thrifty,chicken_stock,,Campbell's Chicken Broth Ready To Serve 900 ml,900 ml,https://www.thriftyfoods.com/?query=Chicken%20stock&tab=products,2026-12-24
+thrifty,chicken_stock,,Campbell's Concentrated Broth Chicken 250 ml,250 ml,https://www.thriftyfoods.com/?query=Chicken%20stock&tab=products,2026-12-24
+thrifty,chickpeas,,Compliments Balance Canned Chick Peas No Salt Added 540 ml,540 ml,https://www.thriftyfoods.com/?query=Chickpeas&tab=products,2026-12-24
+thrifty,chickpeas,,Compliments Canned Chick Peas 540 ml,540 ml,https://www.thriftyfoods.com/?query=Chickpeas&tab=products,2026-12-24
+thrifty,eggs,,Burnbrae Farms Nestlaid Eggs Large 12 Count,1 dozen,https://www.thriftyfoods.com/?query=large%20eggs%20dozen&tab=products,2026-12-24
+thrifty,eggs,,Island Gold Veggie Fed Large White Eggs 12 EA,1 dozen,https://www.thriftyfoods.com/?query=large%20eggs%20dozen&tab=products,2026-12-24
+thrifty,flour,,Robin Hood All Purpose Flour Unbleached Value Size 5 kg,5 kg,https://www.thriftyfoods.com/?query=All-purpose%20flour&tab=products,2026-12-24
+thrifty,flour,,Robin Hood Flour All Purpose Original Value Size 5 kg,5 kg,https://www.thriftyfoods.com/?query=All-purpose%20flour&tab=products,2026-12-24
+thrifty,greek_yogurt,,Oikos 2% Greek Yogurt Plain 4 x 100 g,4 x 100 g,https://www.thriftyfoods.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+thrifty,greek_yogurt,,Olympic 2% Greek Yogurt Plain 1.75 kg,1.75 kg,https://www.thriftyfoods.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+thrifty,greek_yogurt,,Olympic 2% Greek Yogurt Plain 650 g,650 g,https://www.thriftyfoods.com/?query=Plain%20Greek%20yogurt&tab=products,2026-12-24
+thrifty,ground_pork,,Thrifty Foods Lean Ground Pork 454 g,454 g,https://www.thriftyfoods.com/?query=Lean%20ground%20pork&tab=products,2026-12-24
+thrifty,ketchup,,Heinz Tomato Ketchup 375 ml,375 ml,https://www.thriftyfoods.com/?query=Ketchup&tab=products,2026-12-24
+thrifty,lettuce,,Romaine Lettuce Hearts 3 Count,3 each,https://www.thriftyfoods.com/?query=Romaine%20lettuce&tab=products,2026-12-24
+thrifty,milk,,A2 2% Milk Partly Skimmed 2 L,2 L,https://www.thriftyfoods.com/?query=2%25%20milk%202%20L&tab=products,2026-12-24
+thrifty,mozzarella,,Cracker Barrel Shredded Cheese Mozzarella 320 g,320 g,https://www.thriftyfoods.com/?query=Shredded%20mozzarella&tab=products,2026-12-24
+thrifty,olive_oil,,Berio Filippo Olive Oil Extra Virgin 500 ml,500 ml,https://www.thriftyfoods.com/?query=Olive%20oil&tab=products,2026-12-24
+thrifty,olive_oil,,Filippo Berio Olive Oil 500 ml,500 ml,https://www.thriftyfoods.com/?query=Olive%20oil&tab=products,2026-12-24
+thrifty,olive_oil,,Filippo Berio Olive Oil Mild & Light 500 ml,500 ml,https://www.thriftyfoods.com/?query=Olive%20oil&tab=products,2026-12-24
+thrifty,panko,,Kikkoman Bread Crumbs Panko 227 g,227 g,https://www.thriftyfoods.com/?query=Panko%20breadcrumbs&tab=products,2026-12-24
+thrifty,potato_russet,,Potatoes Russet 4.54 kg,4.54 kg,https://www.thriftyfoods.com/?query=russet%20potatoes&tab=products,2026-12-24
+thrifty,rice_basmati,,Gia Naturals Premium White Basmati Rice 907 g,907 g,https://www.thriftyfoods.com/?query=Basmati%20rice&tab=products,2026-12-24
+thrifty,rice_basmati,,SunRice Gluten-Free Basmati Rice 750 g,750 g,https://www.thriftyfoods.com/?query=Basmati%20rice&tab=products,2026-12-24
+thrifty,rice_jasmine,,Lundberg Family Farms Rice California White Jasmine 907 g,907 g,https://www.thriftyfoods.com/?query=Jasmine%20rice&tab=products,2026-12-24
+thrifty,wholegrain_bread,,Dempster’s Bread 100% Whole Wheat 675 g,675 g,https://www.thriftyfoods.com/?query=whole%20grain%20bread%20loaf&tab=products,2026-12-24
 tnt,avocado,05071001,Large Avocado (1pc),1 pc,https://www.tntsupermarket.com/eng/05071001-avocado-large.html,2026-12-03
 tnt,bacon,70994001,Country Cottage Bacon,375 g,https://www.tntsupermarket.com/eng/70994001-country-cottage-bacon.html,2026-12-03
 tnt,bacon,74957201,Maple Leaf Regular Bacon,375 g,https://www.tntsupermarket.com/eng/74957201-maple-leaf-regular-bacon.html,2026-12-03
@@ -1733,13 +1915,16 @@ tnt,flour,60707401,Robin Hood All-Purpose Flour,2.5 kg,https://www.tntsupermarke
 tnt,garlic,05053201,Bagged Garlic (~1kg),1 kg,https://www.tntsupermarket.com/eng/05053201-bagged-garlic.html,2026-12-03
 tnt,garlic,05008501,Garlic 3pcs,3 pc,https://www.tntsupermarket.com/eng/05008501-garlic-3pcs.html,2026-12-03
 tnt,ginger,05008201,Ginger (1lb),,https://www.tntsupermarket.com/eng/05008201-ginger.html,2026-12-03
+tnt,ginger,,Ginger (1lb),1 lb,https://www.tntsupermarket.com/eng/search.html?query=Fresh%20ginger,2026-12-24
 tnt,greek_yogurt,50208801,Oikos 0% Plain Greek Yogurt No Sugar Add (750g),750 g,https://www.tntsupermarket.com/eng/50208801-danone-plain-oikos-0-yogurt.html,2026-12-03
 tnt,green_beans,05041701,Green Beans (1.5lbs),,https://www.tntsupermarket.com/eng/05041701-green-beans.html,2026-12-03
 tnt,green_cabbage,05002901,Green Cabbage (~6lb),,https://www.tntsupermarket.com/eng/05002901-green-cabbage.html,2026-12-03
 tnt,green_curry_paste,61211201,Mae Jin Thai Green Curry Paste,280 ml,https://www.tntsupermarket.com/eng/61211201-mae-jum-thai-green-curry-paste.html,2026-12-03
 tnt,green_onion,05014501,Green Onion (1bunch),1 bunch,https://www.tntsupermarket.com/eng/05014501-green-onion.html,2026-12-03
+tnt,green_onion,,Green Onion (1bunch),1 bunch,https://www.tntsupermarket.com/eng/search.html?query=Green%20onions,2026-12-24
 tnt,ground_pork,78516101,Sakura Farms Fresh Lean Ground Pork,500 g,https://www.tntsupermarket.com/eng/78516101-sakura-farms-fresh-lean-ground-pork-500g.html,2026-12-03
 tnt,ground_pork,78354401,Tru-Natural RWA Ground Pork,500 g,https://www.tntsupermarket.com/eng/78354401-tru-natural-rwa-ground-pork-500g.html,2026-12-03
+tnt,ground_pork,,Tru-Natural RWA Ground Pork (500g),500 g,https://www.tntsupermarket.com/eng/search.html?query=Lean%20ground%20pork,2026-12-24
 tnt,heavy_cream,76382601,Dairyland 33% Whipping Cream (237ml),237 ml,https://www.tntsupermarket.com/eng/76382601-dairyland-whipping-cream.html,2026-12-03
 tnt,heavy_cream,76382201,Dairyland 33% Whipping Cream (473mL),473 ml,https://www.tntsupermarket.com/eng/76382201-dairyland-whipping-cream.html,2026-12-03
 tnt,heavy_cream,51814201,Dairyland 33% Whipping Cream (946mL),946 ml,https://www.tntsupermarket.com/eng/51814201-dairyland-whipping-cream-946.html,2026-12-03
@@ -1794,7 +1979,9 @@ tnt,rice_flour,60711501,Erawan White Rice Flour 400g,400 g,https://www.tntsuperm
 tnt,rice_flour,76322401,Ivory Rice Flour (400g),400 g,https://www.tntsupermarket.com/eng/76322401-ivory-rice-flour.html,2026-12-03
 tnt,rice_jasmine,75321401,C.T.F. JASMINE RICE 2KG,2 kg,https://www.tntsupermarket.com/eng/75321401-c-t-f-jasmine-rice-2kg.html,2026-12-03
 tnt,rice_jasmine,51421701,Gloden Phoenix Thai Jasmine Rice (5lb),5 lb,https://www.tntsupermarket.com/eng/51421701-gloden-phoenix-thai-jasmine-rice.html,2026-12-03
+tnt,rice_jasmine,,Golden Phoenix Thai Jasmine Rice (8.2kg / 18lb),8.2 kg,https://www.tntsupermarket.com/eng/search.html?query=Jasmine%20rice,2026-12-24
 tnt,rice_jasmine,75517001,Kingo Jasmine Rice (2kg),2 kg,https://www.tntsupermarket.com/eng/75517001-kingo-jasmine-rice-2kg.html,2026-12-03
+tnt,rice_jasmine,,T&T Thai Jasmine Rice (18.1kg / 40lb),18.1 kg,https://www.tntsupermarket.com/eng/search.html?query=Jasmine%20rice,2026-12-24
 tnt,rice_noodle,50342601,Rico Rice Noodles 3mm (400g),400 g,https://www.tntsupermarket.com/eng/50342601-rico-banh-pho-rice-noodles-3mm.html,2026-12-03
 tnt,rice_noodle,50344601,Rico Rice Noodles 5mm (400g),400 g,https://www.tntsupermarket.com/eng/50344601-rico-banh-pho-rice-noodles-5mm.html,2026-12-03
 tnt,rice_short,52474101,Kingo Short Grain Sweet Rice (2kg),2 kg,https://www.tntsupermarket.com/eng/52474101-kingo-short-grain-sweet-rice.html,2026-12-03
@@ -1857,7 +2044,7 @@ walmart,basil_pesto,10296574,Classico Basil Pesto,218 ml,https://www.walmart.ca/
 walmart,bay_leaf,6000197081356,Bay Leaves,50 g,https://www.walmart.ca/en/ip/Bay-Leaves/6000197081356,2026-12-04
 walmart,bay_leaf,10302682,"Great Value Bay Leaves, 15g bag",15 g,https://www.walmart.ca/en/ip/Great-Value-Bay-Leaves-15g-bag/10302682,2026-12-04
 walmart,bean_sprouts,6000197257498,"Bean sprouts, 1 lb",1 lb,https://www.walmart.ca/en/ip/Bean-sprouts-1-lb/6000197257498,2026-12-04
-walmart,beef_stock,206608,"Campbell’s® Ready to Use Beef Broth, Shelf Stable",900 ml,https://www.walmart.ca/en/ip/Campbell-s-Ready-to-Use-Beef-Broth-Shelf-Stable/206608,2026-12-17
+walmart,beef_stock,206608,Campbell’s Ready to Use Beef Broth,900 ml,https://www.walmart.ca/en/search?q=Beef+stock&facet=fulfillment_method%3APickup,2026-12-24
 walmart,bell_pepper,6000191284684,"Rainbow Bell XL Peppers, 3ct",3 each,https://www.walmart.ca/en/ip/Rainbow-Bell-XL-Peppers-3ct/6000191284684,2026-12-04
 walmart,black_beans,10275057,Great Value Black Turtle Beans,540 ml,https://www.walmart.ca/en/ip/Great-Value-Black-Turtle-Beans/10275057,2026-12-04
 walmart,black_beans,6000188768749,La Costena Whole Black Beans,528.3 ml,https://www.walmart.ca/en/ip/La-Costena-Whole-Black-Beans/6000188768749,2026-12-04
@@ -1871,7 +2058,8 @@ walmart,brown_sugar,6000200054200,"Sugrain Brown Cane Sugar, 1kg",1 kg,https://w
 walmart,brown_sugar,19H8RR38BJU4,"Verka Brown Cane Sugar, 4lbs",4 lb,https://www.walmart.ca/en/ip/Verka-Brown-Cane-Sugar-4lbs/19H8RR38BJU4,2026-12-04
 walmart,burger_bun,6000188080451,Dempster's® Signature The Classic Burger Buns,8 each,https://www.walmart.ca/en/ip/Dempster-s-Signature-The-Classic-Burger-Buns/6000188080451,2026-12-04
 walmart,burger_bun,6000197074402,"Dempster's® Signature The Gold Burger Buns, Pack of 8",8 each,https://www.walmart.ca/en/ip/Dempster-s-Signature-The-Gold-Burger-Buns-Pack-of-8/6000197074402,2026-12-04
-walmart,butter,6000200237828,Great Value Salted Butter,454 g,https://www.walmart.ca/en/ip/anything/6000200237828,2026-12-17
+walmart,butter,6000200237828,Great Value Salted Butter,454 g,https://www.walmart.ca/en/search?q=Butter&facet=fulfillment_method%3APickup,2026-12-24
+walmart,butter,,Great Value Unsalted Butter,454 g,https://www.walmart.ca/en/search?q=Butter&facet=fulfillment_method%3APickup,2026-12-24
 walmart,canned_salmon,10187268,Clover Leaf Pink Salmon,213 g,https://www.walmart.ca/en/ip/Clover-Leaf-Pink-Salmon/10187268,2026-12-04
 walmart,canned_salmon,10187196,Clover LEAF® Low Sodium Pink Salmon,213 g,https://www.walmart.ca/en/ip/Clover-LEAF-Low-Sodium-Pink-Salmon/10187196,2026-12-04
 walmart,canned_salmon,10187160,Clover LEAF® Pink Salmon,418 g,https://www.walmart.ca/en/ip/Clover-LEAF-Pink-Salmon/10187160,2026-12-04
@@ -1881,6 +2069,7 @@ walmart,canned_tuna,6000196142933,Great Value Flaked Light Tuna,170 g,https://ww
 walmart,canola_oil,6000202595785,Great Value Canola Oil,2.84 l,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil/6000202595785,2026-12-04
 walmart,canola_oil,3JHCFYRKQ9CI,Great Value Canola Oil,5 l,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil/3JHCFYRKQ9CI,2026-12-04
 walmart,canola_oil,1TE5EOKSPEMR,Great Value Canola Oil 1L,1 l,https://www.walmart.ca/en/ip/Great-Value-Canola-Oil-1L/1TE5EOKSPEMR,2026-12-04
+walmart,canola_oil,,"Mazola Canola Oil, 2.84 L",2.84 L,https://www.walmart.ca/en/search?q=Canola+oil&facet=fulfillment_method%3APickup,2026-12-24
 walmart,capers,6000200219361,"Great Value Capers in Brine, Tangy Salad & Pizza Topping, 90 ml",90 ml,https://www.walmart.ca/en/ip/Great-Value-Capers-in-Brine-Tangy-Salad-Pizza-Topping-90-ml/6000200219361,2026-12-04
 walmart,carrot,6000197111435,"Carrots, Your Fresh Market",3 lb,https://www.walmart.ca/en/ip/Carrots-Your-Fresh-Market/6000197111435,2026-12-04
 walmart,cashews,6000202116328,Great Value Roasted Cashews Unsalted 200g,200 g,https://www.walmart.ca/en/ip/Great-Value-Roasted-Cashews-Unsalted-200g/6000202116328,2026-12-04
@@ -1890,7 +2079,7 @@ walmart,chayote,6000196795237,"Squash, Chayote, Sold in singles",1 each,https://
 walmart,cheddar,6000208884796,Great Value Old Cheddar Cheese,400 g,https://www.walmart.ca/en/ip/Great-Value-Old-Cheddar-Cheese/6000208884796,2026-12-04
 walmart,cheese_curds,6000199413626,Bothwell Cheese. White Cheese Curds,240 g,https://www.walmart.ca/en/ip/Bothwell-Cheese-White-Cheese-Curds/6000199413626,2026-12-04
 walmart,chicken_breast,6R6I4P26OOYP,"Prime Boneless Skinless Chicken Breasts Raised Without Antibiotics, 6-7 pc, 1.23 - 1.99 KG",,https://www.walmart.ca/en/ip/Prime-Boneless-Skinless-Chicken-Breasts-Raised-Without-Antibiotics-6-7-pc-1-23-1-99-KG/6R6I4P26OOYP,2026-12-04
-walmart,chicken_stock,10142103,"Campbell's® Ready to Use Chicken Broth, Shelf Stable",900 ml,https://www.walmart.ca/en/ip/Campbell-s-Ready-to-Use-Chicken-Broth-Shelf-Stable/10142103,2026-12-17
+walmart,chicken_stock,10142103,Campbell's Ready to Use Chicken Broth,900 ml,https://www.walmart.ca/en/search?q=Chicken+stock&facet=fulfillment_method%3APickup,2026-12-24
 walmart,chicken_thigh,6000201049805,"Mina Halal Boneless Skinless Chicken Thighs, 8 Thighs, 0.51 - 0.89 KG",,https://www.walmart.ca/en/ip/Mina-Halal-Boneless-Skinless-Chicken-Thighs-8-Thighs-0-51-0-89-KG/6000201049805,2026-12-04
 walmart,chicken_thigh_bone,6000191270448,"Lilydale Bone-In Chicken Thighs, 8-12 pieces per tray, 1.50 - 1.83 KG",,https://www.walmart.ca/en/ip/Lilydale-Bone-In-Chicken-Thighs-8-12-pieces-per-tray-1-50-1-83-KG/6000191270448,2026-12-04
 walmart,chicken_wings,6000196360145,"Split Chicken Wings, Variable Weight, 0.88 - 1.15 KG",,https://www.walmart.ca/en/ip/Split-Chicken-Wings-Variable-Weight-0-88-1-15-KG/6000196360145,2026-12-04
@@ -1909,7 +2098,7 @@ walmart,coconut_water,6000200284711,Delicious Kitchen 100% Pure Coconut Water 1L
 walmart,coriander,6000188764660,Coriander Powder,400 g,https://www.walmart.ca/en/ip/Coriander-Powder/6000188764660,2026-12-04
 walmart,corn,6000192235348,"Great Value Whole Kernel Corn, 750 g",750 g,https://www.walmart.ca/en/ip/Great-Value-Whole-Kernel-Corn-750-g/6000192235348,2026-12-04
 walmart,corn_tortilla,6000208190776,"Tia Rosa Yellow Corn Tortillas, Pack of 8",8 each,https://www.walmart.ca/en/ip/Tia-Rosa-Yellow-Corn-Tortillas-Pack-of-8/6000208190776,2026-12-04
-walmart,cornstarch,10278718,Flesichmann's Corn Starch,454 g,https://www.walmart.ca/en/ip/anything/10278718,2026-12-17
+walmart,cornstarch,10278718,Flesichmann's Cornstarch,454 g,https://www.walmart.ca/en/search?q=Cornstarch&facet=fulfillment_method%3APickup,2026-12-24
 walmart,cornstarch,10317740,Great Value Corn Starch,454 g,https://www.walmart.ca/en/ip/Great-Value-Corn-Starch/10317740,2026-12-04
 walmart,cornstarch,6000197096072,Kingsford Corn Starch,454 g,https://www.walmart.ca/en/ip/Kingsford-Corn-Starch/6000197096072,2026-12-04
 walmart,couscous,31HJVYNKJTHI,Great Value Couscous Pearls,907 g,https://www.walmart.ca/en/ip/Great-Value-Couscous-Pearls/31HJVYNKJTHI,2026-12-04
@@ -1942,6 +2131,8 @@ walmart,evaporated_milk,6000197148100,Great Value Vitamins C & D Added Evaporate
 walmart,feta,6000191270645,Tre Stelle Traditional Feta Cheese 200 g,200 g,https://www.walmart.ca/en/ip/Tre-Stelle-Traditional-Feta-Cheese-200-g/6000191270645,2026-12-04
 walmart,fish_sauce,77U7DWXUO6G9,Squid Brand Fish Sauce,725 ml,https://www.walmart.ca/en/ip/Squid-Brand-Fish-Sauce/77U7DWXUO6G9,2026-12-04
 walmart,flour,6000196138271,Great Value Original All-Purpose Flour,2.5 kg,https://www.walmart.ca/en/ip/Great-Value-Original-All-Purpose-Flour/6000196138271,2026-12-04
+walmart,flour,,"Robin Hood Original All-Purpose Flour, 2.5 kg",2.5 kg,https://www.walmart.ca/en/search?q=All-purpose+flour&facet=fulfillment_method%3APickup,2026-12-24
+walmart,flour,,"Robin Hood Unbleached All-Purpose Flour, 2.5 kg",2.5 kg,https://www.walmart.ca/en/search?q=All-purpose+flour&facet=fulfillment_method%3APickup,2026-12-24
 walmart,flour_tortilla,6000208190684,"Tia Rosa White Flour Tortillas, Pack of 10",10 each,https://www.walmart.ca/en/ip/Tia-Rosa-White-Flour-Tortillas-Pack-of-10/6000208190684,2026-12-04
 walmart,garam_masala,6000197032718,"Everest Garam Masala, 100g",100 g,https://www.walmart.ca/en/ip/Everest-Garam-Masala-100g/6000197032718,2026-12-04
 walmart,garam_masala,6000196867397,Garam Masala Powder,400 g,https://www.walmart.ca/en/ip/Garam-Masala-Powder/6000196867397,2026-12-04
@@ -1969,7 +2160,9 @@ walmart,italian_seasoning,6JSSQ7EZTKQ0,"Great Value Italian-Style Seasoning, 105
 walmart,jalapeno,6000208642821,"Jalapeño Hot Peppers, Your Fresh Market, 225 g",225 g,https://www.walmart.ca/en/ip/Jalape%C3%B1o-Hot-Peppers-Your-Fresh-Market-225-g/6000208642821,2026-12-04
 walmart,ketchup,6000191596893,"French's, 100% Canadian Tomato Ketchup",750 ml,https://www.walmart.ca/en/ip/French-s-100-Canadian-Tomato-Ketchup/6000191596893,2026-12-04
 walmart,ketchup,1SKFMEBCJNZT,Great Value Tomato Ketchup,1 l,https://www.walmart.ca/en/ip/Great-Value-Tomato-Ketchup/1SKFMEBCJNZT,2026-12-04
+walmart,ketchup,,"Heinz Tomato Ketchup, 1 L",1 L,https://www.walmart.ca/en/search?q=Ketchup&facet=fulfillment_method%3APickup,2026-12-24
 walmart,ketchup,206038,"Heinz Tomato Ketchup, 1 L Bottle",1 l,https://www.walmart.ca/en/ip/anything/206038,2026-12-17
+walmart,ketchup,,"Heinz Tomato Ketchup, 750 mL",750 mL,https://www.walmart.ca/en/search?q=Ketchup&facet=fulfillment_method%3APickup,2026-12-24
 walmart,kidney_beans,10275226,Great Value Dark Red Kidney Beans,540 ml,https://www.walmart.ca/en/ip/Great-Value-Dark-Red-Kidney-Beans/10275226,2026-12-04
 walmart,kidney_beans,10275118,Great Value No Salt Added Dark Red Kidney Beans,540 ml,https://www.walmart.ca/en/ip/Great-Value-No-Salt-Added-Dark-Red-Kidney-Beans/10275118,2026-12-04
 walmart,kidney_beans,6000202408864,Unico No Salt Added Red Kidney Beans,540 ml,https://www.walmart.ca/en/ip/Unico-No-Salt-Added-Red-Kidney-Beans/6000202408864,2026-12-04
@@ -1995,7 +2188,7 @@ walmart,mirin,6000188762793,Kikkoman Manjo Aji-Mirin sweet cooking rice wine sea
 walmart,mozzarella,6000208884127,Great Value Pizza Mozzarella Shredded Cheese,320 g,https://www.walmart.ca/en/ip/Great-Value-Pizza-Mozzarella-Shredded-Cheese/6000208884127,2026-12-04
 walmart,mung_beans,5MLQR95T5MJR,Sitara Whole Mung Beans - 4 LB 1.8 kg,1.8 kg,https://www.walmart.ca/en/ip/Sitara-Whole-Mung-Beans-4-LB-1-8-kg/5MLQR95T5MJR,2026-12-04
 walmart,mushroom,6000196142666,"Mushrooms, Whole White, Your Fresh Market, 8 oz",8 oz,https://www.walmart.ca/en/ip/Mushrooms-Whole-White-Your-Fresh-Market-8-oz/6000196142666,2026-12-04
-walmart,naan,715NXEO0CHUT,Your Fresh Market Original Naan,750 g,https://www.walmart.ca/en/ip/anything/715NXEO0CHUT,2026-12-17
+walmart,naan,715NXEO0CHUT,Your Fresh Market Original Naan,6 each,https://www.walmart.ca/en/search?q=Naan&facet=fulfillment_method%3APickup,2026-12-24
 walmart,napa_cabbage,6000196794987,"Napa Cabbage, Sold in singles, 1.36 - 1.89 KG",,https://www.walmart.ca/en/ip/Napa-Cabbage-Sold-in-singles-1-36-1-89-KG/6000196794987,2026-12-04
 walmart,nori,6000201549041,Delicious Kitchen Sushi Nori Roasted Seaweed Sheets,28 g,https://www.walmart.ca/en/ip/Delicious-Kitchen-Sushi-Nori-Roasted-Seaweed-Sheets/6000201549041,2026-12-04
 walmart,okra,6000187517257,"Chinese Okra, Sold in singles, 0.32 - 0.36 KG",,https://www.walmart.ca/en/ip/Chinese-Okra-Sold-in-singles-0-32-0-36-KG/6000187517257,2026-12-04
@@ -2003,7 +2196,8 @@ walmart,okra,6000200898114,"Okra, 12 oz",12 oz,https://www.walmart.ca/en/ip/Okra
 walmart,okra,6000201548006,"Okra, Sold in singles, 0.01 - 0.02 KG",,https://www.walmart.ca/en/ip/Okra-Sold-in-singles-0-01-0-02-KG/6000201548006,2026-12-04
 walmart,olive_oil,6000203408497,Great Value Extra Virgin Olive Oil 1L,1 l,https://www.walmart.ca/en/ip/Great-Value-Extra-Virgin-Olive-Oil-1L/6000203408497,2026-12-04
 walmart,olive_oil,6000203394688,Great Value Pure Olive Oil 1L,1 l,https://www.walmart.ca/en/ip/Great-Value-Pure-Olive-Oil-1L/6000203394688,2026-12-04
-walmart,olive_oil,6000202702733,Saporito Foods Extra Virgin Olive Oil,1 l,https://www.walmart.ca/en/ip/anything/6000202702733,2026-12-17
+walmart,olive_oil,,"Healthy & Happy 100% Extra Virgin Olive Oil, 3 L",3 L,https://www.walmart.ca/en/search?q=Olive+oil&facet=fulfillment_method%3APickup,2026-12-24
+walmart,olive_oil,6000202702733,Saporito Foods Extra Virgin Olive Oil,1 l,https://www.walmart.ca/en/search?q=Olive+oil&facet=fulfillment_method%3APickup,2026-12-24
 walmart,onion,6000200232192,"Onion, Yellow, 4.54 kg/ 10 lb bag",4.54 kg,https://www.walmart.ca/en/ip/Onion-Yellow-4-54-kg-10-lb-bag/6000200232192,2026-12-04
 walmart,onion,6000196795029,"Onion, Yellow, Sold in singles, 0.15 - 0.43 KG",,https://www.walmart.ca/en/ip/Onion-Yellow-Sold-in-singles-0-15-0-43-KG/6000196795029,2026-12-04
 walmart,onion,6000197111438,"Yellow onions, bagged, Your Fresh Market, 3 lb bag",3 lb,https://www.walmart.ca/en/ip/Yellow-onions-bagged-Your-Fresh-Market-3-lb-bag/6000197111438,2026-12-04
@@ -2083,7 +2277,7 @@ walmart,texmex_cheese,6000208884588,Great Value Tex Mex Shredded Cheese,320 g,ht
 walmart,tomato,6000191272055,"Tomato, Roma, Sold in singles, 0.10 - 0.12 KG",,https://www.walmart.ca/en/ip/Tomato-Roma-Sold-in-singles-0-10-0-12-KG/6000191272055,2026-12-04
 walmart,tomato_paste,206247,Hunt's Original Tomato Paste 156ml,156 ml,https://www.walmart.ca/en/ip/Hunt-s-Original-Tomato-Paste-156ml/206247,2026-12-04
 walmart,turmeric,5Q0S8GHD26X2,"Great Value Ground Turmeric, 50g",50 g,https://www.walmart.ca/en/ip/Great-Value-Ground-Turmeric-50g/5Q0S8GHD26X2,2026-12-04
-walmart,veg_stock,10179026,"Campbell's® Ready to Use Vegetable Broth, Shelf Stable",900 ml,https://www.walmart.ca/en/ip/Campbell-s-Ready-to-Use-Vegetable-Broth-Shelf-Stable/10179026,2026-12-17
+walmart,veg_stock,10179026,Campbell's Ready to Use Vegetable Broth,900 ml,https://www.walmart.ca/en/search?q=Vegetable+stock&facet=fulfillment_method%3APickup,2026-12-24
 walmart,vermicelli,6000188764184,Kongmoon rice vermicelli,454 g,https://www.walmart.ca/en/ip/Kongmoon-rice-vermicelli/6000188764184,2026-12-04
 walmart,white_fish,68NX9SLQ3ZYX,"Great Value Skinless Basa Fillets, 500 g",500 g,https://www.walmart.ca/en/ip/Great-Value-Skinless-Basa-Fillets-500-g/68NX9SLQ3ZYX,2026-12-04
 walmart,white_vinegar,10275327,Great Value Pure White Vinegar,1 l,https://www.walmart.ca/en/ip/Great-Value-Pure-White-Vinegar/10275327,2026-12-04

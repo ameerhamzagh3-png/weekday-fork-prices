@@ -1,9 +1,9 @@
 # Price import report
 
-Built 2026-12-24 17:44 UTC.
+Built 2026-12-24 21:48 UTC.
 
-- Rows in Muse files: **2516**: 2233 passed, 7 flagged, 276 rejected
-- Published prices in history: **2234**
+- Rows in Muse files: **2865**: 2528 passed, 12 flagged, 325 rejected
+- Published prices in history: **2529**
 - Ingredients with no published price yet (Muse or Statistics Canada): **29** of 263
 
 ## Approved automatically
@@ -18,6 +18,15 @@ Muse files that passed the checks in `sources/auto-approve.json`. Their accepted
 - `2026-12-17-superstore-deals.csv`
 - `2026-12-17-thrifty-deals.csv`
 - `2026-12-17-walmart-deals.csv`
+- `2026-12-24-freshco-deals.csv`
+- `2026-12-24-no-frills-deals.csv`
+- `2026-12-24-pricesmart-deals.csv`
+- `2026-12-24-safeway-deals.csv`
+- `2026-12-24-save-on-deals.csv`
+- `2026-12-24-superstore-deals.csv`
+- `2026-12-24-thrifty-deals.csv`
+- `2026-12-24-tnt-deals.csv`
+- `2026-12-24-walmart-deals.csv`
 
 ## Waiting for your approval
 
@@ -51,6 +60,11 @@ Unusual but possibly genuine prices. Check the product page, then approve the ro
 | 2026-12-07-safeway.csv:102 | ground_beef | Ground Beef Lean | $25.68 is more than 3x away from the BC average $8.40 |
 | 2026-12-07-safeway.csv:152 | lettuce | Mann's Better Romaine Lettuce 198 g | $25.12 is more than 4x away from the BC average $3.64 |
 | 2026-12-17-save-on-deals.csv:14 | diced_tomatoes | Western Family - Diced Tomatoes In Juice, 796 Millilitre | $3.19 vs $1.06 last time |
+| 2026-12-24-save-on-deals.csv:22 | crushed_tomatoes | Only Goodness - Crushed Tomatoes, No Salt Added, 796 Millilitre | $3.19 vs $1.06 last time |
+| 2026-12-24-save-on-deals.csv:49 | diced_tomatoes | Western Family - Diced Tomatoes In Juice, 796 Millilitre | $3.19 vs $1.06 last time |
+| 2026-12-24-save-on-deals.csv:51 | avocado | Avocados - Ripe, Fresh, 1 Each | $2.99 vs $1.00 last time |
+| 2026-12-24-thrifty-deals.csv:14 | butter | Donia Farms Grass Fed Butter Sea Salted 250 g | $21.77 is more than 3x away from the BC average $5.82 |
+| 2026-12-24-thrifty-deals.csv:45 | mayo | Chosen Foods Mayonnaise Classic Avocado Oil Squeeze Bottle 332 ml | $38.31 is more than 3x away from the BC average $6.95 |
 
 ## Rejected rows
 
@@ -334,6 +348,55 @@ Fix the row (or the spec in `sources/spec-overrides.json`) and upload again.
 | 2026-12-17-superstore-deals.csv:39 | rice_short | Rice Superfino Arborio | name lacks "short" |
 | 2026-12-17-superstore-deals.csv:40 | rice_short | Sticky Rice | name lacks "short" |
 | 2026-12-17-superstore-deals.csv:45 | white_beans | White Kidney Beans | name lacks "cannellini" |
+| 2026-12-24-freshco-deals.csv:3 | onion | Onions Yellow 1.36 kg | not available |
+| 2026-12-24-freshco-deals.csv:5 | carrot | Carrots (3 lbs) 1.36 kg | not available |
+| 2026-12-24-freshco-deals.csv:11 | lemon | Lemons Bag 908 g | not available |
+| 2026-12-24-freshco-deals.csv:14 | bell_pepper | Rainbow Peppers Large 3 Count | not available |
+| 2026-12-24-freshco-deals.csv:27 | green_beans | Green Beans | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-freshco-deals.csv:44 | lettuce | Romaine Hearts 3 Count | name lacks "lettuce" |
+| 2026-12-24-freshco-deals.csv:45 | broccoli | Broccoli Crowns | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-freshco-deals.csv:49 | tomato_paste | Martelli Concentrated Tomato Paste 147 ml | not available |
+| 2026-12-24-freshco-deals.csv:50 | corn | Green Giant Whole Kernel Corn Frozen Vegetables 750 g | not available |
+| 2026-12-24-no-frills-deals.csv:5 | green_cabbage | Cabbage, Green | on sale and no regular price given |
+| 2026-12-24-no-frills-deals.csv:12 | parsley | Italian Parsley | not available |
+| 2026-12-24-pricesmart-deals.csv:19 | tomato | Tomatoes - Roma, Fresh, 90 Gram | size 90 g is too far from 6 roma tomatoes |
+| 2026-12-24-pricesmart-deals.csv:21 | bell_pepper | Bell Peppers - Red, Hot House, 226 Gram | name contains "hot" |
+| 2026-12-24-pricesmart-deals.csv:25 | potato_russet | Potatoes - Russet Potatoes Bulk, 320 Gram | size 320 g is too far from 2270 g |
+| 2026-12-24-pricesmart-deals.csv:70 | mozzarella | Cracker Barrel - Mozza Shredded Cheese, 320 Gram | name lacks "mozzarella" |
+| 2026-12-24-safeway-deals.csv:3 | onion | Onions Yellow 1.36 kg | not available |
+| 2026-12-24-safeway-deals.csv:5 | carrot | Carrots (3 lbs) 1.36 kg | not available |
+| 2026-12-24-safeway-deals.csv:26 | onion_red | Red Onion 1 Count | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-safeway-deals.csv:32 | beef_stock | Compliments Bouillon Concentrate Beef 500 ml | name lacks "stock or broth" |
+| 2026-12-24-safeway-deals.csv:34 | broccoli | Broccoli Crowns | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-safeway-deals.csv:38 | pork_chop | S/C Boneless Pork Loin Center Chop | not available |
+| 2026-12-24-safeway-deals.csv:39 | pork_chop | Pork Loin Centre & Rib Chops Boneless Family Size | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-safeway-deals.csv:40 | pork_chop | Pork Loin Center & Rib Chops Boneless | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-safeway-deals.csv:41 | tomato_paste | Panache Tomato Paste In Tube 147 ml | not available |
+| 2026-12-24-safeway-deals.csv:42 | ketchup | Primal Kitchen Ketchup Style Sauce 320 ml | name contains "sauce" |
+| 2026-12-24-safeway-deals.csv:47 | stewing_beef | Stewing Beef Cubes | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-safeway-deals.csv:48 | stewing_beef | Beef Stewing Cubes Boneless Value Pack | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-superstore-deals.csv:4 | rice_jasmine | Jasmine Rice | not available |
+| 2026-12-24-superstore-deals.csv:14 | ground_pork | Free From Lean Ground Pork | not available |
+| 2026-12-24-thrifty-deals.csv:11 | potato_russet | Compliments Russet Potato Poly Bag 4.54 kg | not available |
+| 2026-12-24-thrifty-deals.csv:20 | sirloin | Sterling Silver Top Sirloin Steak Value Pack | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-thrifty-deals.csv:21 | sirloin | Sterling Silver Top Sirloin Steak | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-thrifty-deals.csv:22 | sirloin | Sterling Silver Grilling Family Size Top Sirloin Steak | not available |
+| 2026-12-24-thrifty-deals.csv:23 | panko | Kikkoman Panko Bread Crumbs Whole Wheat 227 g | not available |
+| 2026-12-24-thrifty-deals.csv:24 | panko | Martelli Bread Crumbs Plain Panko 227 g | not available |
+| 2026-12-24-thrifty-deals.csv:34 | beef_stock | Compliments Bouillon Concentrate Beef 500 ml | name lacks "stock or broth" |
+| 2026-12-24-thrifty-deals.csv:37 | pork_chop | Boneless Pork Loin Centre Chops | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-thrifty-deals.csv:38 | pork_chop | S/C Boneless Pork Loin Center Chop | not available |
+| 2026-12-24-thrifty-deals.csv:39 | pork_chop | Boneless Pork Loin Centre Cut Chops | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-thrifty-deals.csv:40 | tomato_paste | Panache In Tube Tomato Paste 147 ml | not available |
+| 2026-12-24-thrifty-deals.csv:41 | peanuts | Roasted, Unsalted Peanuts | sold by weight but no per-kg or per-lb price in unitPriceShown |
+| 2026-12-24-thrifty-deals.csv:43 | milk | Natrel Lactose-Free 2% Milk 2 L | name contains "lactose" |
+| 2026-12-24-thrifty-deals.csv:46 | pita | Zorbas White Pita Bread 450 g | not available |
+| 2026-12-24-thrifty-deals.csv:47 | pita | Zorbas Multigrain Pita Bread 450 g | not available |
+| 2026-12-24-tnt-deals.csv:7 | broccoli | Crown Broccoli (1.5lb) | price and size don't match the unit price shown ($1.88/lb) |
+| 2026-12-24-walmart-deals.csv:13 | cheddar | Armstrong Old Cheddar Cheese | missing listedSize |
+| 2026-12-24-walmart-deals.csv:14 | cheddar | Balderson Old White Cheddar Cheese | missing listedSize |
+| 2026-12-24-walmart-deals.csv:15 | cheddar | Balderson Old Cheddar Cheese | missing listedSize |
+| 2026-12-24-walmart-deals.csv:19 | mozzarella | Armstrong Pizza Mozzarella Shredded Cheese | missing listedSize |
 
 ## No published price yet
 
