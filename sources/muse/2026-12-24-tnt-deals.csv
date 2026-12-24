@@ -1,0 +1,7 @@
+date,storeId,bannerId,ingredientId,sku,brand,productName,listedSize,listedUnit,multipack,pricingBasis,shelfPrice,regularPrice,promoPrice,onSale,unitPriceShown,available,url,observedAt,saleEnds
+2026-12-24,osm-n745987498,tnt,rice_jasmine,,T&T,T&T Thai Jasmine Rice (18.1kg / 40lb),18.1,kg,,fixed,35.98,45.49,35.98,yes,,yes,https://www.tntsupermarket.com/eng/search.html?query=Jasmine%20rice,2026-12-24T09:34:00,
+2026-12-24,osm-n745987498,tnt,rice_jasmine,,Golden Phoenix,Golden Phoenix Thai Jasmine Rice (8.2kg / 18lb),8.2,kg,,fixed,22.99,28.79,22.99,yes,,yes,https://www.tntsupermarket.com/eng/search.html?query=Jasmine%20rice,2026-12-24T09:34:00,
+2026-12-24,osm-n745987498,tnt,ginger,,,Ginger (1lb),1,lb,,fixed,1.98,2.49,1.98,yes,$1.98/lb,yes,https://www.tntsupermarket.com/eng/search.html?query=Fresh%20ginger,2026-12-24T09:34:00,
+2026-12-24,osm-n745987498,tnt,green_onion,,,Green Onion (1bunch),1,bunch,,fixed,0.66,0.79,0.66,yes,,yes,https://www.tntsupermarket.com/eng/search.html?query=Green%20onions,2026-12-24T09:34:00,
+2026-12-24,osm-n745987498,tnt,ground_pork,,Tru-Natural,Tru-Natural RWA Ground Pork (500g),500,g,,fixed,8.97,9.99,8.97,yes,,yes,https://www.tntsupermarket.com/eng/search.html?query=Lean%20ground%20pork,2026-12-24T09:46:00,
+2026-12-24,osm-n745987498,tnt,broccoli,,Crown,Crown Broccoli (1.5lb),1.5,lb,,fixed,1.88,2.00,1.88,yes,$1.88/lb,yes,https://www.tntsupermarket.com/eng/search.html?query=Broccoli,2026-12-24T09:48:00,
