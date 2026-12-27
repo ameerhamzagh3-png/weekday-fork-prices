@@ -1,6 +1,6 @@
 # Price import report
 
-Built 2026-12-26 16:51 UTC.
+Built 2026-12-27 17:23 UTC.
 
 - Rows in Muse files: **2865**: 2528 passed, 12 flagged, 325 rejected
 - Published prices in history: **2529**
@@ -10,14 +10,6 @@ Built 2026-12-26 16:51 UTC.
 
 Muse files that passed the checks in `sources/auto-approve.json`. Their accepted rows are published; flagged rows still wait below.
 
-- `2026-12-17-freshco-deals.csv`
-- `2026-12-17-no-frills-deals.csv`
-- `2026-12-17-pricesmart-deals.csv`
-- `2026-12-17-safeway-deals.csv`
-- `2026-12-17-save-on-deals.csv`
-- `2026-12-17-superstore-deals.csv`
-- `2026-12-17-thrifty-deals.csv`
-- `2026-12-17-walmart-deals.csv`
 - `2026-12-24-freshco-deals.csv`
 - `2026-12-24-no-frills-deals.csv`
 - `2026-12-24-pricesmart-deals.csv`
@@ -34,12 +26,28 @@ Held back from automatic approval:
 
 - `2026-12-07-no-frills.csv`: a row is more than 10 days old
 - `2026-12-07-safeway.csv`: a row is more than 10 days old
+- `2026-12-17-freshco-deals.csv`: a row is more than 10 days old
+- `2026-12-17-no-frills-deals.csv`: a row is more than 10 days old
+- `2026-12-17-pricesmart-deals.csv`: a row is more than 10 days old
+- `2026-12-17-safeway-deals.csv`: a row is more than 10 days old
+- `2026-12-17-save-on-deals.csv`: a row is more than 10 days old
+- `2026-12-17-superstore-deals.csv`: a row is more than 10 days old
+- `2026-12-17-thrifty-deals.csv`: a row is more than 10 days old
+- `2026-12-17-walmart-deals.csv`: a row is more than 10 days old
 
 Add each file name on its own line in
 `sources/approvals.txt` (and, for a flagged row you checked, its `file.csv:line`).
 
 - `2026-12-07-no-frills.csv`: 410 rows ready
 - `2026-12-07-safeway.csv`: 361 rows ready
+- `2026-12-17-freshco-deals.csv`: 36 rows ready
+- `2026-12-17-no-frills-deals.csv`: 21 rows ready
+- `2026-12-17-pricesmart-deals.csv`: 71 rows ready
+- `2026-12-17-safeway-deals.csv`: 31 rows ready
+- `2026-12-17-save-on-deals.csv`: 9 rows ready
+- `2026-12-17-superstore-deals.csv`: 36 rows ready
+- `2026-12-17-thrifty-deals.csv`: 5 rows ready
+- `2026-12-17-walmart-deals.csv`: 8 rows ready
 
 ## Household prices waiting
 
